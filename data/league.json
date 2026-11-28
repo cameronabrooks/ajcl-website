@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795905057241,
+  "generatedAt": 1795905158285,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -452,7 +452,8 @@
         "players": [
           "cbass",
           "MaRsH313",
-          "Sac"
+          "Sac",
+          "Senz"
         ],
         "nonPlaying": [],
         "kd": {
@@ -462,12 +463,14 @@
         "ranks": {
           "Sac": "Ruby",
           "MaRsH313": "Ruby",
-          "cbass": "Amber"
+          "cbass": "Amber",
+          "Senz": "Amber"
         },
         "links": {
           "MaRsH313": "marsh313",
           "Sac": "sac",
           "cbass": "cbass",
+          "Senz": "senz",
           "Bgolden": "bgolden"
         }
       },
@@ -574,15 +577,7 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [
-    {
-      "id": "mx0zhss6f816",
-      "type": "offer",
-      "team": "kck",
-      "player": "Senz",
-      "playerHash": "130a45caeccd90e189b1"
-    }
-  ],
+  "rosterMoves": [],
   "esubs": [
     {
       "id": "1574951535320899745",
@@ -7149,6 +7144,13 @@
         "player"
       ]
     },
+    "130a45caeccd90e189b1": {
+      "team": "kck",
+      "name": "Senz",
+      "roles": [
+        "player"
+      ]
+    },
     "e4801d6539e91745f8fb": {
       "team": "kck",
       "name": "Bgolden",
@@ -8790,6 +8792,19 @@
       "dropStaff": true
     },
     {
+      "slug": "senz",
+      "name": "Senz",
+      "discordId": "1569194325185794134",
+      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/37719e553c2b7eb13b63add8772aebdf.png?size=128",
+      "team": "kck",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "bgolden",
       "name": "Bgolden",
       "discordId": "254837112367611905",
@@ -9420,16 +9435,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "senz",
-      "name": "Senz",
-      "discordId": "1569194325185794134",
-      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/37719e553c2b7eb13b63add8772aebdf.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amber"
     },
     {
       "slug": "pollo",
