@@ -622,14 +622,14 @@ function mapsetPage(league, m, c) {
   .ms-neon img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .ms-neon-glow { filter: blur(14px) saturate(1.6); mix-blend-mode: screen; opacity: 0; }
   /* "COD" + "LEAGUE" over the video's Call of Duty wordmark and League in the banner, in the font of "AVERAGE JOE'S" (dark patch, feathered edges). */
-  .ms-cod { position: absolute; left: 1504px; top: 384px; width: 342px; height: 106px; pointer-events: none;
+  .ms-cod { position: absolute; left: 1504px; top: 384px; width: 342px; height: 112px; pointer-events: none;
     display: flex; flex-direction: column; align-items: center; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-variant: normal; color: #fff; line-height: 1; }
   .ms-cod::before { content: ''; position: absolute; inset: 0; background: #0b0c10;
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent);
     -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent); mask-composite: intersect; }
   .ms-cod span { position: relative; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
   .ms-cod .cod { font-size: 76px; margin-top: 3px; letter-spacing: .02em; }
-  .ms-cod .league { font-size: 40px; letter-spacing: .14em; margin-right: -.14em; margin-top: -4px; }
+  .ms-cod .league { font-size: 47px; letter-spacing: .13em; margin-right: -.13em; margin-top: -5px; }
   /* Map pictures inside the video's panel frames (same slant and size), faded in with them. */
   .ms-panel { position: absolute; opacity: 0; will-change: opacity; }
   .ms-pic { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.85)), var(--map-img) center / cover no-repeat, #1b1c20; }
