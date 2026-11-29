@@ -584,7 +584,7 @@ function mapsetPage(league, m, c) {
   const body = `<div class="ms-stage" data-ms-stage>
     <video class="ms-video" id="ms-video" data-live-keep src="${u('/mapset/overlay.mp4')}?v=${CSS_VERSION}" muted autoplay playsinline preload="auto"></video>
     <img class="ms-patches" src="${u('/mapset/patches.png')}?v=${CSS_VERSION}" alt="">
-    <div class="ms-cod"><span>COD</span></div>
+    <div class="ms-cod"><span class="cod">COD</span><span class="league">LEAGUE</span></div>
     <div class="ms-neon" data-ms-neon><img class="ms-neon-glow" src="${neon}" alt=""><img class="ms-neon-base" src="${neon}" alt=""></div>
     ${slots.map(panel).join('')}
     <div class="ms-rec ms-rec-l">${esc(record(left))}</div>
@@ -606,7 +606,7 @@ function mapsetPage(league, m, c) {
 <meta name="ajcl-live-url" content="${esc(LIVE_URL)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Agdasima:wght@400;700&family=Anton&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Agdasima:wght@400;700&family=Barlow+Condensed:wght@700&display=block" rel="stylesheet">
 <link rel="stylesheet" href="${u('/team-anim.css')}?v=${CSS_VERSION}">
 <style>
   html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
@@ -621,13 +621,15 @@ function mapsetPage(league, m, c) {
     -webkit-mask-image: radial-gradient(ellipse 62% 60% at 50% 48%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 62% 60% at 50% 48%, #000 62%, transparent 100%); }
   .ms-neon img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .ms-neon-glow { filter: blur(14px) saturate(1.6); mix-blend-mode: screen; opacity: 0; }
-  /* "COD" over the video's Call of Duty wordmark in the banner (dark patch, feathered edges). */
-  .ms-cod { position: absolute; left: 1504px; top: 386px; width: 342px; height: 70px; pointer-events: none; }
+  /* "COD" + "LEAGUE" over the video's Call of Duty wordmark and League in the banner, in the font of "AVERAGE JOE'S" (dark patch, feathered edges). */
+  .ms-cod { position: absolute; left: 1504px; top: 384px; width: 342px; height: 106px; pointer-events: none;
+    display: flex; flex-direction: column; align-items: center; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-variant: normal; color: #fff; line-height: 1; }
   .ms-cod::before { content: ''; position: absolute; inset: 0; background: #0b0c10;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent);
-    -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent); mask-composite: intersect; }
-  .ms-cod span { position: relative; display: block; text-align: center; font-family: Anton, Impact, sans-serif; font-size: 60px; line-height: 70px; letter-spacing: .05em; color: #fff;
-    text-shadow: 0 2px 6px rgba(0,0,0,.6); transform: translateY(-1px); }
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent);
+    -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent); mask-composite: intersect; }
+  .ms-cod span { position: relative; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+  .ms-cod .cod { font-size: 76px; margin-top: 3px; letter-spacing: .02em; }
+  .ms-cod .league { font-size: 40px; letter-spacing: .14em; margin-right: -.14em; margin-top: -4px; }
   /* Map pictures inside the video's panel frames (same slant and size), faded in with them. */
   .ms-panel { position: absolute; opacity: 0; will-change: opacity; }
   .ms-pic { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.85)), var(--map-img) center / cover no-repeat, #1b1c20; }
