@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795994564115,
+  "generatedAt": 1795994687943,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -315,15 +315,15 @@
         "nonPlaying": [],
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
-          "PluWitDaFlu": "Amber",
           "Inspire": "Amber",
+          "PluWitDaFlu": "Amber",
           "BooshDaGoat": "Ruby"
         },
         "links": {
-          "PluWitDaFlu": "pluwitdaflu",
           "Inspire": "inspire",
-          "BooshDaGoat": "booshdagoat",
-          "⛧ Ƒëﾑr ツ": "e-r"
+          "⛧ Ƒëﾑr ツ": "e-r",
+          "PluWitDaFlu": "pluwitdaflu",
+          "BooshDaGoat": "booshdagoat"
         }
       },
       "roleId": "1103093877633712198"
@@ -388,15 +388,15 @@
         "nonPlaying": [],
         "ranks": {
           "Kib": "Amber",
+          "Bandit": "Ruby",
           "Cam": "Amber",
-          "Palsy": "Ruby",
-          "Bandit": "Ruby"
+          "Palsy": "Ruby"
         },
         "links": {
+          "Bandit": "bandit",
           "Cam": "cam",
           "Palsy": "palsy",
-          "Kib": "kib",
-          "Bandit": "bandit"
+          "Kib": "kib"
         }
       },
       "roleId": "1141495563888627722"
@@ -495,13 +495,13 @@
         "nonPlaying": [],
         "ranks": {
           "Twizz": "Amber",
-          "2elite": "Amber",
           "Brimington": "Ruby",
+          "2elite": "Amber",
           "Pizz": "Ruby"
         },
         "links": {
-          "2elite": "2elite",
           "Brimington": "brimington",
+          "2elite": "2elite",
           "Pizz": "pizz",
           "Twizz": "twizz"
         }
@@ -527,13 +527,13 @@
         "nonPlaying": [],
         "ranks": {
           "shooter": "Ruby",
-          "ImAkaii": "Amber",
           "Kentucky": "Ruby",
+          "ImAkaii": "Amber",
           "Racist Guy Marv": "Amber"
         },
         "links": {
-          "ImAkaii": "imakaii",
           "Kentucky": "kentucky",
+          "ImAkaii": "imakaii",
           "Racist Guy Marv": "racist-guy-marv",
           "shooter": "shooter"
         }
@@ -2756,8 +2756,8 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "academy-8s-queue",
-      "name": "Academy 8s Queue",
+      "key": "8s-queue",
+      "name": "8s queue",
       "legacy": false,
       "players": [
         {
@@ -4005,293 +4005,8 @@
       ]
     },
     {
-      "key": "league-8s-queue",
-      "name": "League 8s Queue",
-      "legacy": false,
-      "players": [
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1114,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 3
-        },
-        {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1068,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1058,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "PluWitDaFlu",
-          "rank": "Amber",
-          "rating": 1055,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1020,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 1014,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1008,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 949,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": -3
-        },
-        {
-          "name": "BrooksySZN",
-          "rank": "Amethyst",
-          "rating": 944,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": -3
-        }
-      ],
-      "results": [
-        {
-          "number": 4,
-          "winner": "B",
-          "at": 1795750605237,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -20,
-              "rating": 1014
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 944
-            },
-            {
-              "name": "Brimington",
-              "delta": -17,
-              "rating": 949
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1008
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 45,
-              "rating": 1114
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": 39,
-              "rating": 1055
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 38,
-              "rating": 1068
-            },
-            {
-              "name": "Kain",
-              "delta": 43,
-              "rating": 1058
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "B",
-          "at": 1795749127784,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": 1020
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -16,
-              "rating": 964
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": 1023
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 966
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 36,
-              "rating": 1069
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": 36,
-              "rating": 1016
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 34,
-              "rating": 1034
-            },
-            {
-              "name": "Kain",
-              "delta": 31,
-              "rating": 1014
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "A",
-          "at": 1795746061892,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "Xerxes",
-              "delta": 37,
-              "rating": 1037
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 40,
-              "rating": 1040
-            }
-          ],
-          "teamB": [
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 983
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "open-8s-queue",
-      "name": "Open 8s Queue",
+      "key": "in-queue",
+      "name": "in-queue",
       "legacy": false,
       "players": [
         {
@@ -6398,6 +6113,291 @@
           ]
         }
       ]
+    },
+    {
+      "key": "in-queue-2",
+      "name": "in-queue",
+      "legacy": false,
+      "players": [
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1114,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 3
+        },
+        {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1068,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1058,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "PluWitDaFlu",
+          "rank": "Amber",
+          "rating": 1055,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 1014,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1008,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 949,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
+          "streak": -3
+        },
+        {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 944,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
+          "streak": -3
+        }
+      ],
+      "results": [
+        {
+          "number": 4,
+          "winner": "B",
+          "at": 1795750605237,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -20,
+              "rating": 1014
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 944
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": 949
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1008
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 45,
+              "rating": 1114
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": 39,
+              "rating": 1055
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 38,
+              "rating": 1068
+            },
+            {
+              "name": "Kain",
+              "delta": 43,
+              "rating": 1058
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "B",
+          "at": 1795749127784,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1020
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -16,
+              "rating": 964
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1023
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 966
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 36,
+              "rating": 1069
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": 36,
+              "rating": 1016
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 34,
+              "rating": 1034
+            },
+            {
+              "name": "Kain",
+              "delta": 31,
+              "rating": 1014
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "A",
+          "at": 1795746061892,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Xerxes",
+              "delta": 37,
+              "rating": 1037
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 40,
+              "rating": 1040
+            }
+          ],
+          "teamB": [
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 983
+            }
+          ]
+        }
+      ]
     }
   ],
   "eightsMembers": [
@@ -7233,16 +7233,16 @@
         "gm"
       ]
     },
-    "6eba674a89096a099f7d": {
+    "487171bde66caaf9a017": {
       "team": "ros",
-      "name": "PluWitDaFlu",
+      "name": "Inspire",
       "roles": [
         "player"
       ]
     },
-    "487171bde66caaf9a017": {
+    "6eba674a89096a099f7d": {
       "team": "ros",
-      "name": "Inspire",
+      "name": "PluWitDaFlu",
       "roles": [
         "player"
       ]
@@ -7300,6 +7300,13 @@
         "gm"
       ]
     },
+    "f4294a759be3d312000b": {
+      "team": "lex",
+      "name": "Bandit",
+      "roles": [
+        "player"
+      ]
+    },
     "05602de9aea222d1753e": {
       "team": "lex",
       "name": "Cam",
@@ -7310,13 +7317,6 @@
     "74d3c710b3f08eb50078": {
       "team": "lex",
       "name": "Palsy",
-      "roles": [
-        "player"
-      ]
-    },
-    "f4294a759be3d312000b": {
-      "team": "lex",
-      "name": "Bandit",
       "roles": [
         "player"
       ]
@@ -7397,16 +7397,16 @@
         "gm"
       ]
     },
-    "f792d0a1a59ee39e8741": {
+    "484f010b69343c22efe4": {
       "team": "pit",
-      "name": "2elite",
+      "name": "Brimington",
       "roles": [
         "player"
       ]
     },
-    "484f010b69343c22efe4": {
+    "f792d0a1a59ee39e8741": {
       "team": "pit",
-      "name": "Brimington",
+      "name": "2elite",
       "roles": [
         "player"
       ]
@@ -7427,16 +7427,16 @@
         "gm"
       ]
     },
-    "d917fafee7d5e1d39edf": {
+    "c3efec830c56393e5d6b": {
       "team": "mis",
-      "name": "ImAkaii",
+      "name": "Kentucky",
       "roles": [
         "player"
       ]
     },
-    "c3efec830c56393e5d6b": {
+    "d917fafee7d5e1d39edf": {
       "team": "mis",
-      "name": "Kentucky",
+      "name": "ImAkaii",
       "roles": [
         "player"
       ]
@@ -8360,10 +8360,10 @@
       "dropStaff": true
     },
     {
-      "slug": "pluwitdaflu",
-      "name": "PluWitDaFlu",
-      "discordId": "676085028131831821",
-      "avatar": "https://cdn.discordapp.com/avatars/676085028131831821/8f1487c0f20513d043b8587ef9677f75.png?size=128",
+      "slug": "inspire",
+      "name": "Inspire",
+      "discordId": "1563229944190861373",
+      "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/cc9020466c7c65fc8ec8a928cee26d6a.png?size=128",
       "team": "ros",
       "roles": [
         "player"
@@ -8373,10 +8373,46 @@
       "dropStaff": true
     },
     {
-      "slug": "inspire",
-      "name": "Inspire",
-      "discordId": "1563229944190861373",
-      "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/cc9020466c7c65fc8ec8a928cee26d6a.png?size=128",
+      "slug": "e-r",
+      "name": "⛧ Ƒëﾑr ツ",
+      "discordId": "241800242326929419",
+      "avatar": "https://cdn.discordapp.com/avatars/241800242326929419/4efc0ec3156a59a0fab8ab531dee78a8.png?size=128",
+      "team": "ros",
+      "roles": [
+        "player",
+        "gm"
+      ],
+      "rank": "Ruby",
+      "gamertag": "当 Feムrツ",
+      "gamertagSource": "linked",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.10",
+            "kpm": "19.7",
+            "maps": 24
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH / WAS",
+              "kd": "1.10",
+              "kpm": "19.7",
+              "maps": 24
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "pluwitdaflu",
+      "name": "PluWitDaFlu",
+      "discordId": "676085028131831821",
+      "avatar": "https://cdn.discordapp.com/avatars/676085028131831821/8f1487c0f20513d043b8587ef9677f75.png?size=128",
       "team": "ros",
       "roles": [
         "player"
@@ -8418,42 +8454,6 @@
         }
       ],
       "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "e-r",
-      "name": "⛧ Ƒëﾑr ツ",
-      "discordId": "241800242326929419",
-      "avatar": "https://cdn.discordapp.com/avatars/241800242326929419/4efc0ec3156a59a0fab8ab531dee78a8.png?size=128",
-      "team": "ros",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Ruby",
-      "gamertag": "当 Feムrツ",
-      "gamertagSource": "linked",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.10",
-            "kpm": "19.7",
-            "maps": 24
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "OMH / WAS",
-              "kd": "1.10",
-              "kpm": "19.7",
-              "maps": 24
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
       "dropStaff": true
     },
     {
@@ -8684,6 +8684,19 @@
       "dropStaff": false
     },
     {
+      "slug": "bandit",
+      "name": "Bandit",
+      "discordId": "1211390786973990994",
+      "avatar": "https://cdn.discordapp.com/avatars/1211390786973990994/fcc827c59106f38c2f52af8d7c3b97b0.png?size=128",
+      "team": "lex",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "cam",
       "name": "Cam",
       "discordId": "481296445404610560",
@@ -8751,19 +8764,6 @@
       ],
       "rank": "Amber",
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "bandit",
-      "name": "Bandit",
-      "discordId": "1211390786973990994",
-      "avatar": "https://cdn.discordapp.com/avatars/1211390786973990994/fcc827c59106f38c2f52af8d7c3b97b0.png?size=128",
-      "team": "lex",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -9077,19 +9077,6 @@
       "dropStaff": false
     },
     {
-      "slug": "2elite",
-      "name": "2elite",
-      "discordId": "1076223401309507595",
-      "avatar": "https://cdn.discordapp.com/avatars/1076223401309507595/622c0b5de94c8cebb1460739bf41517a.png?size=128",
-      "team": "pit",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "brimington",
       "name": "Brimington",
       "discordId": "802763022728298496",
@@ -9099,6 +9086,19 @@
         "player"
       ],
       "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "2elite",
+      "name": "2elite",
+      "discordId": "1076223401309507595",
+      "avatar": "https://cdn.discordapp.com/avatars/1076223401309507595/622c0b5de94c8cebb1460739bf41517a.png?size=128",
+      "team": "pit",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
       "dropGm": true,
       "dropStaff": true
     },
@@ -9154,19 +9154,6 @@
       "dropStaff": true
     },
     {
-      "slug": "imakaii",
-      "name": "ImAkaii",
-      "discordId": "337302609910038539",
-      "avatar": "https://cdn.discordapp.com/avatars/337302609910038539/17a299d9fcbb3e98c6b4b3c5c4778ca7.png?size=128",
-      "team": "mis",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "kentucky",
       "name": "Kentucky",
       "discordId": "788225421443465216",
@@ -9206,6 +9193,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "imakaii",
+      "name": "ImAkaii",
+      "discordId": "337302609910038539",
+      "avatar": "https://cdn.discordapp.com/avatars/337302609910038539/17a299d9fcbb3e98c6b4b3c5c4778ca7.png?size=128",
+      "team": "mis",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
       "dropGm": true,
       "dropStaff": true
     },
@@ -9312,6 +9312,16 @@
       "dropStaff": true
     },
     {
+      "slug": "faker-bottzy",
+      "name": "Faker (Bottzy)",
+      "discordId": "1069726280645353523",
+      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
+    },
+    {
       "slug": "kain",
       "name": "Kain",
       "discordId": "450198298888896512",
@@ -9360,16 +9370,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "faker-bottzy",
-      "name": "Faker (Bottzy)",
-      "discordId": "1069726280645353523",
-      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "zay",
