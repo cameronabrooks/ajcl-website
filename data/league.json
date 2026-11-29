@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795994246935,
+  "generatedAt": 1795994564115,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1403,7 +1403,7 @@
       "picksBans": {
         "teamA": "lex",
         "teamB": "omh",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -1467,22 +1467,23 @@
             "team": "lex",
             "slot": null,
             "map": "Munition"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "omh",
+            "slot": null,
+            "map": "Lithium"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lotus"
           }
-        ],
-        "next": {
-          "team": "omh",
-          "action": "ban",
-          "mode": "hijack",
-          "desc": "Team B bans one Hijack map",
-          "step": 10,
-          "steps": 10,
-          "available": [
-            "Lotus",
-            "Lithium"
-          ]
-        }
-      },
-      "pbKey": "Academy::1141495563888627722-1103094404593491988"
+        ]
+      }
     },
     {
       "week": 1,
