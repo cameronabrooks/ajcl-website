@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795998317963,
+  "generatedAt": 1795998387730,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -667,19 +667,25 @@
             "team": "atl",
             "slot": 4,
             "map": "Lithium"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "atl",
+            "slot": null,
+            "map": "Munition"
           }
         ],
         "next": {
-          "team": "atl",
+          "team": "sfs",
           "action": "ban",
           "mode": "search_and_destroy",
-          "desc": "Team B bans one S&D map",
-          "step": 5,
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
             "Coal",
             "Lotus",
-            "Munition",
             "Reactor U92",
             "Rooftops",
             "Silkworm"
