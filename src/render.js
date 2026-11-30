@@ -664,6 +664,8 @@ function mapsetPage(league, m, c) {
     if (st) st.style.transform = 'translate(-50%, -50%) scale(' + Math.min(innerWidth / 1920, innerHeight / 1080) + ')';
   }
   addEventListener('resize', fit);
+  // Inside the stream overlay: space around the 16:9 screen is see-through, not black bars.
+  if (window.self !== window.top) { document.documentElement.style.background = 'transparent'; document.body.style.background = 'transparent'; }
 
   // The overlay video's own panel fade, measured from the video at 30 frames a second:
   // panel 1 starts at 0s, each next panel 0.2s later. Map pictures copy it exactly.
