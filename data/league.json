@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796001065097,
+  "generatedAt": 1796002436180,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -579,6 +579,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1576772913804349501",
+      "at": 1796002357675,
+      "team": "omh",
+      "teamName": "Omaha Bandits",
+      "rank": "Ruby",
+      "league": "Academy",
+      "datetime": "9pm est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1576654565032464415",
       "at": 1795974141129,
