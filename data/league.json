@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796002480875,
+  "generatedAt": 1796003948161,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -2917,6 +2917,15 @@
       "legacy": false,
       "players": [
         {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1263,
+          "wins": 8,
+          "losses": 5,
+          "winPct": 61.5,
+          "streak": 6
+        },
+        {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
           "rating": 1220,
@@ -2926,13 +2935,13 @@
           "streak": -3
         },
         {
-          "name": "SlayFS",
+          "name": "Cam",
           "rank": "Amber",
-          "rating": 1208,
-          "wins": 7,
-          "losses": 5,
-          "winPct": 58.3,
-          "streak": 5
+          "rating": 1163,
+          "wins": 8,
+          "losses": 3,
+          "winPct": 72.7,
+          "streak": 3
         },
         {
           "name": "Inspire",
@@ -2962,22 +2971,13 @@
           "streak": -2
         },
         {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1123,
-          "wins": 7,
-          "losses": 3,
-          "winPct": 70,
-          "streak": 2
-        },
-        {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1091,
-          "wins": 6,
+          "rating": 1143,
+          "wins": 7,
           "losses": 12,
-          "winPct": 33.3,
-          "streak": 4
+          "winPct": 36.8,
+          "streak": 5
         },
         {
           "name": "Brimington",
@@ -2989,6 +2989,15 @@
           "streak": -1
         },
         {
+          "name": "Bandit",
+          "rank": "Ruby",
+          "rating": 1072,
+          "wins": 4,
+          "losses": 5,
+          "winPct": 44.4,
+          "streak": 3
+        },
+        {
           "name": "Senz",
           "rank": "Amber",
           "rating": 1055,
@@ -2996,15 +3005,6 @@
           "losses": 1,
           "winPct": 75,
           "streak": -1
-        },
-        {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 1032,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": 2
         },
         {
           "name": "Tanji",
@@ -3032,24 +3032,6 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "shooter",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
         },
         {
           "name": "ZEUS",
@@ -3088,13 +3070,22 @@
           "streak": -1
         },
         {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 1002,
-          "wins": 4,
+          "name": "shooter",
+          "rank": "Ruby",
+          "rating": 998,
+          "wins": 2,
           "losses": 1,
-          "winPct": 80,
-          "streak": 0
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 997,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
         },
         {
           "name": "Faker (Bottzy)",
@@ -3104,6 +3095,15 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -2
+        },
+        {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 987,
+          "wins": 4,
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": -1
         },
         {
           "name": "Sac",
@@ -3142,15 +3142,6 @@
           "streak": -2
         },
         {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 966,
-          "wins": 3,
-          "losses": 4,
-          "winPct": 42.9,
-          "streak": -2
-        },
-        {
           "name": "Twizz",
           "rank": "Amber",
           "rating": 965,
@@ -3158,6 +3149,15 @@
           "losses": 4,
           "winPct": 33.3,
           "streak": -2
+        },
+        {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 950,
+          "wins": 3,
+          "losses": 5,
+          "winPct": 37.5,
+          "streak": -3
         },
         {
           "name": "Pizz",
@@ -3170,6 +3170,71 @@
         }
       ],
       "results": [
+        {
+          "number": 29,
+          "winner": "B",
+          "at": 1796003937827,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Kentucky",
+              "delta": -19,
+              "rating": 997
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -16,
+              "rating": 950
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": -15,
+              "rating": 987
+            },
+            {
+              "name": "shooter",
+              "delta": -18,
+              "rating": 998
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 55,
+              "rating": 1263
+            },
+            {
+              "name": "Cam",
+              "delta": 40,
+              "rating": 1163
+            },
+            {
+              "name": "Kain",
+              "delta": 52,
+              "rating": 1143
+            },
+            {
+              "name": "Bandit",
+              "delta": 40,
+              "rating": 1072
+            }
+          ]
+        },
         {
           "number": 27,
           "winner": "A",
