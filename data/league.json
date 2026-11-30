@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796000876180,
+  "generatedAt": 1796000893183,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -871,22 +871,28 @@
             "team": "mis",
             "slot": 4,
             "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "mis",
+            "slot": null,
+            "map": "Silkworm"
           }
         ],
         "next": {
-          "team": "mis",
+          "team": "ros",
           "action": "ban",
           "mode": "search_and_destroy",
-          "desc": "Team B bans one S&D map",
-          "step": 5,
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
             "Coal",
             "Lotus",
             "Munition",
             "Reactor U92",
-            "Rooftops",
-            "Silkworm"
+            "Rooftops"
           ]
         }
       },
