@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796004042904,
+  "generatedAt": 1796007791664,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1537,14 +1537,20 @@
       "division": "Academy",
       "home": "lex",
       "away": "omh",
-      "status": "scheduled",
-      "time": 1796004000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "lex",
+        "homeMaps": 3,
+        "awayMaps": 0,
+        "forfeit": false,
+        "reportedAt": 1796007778348
+      },
       "deadline": 1796273999000,
       "key": "Academy::1141495563888627722-1103094404593491988",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
