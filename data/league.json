@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796007791664,
+  "generatedAt": 1796008405885,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -630,14 +630,20 @@
       "division": "Premier",
       "home": "atl",
       "away": "sfs",
-      "status": "scheduled",
-      "time": 1796004000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "atl",
+        "homeMaps": 3,
+        "awayMaps": 1,
+        "forfeit": false,
+        "reportedAt": 1796008394513
+      },
       "deadline": 1796273999000,
       "key": "Premier::1103093874668339222-1274921891169308783",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
