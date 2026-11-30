@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796003948161,
+  "generatedAt": 1796004042904,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -554,7 +554,6 @@
         ],
         "players": [
           "Gutta",
-          "Kain",
           "Revert",
           "SlayFS",
           "unholy draco"
@@ -563,13 +562,11 @@
         "ranks": {
           "unholy draco": "Ruby",
           "ZaaZaa": "Amethyst",
-          "Kain": "Ruby",
           "Revert": "Ruby",
           "Gutta": "Amber",
           "SlayFS": "Amber"
         },
         "links": {
-          "Kain": "kain",
           "unholy draco": "unholy-draco",
           "Revert": "revert",
           "Gutta": "gutta",
@@ -7795,13 +7792,6 @@
         "gm"
       ]
     },
-    "fefede4356cbf4c60072": {
-      "team": "omh",
-      "name": "Kain",
-      "roles": [
-        "player"
-      ]
-    },
     "d4e3fbcdccb230412ebd": {
       "team": "omh",
       "name": "Revert",
@@ -9579,19 +9569,6 @@
       ],
       "rank": "Ruby",
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "kain",
-      "name": "Kain",
-      "discordId": "450198298888896512",
-      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "dropGm": true,
       "dropStaff": true
     },
     {
