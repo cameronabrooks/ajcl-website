@@ -621,12 +621,9 @@ function mapsetPage(league, m, c) {
     -webkit-mask-image: radial-gradient(ellipse 62% 60% at 50% 48%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 62% 60% at 50% 48%, #000 62%, transparent 100%); }
   .ms-neon img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .ms-neon-glow { filter: blur(14px) saturate(1.6); mix-blend-mode: screen; opacity: 0; }
-  /* "COD" + "LEAGUE" over the video's Call of Duty wordmark and League in the banner, in the font of "AVERAGE JOE'S" (dark patch, feathered edges). */
-  .ms-cod { position: absolute; left: 1504px; top: 384px; width: 342px; height: 112px; pointer-events: none;
+  /* "COD" + "LEAGUE" over the video's Call of Duty wordmark and League in the banner, in the font of "AVERAGE JOE'S" (on a piece of the banner with the old text painted out: public/mapset/cod-plate.png). */
+  .ms-cod { position: absolute; left: 1504px; top: 384px; width: 342px; height: 112px; pointer-events: none; background: url(${u('/mapset/cod-plate.png')}?v=${CSS_VERSION}) 0 0 / 342px 112px no-repeat;
     display: flex; flex-direction: column; align-items: center; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-variant: normal; color: #fff; line-height: 1; }
-  .ms-cod::before { content: ''; position: absolute; inset: 0; background: #0b0c10;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent);
-    -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent), linear-gradient(180deg, transparent, #000 6px, #000 calc(100% - 6px), transparent); mask-composite: intersect; }
   .ms-cod span { position: relative; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
   .ms-cod .cod { font-size: 76px; margin-top: 3px; letter-spacing: .02em; }
   .ms-cod .league { font-size: 47px; letter-spacing: .13em; margin-right: -.13em; margin-top: -5px; }
