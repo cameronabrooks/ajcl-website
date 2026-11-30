@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795998716048,
+  "generatedAt": 1795999750405,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1484,10 +1484,6 @@
         "proposal": null,
         "sidesSet": true
       },
-      "caster": {
-        "name": "Cam",
-        "stream": null
-      },
       "picksBans": {
         "teamA": "lex",
         "teamB": "omh",
@@ -2851,29 +2847,20 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1235,
+          "rating": 1220,
           "wins": 10,
-          "losses": 5,
-          "winPct": 66.7,
-          "streak": -2
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1164,
-          "wins": 7,
-          "losses": 9,
-          "winPct": 43.8,
-          "streak": -1
+          "losses": 6,
+          "winPct": 62.5,
+          "streak": -3
         },
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1158,
-          "wins": 6,
+          "rating": 1208,
+          "wins": 7,
           "losses": 5,
-          "winPct": 54.5,
-          "streak": 4
+          "winPct": 58.3,
+          "streak": 5
         },
         {
           "name": "Inspire",
@@ -2894,40 +2881,58 @@
           "streak": 3
         },
         {
-          "name": "Brimington",
+          "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1093,
+          "rating": 1147,
           "wins": 7,
-          "losses": 9,
-          "winPct": 43.8,
-          "streak": 2
+          "losses": 10,
+          "winPct": 41.2,
+          "streak": -2
         },
         {
           "name": "Cam",
           "rank": "Amber",
-          "rating": 1087,
-          "wins": 6,
+          "rating": 1123,
+          "wins": 7,
           "losses": 3,
-          "winPct": 66.7,
-          "streak": 1
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1072,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
+          "winPct": 70,
+          "streak": 2
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1033,
-          "wins": 5,
+          "rating": 1091,
+          "wins": 6,
           "losses": 12,
-          "winPct": 29.4,
-          "streak": 3
+          "winPct": 33.3,
+          "streak": 4
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1074,
+          "wins": 7,
+          "losses": 10,
+          "winPct": 41.2,
+          "streak": -1
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1055,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": -1
+        },
+        {
+          "name": "Bandit",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 3,
+          "losses": 5,
+          "winPct": 37.5,
+          "streak": 2
         },
         {
           "name": "Tanji",
@@ -3020,15 +3025,6 @@
           "streak": 0
         },
         {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 996,
-          "wins": 2,
-          "losses": 5,
-          "winPct": 28.6,
-          "streak": 1
-        },
-        {
           "name": "Faker (Bottzy)",
           "rank": "Ruby",
           "rating": 994,
@@ -3102,6 +3098,71 @@
         }
       ],
       "results": [
+        {
+          "number": 27,
+          "winner": "A",
+          "at": 1795999740131,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 36,
+              "rating": 1123
+            },
+            {
+              "name": "SlayFS",
+              "delta": 50,
+              "rating": 1208
+            },
+            {
+              "name": "Kain",
+              "delta": 58,
+              "rating": 1091
+            },
+            {
+              "name": "Bandit",
+              "delta": 36,
+              "rating": 1032
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Senz",
+              "delta": -17,
+              "rating": 1055
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 1074
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1147
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1220
+            }
+          ]
+        },
         {
           "number": 26,
           "winner": "B",
