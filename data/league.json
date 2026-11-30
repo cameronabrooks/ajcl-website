@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796053758719,
+  "generatedAt": 1796074808357,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -122,20 +122,20 @@
           "butchiehof",
           "Crouse",
           "Loyal",
-          "nitsua"
+          "TheVet"
         ],
         "nonPlaying": [],
         "ranks": {
           "butchiehof": "Amethyst",
           "Crouse": "Amethyst",
           "Loyal": "Amethyst",
-          "nitsua": "Kyanite"
+          "TheVet": "Kyanite"
         },
         "links": {
           "butchiehof": "butchiehof",
           "Crouse": "crouse",
           "Loyal": "loyal",
-          "nitsua": "nitsua",
+          "TheVet": "thevet",
           "Delusions": "delusions"
         }
       },
@@ -672,7 +672,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "nitsua",
+        "name": "TheVet",
         "stream": "https://www.twitch.tv/nitsuafps"
       },
       "picksBans": {
@@ -1577,7 +1577,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "nitsua",
+        "name": "TheVet",
         "stream": "https://www.twitch.tv/nitsuafps"
       },
       "picksBans": {
@@ -3485,8 +3485,8 @@
           "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=64"
         },
         {
-          "name": "nitsua",
-          "slug": "nitsua",
+          "name": "TheVet",
+          "slug": "thevet",
           "discordId": "1478045570206666925",
           "rank": "Kyanite",
           "hash": "2157bbb040dac182dbb8",
@@ -5778,7 +5778,7 @@
           "streak": 2
         },
         {
-          "name": "nitsua",
+          "name": "TheVet",
           "rank": "Kyanite",
           "rating": 1053,
           "wins": 4,
@@ -6255,7 +6255,7 @@
           ],
           "teamB": [
             {
-              "name": "nitsua",
+              "name": "TheVet",
               "delta": 37,
               "rating": 1053
             },
@@ -6853,7 +6853,7 @@
           ],
           "teamB": [
             {
-              "name": "nitsua",
+              "name": "TheVet",
               "delta": 16,
               "rating": null
             },
@@ -7170,7 +7170,7 @@
               "rating": null
             },
             {
-              "name": "nitsua",
+              "name": "TheVet",
               "delta": 17,
               "rating": null
             },
@@ -7200,7 +7200,7 @@
               "rating": null
             },
             {
-              "name": "nitsua",
+              "name": "TheVet",
               "delta": -17,
               "rating": null
             },
@@ -7846,7 +7846,7 @@
               "rating": null
             },
             {
-              "name": "nitsua",
+              "name": "TheVet",
               "delta": 16,
               "rating": null
             },
@@ -8521,7 +8521,7 @@
     },
     "2157bbb040dac182dbb8": {
       "team": "syr",
-      "name": "nitsua",
+      "name": "TheVet",
       "roles": [
         "player"
       ]
@@ -9326,8 +9326,8 @@
       "dropStaff": true
     },
     {
-      "slug": "nitsua",
-      "name": "nitsua",
+      "slug": "thevet",
+      "name": "TheVet",
       "discordId": "1478045570206666925",
       "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_8da3016f079a218104650ed20c554013.gif?size=128",
       "team": "syr",
@@ -9335,36 +9335,6 @@
         "player"
       ],
       "rank": "Kyanite",
-      "gamertag": "nitsua",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.27",
-            "kpm": "23.7",
-            "maps": 38
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.31",
-              "kpm": "23.6",
-              "maps": 29
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.16",
-              "kpm": "24.0",
-              "maps": 9
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -12270,6 +12240,46 @@
               "kd": "0.77",
               "kpm": "13.7",
               "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nitsua",
+      "name": "Nitsua",
+      "team": null,
+      "former": true,
+      "lastTeam": "SLN",
+      "roles": [],
+      "gamertag": "Nitsua",
+      "aliases": [
+        "Nitsua"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.27",
+            "kpm": "23.7",
+            "maps": 38
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.31",
+              "kpm": "23.6",
+              "maps": 29
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.16",
+              "kpm": "24.0",
+              "maps": 9
             }
           ]
         }
