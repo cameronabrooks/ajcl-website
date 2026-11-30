@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795998579279,
+  "generatedAt": 1795998648773,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -681,20 +681,33 @@
             "team": "sfs",
             "slot": null,
             "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "atl",
+            "slot": 2,
+            "map": "Lotus"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "sfs",
+            "slot": 5,
+            "map": "Reactor U92"
           }
         ],
         "next": {
-          "team": "atl",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team B picks Map 2 — Game 2 S&D",
-          "step": 7,
+          "team": "sfs",
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team A bans one Hijack map",
+          "step": 9,
           "steps": 10,
           "available": [
-            "Coal",
             "Lotus",
-            "Reactor U92",
-            "Silkworm"
+            "Lithium",
+            "Munition"
           ]
         }
       },
