@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795997050561,
+  "generatedAt": 1795997087836,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -639,18 +639,25 @@
         "teamA": "sfs",
         "teamB": "atl",
         "inProgress": true,
-        "actions": [],
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "sfs",
+            "slot": null,
+            "map": "Munition"
+          }
+        ],
         "next": {
-          "team": "sfs",
+          "team": "atl",
           "action": "ban",
           "mode": "hardpoint",
-          "desc": "Team A bans one Hardpoint map",
-          "step": 1,
+          "desc": "Team B bans one Hardpoint map",
+          "step": 2,
           "steps": 10,
           "available": [
             "Lotus",
             "Lithium",
-            "Munition",
             "Reactor U92",
             "Rooftops",
             "Sentry"
