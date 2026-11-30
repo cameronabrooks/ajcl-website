@@ -2250,21 +2250,33 @@ function overlayPage(c) {
     if (debug) { note.hidden = false; note.textContent = m ? 'Showing ' + next + ' (' + m.caster.name + ')' : 'No casted match right now'; }
     if (next === current) return;
     current = next;
-    if (!next) { frame.hidden = true; frame.removeAttribute('src'); return; }
-    frame.hidden = false;
-    frame.src = BASE + '/matches/' + next + '/mapset/';
+    frame.hidden = true;
+    frame.removeAttribute('src');
+    if (next) open(next);
+  }
+  // Only show the match's mapset page once it exists (a match that just got a caster
+  // has no page until the site rebuilds, a minute or two): blank until then, never a 404.
+  var retry = null;
+  function open(which) {
+    clearTimeout(retry);
+    var url = BASE + '/matches/' + which + '/mapset/';
+    fetch(url + '?check=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      if (which !== current) return;
+      if (!r.ok) { retry = setTimeout(function () { open(which); }, 15000); return; }
+      frame.src = url;
+      frame.hidden = false;
+    }).catch(function () { if (which === current) retry = setTimeout(function () { open(which); }, 15000); });
   }
   function load() {
     fetch(LIVE + '/league.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (league) { show(choose(league)); })
       .catch(function () {});
   }
-  // A match that just got a caster may not have its page yet (the site rebuilds in a
-  // minute or two): try it again until it's there.
+  // Anything other than a mapset screen in the frame (an error page): hide it and wait for the page.
   setInterval(function () {
-    if (!current) return;
-    try { var d = frame.contentDocument; if (d && !d.querySelector('[data-ms-stage]')) frame.src = BASE + '/matches/' + current + '/mapset/'; } catch (e) {}
-  }, 60000);
+    if (!current || frame.hidden) return;
+    try { var doc = frame.contentDocument; if (doc && doc.readyState === 'complete' && !doc.querySelector('[data-ms-stage]')) { frame.hidden = true; frame.removeAttribute('src'); open(current); } } catch (e) {}
+  }, 30000);
   load();
   setInterval(load, 20000);
 })();
