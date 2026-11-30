@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796000893183,
+  "generatedAt": 1796000936210,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -878,21 +878,33 @@
             "team": "mis",
             "slot": null,
             "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "ros",
+            "slot": null,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "mis",
+            "slot": 2,
+            "map": "Coal"
           }
         ],
         "next": {
           "team": "ros",
-          "action": "ban",
+          "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team A bans one S&D map",
-          "step": 6,
+          "desc": "Team A picks Map 5 — Game 5 S&D",
+          "step": 8,
           "steps": 10,
           "available": [
-            "Coal",
             "Lotus",
             "Munition",
-            "Reactor U92",
-            "Rooftops"
+            "Reactor U92"
           ]
         }
       },
