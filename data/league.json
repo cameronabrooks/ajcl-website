@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796002436180,
+  "generatedAt": 1796002480875,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -554,6 +554,7 @@
         ],
         "players": [
           "Gutta",
+          "Kain",
           "Revert",
           "SlayFS",
           "unholy draco"
@@ -562,11 +563,13 @@
         "ranks": {
           "unholy draco": "Ruby",
           "ZaaZaa": "Amethyst",
+          "Kain": "Ruby",
           "Revert": "Ruby",
           "Gutta": "Amber",
           "SlayFS": "Amber"
         },
         "links": {
+          "Kain": "kain",
           "unholy draco": "unholy-draco",
           "Revert": "revert",
           "Gutta": "gutta",
@@ -587,8 +590,8 @@
       "rank": "Ruby",
       "league": "Academy",
       "datetime": "9pm est",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "Kain",
+      "acceptedHash": "fefede4356cbf4c60072"
     },
     {
       "id": "1576654565032464415",
@@ -7727,6 +7730,13 @@
         "gm"
       ]
     },
+    "fefede4356cbf4c60072": {
+      "team": "omh",
+      "name": "Kain",
+      "roles": [
+        "player"
+      ]
+    },
     "d4e3fbcdccb230412ebd": {
       "team": "omh",
       "name": "Revert",
@@ -9507,6 +9517,19 @@
       "dropStaff": true
     },
     {
+      "slug": "kain",
+      "name": "Kain",
+      "discordId": "450198298888896512",
+      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "unholy-draco",
       "name": "unholy draco",
       "discordId": "1053836165842739241",
@@ -9620,16 +9643,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "kain",
-      "name": "Kain",
-      "discordId": "450198298888896512",
-      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "faker-bottzy",
