@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796074808357,
+  "generatedAt": 1796075206802,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -122,20 +122,20 @@
           "butchiehof",
           "Crouse",
           "Loyal",
-          "TheVet"
+          "The Vet"
         ],
         "nonPlaying": [],
         "ranks": {
           "butchiehof": "Amethyst",
           "Crouse": "Amethyst",
           "Loyal": "Amethyst",
-          "TheVet": "Kyanite"
+          "The Vet": "Kyanite"
         },
         "links": {
           "butchiehof": "butchiehof",
           "Crouse": "crouse",
           "Loyal": "loyal",
-          "TheVet": "thevet",
+          "The Vet": "the-vet",
           "Delusions": "delusions"
         }
       },
@@ -672,7 +672,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "TheVet",
+        "name": "The Vet",
         "stream": "https://www.twitch.tv/nitsuafps"
       },
       "picksBans": {
@@ -1577,7 +1577,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "TheVet",
+        "name": "The Vet",
         "stream": "https://www.twitch.tv/nitsuafps"
       },
       "picksBans": {
@@ -3485,12 +3485,12 @@
           "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=64"
         },
         {
-          "name": "TheVet",
-          "slug": "thevet",
+          "name": "The Vet",
+          "slug": "the-vet",
           "discordId": "1478045570206666925",
           "rank": "Kyanite",
           "hash": "2157bbb040dac182dbb8",
-          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_8da3016f079a218104650ed20c554013.gif?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=64"
         },
         {
           "name": "Xerxes",
@@ -5778,7 +5778,7 @@
           "streak": 2
         },
         {
-          "name": "TheVet",
+          "name": "The Vet",
           "rank": "Kyanite",
           "rating": 1053,
           "wins": 4,
@@ -6255,7 +6255,7 @@
           ],
           "teamB": [
             {
-              "name": "TheVet",
+              "name": "The Vet",
               "delta": 37,
               "rating": 1053
             },
@@ -6853,7 +6853,7 @@
           ],
           "teamB": [
             {
-              "name": "TheVet",
+              "name": "The Vet",
               "delta": 16,
               "rating": null
             },
@@ -7170,7 +7170,7 @@
               "rating": null
             },
             {
-              "name": "TheVet",
+              "name": "The Vet",
               "delta": 17,
               "rating": null
             },
@@ -7200,7 +7200,7 @@
               "rating": null
             },
             {
-              "name": "TheVet",
+              "name": "The Vet",
               "delta": -17,
               "rating": null
             },
@@ -7846,7 +7846,7 @@
               "rating": null
             },
             {
-              "name": "TheVet",
+              "name": "The Vet",
               "delta": 16,
               "rating": null
             },
@@ -8521,7 +8521,7 @@
     },
     "2157bbb040dac182dbb8": {
       "team": "syr",
-      "name": "TheVet",
+      "name": "The Vet",
       "roles": [
         "player"
       ]
@@ -9326,10 +9326,10 @@
       "dropStaff": true
     },
     {
-      "slug": "thevet",
-      "name": "TheVet",
+      "slug": "the-vet",
+      "name": "The Vet",
       "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_8da3016f079a218104650ed20c554013.gif?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=128",
       "team": "syr",
       "roles": [
         "player"
