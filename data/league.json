@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795996814906,
+  "generatedAt": 1795997050561,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1422,10 +1422,6 @@
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
-      },
-      "caster": {
-        "name": "Cam",
-        "stream": null
       },
       "picksBans": {
         "teamA": "lex",
