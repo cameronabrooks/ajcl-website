@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796107212329,
+  "generatedAt": 1796136444096,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1372,58 +1372,36 @@
       "division": "Premier",
       "home": "sln",
       "away": "tor",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1796263200000,
       "result": null,
       "deadline": 1796273999000,
       "key": "Premier::1069798029290389645-1185792927235047524",
       "sideA": "home",
       "sched": {
-        "status": "proposed",
+        "status": "confirmed",
         "deadline": 1796273999000,
-        "proposal": {
-          "at": 1796263200000,
-          "by": "away"
-        },
+        "proposal": null,
         "sidesSet": true
       },
       "picksBans": {
         "teamA": "tor",
         "teamB": "sln",
         "inProgress": true,
-        "actions": [
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "tor",
-            "slot": null,
-            "map": "Munition"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "sln",
-            "slot": null,
-            "map": "Rooftops"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "tor",
-            "slot": 1,
-            "map": "Lithium"
-          }
-        ],
+        "actions": [],
         "next": {
-          "team": "sln",
-          "action": "pick",
+          "team": "tor",
+          "action": "ban",
           "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
           "steps": 10,
           "available": [
             "Lotus",
+            "Lithium",
+            "Munition",
             "Reactor U92",
+            "Rooftops",
             "Sentry"
           ]
         }
