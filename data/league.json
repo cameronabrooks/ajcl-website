@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796147041457,
+  "generatedAt": 1796147056869,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1478,19 +1478,25 @@
             "team": "syr",
             "slot": null,
             "map": "Sentry"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "ccc",
+            "slot": 1,
+            "map": "Munition"
           }
         ],
         "next": {
-          "team": "ccc",
+          "team": "syr",
           "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
-          "step": 3,
+          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
+          "step": 4,
           "steps": 10,
           "available": [
             "Lotus",
             "Lithium",
-            "Munition",
             "Rooftops"
           ]
         }
