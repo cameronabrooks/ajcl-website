@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796158279930,
+  "generatedAt": 1796159712487,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -634,17 +634,6 @@
       "datetime": "1015 est",
       "accepted": "Faker (Bottzy)",
       "acceptedHash": "60d8fb634ad007f8f7cf"
-    },
-    {
-      "id": "1574895318342828156",
-      "at": 1795554704033,
-      "team": "kck",
-      "teamName": "Kansas City Kings",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "1015 est",
-      "accepted": "Tuba",
-      "acceptedHash": "de27baa6aa1cc5592ea8"
     }
   ],
   "matches": [
