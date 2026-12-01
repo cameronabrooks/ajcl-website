@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796098474415,
+  "generatedAt": 1796101760707,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -5984,6 +5984,15 @@
           "streak": 3
         },
         {
+          "name": "The Vet",
+          "rank": "Kyanite",
+          "rating": 1090,
+          "wins": 5,
+          "losses": 1,
+          "winPct": 83.3,
+          "streak": 2
+        },
+        {
           "name": "Kain",
           "rank": "Ruby",
           "rating": 1065,
@@ -5993,13 +6002,13 @@
           "streak": 2
         },
         {
-          "name": "The Vet",
-          "rank": "Kyanite",
-          "rating": 1053,
-          "wins": 4,
-          "losses": 1,
-          "winPct": 80,
-          "streak": 1
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1054,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": 2
         },
         {
           "name": "Jantehhhhh",
@@ -6020,9 +6029,27 @@
           "streak": 1
         },
         {
+          "name": "Nightmare",
+          "rank": null,
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "JAYDREAMZ",
           "rank": "Ruby",
           "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "DougSZN",
+          "rank": null,
+          "rating": 1030,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -6036,15 +6063,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": 1
-        },
-        {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 1019,
-          "wins": 11,
-          "losses": 9,
-          "winPct": 55,
-          "streak": -1
         },
         {
           "name": "OGLee",
@@ -6182,15 +6200,6 @@
           "streak": 0
         },
         {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 3,
-          "losses": 7,
-          "winPct": 30,
-          "streak": 0
-        },
-        {
           "name": "Christian",
           "rank": "Amber",
           "rating": 1016,
@@ -6263,15 +6272,6 @@
           "streak": 0
         },
         {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1015,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "MaRsH313",
           "rank": "Ruby",
           "rating": 1011,
@@ -6279,6 +6279,24 @@
           "losses": 3,
           "winPct": 62.5,
           "streak": 1
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1001,
+          "wins": 3,
+          "losses": 8,
+          "winPct": 27.3,
+          "streak": -1
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1000,
+          "wins": 11,
+          "losses": 10,
+          "winPct": 52.4,
+          "streak": -2
         },
         {
           "name": "Lil'Ceezars",
@@ -6344,6 +6362,15 @@
           "streak": 0
         },
         {
+          "name": "Wild420",
+          "rank": "Amber",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
           "name": "Bruce",
           "rank": "Amber",
           "rating": 984,
@@ -6396,36 +6423,74 @@
           "losses": 6,
           "winPct": 40,
           "streak": 0
-        },
-        {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 984,
-          "wins": 1,
-          "losses": 5,
-          "winPct": 16.7,
-          "streak": 0
-        },
-        {
-          "name": "YoungIceVanilla",
-          "rank": null,
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": 0
-        },
-        {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 19,
+          "winner": "A",
+          "at": 1796101750375,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "The Vet",
+              "delta": 36,
+              "rating": 1090
+            },
+            {
+              "name": "Nightmare",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "DougSZN",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "SlayFS",
+              "delta": 39,
+              "rating": 1054
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -19,
+              "rating": 1000
+            },
+            {
+              "name": "cbass",
+              "delta": -19,
+              "rating": 965
+            },
+            {
+              "name": "Wild420",
+              "delta": -16,
+              "rating": 984
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1001
+            }
+          ]
+        },
         {
           "number": 18,
           "winner": "B",
