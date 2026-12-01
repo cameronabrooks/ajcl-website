@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796140512812,
+  "generatedAt": 1796146736288,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1458,11 +1458,36 @@
         "status": "confirmed",
         "deadline": 1796273999000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
-      "pbSides": {
-        "home": "ccc",
-        "away": "syr"
+      "picksBans": {
+        "teamA": "ccc",
+        "teamB": "syr",
+        "inProgress": true,
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "ccc",
+            "slot": null,
+            "map": "Reactor U92"
+          }
+        ],
+        "next": {
+          "team": "syr",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team B bans one Hardpoint map",
+          "step": 2,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Premier::1185792938761007216-1573849123738615848"
     },
