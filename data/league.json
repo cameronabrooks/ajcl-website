@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796149700103,
+  "generatedAt": 1796149765360,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1513,18 +1513,25 @@
             "team": "syr",
             "slot": 2,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "ccc",
+            "slot": 5,
+            "map": "Coal"
           }
         ],
         "next": {
           "team": "ccc",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team A picks Map 5 — Game 5 S&D",
-          "step": 8,
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team A bans one Hijack map",
+          "step": 9,
           "steps": 10,
           "available": [
-            "Coal",
             "Lotus",
+            "Lithium",
             "Munition"
           ]
         }
