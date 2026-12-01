@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796147056869,
+  "generatedAt": 1796147079492,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1485,18 +1485,34 @@
             "team": "ccc",
             "slot": 1,
             "map": "Munition"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "syr",
+            "slot": 4,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "syr",
+            "slot": null,
+            "map": "Silkworm"
           }
         ],
         "next": {
-          "team": "syr",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "team": "ccc",
+          "action": "ban",
+          "mode": "search_and_destroy",
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
+            "Coal",
             "Lotus",
-            "Lithium",
+            "Munition",
+            "Reactor U92",
             "Rooftops"
           ]
         }
