@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796178787307,
+  "generatedAt": 1796180921746,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6178,6 +6178,15 @@
       "legacy": false,
       "players": [
         {
+          "name": "Kuz",
+          "rank": null,
+          "rating": 1168,
+          "wins": 4,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 4
+        },
+        {
           "name": "SlayFS",
           "rank": "Amber",
           "rating": 1156,
@@ -6185,15 +6194,6 @@
           "losses": 3,
           "winPct": 66.7,
           "streak": 2
-        },
-        {
-          "name": "Kuz",
-          "rank": null,
-          "rating": 1114,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 3
         },
         {
           "name": "StrokelySellsSR",
@@ -6241,6 +6241,15 @@
           "streak": -1
         },
         {
+          "name": "Avecti",
+          "rank": null,
+          "rating": 1072,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -6268,18 +6277,9 @@
           "streak": -1
         },
         {
-          "name": "DougSZN",
+          "name": "Ant",
           "rank": null,
-          "rating": 1040,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": -2
-        },
-        {
-          "name": "poottie",
-          "rank": null,
-          "rating": 1035,
+          "rating": 1038,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -6304,13 +6304,31 @@
           "streak": 1
         },
         {
-          "name": "Avecti",
+          "name": "Matt",
           "rank": null,
-          "rating": 1030,
+          "rating": 1031,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
           "streak": 1
+        },
+        {
+          "name": "DougSZN",
+          "rank": null,
+          "rating": 1020,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -3
+        },
+        {
+          "name": "poottie",
+          "rank": null,
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Speiddyy",
@@ -6356,15 +6374,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "Dylann",
-          "rank": null,
-          "rating": 1016,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
         },
         {
           "name": "Faker (Bottzy)",
@@ -6538,9 +6547,9 @@
           "streak": -1
         },
         {
-          "name": "Lowtweaker",
+          "name": "Dylann",
           "rank": null,
-          "rating": 1001,
+          "rating": 1000,
           "wins": 1,
           "losses": 2,
           "winPct": 33.3,
@@ -6617,18 +6626,74 @@
           "losses": 2,
           "winPct": 0,
           "streak": 0
-        },
-        {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 984,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 26,
+          "winner": "A",
+          "at": 1796180911428,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Matt",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "Ant",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "Avecti",
+              "delta": 42,
+              "rating": 1072
+            },
+            {
+              "name": "Kuz",
+              "delta": 54,
+              "rating": 1168
+            }
+          ],
+          "teamB": [
+            {
+              "name": "poottie",
+              "delta": -15,
+              "rating": 1020
+            },
+            {
+              "name": "Lowtweaker",
+              "delta": -19,
+              "rating": 982
+            },
+            {
+              "name": "Dylann",
+              "delta": -16,
+              "rating": 1000
+            },
+            {
+              "name": "DougSZN",
+              "delta": -20,
+              "rating": 1020
+            }
+          ]
+        },
         {
           "number": 25,
           "winner": "A",
