@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796171412445,
+  "generatedAt": 1796171886794,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6204,6 +6204,15 @@
           "streak": 2
         },
         {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1081,
+          "wins": 13,
+          "losses": 10,
+          "winPct": 56.5,
+          "streak": 2
+        },
+        {
           "name": "DougSZN",
           "rank": null,
           "rating": 1076,
@@ -6231,6 +6240,15 @@
           "streak": 2
         },
         {
+          "name": "Ny",
+          "rank": "Amethyst",
+          "rating": 1059,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 2
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1045,
@@ -6240,12 +6258,12 @@
           "streak": -1
         },
         {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 1039,
-          "wins": 12,
-          "losses": 10,
-          "winPct": 54.5,
+          "name": "Lil'Ceezars",
+          "rank": "Kyanite",
+          "rating": 1035,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
           "streak": 1
         },
         {
@@ -6255,24 +6273,6 @@
           "wins": 1,
           "losses": 0,
           "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Nightmare",
-          "rank": null,
-          "rating": 1020,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Ny",
-          "rank": "Amethyst",
-          "rating": 1020,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
           "streak": 1
         },
         {
@@ -6330,15 +6330,6 @@
           "streak": 0
         },
         {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 7,
-          "losses": 3,
-          "winPct": 70,
-          "streak": 0
-        },
-        {
           "name": "Faker (Bottzy)",
           "rank": "Ruby",
           "rating": 1016,
@@ -6346,6 +6337,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
+        },
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 14,
+          "losses": 9,
+          "winPct": 60.9,
+          "streak": 1
         },
         {
           "name": "2elite",
@@ -6492,6 +6492,15 @@
           "streak": 1
         },
         {
+          "name": "Nightmare",
+          "rank": null,
+          "rating": 1001,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
           "rating": 1001,
@@ -6501,21 +6510,12 @@
           "streak": -1
         },
         {
-          "name": "Lil'Ceezars",
-          "rank": "Kyanite",
-          "rating": 999,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "PluWitDaFlu",
-          "rank": "Amber",
-          "rating": 999,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 996,
+          "wins": 7,
+          "losses": 4,
+          "winPct": 63.6,
           "streak": -1
         },
         {
@@ -6546,13 +6546,13 @@
           "streak": 0
         },
         {
-          "name": "Inspire",
-          "rank": "Amber",
+          "name": "Reddaza",
+          "rank": "Kyanite",
           "rating": 984,
-          "wins": 13,
-          "losses": 9,
-          "winPct": 59.1,
-          "streak": 0
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
         },
         {
           "name": "Connor",
@@ -6628,6 +6628,71 @@
         }
       ],
       "results": [
+        {
+          "number": 21,
+          "winner": "A",
+          "at": 1796171876471,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lil'Ceezars",
+              "delta": 36,
+              "rating": 1035
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 42,
+              "rating": 1081
+            },
+            {
+              "name": "Ny",
+              "delta": 39,
+              "rating": 1059
+            },
+            {
+              "name": "Inspire",
+              "delta": 32,
+              "rating": 1016
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Reddaza",
+              "delta": -16,
+              "rating": 984
+            },
+            {
+              "name": "Xerxes",
+              "delta": -20,
+              "rating": 996
+            },
+            {
+              "name": "Nightmare",
+              "delta": -19,
+              "rating": 1001
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -16,
+              "rating": 983
+            }
+          ]
+        },
         {
           "number": 20,
           "winner": "B",
