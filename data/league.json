@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796174044179,
+  "generatedAt": 1796174819575,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6181,12 +6181,12 @@
           "streak": 3
         },
         {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1095,
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1105,
           "wins": 4,
-          "losses": 2,
-          "winPct": 66.7,
+          "losses": 1,
+          "winPct": 80,
           "streak": 3
         },
         {
@@ -6208,13 +6208,13 @@
           "streak": 2
         },
         {
-          "name": "DougSZN",
-          "rank": null,
-          "rating": 1076,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1079,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": -1
         },
         {
           "name": "The Vet",
@@ -6226,15 +6226,6 @@
           "streak": -1
         },
         {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1065,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 2
-        },
-        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -6244,6 +6235,24 @@
           "streak": 2
         },
         {
+          "name": "DougSZN",
+          "rank": null,
+          "rating": 1057,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
+          "name": "OGLee",
+          "rank": "Amber",
+          "rating": 1053,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1045,
@@ -6251,6 +6260,15 @@
           "losses": 2,
           "winPct": 60,
           "streak": -1
+        },
+        {
+          "name": "Lowtweaker",
+          "rank": null,
+          "rating": 1036,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
         },
         {
           "name": "Lil'Ceezars",
@@ -6271,13 +6289,13 @@
           "streak": 1
         },
         {
-          "name": "OGLee",
-          "rank": "Amber",
-          "rating": 1017,
+          "name": "Kuz",
+          "rank": null,
+          "rating": 1031,
           "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 0
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
         },
         {
           "name": "Speiddyy",
@@ -6487,15 +6505,6 @@
           "streak": 1
         },
         {
-          "name": "Nightmare",
-          "rank": null,
-          "rating": 1001,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
           "rating": 1001,
@@ -6611,18 +6620,74 @@
           "losses": 6,
           "winPct": 40,
           "streak": 0
-        },
-        {
-          "name": "YoungIceVanilla",
-          "rank": null,
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 22,
+          "winner": "A",
+          "at": 1796174809263,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lowtweaker",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "Kuz",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "OGLee",
+              "delta": 36,
+              "rating": 1053
+            },
+            {
+              "name": "Kain",
+              "delta": 40,
+              "rating": 1105
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Nightmare",
+              "delta": -18,
+              "rating": 983
+            },
+            {
+              "name": "DougSZN",
+              "delta": -19,
+              "rating": 1057
+            },
+            {
+              "name": "SlayFS",
+              "delta": -16,
+              "rating": 1079
+            },
+            {
+              "name": "Brimington",
+              "delta": -20,
+              "rating": 964
+            }
+          ]
+        },
         {
           "number": 21,
           "winner": "A",
