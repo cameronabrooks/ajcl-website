@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796174819575,
+  "generatedAt": 1796176968244,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6181,13 +6181,22 @@
           "streak": 3
         },
         {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1109,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 1
+        },
+        {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1105,
+          "rating": 1087,
           "wins": 4,
-          "losses": 1,
-          "winPct": 80,
-          "streak": 3
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": -1
         },
         {
           "name": "Fen",
@@ -6208,15 +6217,6 @@
           "streak": 2
         },
         {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1079,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": -1
-        },
-        {
           "name": "The Vet",
           "rank": "Kyanite",
           "rating": 1075,
@@ -6226,6 +6226,15 @@
           "streak": -1
         },
         {
+          "name": "Kuz",
+          "rank": null,
+          "rating": 1066,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -6233,15 +6242,6 @@
           "losses": 2,
           "winPct": 50,
           "streak": 2
-        },
-        {
-          "name": "DougSZN",
-          "rank": null,
-          "rating": 1057,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": -1
         },
         {
           "name": "OGLee",
@@ -6262,13 +6262,13 @@
           "streak": -1
         },
         {
-          "name": "Lowtweaker",
+          "name": "DougSZN",
           "rank": null,
-          "rating": 1036,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
+          "rating": 1040,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": -2
         },
         {
           "name": "Lil'Ceezars",
@@ -6289,13 +6289,22 @@
           "streak": 1
         },
         {
-          "name": "Kuz",
+          "name": "Dylann",
           "rank": null,
-          "rating": 1031,
+          "rating": 1032,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
           "streak": 1
+        },
+        {
+          "name": "Lowtweaker",
+          "rank": null,
+          "rating": 1019,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Speiddyy",
@@ -6523,6 +6532,15 @@
           "streak": -1
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 995,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Evade",
           "rank": null,
           "rating": 984,
@@ -6602,27 +6620,74 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": 0
-        },
-        {
-          "name": "Pizz",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": 0
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 984,
-          "wins": 4,
-          "losses": 6,
-          "winPct": 40,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 24,
+          "winner": "B",
+          "at": 1796176957918,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lowtweaker",
+              "delta": -17,
+              "rating": 1019
+            },
+            {
+              "name": "GmanBTW",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "DougSZN",
+              "delta": -17,
+              "rating": 1040
+            },
+            {
+              "name": "Kain",
+              "delta": -18,
+              "rating": 1087
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kuz",
+              "delta": 35,
+              "rating": 1066
+            },
+            {
+              "name": "Dylann",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "SlayFS",
+              "delta": 30,
+              "rating": 1109
+            },
+            {
+              "name": "Brimington",
+              "delta": 31,
+              "rating": 995
+            }
+          ]
+        },
         {
           "number": 22,
           "winner": "A",
