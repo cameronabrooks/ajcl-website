@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796236212600,
+  "generatedAt": 1796243753128,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -254,9 +254,9 @@
         ],
         "coaches": [],
         "players": [
-          "BrooksySZN",
           "Hunna",
           "Luke",
+          "TSwiftSZN",
           "Zylixz"
         ],
         "nonPlaying": [],
@@ -264,13 +264,13 @@
           "Zylixz": "Kyanite",
           "Luke": "Amethyst",
           "Hunna": "Amethyst",
-          "BrooksySZN": "Amethyst"
+          "TSwiftSZN": "Amethyst"
         },
         "links": {
           "Luke": "luke",
           "Zylixz": "zylixz",
           "Hunna": "hunna",
-          "BrooksySZN": "brooksyszn"
+          "TSwiftSZN": "tswiftszn"
         }
       },
       "roleId": "1069798029290389645"
@@ -5980,7 +5980,7 @@
           "streak": -3
         },
         {
-          "name": "BrooksySZN",
+          "name": "TSwiftSZN",
           "rank": "Amethyst",
           "rating": 944,
           "wins": 0,
@@ -6017,7 +6017,7 @@
               "rating": 1014
             },
             {
-              "name": "BrooksySZN",
+              "name": "TSwiftSZN",
               "delta": -20,
               "rating": 944
             },
@@ -6082,7 +6082,7 @@
               "rating": 1020
             },
             {
-              "name": "BrooksySZN",
+              "name": "TSwiftSZN",
               "delta": -16,
               "rating": 964
             },
@@ -6164,7 +6164,7 @@
           ],
           "teamB": [
             {
-              "name": "BrooksySZN",
+              "name": "TSwiftSZN",
               "delta": -20,
               "rating": 980
             },
@@ -7121,7 +7121,7 @@
           ],
           "teamA": [
             {
-              "name": "BrooksySZN",
+              "name": "TSwiftSZN",
               "delta": -19,
               "rating": 981
             },
@@ -8806,7 +8806,6 @@
     "Brad",
     "brady",
     "Brimington",
-    "BrooksySZN",
     "Bruxo",
     "BT",
     "bubblemelts",
@@ -9074,6 +9073,7 @@
     "Tmanyyy",
     "Trendz",
     "TruNova",
+    "TSwiftSZN",
     "Tuba",
     "Twisted_Tummyz",
     "Twizz",
@@ -9543,7 +9543,7 @@
     },
     "8973811321d65bf3b673": {
       "team": "tor",
-      "name": "BrooksySZN",
+      "name": "TSwiftSZN",
       "roles": [
         "player"
       ]
@@ -10719,8 +10719,8 @@
       "dropStaff": true
     },
     {
-      "slug": "brooksyszn",
-      "name": "BrooksySZN",
+      "slug": "tswiftszn",
+      "name": "TSwiftSZN",
       "discordId": "474817270816833536",
       "avatar": "https://cdn.discordapp.com/avatars/474817270816833536/e332a1c9d9b943c4a93d5e7426807e84.png?size=128",
       "team": "tor",
@@ -10728,28 +10728,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "gamertag": "BrooksySZN",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.04",
-            "kpm": "19.4",
-            "maps": 5
-          },
-          "seasons": [
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "IMK",
-              "kd": "1.04",
-              "kpm": "19.4",
-              "maps": 5
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -12729,6 +12707,38 @@
               "kd": "1.15",
               "kpm": "20.6",
               "maps": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brooksyszn",
+      "name": "BrooksySzn",
+      "team": null,
+      "former": true,
+      "lastTeam": "IMK",
+      "roles": [],
+      "gamertag": "BrooksySzn",
+      "aliases": [
+        "BrooksySzn"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.04",
+            "kpm": "19.4",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "IMK",
+              "kd": "1.04",
+              "kpm": "19.4",
+              "maps": 5
             }
           ]
         }
