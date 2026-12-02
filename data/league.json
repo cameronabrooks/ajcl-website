@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796178046262,
+  "generatedAt": 1796178787307,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6178,6 +6178,24 @@
       "legacy": false,
       "players": [
         {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1156,
+          "wins": 6,
+          "losses": 3,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "Kuz",
+          "rank": null,
+          "rating": 1114,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 3
+        },
+        {
           "name": "StrokelySellsSR",
           "rank": null,
           "rating": 1110,
@@ -6185,15 +6203,6 @@
           "losses": 1,
           "winPct": 75,
           "streak": 3
-        },
-        {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1109,
-          "wins": 5,
-          "losses": 3,
-          "winPct": 62.5,
-          "streak": 1
         },
         {
           "name": "Kain",
@@ -6232,15 +6241,6 @@
           "streak": -1
         },
         {
-          "name": "Kuz",
-          "rank": null,
-          "rating": 1066,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -6277,6 +6277,15 @@
           "streak": -2
         },
         {
+          "name": "poottie",
+          "rank": null,
+          "rating": 1035,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "Lil'Ceezars",
           "rank": "Kyanite",
           "rating": 1035,
@@ -6295,22 +6304,13 @@
           "streak": 1
         },
         {
-          "name": "Dylann",
+          "name": "Avecti",
           "rank": null,
-          "rating": 1032,
+          "rating": 1030,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
           "streak": 1
-        },
-        {
-          "name": "Lowtweaker",
-          "rank": null,
-          "rating": 1019,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
         },
         {
           "name": "Speiddyy",
@@ -6356,6 +6356,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
+        },
+        {
+          "name": "Dylann",
+          "rank": null,
+          "rating": 1016,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Faker (Bottzy)",
@@ -6529,6 +6538,15 @@
           "streak": -1
         },
         {
+          "name": "Lowtweaker",
+          "rank": null,
+          "rating": 1001,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
           "name": "Xerxes",
           "rank": "Amethyst",
           "rating": 996,
@@ -6536,15 +6554,6 @@
           "losses": 4,
           "winPct": 63.6,
           "streak": -1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 995,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": 1
         },
         {
           "name": "Evade",
@@ -6617,18 +6626,74 @@
           "losses": 2,
           "winPct": 0,
           "streak": 0
-        },
-        {
-          "name": "ZEUS",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 25,
+          "winner": "A",
+          "at": 1796178776984,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Kuz",
+              "delta": 48,
+              "rating": 1114
+            },
+            {
+              "name": "poottie",
+              "delta": 35,
+              "rating": 1035
+            },
+            {
+              "name": "Avecti",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "SlayFS",
+              "delta": 46,
+              "rating": 1156
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Lowtweaker",
+              "delta": -18,
+              "rating": 1001
+            },
+            {
+              "name": "GmanBTW",
+              "delta": -18,
+              "rating": 965
+            },
+            {
+              "name": "Dylann",
+              "delta": -16,
+              "rating": 1016
+            },
+            {
+              "name": "Brimington",
+              "delta": -20,
+              "rating": 975
+            }
+          ]
+        },
         {
           "number": 24,
           "winner": "B",
