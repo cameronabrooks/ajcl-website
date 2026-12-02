@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796254968217,
+  "generatedAt": 1796255412674,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -602,6 +602,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1577833465670402241",
+      "at": 1796255212944,
+      "team": "sln",
+      "teamName": "St Louis Night Stalkers",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "wenesday9pmet",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1576772913804349501",
       "at": 1796002357675,
