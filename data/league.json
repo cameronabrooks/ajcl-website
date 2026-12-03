@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796264158537,
+  "generatedAt": 1796264311350,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -258,6 +258,7 @@
           "Luke",
           "MrOptics",
           "TSwiftSZN",
+          "Twizz",
           "Zylixz"
         ],
         "nonPlaying": [],
@@ -266,6 +267,7 @@
           "Luke": "Amethyst",
           "Hunna": "Amethyst",
           "MrOptics": "Amethyst",
+          "Twizz": "Amber",
           "TSwiftSZN": "Amethyst"
         },
         "links": {
@@ -273,6 +275,7 @@
           "Zylixz": "zylixz",
           "Hunna": "hunna",
           "MrOptics": "mroptics",
+          "Twizz": "twizz",
           "TSwiftSZN": "tswiftszn"
         }
       },
@@ -9712,6 +9715,15 @@
         "gm"
       ]
     },
+    "ebf90d2adcdf2e9d4091": {
+      "team": "tor",
+      "name": "Twizz",
+      "roles": [
+        "pickban",
+        "player",
+        "gm"
+      ]
+    },
     "6a5c63a901b429734107": {
       "team": "tor",
       "name": "Luke",
@@ -9932,15 +9944,6 @@
       "name": "Bgolden",
       "roles": [
         "coach"
-      ]
-    },
-    "ebf90d2adcdf2e9d4091": {
-      "team": "pit",
-      "name": "Twizz",
-      "roles": [
-        "pickban",
-        "player",
-        "gm"
       ]
     },
     "00e5776d8ebd67070622": {
@@ -10924,6 +10927,42 @@
       "dropStaff": true
     },
     {
+      "slug": "twizz",
+      "name": "Twizz",
+      "discordId": "1394934722940899378",
+      "avatar": "https://cdn.discordapp.com/avatars/1394934722940899378/76ca3d3426299cfb7b2aea62eeea3914.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player",
+        "gm"
+      ],
+      "rank": "Amber",
+      "gamertag": "Twizz",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.35",
+            "kpm": "24.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MAN",
+              "kd": "1.35",
+              "kpm": "24.0",
+              "maps": 4
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
+      "dropStaff": true
+    },
+    {
       "slug": "tswiftszn",
       "name": "TSwiftSZN",
       "discordId": "474817270816833536",
@@ -11855,42 +11894,6 @@
       ],
       "rank": "Ruby",
       "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "twizz",
-      "name": "Twizz",
-      "discordId": "1394934722940899378",
-      "avatar": "https://cdn.discordapp.com/avatars/1394934722940899378/76ca3d3426299cfb7b2aea62eeea3914.png?size=128",
-      "team": "pit",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Amber",
-      "gamertag": "Twizz",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.35",
-            "kpm": "24.0",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "MAN",
-              "kd": "1.35",
-              "kpm": "24.0",
-              "maps": 4
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
       "dropStaff": true
     },
     {
