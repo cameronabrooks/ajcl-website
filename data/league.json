@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796267438541,
+  "generatedAt": 1796268020207,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1403,14 +1403,20 @@
       "division": "Premier",
       "home": "sln",
       "away": "tor",
-      "status": "scheduled",
-      "time": 1796263200000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "sln",
+        "homeMaps": 3,
+        "awayMaps": 1,
+        "forfeit": false,
+        "reportedAt": 1796268007738
+      },
       "deadline": 1796273999000,
       "key": "Premier::1069798029290389645-1185792927235047524",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
