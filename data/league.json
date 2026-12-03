@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796255829697,
+  "generatedAt": 1796256010012,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -504,7 +504,7 @@
         ],
         "coaches": [],
         "players": [
-          "2elite",
+          "AlwaysOnMyDick",
           "Brimington",
           "Pizz",
           "Twizz"
@@ -513,12 +513,12 @@
         "ranks": {
           "Twizz": "Amber",
           "Pizz": "Ruby",
-          "2elite": "Amber",
+          "AlwaysOnMyDick": "Amber",
           "Brimington": "Ruby"
         },
         "links": {
           "Pizz": "pizz",
-          "2elite": "2elite",
+          "AlwaysOnMyDick": "alwaysonmydick",
           "Brimington": "brimington",
           "Twizz": "twizz"
         }
@@ -4243,7 +4243,7 @@
           "streak": 1
         },
         {
-          "name": "2elite",
+          "name": "AlwaysOnMyDick",
           "rank": "Amber",
           "rating": 1212,
           "wins": 9,
@@ -4514,7 +4514,7 @@
               "rating": 897
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -15,
               "rating": 1212
             },
@@ -4606,7 +4606,7 @@
               "rating": 1339
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 36,
               "rating": 1227
             },
@@ -4644,7 +4644,7 @@
               "rating": 1041
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -17,
               "rating": 1191
             },
@@ -4719,7 +4719,7 @@
               "rating": 1181
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 58,
               "rating": 1208
             }
@@ -5146,7 +5146,7 @@
           ],
           "teamA": [
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 50,
               "rating": 1150
             },
@@ -5211,7 +5211,7 @@
           ],
           "teamA": [
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 36,
               "rating": 1101
             },
@@ -5346,7 +5346,7 @@
               "rating": 981
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 36,
               "rating": 1064
             },
@@ -5480,7 +5480,7 @@
           ],
           "teamB": [
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -17,
               "rating": 1028
             },
@@ -5542,7 +5542,7 @@
               "rating": 984
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 45,
               "rating": 1045
             },
@@ -5619,7 +5619,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 16,
               "rating": null
             },
@@ -5827,7 +5827,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -16,
               "rating": null
             },
@@ -5884,7 +5884,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 16,
               "rating": null
             },
@@ -6426,7 +6426,7 @@
           "streak": 1
         },
         {
-          "name": "2elite",
+          "name": "AlwaysOnMyDick",
           "rank": "Amber",
           "rating": 1016,
           "wins": 3,
@@ -7602,7 +7602,7 @@
           ],
           "teamB": [
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -16,
               "rating": null
             },
@@ -7647,7 +7647,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -16,
               "rating": null
             }
@@ -8011,7 +8011,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 16,
               "rating": null
             }
@@ -8236,7 +8236,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -14,
               "rating": null
             },
@@ -8288,7 +8288,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -16,
               "rating": null
             },
@@ -8387,7 +8387,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": -16,
               "rating": null
             },
@@ -8422,7 +8422,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 14,
               "rating": null
             },
@@ -8474,7 +8474,7 @@
               "rating": null
             },
             {
-              "name": "2elite",
+              "name": "AlwaysOnMyDick",
               "delta": 16,
               "rating": null
             },
@@ -8777,7 +8777,6 @@
     "⛧ Ƒëﾑr ツ",
     "007 Quay",
     "253",
-    "2elite",
     "2Nasty 🏅",
     "2Tonettv",
     "6BluntKilla",
@@ -8785,6 +8784,7 @@
     "AJ",
     "Alex",
     "Alive",
+    "AlwaysOnMyDick",
     "Amiri",
     "Ant",
     "ArcanExZ",
@@ -9777,7 +9777,7 @@
     },
     "f792d0a1a59ee39e8741": {
       "team": "pit",
-      "name": "2elite",
+      "name": "AlwaysOnMyDick",
       "roles": [
         "player"
       ]
@@ -11644,8 +11644,8 @@
       "dropStaff": true
     },
     {
-      "slug": "2elite",
-      "name": "2elite",
+      "slug": "alwaysonmydick",
+      "name": "AlwaysOnMyDick",
       "discordId": "1076223401309507595",
       "avatar": "https://cdn.discordapp.com/avatars/1076223401309507595/622c0b5de94c8cebb1460739bf41517a.png?size=128",
       "team": "pit",
