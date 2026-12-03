@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796333735940,
+  "generatedAt": 1796334410749,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -637,8 +637,8 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "toady 930 est",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "253",
+      "acceptedHash": "3c3ec40be53825ee4597"
     },
     {
       "id": "1578151313114538095",
