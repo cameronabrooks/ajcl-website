@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796279707883,
+  "generatedAt": 1796279762300,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13507,6 +13507,39 @@
       "dropStaff": true
     },
     {
+      "slug": "mroptics",
+      "name": "MrOptics",
+      "discordId": "829903200688668682",
+      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "MrOptics",
+      "gamertagSource": "name",
+      "kd": "0.85",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.85",
+            "kpm": "18.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "0.85",
+              "kpm": "18.8",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "zech",
       "name": "Zech",
       "discordId": "373133713262903296",
@@ -14697,38 +14730,6 @@
               "kd": "1.07",
               "kpm": "23.5",
               "maps": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "mroptics",
-      "name": "MrOptics",
-      "team": null,
-      "former": true,
-      "lastTeam": "TOR",
-      "roles": [],
-      "gamertag": "MrOptics",
-      "aliases": [
-        "MrOptics"
-      ],
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.85",
-            "kpm": "18.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.85",
-              "kpm": "18.8",
-              "maps": 4
             }
           ]
         }
