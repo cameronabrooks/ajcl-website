@@ -2234,7 +2234,10 @@ function overlayPage(c) {
   function choose(league) {
     var now = Date.now();
     var list = (league.matches || []).filter(function (m) {
-      return m.caster && (!who || String(m.caster.name || '').toLowerCase().indexOf(who) >= 0);
+      // By caster name, or their Twitch channel (so a link keeps working if their Discord name changes).
+      if (!m.caster) return false;
+      var chan = String(m.caster.stream || '').toLowerCase().split('/').filter(Boolean).pop() || '';
+      return !who || String(m.caster.name || '').toLowerCase().indexOf(who) >= 0 || chan.indexOf(who) >= 0;
     });
     if (pin) return list.filter(function (m) { return id(m) === pin; })[0] || null;
     // Picks/bans happening right now win; then the next scheduled match (or one that
