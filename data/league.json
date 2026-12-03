@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796263212975,
+  "generatedAt": 1796264112800,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -605,6 +605,28 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1577870479908274209",
+      "at": 1796264037826,
+      "team": "tor",
+      "teamName": "Toronto Blue Dragons",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "NOW",
+      "accepted": null,
+      "acceptedHash": null
+    },
+    {
+      "id": "1577870396546486303",
+      "at": 1796264017951,
+      "team": "tor",
+      "teamName": "Toronto Blue Dragons",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "9:00",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1577833465670402241",
       "at": 1796255212944,
