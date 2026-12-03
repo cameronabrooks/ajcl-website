@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796256010012,
+  "generatedAt": 1796256364970,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -4218,47 +4218,47 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1530,
-          "wins": 12,
+          "rating": 1605,
+          "wins": 13,
           "losses": 5,
-          "winPct": 70.6,
-          "streak": 10
+          "winPct": 72.2,
+          "streak": 11
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1419,
+          "rating": 1402,
           "wins": 11,
-          "losses": 12,
-          "winPct": 47.8,
-          "streak": 9
-        },
-        {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1240,
-          "wins": 11,
-          "losses": 7,
-          "winPct": 61.1,
-          "streak": 1
+          "losses": 13,
+          "winPct": 45.8,
+          "streak": -1
         },
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1212,
-          "wins": 9,
+          "rating": 1242,
+          "wins": 10,
           "losses": 5,
-          "winPct": 64.3,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1223,
+          "wins": 11,
+          "losses": 8,
+          "winPct": 57.9,
           "streak": -1
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1176,
-          "wins": 9,
+          "rating": 1211,
+          "wins": 10,
           "losses": 12,
-          "winPct": 42.9,
-          "streak": 1
+          "winPct": 45.5,
+          "streak": 2
         },
         {
           "name": "Cam",
@@ -4272,11 +4272,20 @@
         {
           "name": "Inspire",
           "rank": "Amber",
-          "rating": 1139,
+          "rating": 1124,
           "wins": 5,
-          "losses": 2,
-          "winPct": 71.4,
-          "streak": -2
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": -3
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1090,
+          "wins": 4,
+          "losses": 1,
+          "winPct": 80,
+          "streak": 1
         },
         {
           "name": "Bandit",
@@ -4286,15 +4295,6 @@
           "losses": 5,
           "winPct": 44.4,
           "streak": 3
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1055,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": -1
         },
         {
           "name": "Tanji",
@@ -4450,6 +4450,15 @@
           "streak": -1
         },
         {
+          "name": "PluWitDaFlu",
+          "rank": "Amber",
+          "rating": 980,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -4487,6 +4496,71 @@
         }
       ],
       "results": [
+        {
+          "number": 34,
+          "winner": "A",
+          "at": 1796256354598,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "MaRsH313",
+              "delta": 35,
+              "rating": 1211
+            },
+            {
+              "name": "SlayFS",
+              "delta": 75,
+              "rating": 1605
+            },
+            {
+              "name": "Senz",
+              "delta": 35,
+              "rating": 1090
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 30,
+              "rating": 1242
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": -15,
+              "rating": 1124
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -17,
+              "rating": 1223
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 1402
+            }
+          ]
+        },
         {
           "number": 33,
           "winner": "B",
