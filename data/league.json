@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796262152332,
+  "generatedAt": 1796263212975,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -4225,20 +4225,29 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1605,
+          "rating": 1587,
           "wins": 13,
-          "losses": 5,
-          "winPct": 72.2,
-          "streak": 11
+          "losses": 6,
+          "winPct": 68.4,
+          "streak": -1
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1402,
+          "rating": 1387,
           "wins": 11,
-          "losses": 13,
-          "winPct": 45.8,
-          "streak": -1
+          "losses": 14,
+          "winPct": 44,
+          "streak": -2
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1253,
+          "wins": 11,
+          "losses": 12,
+          "winPct": 47.8,
+          "streak": 3
         },
         {
           "name": "AlwaysOnMyDick",
@@ -4259,15 +4268,6 @@
           "streak": -1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1211,
-          "wins": 10,
-          "losses": 12,
-          "winPct": 45.5,
-          "streak": 2
-        },
-        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1163,
@@ -4275,6 +4275,15 @@
           "losses": 3,
           "winPct": 72.7,
           "streak": 3
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1134,
+          "wins": 5,
+          "losses": 1,
+          "winPct": 83.3,
+          "streak": 2
         },
         {
           "name": "Inspire",
@@ -4286,15 +4295,6 @@
           "streak": -3
         },
         {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1090,
-          "wins": 4,
-          "losses": 1,
-          "winPct": 80,
-          "streak": 1
-        },
-        {
           "name": "Bandit",
           "rank": "Ruby",
           "rating": 1072,
@@ -4302,6 +4302,24 @@
           "losses": 5,
           "winPct": 44.4,
           "streak": 3
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1042,
+          "wins": 8,
+          "losses": 14,
+          "winPct": 36.4,
+          "streak": 1
+        },
+        {
+          "name": "ZEUS",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 6,
+          "losses": 6,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Tanji",
@@ -4331,15 +4349,6 @@
           "streak": -1
         },
         {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 1015,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Palsy",
           "rank": "Ruby",
           "rating": 1012,
@@ -4356,15 +4365,6 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1011,
-          "wins": 7,
-          "losses": 14,
-          "winPct": 33.3,
-          "streak": -5
         },
         {
           "name": "cbass",
@@ -4385,6 +4385,15 @@
           "streak": -2
         },
         {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 999,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -1
+        },
+        {
           "name": "shooter",
           "rank": "Ruby",
           "rating": 998,
@@ -4392,15 +4401,6 @@
           "losses": 1,
           "winPct": 66.7,
           "streak": -1
-        },
-        {
-          "name": "ZEUS",
-          "rank": "Ruby",
-          "rating": 997,
-          "wins": 5,
-          "losses": 6,
-          "winPct": 45.5,
-          "streak": -2
         },
         {
           "name": "Kentucky",
@@ -4419,15 +4419,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -2
-        },
-        {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 987,
-          "wins": 4,
-          "losses": 2,
-          "winPct": 66.7,
-          "streak": -1
         },
         {
           "name": "Kib",
@@ -4475,6 +4466,15 @@
           "streak": 0
         },
         {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 967,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": -2
+        },
+        {
           "name": "JAYDREAMZ",
           "rank": "Ruby",
           "rating": 967,
@@ -4503,6 +4503,71 @@
         }
       ],
       "results": [
+        {
+          "number": 35,
+          "winner": "B",
+          "at": 1796263204039,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": -20,
+              "rating": 967
+            },
+            {
+              "name": "SlayFS",
+              "delta": -18,
+              "rating": 1587
+            },
+            {
+              "name": "Christian",
+              "delta": -16,
+              "rating": 999
+            },
+            {
+              "name": "Kain",
+              "delta": -15,
+              "rating": 1387
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": 42,
+              "rating": 1253
+            },
+            {
+              "name": "Senz",
+              "delta": 43,
+              "rating": 1134
+            },
+            {
+              "name": "Brimington",
+              "delta": 31,
+              "rating": 1042
+            },
+            {
+              "name": "ZEUS",
+              "delta": 35,
+              "rating": 1032
+            }
+          ]
+        },
         {
           "number": 34,
           "winner": "A",
