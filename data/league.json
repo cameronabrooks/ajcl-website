@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796271990393,
+  "generatedAt": 1796279707883,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13545,6 +13545,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "kain",
+      "name": "Kain",
+      "discordId": "450198298888896512",
+      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "faker-bottzy",
