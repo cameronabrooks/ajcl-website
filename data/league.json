@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796268078591,
+  "generatedAt": 1796268129647,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -256,7 +256,6 @@
         "players": [
           "Hunna",
           "Luke",
-          "MrOptics",
           "TSwiftSZN",
           "Twizz",
           "Zylixz"
@@ -265,14 +264,12 @@
         "ranks": {
           "Zylixz": "Kyanite",
           "Twizz": "Amber",
-          "MrOptics": "Amethyst",
           "TSwiftSZN": "Amethyst",
           "Luke": "Amethyst",
           "Hunna": "Amethyst"
         },
         "links": {
           "Twizz": "twizz",
-          "MrOptics": "mroptics",
           "Zylixz": "zylixz",
           "TSwiftSZN": "tswiftszn",
           "Luke": "luke",
@@ -10235,13 +10232,6 @@
         "gm"
       ]
     },
-    "f71b8567ab2693ecac6f": {
-      "team": "tor",
-      "name": "MrOptics",
-      "roles": [
-        "player"
-      ]
-    },
     "8973811321d65bf3b673": {
       "team": "tor",
       "name": "TSwiftSZN",
@@ -11418,19 +11408,6 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "mroptics",
-      "name": "MrOptics",
-      "discordId": "829903200688668682",
-      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "dropGm": true,
       "dropStaff": true
     },
     {
