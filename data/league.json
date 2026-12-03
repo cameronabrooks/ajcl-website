@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796264311350,
+  "generatedAt": 1796266384705,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1603,14 +1603,20 @@
       "division": "Academy",
       "home": "ros",
       "away": "mis",
-      "status": "scheduled",
-      "time": 1796263200000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "ros",
+        "homeMaps": 3,
+        "awayMaps": 0,
+        "forfeit": false,
+        "reportedAt": 1796266371692
+      },
       "deadline": 1796273999000,
       "key": "Academy::1103092820690092112-1103093877633712198",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
