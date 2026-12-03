@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796268020207,
+  "generatedAt": 1796268078591,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -152,7 +152,7 @@
         ],
         "coaches": [],
         "players": [
-          "Kjay",
+          "KJ",
           "Lux",
           "Primo",
           "Spyder"
@@ -162,13 +162,13 @@
           "Lux": "Kyanite",
           "Primo": "Amethyst",
           "Spyder": "Amethyst",
-          "Kjay": "Amethyst"
+          "KJ": "Amethyst"
         },
         "links": {
           "Lux": "lux",
           "Primo": "primo",
           "Spyder": "spyder",
-          "Kjay": "kjay",
+          "KJ": "kj",
           "K1lla": "k1lla"
         }
       },
@@ -9624,7 +9624,7 @@
     "King",
     "King Soop",
     "KiwiSZN",
-    "Kjay",
+    "KJ",
     "KlutchPhreek",
     "Kmoney0303 🥇",
     "Kosmos",
@@ -10152,7 +10152,7 @@
     },
     "5b42ab7101f0e0ff3dab": {
       "team": "sln",
-      "name": "Kjay",
+      "name": "KJ",
       "roles": [
         "player"
       ]
@@ -11045,8 +11045,8 @@
       "dropStaff": true
     },
     {
-      "slug": "kjay",
-      "name": "Kjay",
+      "slug": "kj",
+      "name": "KJ",
       "discordId": "428783865121734656",
       "avatar": "https://cdn.discordapp.com/avatars/428783865121734656/15b94a8ef7ed8c5817e172541229b579.png?size=128",
       "team": "sln",
