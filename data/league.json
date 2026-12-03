@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796266384705,
+  "generatedAt": 1796266831682,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -330,6 +330,11 @@
           "PluWitDaFlu"
         ],
         "nonPlaying": [],
+        "kd": {
+          "⛧ Ƒëﾑr ツ": "0.81",
+          "Inspire": "1.54",
+          "BooshDaGoat": "0.62"
+        },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
           "Inspire": "Amber",
@@ -548,6 +553,12 @@
           "shooter"
         ],
         "nonPlaying": [],
+        "kd": {
+          "shooter": "0.43",
+          "Kentucky": "1.12",
+          "ImAkaii": "1.54",
+          "Racist Guy Marv": "0.94"
+        },
         "ranks": {
           "shooter": "Ruby",
           "Kentucky": "Ruby",
@@ -11066,6 +11077,29 @@
         "player"
       ],
       "rank": "Amber",
+      "gamertag": "Inspire",
+      "gamertagSource": "name",
+      "kd": "1.54",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.54",
+            "kpm": "26.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "ROS",
+              "kd": "1.54",
+              "kpm": "26.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -11082,7 +11116,26 @@
       "rank": "Ruby",
       "gamertag": "当 Feムrツ",
       "gamertagSource": "linked",
+      "kd": "0.81",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.81",
+            "kpm": "16.0",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "ROS",
+              "kd": "0.81",
+              "kpm": "16.0",
+              "maps": 3
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -11130,7 +11183,26 @@
       "rank": "Ruby",
       "gamertag": "BooshDaGoat",
       "gamertagSource": "name",
+      "kd": "0.62",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.62",
+            "kpm": "12.0",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "ROS",
+              "kd": "0.62",
+              "kpm": "12.0",
+              "maps": 3
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -11914,7 +11986,26 @@
       "rank": "Ruby",
       "gamertag": "Kentucky",
       "gamertagSource": "name",
+      "kd": "1.12",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.12",
+            "kpm": "19.0",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "1.12",
+              "kpm": "19.0",
+              "maps": 3
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -11955,6 +12046,29 @@
         "player"
       ],
       "rank": "Amber",
+      "gamertag": "ImAkaii",
+      "gamertagSource": "name",
+      "kd": "1.54",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.54",
+            "kpm": "25.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "1.54",
+              "kpm": "25.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -11968,6 +12082,29 @@
         "player"
       ],
       "rank": "Amber",
+      "gamertag": "Racist Guy Marv",
+      "gamertagSource": "name",
+      "kd": "0.94",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.94",
+            "kpm": "19.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "0.94",
+              "kpm": "19.3",
+              "maps": 3
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -11982,6 +12119,29 @@
         "gm"
       ],
       "rank": "Ruby",
+      "gamertag": "shooter",
+      "gamertagSource": "name",
+      "kd": "0.43",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.43",
+            "kpm": "9.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "0.43",
+              "kpm": "9.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
       "dropGm": false,
       "dropStaff": true
     },
@@ -12975,6 +13135,38 @@
               "kd": "1.04",
               "kpm": "18.6",
               "maps": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "deleted-user",
+      "name": "Deleted User",
+      "team": null,
+      "former": true,
+      "lastTeam": "ROS",
+      "roles": [],
+      "gamertag": "Deleted User",
+      "aliases": [
+        "Deleted User"
+      ],
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.23",
+            "kpm": "21.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "ROS",
+              "kd": "1.23",
+              "kpm": "21.7",
+              "maps": 3
             }
           ]
         }
