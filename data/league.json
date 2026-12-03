@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796334410749,
+  "generatedAt": 1796334813325,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1427,20 +1427,27 @@
         "teamA": "hal",
         "teamB": "car",
         "inProgress": true,
-        "actions": [],
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "hal",
+            "slot": null,
+            "map": "Rooftops"
+          }
+        ],
         "next": {
-          "team": "hal",
+          "team": "car",
           "action": "ban",
           "mode": "hardpoint",
-          "desc": "Team A bans one Hardpoint map",
-          "step": 1,
+          "desc": "Team B bans one Hardpoint map",
+          "step": 2,
           "steps": 10,
           "available": [
             "Lotus",
             "Lithium",
             "Munition",
             "Reactor U92",
-            "Rooftops",
             "Sentry"
           ]
         }
