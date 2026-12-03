@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796257001601,
+  "generatedAt": 1796257034432,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -509,7 +509,6 @@
         "players": [
           "AlwaysOnMyDick",
           "Brimington",
-          "Kain",
           "Pizz",
           "Twizz"
         ],
@@ -518,13 +517,11 @@
           "Twizz": "Amber",
           "Pizz": "Ruby",
           "AlwaysOnMyDick": "Amber",
-          "Kain": "Ruby",
           "Brimington": "Ruby"
         },
         "links": {
           "Pizz": "pizz",
           "AlwaysOnMyDick": "alwaysonmydick",
-          "Kain": "kain",
           "Brimington": "brimington",
           "Twizz": "twizz"
         }
@@ -9869,13 +9866,6 @@
         "player"
       ]
     },
-    "fefede4356cbf4c60072": {
-      "team": "pit",
-      "name": "Kain",
-      "roles": [
-        "player"
-      ]
-    },
     "484f010b69343c22efe4": {
       "team": "pit",
       "name": "Brimington",
@@ -11760,19 +11750,6 @@
         "player"
       ],
       "rank": "Amber",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "kain",
-      "name": "Kain",
-      "discordId": "450198298888896512",
-      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
-      "team": "pit",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
       "dropGm": true,
       "dropStaff": true
     },
