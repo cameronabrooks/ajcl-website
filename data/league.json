@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796315766662,
+  "generatedAt": 1796331035959,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -629,6 +629,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1578151313114538095",
+      "at": 1796330993680,
+      "team": "syr",
+      "teamName": "Syracuse Armadillos",
+      "rank": "Kyanite",
+      "league": "Premier",
+      "datetime": "today 930 est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1577870479908274209",
       "at": 1796264037826,
