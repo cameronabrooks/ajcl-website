@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796256764557,
+  "generatedAt": 1796257001601,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -154,6 +154,7 @@
         "players": [
           "Kjay",
           "Lux",
+          "MrOptics",
           "Primo",
           "Spyder"
         ],
@@ -162,13 +163,15 @@
           "Lux": "Kyanite",
           "Primo": "Amethyst",
           "Spyder": "Amethyst",
-          "Kjay": "Amethyst"
+          "Kjay": "Amethyst",
+          "MrOptics": "Amethyst"
         },
         "links": {
           "Lux": "lux",
           "Primo": "primo",
           "Spyder": "spyder",
           "Kjay": "kjay",
+          "MrOptics": "mroptics",
           "K1lla": "k1lla"
         }
       },
@@ -613,8 +616,8 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "wenesday9pmet",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "MrOptics",
+      "acceptedHash": "f71b8567ab2693ecac6f"
     },
     {
       "id": "1576772913804349501",
@@ -9552,6 +9555,13 @@
         "player"
       ]
     },
+    "f71b8567ab2693ecac6f": {
+      "team": "sln",
+      "name": "MrOptics",
+      "roles": [
+        "player"
+      ]
+    },
     "e0a63810ce200ce74ee6": {
       "team": "sfs",
       "name": "MoonerTheAlcoholic",
@@ -10444,6 +10454,19 @@
       "name": "Kjay",
       "discordId": "428783865121734656",
       "avatar": "https://cdn.discordapp.com/avatars/428783865121734656/15b94a8ef7ed8c5817e172541229b579.png?size=128",
+      "team": "sln",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "mroptics",
+      "name": "MrOptics",
+      "discordId": "829903200688668682",
+      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
       "team": "sln",
       "roles": [
         "player"
@@ -12493,16 +12516,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Kyanite"
-    },
-    {
-      "slug": "mroptics",
-      "name": "MrOptics",
-      "discordId": "829903200688668682",
-      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "skittles",
