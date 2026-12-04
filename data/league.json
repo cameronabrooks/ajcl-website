@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796384016272,
+  "generatedAt": 1796408574647,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -9887,7 +9887,7 @@
           ],
           "teamB": [
             {
-              "name": "Reaper",
+              "name": "Former member",
               "delta": -14,
               "rating": null
             },
@@ -9939,7 +9939,7 @@
           ],
           "teamB": [
             {
-              "name": "Reaper",
+              "name": "Former member",
               "delta": -16,
               "rating": null
             },
@@ -10482,7 +10482,6 @@
     "rallo",
     "Rami",
     "Ray",
-    "Reaper",
     "Reddaza",
     "Refrain",
     "relax",
@@ -14271,38 +14270,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
-    },
-    {
-      "slug": "reaper",
-      "name": "Reaper",
-      "discordId": "692365838141095966",
-      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Reaper",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.09",
-            "kpm": "20.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "PIT",
-              "kd": "1.09",
-              "kpm": "20.8",
-              "maps": 4
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "connor",
