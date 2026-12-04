@@ -28,6 +28,8 @@ jobs:
           node-version: 24
       - id: pages
         uses: actions/configure-pages@v6
+      # GA List page from the league's Google Sheet (keeps the content.json copy if it can't be read).
+      - run: node ga-sheet.js
       - run: node build.js
         env:
           SITE_BASE: ${{ steps.pages.outputs.base_path }}

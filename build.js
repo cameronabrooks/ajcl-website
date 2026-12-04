@@ -37,6 +37,8 @@ function build() {
   const logoSet = new Set(logos);
   const league = hydrate(raw, abbr => logoSet.has(abbr));
   const content = readJson('content.json');
+  // GA list from the league's sheet (written by ga-sheet.js in the deploy build).
+  try { const ga = readJson('data/ga_list.json'); if (ga && Array.isArray(ga.weapons) && ga.weapons.length) content.gaList = { ...content.gaList, ...ga }; } catch {}
 
   const settings = {
     base: process.env.SITE_BASE || '',

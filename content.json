@@ -1354,5 +1354,10 @@
         "Added all CDL settings, ISO Nightshade banned"
       ]
     ]
+  },
+  "gaSheet": {
+    "_comment": "GA List page source: this Google Sheet (must be viewable by anyone with the link). Read on every site build; gaList below is the fallback copy.",
+    "id": "1PZxYglj_BJvRwPxdjfRjUqYJ94mF2IjgsMH9vtI2yKI",
+    "gid": 0
   }
 }
