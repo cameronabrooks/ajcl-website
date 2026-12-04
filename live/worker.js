@@ -184,11 +184,11 @@ export class League {
             await this.state.storage.put('league', out);
             for (const ws of this.state.getWebSockets()) { try { ws.send(out); } catch { /* client gone */ } }
           }
-        } catch { /* the bot still applies it */ }
+        } catch (err) { action.liveError = String(err && err.message || err).slice(0, 120); /* the bot still applies it */ }
       }
       actions.push(action);
       await this.state.storage.put('actions', actions.slice(-50));
-      return new Response(JSON.stringify({ ok: true, id: action.id }), { headers });
+      return new Response(JSON.stringify({ ok: true, id: action.id, ...(op === 'map_result' ? { live: !!action.live, liveError: action.liveError } : {}) }), { headers });
     }
 
     // Is the logged-in visitor staff? The website only shows staff tools on a yes.
