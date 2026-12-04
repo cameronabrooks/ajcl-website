@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796341529568,
+  "generatedAt": 1796349271004,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1469,20 +1469,26 @@
             "team": "hal",
             "slot": null,
             "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "car",
+            "slot": 2,
+            "map": "Rooftops"
           }
         ],
         "next": {
-          "team": "car",
+          "team": "hal",
           "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team B picks Map 2 — Game 2 S&D",
-          "step": 7,
+          "desc": "Team A picks Map 5 — Game 5 S&D",
+          "step": 8,
           "steps": 10,
           "available": [
             "Coal",
             "Munition",
-            "Reactor U92",
-            "Rooftops"
+            "Reactor U92"
           ]
         }
       },
