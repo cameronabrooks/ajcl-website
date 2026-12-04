@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796408574647,
+  "generatedAt": 1796422680003,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -262,27 +262,23 @@
           "Hunna",
           "Luke",
           "TSwiftSZN",
-          "Twizz",
           "Zylixz"
         ],
         "nonPlaying": [],
         "kd": {
-          "Zylixz": "1.36",
-          "Twizz": "0.71"
+          "Zylixz": "1.36"
         },
         "ranks": {
           "Zylixz": "Kyanite",
           "TSwiftSZN": "Amethyst",
           "Luke": "Amethyst",
-          "Hunna": "Amethyst",
-          "Twizz": "Amber"
+          "Hunna": "Amethyst"
         },
         "links": {
           "TSwiftSZN": "tswiftszn",
           "Luke": "luke",
           "Zylixz": "zylixz",
-          "Hunna": "hunna",
-          "Twizz": "twizz"
+          "Hunna": "hunna"
         }
       },
       "roleId": "1069798029290389645"
@@ -10996,15 +10992,6 @@
         "gm"
       ]
     },
-    "ebf90d2adcdf2e9d4091": {
-      "team": "tor",
-      "name": "Twizz",
-      "roles": [
-        "pickban",
-        "player",
-        "gm"
-      ]
-    },
     "8973811321d65bf3b673": {
       "team": "tor",
       "name": "TSwiftSZN",
@@ -11218,6 +11205,15 @@
       "name": "Bgolden",
       "roles": [
         "coach"
+      ]
+    },
+    "ebf90d2adcdf2e9d4091": {
+      "team": "pit",
+      "name": "Twizz",
+      "roles": [
+        "pickban",
+        "player",
+        "gm"
       ]
     },
     "484f010b69343c22efe4": {
@@ -12319,61 +12315,6 @@
       "dropStaff": true
     },
     {
-      "slug": "twizz",
-      "name": "Twizz",
-      "discordId": "1394934722940899378",
-      "avatar": "https://cdn.discordapp.com/avatars/1394934722940899378/76ca3d3426299cfb7b2aea62eeea3914.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Amber",
-      "gamertag": "Twizz",
-      "gamertagSource": "name",
-      "kd": "0.71",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.71",
-            "kpm": "15.3",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.71",
-              "kpm": "15.3",
-              "maps": 4
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.35",
-            "kpm": "24.0",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "MAN",
-              "kd": "1.35",
-              "kpm": "24.0",
-              "maps": 4
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
-      "dropStaff": true
-    },
-    {
       "slug": "bis",
       "name": "Bis",
       "discordId": "1002932286427238471",
@@ -13394,6 +13335,61 @@
       "gamertag": "Pizz",
       "gamertagSource": "linked",
       "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "twizz",
+      "name": "Twizz",
+      "discordId": "1394934722940899378",
+      "avatar": "https://cdn.discordapp.com/avatars/1394934722940899378/76ca3d3426299cfb7b2aea62eeea3914.png?size=128",
+      "team": "pit",
+      "roles": [
+        "player",
+        "gm"
+      ],
+      "rank": "Amber",
+      "gamertag": "Twizz",
+      "gamertagSource": "name",
+      "kd": "0.71",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.71",
+            "kpm": "15.3",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "0.71",
+              "kpm": "15.3",
+              "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.35",
+            "kpm": "24.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MAN",
+              "kd": "1.35",
+              "kpm": "24.0",
+              "maps": 4
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
       "dropStaff": true
     },
     {
