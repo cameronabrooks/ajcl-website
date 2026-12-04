@@ -117,7 +117,7 @@ export class League {
       try { body = JSON.parse(text); } catch { return new Response('{"error":"bad json"}', { status: 400, headers }); }
       // Match actions: picks/bans (sides, map), scheduling (propose, confirm, reschedule),
       // results (report) and staff fixes. The bot checks who may do each one.
-      const OPS = ['sides', 'map', 'propose', 'confirm', 'reschedule', 'report', 'set_time', 'set_deadline', 'reset_pb', 'start_pb', 'cmd'];
+      const OPS = ['sides', 'map', 'map_result', 'propose', 'confirm', 'reschedule', 'report', 'set_time', 'set_deadline', 'reset_pb', 'start_pb', 'cmd'];
       // 'cmd' = GM / staff / player roster tools; the bot runs the real Discord command.
       const CMDS = ['offer', 'drop', 'trade', 'esub', 'commoffer', 'commdrop', 'clearteamneeds', 'removesuspension',
         'trade_accept', 'trade_decline', 'offer_accept', 'offer_decline', 'esub_accept', 'esub_backout', 'announce'];
@@ -130,6 +130,8 @@ export class League {
       const action = { id: crypto.randomUUID(), type: 'pb', op, match, by: userId, at: Date.now(), status: 'pending' };
       if (op === 'sides') action.side = body.side;
       else if (op === 'map') action.map = String(body.map || '').slice(0, 60);
+      // Map result while the series is played: map number + winner (bot's Team A/B, or '' to clear).
+      else if (op === 'map_result') { action.map = String(body.map || '').slice(0, 2); action.winner = body.winner === 'A' || body.winner === 'B' ? body.winner : ''; }
       for (const k of ['date', 'time', 'tz', 'scoreA', 'scoreB', 'forfeit', 'restart']) {
         if (body[k] != null) action[k] = typeof body[k] === 'boolean' ? body[k] : String(body[k]).slice(0, 40);
       }

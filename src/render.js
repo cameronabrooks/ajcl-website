@@ -357,7 +357,7 @@ function matchPage(league, m, c) {
       ${canSchedule && sc.proposal ? `<form class="mt-form" data-op="confirm"><div class="mt-row"><button class="btn btn-sm" value="confirm" data-confirm="Confirm this time for both teams?">Confirm proposed time</button></div></form>` : ''}
       ${st === 'confirmed' ? `<form class="mt-form" data-op="reschedule"><div class="mt-row"><button class="btn btn-sm" value="reschedule" data-confirm="Put this match back up for scheduling?">Reschedule</button></div></form>` : ''}
       ${canReport ? `<form class="mt-form" data-op="report"><h5>Report the result</h5>
-        <div class="mt-row mt-score"><label>${esc(m.home.abbr)} <input type="number" name="home" min="0" max="9" required></label><span class="muted">–</span><label><input type="number" name="away" min="0" max="9" required> ${esc(m.away.abbr)}</label>
+        <div class="mt-row mt-score"><label>${esc(m.home.abbr)} <input type="number" name="home" min="0" max="9" required${m.mapResults ? ` value="${Object.values(m.mapResults).filter(x => x === 'home').length}"` : ''}></label><span class="muted">–</span><label><input type="number" name="away" min="0" max="9" required${m.mapResults ? ` value="${Object.values(m.mapResults).filter(x => x === 'away').length}"` : ''}> ${esc(m.away.abbr)}</label>
         <label class="mt-check"><input type="checkbox" name="forfeit"> Forfeit</label><button class="btn btn-sm btn-gold" value="report" data-confirm="Report this result? It posts in Discord and closes the match.">Report</button></div></form>` : ''}
       <div class="mt-staff" data-mt-staff hidden>
         <h5>Staff</h5>
@@ -366,6 +366,23 @@ function matchPage(league, m, c) {
         <form class="mt-form" data-op="reset_pb"><div class="mt-row"><label class="mt-check"><input type="checkbox" name="restart" checked> Restart side selection</label><button class="btn btn-sm btn-danger" value="reset_pb" data-confirm="Reset picks & bans for this match?">Reset picks/bans</button></div></form>
         ${st === 'confirmed' || st === 'auto_scheduled' ? `<form class="mt-form" data-op="start_pb"><div class="mt-row"><button class="btn btn-sm" value="start_pb">Re-send Team A/B choice</button></div></form>` : ''}
       </div>
+    </div>`;
+  }
+
+  // Map results while the series is played: who won each map (marked by the caster,
+  // either GM or staff), shown on the stream overlay straight away.
+  const wonBy = slot => { const w = (m.mapResults || {})[slot]; return w === 'home' ? m.home : w === 'away' ? m.away : null; };
+  function mapResultsPanel(picks) {
+    if (!m.key || m.status === 'final' || !picks.length) return '';
+    const n = side => Object.values(m.mapResults || {}).filter(x => x === side).length;
+    const btn = (slot, side) => { const t = side === 'home' ? m.home : m.away; const on = (m.mapResults || {})[slot] === side;
+      return `<button type="button" class="btn btn-sm${on ? ' btn-gold' : ''}" data-mr-map="${slot}" data-mr-win="${side}"${on ? ' aria-pressed="true"' : ''}>${esc(t.abbr)} won</button>`; };
+    return `<div class="panel mr-panel" data-pb-controls data-match="${esc(m.key)}" data-side-a="${esc(m.sideA || 'home')}" data-teams="${esc(m.home.slug)},${esc(m.away.slug)}" data-caster="${esc((m.caster && m.caster.hash) || '')}" hidden>
+      <p class="eyebrow">Map results <span class="muted">· caster, GMs &amp; staff</span></p>
+      <p class="mr-series"><span>${esc(m.home.abbr)}</span><strong>${n('home')} – ${n('away')}</strong><span>${esc(m.away.abbr)}</span></p>
+      ${picks.map(a => `<div class="mr-row"><span class="mr-map"><strong>Map ${a.slot || '?'}</strong> ${esc(a.map)} <span class="muted">${esc(MODE_SHORT[a.mode] || a.mode)}</span></span>
+        <span class="mr-btns">${btn(a.slot, 'home')}${btn(a.slot, 'away')}${(m.mapResults || {})[a.slot] ? `<button type="button" class="btn btn-sm btn-ghost" data-mr-map="${a.slot}" data-mr-win="">Undo</button>` : ''}</span></div>`).join('')}
+      <p class="muted pb-note">Shows on the stream overlay within a few seconds.</p>
     </div>`;
   }
 
@@ -379,11 +396,13 @@ function matchPage(league, m, c) {
     pb = `
     <h2 class="panel-title">Picks &amp; bans${p.inProgress ? ' <span class="pill pill-live">In progress</span>' : ''}</h2>
     ${pbLive}
-    <ol class="mapset">${picks.map(a => `<li class="map-card" style="--map-img:url('${mapImage(a.map)}')">
+    <ol class="mapset">${picks.map(a => { const won = wonBy(a.slot); return `<li class="map-card${won ? ' is-decided' : ''}" style="--map-img:url('${mapImage(a.map)}')">
       <span class="map-slot">Map ${a.slot || '?'}</span>
       <span class="map-name"><strong>${esc(a.map)}</strong><span>${esc(MODE_LABELS[a.mode] || a.mode)}</span></span>
       <span class="map-by">${a.team ? `${esc(teamName(a.team))} pick` : 'Decider'}</span>
-    </li>`).join('') || '<li class="panel muted">No maps picked yet.</li>'}</ol>
+      ${won ? `<span class="map-won">${esc(won.abbr)} won</span>` : ''}
+    </li>`; }).join('') || '<li class="panel muted">No maps picked yet.</li>'}</ol>
+    ${mapResultsPanel(picks)}
     <div class="mp-bans">${[p.teamA, p.teamB].map(t => `<div class="panel">
       <h4>${esc(teamName(t))} bans <span class="muted">(${label(t)})</span></h4>
       <ul>${bans(t).map(a => `<li><span class="ban-thumb" style="background-image:url('${mapImage(a.map)}')"></span><span class="ban-map">${esc(a.map)}</span><span class="muted">${esc(MODE_LABELS[a.mode] || a.mode)}</span></li>`).join('') || '<li class="muted">None yet</li>'}</ul>
@@ -473,9 +492,12 @@ function matchPage(league, m, c) {
     var mine = html.dataset.myTeam || '';
     var gm = html.dataset.teamGm === '1';
     var loggedIn = !!token();
+    var me = ''; try { me = (JSON.parse(localStorage.getItem('ajcl_user')) || {}).hash || ''; } catch (e) {}
     document.querySelectorAll('[data-pb-controls]').forEach(function (el) {
       var teams = (el.dataset.teams || '').split(',');
-      el.hidden = !(loggedIn && (isStaff || (gm && mine && teams.indexOf(mine) !== -1)));
+      // The match's caster also gets the map-result buttons.
+      var caster = !!(el.dataset.caster && me && el.dataset.caster === me);
+      el.hidden = !(loggedIn && (isStaff || caster || (gm && mine && teams.indexOf(mine) !== -1)));
     });
   }
   var toast = document.createElement('div');
@@ -489,15 +511,23 @@ function matchPage(league, m, c) {
   }
   var busy = false;
   document.addEventListener('click', async function (e) {
-    var b = e.target.closest && e.target.closest('[data-pb-map], [data-pb-side]');
+    var b = e.target.closest && e.target.closest('[data-pb-map], [data-pb-side], [data-mr-map]');
     if (!b || busy) return;
     var box = b.closest('[data-pb-controls]');
     if (!box) return;
     var body = { match: box.dataset.match };
     var question;
-    if (b.dataset.pbSide) { body.op = 'sides'; body.side = b.dataset.pbSide; question = b.dataset.confirm; }
-    else { body.op = 'map'; body.map = b.dataset.pbMap; question = (box.dataset.verb || 'Choose') + ' ' + b.dataset.pbMap + '?'; }
-    if (!confirm(question)) return;
+    if (b.dataset.mrMap) {
+      // Map result: no confirm (it's live, and Undo fixes a wrong click). The bot wants
+      // its Team A / Team B.
+      var homeIsA = box.dataset.sideA !== 'away', w = b.dataset.mrWin;
+      body.op = 'map_result'; body.map = b.dataset.mrMap;
+      body.winner = w === 'home' ? (homeIsA ? 'A' : 'B') : w === 'away' ? (homeIsA ? 'B' : 'A') : '';
+    } else {
+      if (b.dataset.pbSide) { body.op = 'sides'; body.side = b.dataset.pbSide; question = b.dataset.confirm; }
+      else { body.op = 'map'; body.map = b.dataset.pbMap; question = (box.dataset.verb || 'Choose') + ' ' + b.dataset.pbMap + '?'; }
+      if (!confirm(question)) return;
+    }
     var t = token();
     if (!t) return say('Log in with Discord first.', 'err');
     busy = true;
@@ -569,9 +599,15 @@ function mapsetPage(league, m, c) {
     const labelMid = P.ft + h - 58 - P.ft;
     const labelLeft = (ix - TL) + S * labelMid + (P.width - labelW) / 2;
     const mode = (a && a.mode) || defaultMode[i];
+    // Winner of this map (marked live from the match page): their logo, centred on the
+    // picture's slanted middle (half its height, where the slant has moved S*h/2 right).
+    const w = (m.mapResults || {})[i + 1];
+    const winner = w === 'home' ? m.home : w === 'away' ? m.away : null;
+    const cx = (ix - TL) + S * (h / 2) + P.width / 2, cy = P.ft + h / 2;
+    const win = winner ? `<div class="ms-win" style="left:${cx.toFixed(1)}px;top:${cy.toFixed(1)}px">${winner.logo ? `<img src="${esc(u(winner.logo))}" alt="${esc(winner.name)} won">` : `<span>${esc(winner.abbr)}</span>`}</div>` : '';
     // The overlay video draws the panel frames itself; this only adds the picture and name.
-    return `<div class="ms-panel" data-i="${i}" style="left:${TL.toFixed(1)}px;top:${top}px;width:${W.toFixed(1)}px;height:${H}px">
-      <div class="ms-pic${a ? '' : ' is-empty'}" style="clip-path:${inner}${a ? `;--map-img:url('${mapImage(a.map)}')` : ''}"></div>
+    return `<div class="ms-panel${winner ? ' is-won' : ''}" data-i="${i}" style="left:${TL.toFixed(1)}px;top:${top}px;width:${W.toFixed(1)}px;height:${H}px">
+      <div class="ms-pic${a ? '' : ' is-empty'}" style="clip-path:${inner}${a ? `;--map-img:url('${mapImage(a.map)}')` : ''}"></div>${win}
       <div class="ms-label" style="left:${labelLeft.toFixed(1)}px;top:${labelTop}px;width:${labelW}px"><span>Map ${i + 1}</span><strong>${a ? esc(a.map) : 'TBD'}</strong><em>${esc(MODE_SHORT[mode])}</em></div>
     </div>`;
   };
@@ -632,6 +668,11 @@ function mapsetPage(league, m, c) {
   .ms-panel { position: absolute; opacity: 0; will-change: opacity; }
   .ms-pic { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.85)), var(--map-img) center / cover no-repeat, #1b1c20; }
   .ms-pic.is-empty { background: linear-gradient(160deg, #2a2b30, #141518); }
+  /* Map won: picture a little darker, winner's logo centred on it. */
+  .is-won .ms-pic { filter: brightness(.72); }
+  .ms-win { position: absolute; width: 128px; height: 128px; transform: translate(-50%, -50%); display: grid; place-items: center; pointer-events: none; }
+  .ms-win img { max-width: 128px; max-height: 128px; object-fit: contain; filter: drop-shadow(0 4px 14px rgba(0,0,0,.85)); }
+  .ms-win span { font-size: 64px; color: #fff; text-shadow: 0 3px 10px rgba(0,0,0,.9); }
   .ms-label { position: absolute; display: grid; justify-items: center; text-align: center; line-height: .95; text-shadow: 0 3px 8px rgba(0,0,0,.9); }
   .ms-label span { font-size: 22px; color: #ffcf5a; letter-spacing: .06em; }
   .ms-label strong { font-size: 38px; height: 40px; line-height: 40px; color: #fff; white-space: nowrap; overflow: hidden; display: block; max-width: 100%; }

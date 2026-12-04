@@ -841,3 +841,13 @@ button.btn { font: inherit; cursor: pointer; }
 .ga-changes div:first-child { border-top: 0; }
 .ga-changes dt { color: var(--muted); }
 .ga-changes dd { margin: 0; }
+
+/* Match page: map results (who won each map, live) */
+.map-card.is-decided { position: relative; }
+.map-won { position: absolute; top: 8px; right: 8px; background: rgba(46,204,113,.9); color: #08130c; font-family: var(--heading); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; border-radius: 6px; padding: 2px 8px; }
+.mr-panel { margin-top: 16px; border-color: rgba(46,204,113,.45); }
+.mr-series { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 4px 0 12px; font-family: var(--heading); font-size: 22px; }
+.mr-series strong { font-size: 30px; color: var(--gold); }
+.mr-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
+.mr-map { font-size: 14px; }
+.mr-btns { display: flex; gap: 6px; flex-wrap: wrap; }
