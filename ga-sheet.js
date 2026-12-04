@@ -135,11 +135,21 @@ async function main() {
   const content = JSON.parse(fs.readFileSync(path.join(__dirname, 'content.json'), 'utf8'));
   const sheet = content.gaSheet;
   if (!sheet || !sheet.id) return console.log('ga-sheet: no gaSheet in content.json');
-  const url = `https://docs.google.com/spreadsheets/d/${sheet.id}/export?format=csv&gid=${sheet.gid || 0}`;
-  const res = await fetch(url, { redirect: 'follow' });
-  const type = res.headers.get('content-type') || '';
-  if (!res.ok || !/csv/i.test(type)) throw new Error(`sheet not readable (${res.status} ${type.split(';')[0]}): it must be shared as "anyone with the link"`);
-  const ga = parseGa(parseCsv(await res.text()));
+  // The CSV download works only if viewers may download; the visualisation feed works
+  // for any sheet shared as "anyone with the link" (headers=0: no header row guessing).
+  const urls = [
+    `https://docs.google.com/spreadsheets/d/${sheet.id}/export?format=csv&gid=${sheet.gid || 0}`,
+    `https://docs.google.com/spreadsheets/d/${sheet.id}/gviz/tq?tqx=out:csv&headers=0&gid=${sheet.gid || 0}`,
+  ];
+  let text = null, last = '';
+  for (const url of urls) {
+    const res = await fetch(url, { redirect: 'follow' });
+    const type = res.headers.get('content-type') || '';
+    if (res.ok && /csv/i.test(type)) { text = await res.text(); break; }
+    last = `${res.status} ${type.split(';')[0]}`;
+  }
+  if (text == null) throw new Error(`sheet not readable (${last}): it must be shared as "anyone with the link"`);
+  const ga = parseGa(parseCsv(text));
   ga.source = content.gaList && content.gaList.source;
   ga.fetchedAt = Date.now();
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
