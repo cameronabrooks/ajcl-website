@@ -624,8 +624,16 @@ function mapsetPage(league, m, c) {
     <div class="ms-cod"><span class="cod">COD</span><span class="league">LEAGUE</span></div>
     <div class="ms-neon" data-ms-neon><img class="ms-neon-glow" src="${neon}" alt=""><img class="ms-neon-base" src="${neon}" alt=""></div>
     ${slots.map(panel).join('')}
-    <div class="ms-rec ms-rec-l">${esc(record(left))}</div>
-    <div class="ms-rec ms-rec-r">${esc(record(right))}</div>
+    ${(() => {
+      // Once a map has been marked won, each side shows its series map wins ("SERIES"
+      // label above); before that, the team's season record.
+      const res = Object.values(m.mapResults || {});
+      if (!res.length) return `<div class="ms-rec ms-rec-l">${esc(record(left))}</div>
+    <div class="ms-rec ms-rec-r">${esc(record(right))}</div>`;
+      const wins = team => res.filter(x => (x === 'home' ? m.home : m.away) === team).length;
+      return `<div class="ms-rec ms-rec-l is-series"><small>Series</small>${wins(left)}</div>
+    <div class="ms-rec ms-rec-r is-series"><small>Series</small>${wins(right)}</div>`;
+    })()}
     <div class="ms-logo ms-logo-l">${logo(left)}</div>
     <div class="ms-logo ms-logo-r">${logo(right)}</div>
     <div class="ms-title">Vetoes</div>
@@ -678,6 +686,7 @@ function mapsetPage(league, m, c) {
   .ms-label strong { font-size: 38px; height: 40px; line-height: 40px; color: #fff; white-space: nowrap; overflow: hidden; display: block; max-width: 100%; }
   .ms-label em { font-style: normal; font-size: 24px; color: #a8f57f; }
   .ms-rec { position: absolute; top: 640px; width: 230px; text-align: center; font-size: 96px; line-height: 1; color: #b9f98f; text-shadow: 0 0 14px rgba(140,255,100,.55), 0 3px 8px rgba(0,0,0,.6); }
+  .ms-rec.is-series small { position: absolute; left: 0; right: 0; top: -40px; font-size: 38px; letter-spacing: .12em; color: #ffcf5a; text-shadow: 0 2px 8px rgba(0,0,0,.8); }
   .ms-rec-l { left: 114px; }
   .ms-rec-r { left: 1597px; }
   .ms-logo { position: absolute; top: 760px; width: 360px; height: 300px; display: grid; place-items: center; }
