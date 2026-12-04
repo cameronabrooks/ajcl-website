@@ -106,6 +106,7 @@ function layout({ title, active, body, c, script = '', page = '' }) {
     ['/stats/', 'Stats', 'stats'],
     ['/8s/', '8s', 'eights'],
     ['/settings/', 'Settings', 'settings'],
+    ['/ga-list/', 'GA List', 'ga'],
     ['/join/', 'Join', 'join'],
   ].map(([href, label, key]) => `<a href="${u(href)}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('');
   const discord = c.discordInvite
@@ -1344,6 +1345,34 @@ function standingsPage(league, c) {
   return layout({ title: 'Standings', active: 'standings', body, c, page: 'standings' });
 }
 
+// GA (gentlemen's agreement) list: the weapons, attachments, equipment, perks and
+// streaks allowed in AJCL matches (content.json "gaList", from the league's sheet).
+function gaPage(league, c) {
+  const g = c.gaList || {};
+  const chips = items => `<div class="map-chips">${(items || []).map(x => `<span class="map-chip">${esc(x)}</span>`).join('')}</div>`;
+  const group = ([name, items]) => `<div class="ga-group"><h5>${esc(name)}</h5>${chips(items)}</div>`;
+  const weapons = (g.weapons || []).map(w => `<div class="panel ga-card">
+      <h4>${esc(w.name)}</h4>
+      <div class="ga-weapons">${(w.weapons || []).map(x => `<span>${esc(x)}</span>`).join('')}</div>
+      ${(w.attachments || []).map(group).join('')}
+    </div>`).join('');
+  const loadout = (g.loadout || []).map(x => `<div class="panel ga-card ga-small">${group(x)}</div>`).join('');
+  const body = pageHead(c.season || 'GA List', 'GA List', (g.intro || []).join(' ')) + `
+<section class="wrap section">
+  <p class="muted ga-updated">Last updated ${esc(g.updated || '')}. This list is subject to change.</p>
+  <h2 class="panel-title">Weapons &amp; attachments</h2>
+  <div class="ga-grid">${weapons}</div>
+  <h2 class="panel-title ga-head">Equipment, perks &amp; scorestreaks</h2>
+  <div class="ga-loadout">${loadout}</div>
+  <div class="ga-grid ga-rules">
+    <div class="panel ga-card"><h4>Exceptions</h4><ul class="ga-list">${(g.exceptions || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="panel ga-card ga-banned"><h4>Banned operators &amp; skins</h4>${(g.banned || []).map(group).join('')}</div>
+    <div class="panel ga-card"><h4>Recent changes</h4><dl class="ga-changes">${(g.changes || []).map(([d, t]) => `<div><dt>${esc(d)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></div>
+  </div>
+</section>`;
+  return layout({ title: 'GA List', active: 'ga', body, c, page: 'ga' });
+}
+
 function joinPage(league, c) {
   const pool = league.mapPool || {};
   const steps = (c.joinSteps || []).map((s, i) => `<li class="step"><span class="step-num">${i + 1}</span><div><h3>${esc(s.title)}</h3><p>${esc(s.body)}</p></div></li>`).join('');
@@ -2294,4 +2323,4 @@ function notFound(c) {
   return layout({ title: 'Not found', active: '', body, c });
 }
 
-module.exports = { configure, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
+module.exports = { configure, gaPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };

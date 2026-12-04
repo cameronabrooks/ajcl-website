@@ -48,6 +48,7 @@ function renderPage(render, league, content, page) {
   if (page === 'announcements') return render.announcementsPage(league, content);
   if (page === 'free-agents') return render.freeAgentsPage(league, content);
   if (page === 'stats') return render.statsPage(league, content);
+  if (page === 'ga') return render.gaPage(league, content);
   if (page === 'join') return render.joinPage(league, content);
   if (page && page.startsWith('mapset:')) {
     const m = league.matches.find(x => render.matchId(x) === page.slice(7));

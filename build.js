@@ -86,6 +86,7 @@ window.AJCL = (function () {
   // Mapset screen for casters (matches that have a caster).
   for (const m of league.matches) if (m.caster) write(`matches/${render.matchId(m)}/mapset/index.html`, renderPage(render, league, content, `mapset:${render.matchId(m)}`));
   for (const player of league.players) write(`players/${player.slug}/index.html`, renderPage(render, league, content, `player:${player.slug}`));
+  write('ga-list/index.html', renderPage(render, league, content, 'ga'));
   write('join/index.html', renderPage(render, league, content, 'join'));
   write('stats/index.html', render.statsPage(league, content));
   write('auth/index.html', render.authPage(content));

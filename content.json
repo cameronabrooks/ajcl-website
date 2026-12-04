@@ -1122,5 +1122,237 @@
         ]
       }
     ]
+  },
+  "gaList": {
+    "source": "AJCL MW4 GA List (Google Sheet)",
+    "updated": "11/19/2026 8:00 PM EST",
+    "intro": [
+      "Everything listed on this page is allowed while competing in the AJCL.",
+      "Any item not listed here is banned."
+    ],
+    "weapons": [
+      {
+        "name": "Assault Rifles",
+        "weapons": [
+          "HAN 86"
+        ],
+        "attachments": [
+          [
+            "Optic",
+            [
+              "Slimline Elite",
+              "IOTA-O",
+              "ZLR Type C",
+              "SZ Prima-4 Dot"
+            ]
+          ],
+          [
+            "Barrel",
+            [
+              "All Short Barrel",
+              "All Light Barrel",
+              "All Long Barrel",
+              "All Heavy Barrel",
+              "All Heavy Long Barrel"
+            ]
+          ],
+          [
+            "Muzzle",
+            [
+              "All Vertical Comp",
+              "All Horizontal Comp",
+              "All Balanced Comp"
+            ]
+          ],
+          [
+            "Underbarrel",
+            [
+              "All Angled Grip",
+              "All Angled Short Grip",
+              "All Vertical Grip",
+              "All Vertical Short Grip"
+            ]
+          ],
+          [
+            "Ammunition",
+            [
+              "High Velocity Ammo"
+            ]
+          ],
+          [
+            "Rear Grip",
+            [
+              "All Tactical Grip",
+              "All Assault Grip",
+              "All Aim Grip"
+            ]
+          ],
+          [
+            "Stock",
+            [
+              "All Light Stock",
+              "All Tactical Stock",
+              "All Heavy Stock",
+              "All Assault Stock"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "SMGs",
+        "weapons": [
+          "VEL 46",
+          "ISO Nightshade"
+        ],
+        "attachments": [
+          [
+            "Barrel",
+            [
+              "All Short Barrel"
+            ]
+          ],
+          [
+            "Muzzle",
+            [
+              "All Vertical Comp",
+              "All Horizontal Comp",
+              "All Balanced Comp"
+            ]
+          ],
+          [
+            "Underbarrel",
+            [
+              "All Angled Grip",
+              "All Angled Short Grip",
+              "All Vertical Grip",
+              "All Vertical Short Grip"
+            ]
+          ],
+          [
+            "Magazine",
+            [
+              "40 Round Mag (Base Mag)",
+              "30 Round Fast Mag"
+            ]
+          ],
+          [
+            "Ammunition",
+            [
+              "High Velocity Ammo"
+            ]
+          ],
+          [
+            "Rear Grip",
+            [
+              "All Tactical Grip",
+              "All Assault Grip",
+              "All Aim Grip"
+            ]
+          ],
+          [
+            "Stock",
+            [
+              "All Light Stock",
+              "All Tactical Stock",
+              "All Heavy Short Stock",
+              "All Heavy Stock"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Pistol / Melee",
+        "weapons": [
+          "Sang 9MM",
+          "FSS Carbon Edge 1095 (Knife)"
+        ],
+        "attachments": []
+      }
+    ],
+    "loadout": [
+      [
+        "Field Upgrade",
+        [
+          "Trophy System"
+        ]
+      ],
+      [
+        "Tactical",
+        [
+          "Concussion Grenade",
+          "Smoke Grenade (SND only)"
+        ]
+      ],
+      [
+        "Lethal",
+        [
+          "Frag",
+          "Semtex"
+        ]
+      ],
+      [
+        "Scorestreaks",
+        [
+          "Missile Salvo"
+        ]
+      ],
+      [
+        "Perk 1",
+        [
+          "Kill Chain"
+        ]
+      ],
+      [
+        "Perk 2",
+        [
+          "Blood Rush",
+          "Bomb Squad",
+          "Fast Hands",
+          "Ninja"
+        ]
+      ],
+      [
+        "Perk 3",
+        [
+          "Battle Hardened"
+        ]
+      ]
+    ],
+    "exceptions": [
+      "Only 2 players can use Trophy System in any mode. The other 2 players must equip Munitions Box or DDOS, but cannot deploy it.",
+      "All ARs must have a red dot sight from the allowed list."
+    ],
+    "banned": [
+      [
+        "Operators",
+        [
+          "Any BlackCell skins"
+        ]
+      ],
+      [
+        "Weapon skins",
+        [
+          "Any blueprint that has tracer rounds or changes the death animation"
+        ]
+      ]
+    ],
+    "changes": [
+      [
+        "11/19/2026",
+        "Added Smoke Grenade as an approved Tactical for SND only"
+      ],
+      [
+        "11/16/2026",
+        "Long Barrel for SMG banned, ISO Nightshade is now unbanned"
+      ],
+      [
+        "11/15/2026",
+        "Added CDL mapset, banned No Stock for AR"
+      ],
+      [
+        "11/10/2026",
+        "Added all CDL settings, ISO Nightshade banned"
+      ]
+    ]
   }
 }

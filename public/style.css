@@ -820,3 +820,24 @@ button.btn { font: inherit; cursor: pointer; }
 /* Rank role icon (from Discord) inside the rank tag */
 .tier { display: inline-flex; align-items: center; gap: 5px; }
 .tier-icon { width: 1.15em; height: 1.15em; object-fit: contain; margin: -2px 0 0 -2px; flex: none; }
+
+/* GA list page */
+.ga-updated { margin: 0 0 22px; }
+.ga-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; align-items: start; }
+.ga-head { margin-top: 34px; }
+.ga-card h4 { font-size: 16px; color: var(--gold); letter-spacing: .08em; margin-bottom: 12px; }
+.ga-weapons { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.ga-weapons span { font-family: var(--heading); font-size: 22px; letter-spacing: .03em; color: #fff; background: rgba(240,120,47,.12); border: 1px solid rgba(240,120,47,.4); border-radius: 8px; padding: 4px 12px; }
+.ga-group { padding: 10px 0 0; margin-top: 10px; border-top: 1px solid var(--line); }
+.ga-small .ga-group { margin-top: 0; padding-top: 0; border-top: 0; }
+.ga-group h5 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.ga-loadout { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; align-items: stretch; }
+.ga-rules { margin-top: 34px; }
+.ga-list { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14px; }
+.ga-banned .map-chip { border-color: rgba(229,72,77,.5); background: rgba(229,72,77,.1); }
+.ga-banned .ga-group:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+.ga-changes { margin: 0; }
+.ga-changes div { display: grid; grid-template-columns: 92px 1fr; gap: 10px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.ga-changes div:first-child { border-top: 0; }
+.ga-changes dt { color: var(--muted); }
+.ga-changes dd { margin: 0; }
