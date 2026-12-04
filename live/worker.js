@@ -57,6 +57,33 @@ function timingSafeEqual(a, b) {
   return diff === 0;
 }
 
+// Same one-way member ID the bot puts in the league data (sha256("ajcl:<id>"), 20 hex).
+async function memberHash(userId) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('ajcl:' + userId));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 20);
+}
+
+// Map results go straight onto the live data (the overlay updates at once) instead of
+// waiting for the bot's next poll; the bot saves them and checks again when it gets
+// there. Allowed here: the match's caster, staff, or a Team GM of either team.
+function canMarkMap(data, match, hash) {
+  if (match.caster && match.caster.hash === hash) return true;
+  if ((data.staff || []).some(g => (g.members || []).some(m => m.hash === hash))) return true;
+  const me = (data.members || {})[hash];
+  return !!(me && (me.roles || []).includes('pickban') && (me.team === match.home || me.team === match.away));
+}
+function applyMapResult(data, action) {
+  const m = (data.matches || []).find(x => x.key === action.match);
+  if (!m) return false;
+  const num = Number(action.map);
+  if (!Number.isInteger(num) || num < 1 || num > 5) return false;
+  const side = action.winner === 'A' ? m.sideA : action.winner === 'B' ? (m.sideA === 'away' ? 'home' : 'away') : null;
+  const res = { ...(m.mapResults || {}) };
+  if (side) res[num] = side; else delete res[num];
+  if (Object.keys(res).length) m.mapResults = res; else delete m.mapResults;
+  return true;
+}
+
 export class League {
   constructor(state, env) {
     this.state = state;
@@ -126,7 +153,8 @@ export class League {
       if (op === 'cmd' && !CMDS.includes(body.command)) return new Response('{"error":"unknown tool"}', { status: 400, headers });
       if (op === 'sides' && body.side !== 'a' && body.side !== 'b') return new Response('{"error":"bad side"}', { status: 400, headers });
       // One pending request per person at a time.
-      if (actions.some(x => x.status === 'pending' && x.type === 'pb' && x.by === userId)) return new Response('{"error":"still working on your last choice"}', { status: 409, headers });
+      // (Map results are exempt: a caster may mark several maps in a row.)
+      if (op !== 'map_result' && actions.some(x => x.status === 'pending' && x.type === 'pb' && x.op !== 'map_result' && x.by === userId)) return new Response('{"error":"still working on your last choice"}', { status: 409, headers });
       const action = { id: crypto.randomUUID(), type: 'pb', op, match, by: userId, at: Date.now(), status: 'pending' };
       if (op === 'sides') action.side = body.side;
       else if (op === 'map') action.map = String(body.map || '').slice(0, 60);
@@ -140,6 +168,20 @@ export class League {
         const opts = JSON.stringify(body.options && typeof body.options === 'object' ? body.options : {});
         if (opts.length > (body.command === 'announce' ? 8000 : 1500)) return new Response('{"error":"too large"}', { status: 413, headers });
         action.options = opts;
+      }
+      // Map result: show it on the live data now (if this person may mark it).
+      if (op === 'map_result') {
+        try {
+          const text = await this.state.storage.get('league');
+          const data = text && JSON.parse(text);
+          const m = data && (data.matches || []).find(x => x.key === match);
+          if (m && canMarkMap(data, m, await memberHash(userId)) && applyMapResult(data, action)) {
+            action.live = true;
+            const out = JSON.stringify(data);
+            await this.state.storage.put('league', out);
+            for (const ws of this.state.getWebSockets()) { try { ws.send(out); } catch { /* client gone */ } }
+          }
+        } catch { /* the bot still applies it */ }
       }
       actions.push(action);
       await this.state.storage.put('actions', actions.slice(-50));
@@ -257,9 +299,14 @@ export class League {
       let data;
       try { data = JSON.parse(text); } catch { return new Response('Invalid JSON', { status: 400 }); }
       if (!data || !Array.isArray(data.teams) || !Array.isArray(data.matches)) return new Response('Invalid league data', { status: 400 });
-      await this.state.storage.put('league', text);
+      // Map results the bot hasn't got to yet stay on (so a logo shown at once doesn't
+      // blink off when the bot publishes something else first).
+      let out = text;
+      const pending = ((await this.state.storage.get('actions')) || []).filter(a => a.op === 'map_result' && a.live && a.status === 'pending').sort((a, b) => a.at - b.at);
+      if (pending.length) { pending.forEach(a => applyMapResult(data, a)); out = JSON.stringify(data); }
+      await this.state.storage.put('league', out);
       for (const ws of this.state.getWebSockets()) {
-        try { ws.send(text); } catch { /* client gone */ }
+        try { ws.send(out); } catch { /* client gone */ }
       }
       return new Response(JSON.stringify({ ok: true, clients: this.state.getWebSockets().length }), { headers: { 'content-type': 'application/json' } });
     }
