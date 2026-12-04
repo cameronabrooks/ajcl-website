@@ -177,6 +177,9 @@ export class League {
           const m = data && (data.matches || []).find(x => x.key === match);
           if (m && canMarkMap(data, m, await memberHash(userId)) && applyMapResult(data, action)) {
             action.live = true;
+            // Pages only redraw for newer data: 1 ms newer is enough, and stays older
+            // than the bot's next publish (stamped with its own clock, seconds later).
+            data.generatedAt = (Number(data.generatedAt) || 0) + 1;
             const out = JSON.stringify(data);
             await this.state.storage.put('league', out);
             for (const ws of this.state.getWebSockets()) { try { ws.send(out); } catch { /* client gone */ } }
