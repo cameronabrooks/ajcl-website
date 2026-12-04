@@ -670,8 +670,8 @@ function mapsetPage(league, m, c) {
   .ms-pic.is-empty { background: linear-gradient(160deg, #2a2b30, #141518); }
   /* Map won: picture a little darker, winner's logo centred on it. */
   .is-won .ms-pic { filter: brightness(.72); }
-  .ms-win { position: absolute; width: 128px; height: 128px; transform: translate(-50%, -50%); display: grid; place-items: center; pointer-events: none; }
-  .ms-win img { max-width: 128px; max-height: 128px; object-fit: contain; filter: drop-shadow(0 4px 14px rgba(0,0,0,.85)); }
+  .ms-win { position: absolute; width: 175px; height: 175px; transform: translate(-50%, -50%); display: grid; place-items: center; pointer-events: none; }
+  .ms-win img { max-width: 175px; max-height: 175px; object-fit: contain; filter: drop-shadow(0 4px 14px rgba(0,0,0,.85)); }
   .ms-win span { font-size: 64px; color: #fff; text-shadow: 0 3px 10px rgba(0,0,0,.9); }
   .ms-label { position: absolute; display: grid; justify-items: center; text-align: center; line-height: .95; text-shadow: 0 3px 8px rgba(0,0,0,.9); }
   .ms-label span { font-size: 22px; color: #ffcf5a; letter-spacing: .06em; }
