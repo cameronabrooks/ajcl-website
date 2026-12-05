@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796437388617,
+  "generatedAt": 1796437430504,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -4629,14 +4629,20 @@
       "division": "Academy",
       "home": "pit",
       "away": "nor",
-      "status": "scheduled",
-      "time": 1796432400000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "nor",
+        "homeMaps": 2,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1796437418311
+      },
       "deadline": 1796273999000,
       "key": "Academy::1185796369496162314-1309752190578982932",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
