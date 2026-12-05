@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796513652644,
+  "generatedAt": 1796513687109,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -269,7 +269,7 @@
         ],
         "coaches": [],
         "players": [
-          "BrooksySwiftSZN",
+          "BrooksySZN",
           "Hunna",
           "Luke",
           "Zylixz"
@@ -277,19 +277,19 @@
         "nonPlaying": [],
         "kd": {
           "Zylixz": "1.36",
-          "BrooksySwiftSZN": "0.94"
+          "BrooksySZN": "0.94"
         },
         "ranks": {
           "Zylixz": "Kyanite",
           "Luke": "Amethyst",
           "Hunna": "Amethyst",
-          "BrooksySwiftSZN": "Amethyst"
+          "BrooksySZN": "Amethyst"
         },
         "links": {
           "Luke": "luke",
           "Zylixz": "zylixz",
           "Hunna": "hunna",
-          "BrooksySwiftSZN": "brooksyswiftszn"
+          "BrooksySZN": "brooksyszn"
         }
       },
       "roleId": "1069798029290389645"
@@ -8820,7 +8820,7 @@
           "streak": -3
         },
         {
-          "name": "BrooksySwiftSZN",
+          "name": "BrooksySZN",
           "rank": "Amethyst",
           "rating": 944,
           "wins": 0,
@@ -8857,7 +8857,7 @@
               "rating": 1014
             },
             {
-              "name": "BrooksySwiftSZN",
+              "name": "BrooksySZN",
               "delta": -20,
               "rating": 944
             },
@@ -8922,7 +8922,7 @@
               "rating": 1020
             },
             {
-              "name": "BrooksySwiftSZN",
+              "name": "BrooksySZN",
               "delta": -16,
               "rating": 964
             },
@@ -9004,7 +9004,7 @@
           ],
           "teamB": [
             {
-              "name": "BrooksySwiftSZN",
+              "name": "BrooksySZN",
               "delta": -20,
               "rating": 980
             },
@@ -9961,7 +9961,7 @@
           ],
           "teamA": [
             {
-              "name": "BrooksySwiftSZN",
+              "name": "BrooksySZN",
               "delta": -19,
               "rating": 981
             },
@@ -11646,7 +11646,7 @@
     "Brad",
     "brady",
     "Brimington",
-    "BrooksySwiftSZN",
+    "BrooksySZN",
     "Bruxo",
     "BT",
     "bubblemelts",
@@ -12381,7 +12381,7 @@
     },
     "8973811321d65bf3b673": {
       "team": "tor",
-      "name": "BrooksySwiftSZN",
+      "name": "BrooksySZN",
       "roles": [
         "player"
       ]
@@ -13793,8 +13793,8 @@
       "dropStaff": true
     },
     {
-      "slug": "brooksyswiftszn",
-      "name": "BrooksySwiftSZN",
+      "slug": "brooksyszn",
+      "name": "BrooksySZN",
       "discordId": "474817270816833536",
       "avatar": "https://cdn.discordapp.com/avatars/474817270816833536/e332a1c9d9b943c4a93d5e7426807e84.png?size=128",
       "team": "tor",
@@ -13802,7 +13802,7 @@
         "player"
       ],
       "rank": "Amethyst",
-      "gamertag": "BrooksySwiftSZN",
+      "gamertag": "BrooksySZN",
       "gamertagSource": "name",
       "kd": "0.94",
       "games": [
