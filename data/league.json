@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796503214360,
+  "generatedAt": 1796513652644,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -269,26 +269,27 @@
         ],
         "coaches": [],
         "players": [
+          "BrooksySwiftSZN",
           "Hunna",
           "Luke",
-          "TSwiftSZN",
           "Zylixz"
         ],
         "nonPlaying": [],
         "kd": {
-          "Zylixz": "1.36"
+          "Zylixz": "1.36",
+          "BrooksySwiftSZN": "0.94"
         },
         "ranks": {
           "Zylixz": "Kyanite",
           "Luke": "Amethyst",
           "Hunna": "Amethyst",
-          "TSwiftSZN": "Amethyst"
+          "BrooksySwiftSZN": "Amethyst"
         },
         "links": {
           "Luke": "luke",
           "Zylixz": "zylixz",
           "Hunna": "hunna",
-          "TSwiftSZN": "tswiftszn"
+          "BrooksySwiftSZN": "brooksyswiftszn"
         }
       },
       "roleId": "1069798029290389645"
@@ -8819,7 +8820,7 @@
           "streak": -3
         },
         {
-          "name": "TSwiftSZN",
+          "name": "BrooksySwiftSZN",
           "rank": "Amethyst",
           "rating": 944,
           "wins": 0,
@@ -8856,7 +8857,7 @@
               "rating": 1014
             },
             {
-              "name": "TSwiftSZN",
+              "name": "BrooksySwiftSZN",
               "delta": -20,
               "rating": 944
             },
@@ -8921,7 +8922,7 @@
               "rating": 1020
             },
             {
-              "name": "TSwiftSZN",
+              "name": "BrooksySwiftSZN",
               "delta": -16,
               "rating": 964
             },
@@ -9003,7 +9004,7 @@
           ],
           "teamB": [
             {
-              "name": "TSwiftSZN",
+              "name": "BrooksySwiftSZN",
               "delta": -20,
               "rating": 980
             },
@@ -9960,7 +9961,7 @@
           ],
           "teamA": [
             {
-              "name": "TSwiftSZN",
+              "name": "BrooksySwiftSZN",
               "delta": -19,
               "rating": 981
             },
@@ -11645,6 +11646,7 @@
     "Brad",
     "brady",
     "Brimington",
+    "BrooksySwiftSZN",
     "Bruxo",
     "BT",
     "bubblemelts",
@@ -11910,7 +11912,6 @@
     "Tmanyyy",
     "Trendz",
     "TruNova",
-    "TSwiftSZN",
     "Tuba",
     "Twisted_Tummyz",
     "Twizz",
@@ -12380,7 +12381,7 @@
     },
     "8973811321d65bf3b673": {
       "team": "tor",
-      "name": "TSwiftSZN",
+      "name": "BrooksySwiftSZN",
       "roles": [
         "player"
       ]
@@ -13792,8 +13793,8 @@
       "dropStaff": true
     },
     {
-      "slug": "tswiftszn",
-      "name": "TSwiftSZN",
+      "slug": "brooksyswiftszn",
+      "name": "BrooksySwiftSZN",
       "discordId": "474817270816833536",
       "avatar": "https://cdn.discordapp.com/avatars/474817270816833536/e332a1c9d9b943c4a93d5e7426807e84.png?size=128",
       "team": "tor",
@@ -13801,6 +13802,47 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "BrooksySwiftSZN",
+      "gamertagSource": "name",
+      "kd": "0.94",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.94",
+            "kpm": "20.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "0.94",
+              "kpm": "20.0",
+              "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.04",
+            "kpm": "19.4",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "IMK",
+              "kd": "1.04",
+              "kpm": "19.4",
+              "maps": 5
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -15965,56 +16007,6 @@
               "team": "PIT",
               "kd": "0.86",
               "kpm": "16.4",
-              "maps": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "brooksyszn",
-      "name": "BrooksySzn",
-      "team": null,
-      "former": true,
-      "lastTeam": "TOR",
-      "roles": [],
-      "gamertag": "BrooksySzn",
-      "aliases": [
-        "BrooksySzn"
-      ],
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.94",
-            "kpm": "20.0",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.94",
-              "kpm": "20.0",
-              "maps": 4
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.04",
-            "kpm": "19.4",
-            "maps": 5
-          },
-          "seasons": [
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "IMK",
-              "kd": "1.04",
-              "kpm": "19.4",
               "maps": 5
             }
           ]
