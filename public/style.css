@@ -851,3 +851,7 @@ button.btn { font: inherit; cursor: pointer; }
 .mr-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
 .mr-map { font-size: 14px; }
 .mr-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* Live series score (maps marked won while the series is played) */
+.mp-score.mp-live { position: relative; }
+.mp-score.mp-live::after { content: "LIVE"; position: absolute; left: 0; right: 0; top: 100%; margin-top: 6px; font-size: 13px; letter-spacing: .14em; color: #ff5a5a; text-align: center; }

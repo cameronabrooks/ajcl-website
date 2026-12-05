@@ -216,8 +216,17 @@ function statusPill(m) {
   return `<span class="pill">Awaiting time</span>`;
 }
 
+// Series score while a match is being played (maps marked won from the match page,
+// no final result yet): { home, away } map wins, or null.
+function liveScore(m) {
+  if (m.status === 'final' || !m.mapResults) return null;
+  const res = Object.values(m.mapResults);
+  if (!res.length) return null;
+  return { home: res.filter(x => x === 'home').length, away: res.filter(x => x === 'away').length };
+}
+
 function matchCard(m, { showDivision = true } = {}) {
-  const r = m.result;
+  const r = m.result, live = liveScore(m);
   // Team rows aren't separate links: the whole card opens the match page
   // (which links to both teams).
   const side = (team, maps, won) => `
@@ -225,11 +234,17 @@ function matchCard(m, { showDivision = true } = {}) {
       ${crest(team, 'sm')}<span class="mc-name">${esc(team.name)}</span>
       ${r ? `<span class="mc-score">${maps}</span>` : ''}
     </div>`;
-  return `<article class="match" data-teams="${esc(m.home.slug)} ${esc(m.away.slug)}">
+  // Live: the map score so far, the team ahead highlighted.
+  const liveSide = (team, n, other) => `
+    <div class="mc-team${n > other ? ' won' : ''}">
+      ${crest(team, 'sm')}<span class="mc-name">${esc(team.name)}</span>
+      <span class="mc-score mc-live">${n}</span>
+    </div>`;
+  return `<article class="match${live ? ' is-live' : ''}" data-teams="${esc(m.home.slug)} ${esc(m.away.slug)}">
     <a class="mc-link" href="${matchHref(m)}" aria-label="${esc(m.home.name)} vs ${esc(m.away.name)}: match details"></a>
-    <div class="mc-meta">${showDivision ? `<span class="div-tag div-${m.division.toLowerCase()}">${esc(m.division)}</span>` : ''}<span class="muted">Week ${m.week}</span>${statusPill(m)}</div>
-    ${side(m.home, r?.homeMaps, r?.winner === m.home.slug)}
-    ${side(m.away, r?.awayMaps, r?.winner === m.away.slug)}
+    <div class="mc-meta">${showDivision ? `<span class="div-tag div-${m.division.toLowerCase()}">${esc(m.division)}</span>` : ''}<span class="muted">Week ${m.week}</span>${live ? '<span class="pill pill-now"><span class="live-dot"></span>LIVE NOW</span>' : statusPill(m)}</div>
+    ${live ? liveSide(m.home, live.home, live.away) + liveSide(m.away, live.away, live.home)
+      : side(m.home, r?.homeMaps, r?.winner === m.home.slug) + side(m.away, r?.awayMaps, r?.winner === m.away.slug)}
   </article>`;
 }
 
@@ -287,6 +302,7 @@ function matchPage(league, m, c) {
     </a>`;
   const center = r
     ? `<div class="mp-score"><span class="${r.winner === m.home.slug ? 'won' : ''}">${r.homeMaps}</span><span class="muted">–</span><span class="${r.winner === m.away.slug ? 'won' : ''}">${r.awayMaps}</span></div>`
+    : liveScore(m) ? (s => `<div class="mp-score mp-live" title="Live series score"><span class="${s.home > s.away ? 'won' : ''}">${s.home}</span><span class="muted">–</span><span class="${s.away > s.home ? 'won' : ''}">${s.away}</span></div>`)(liveScore(m))
     : `<div class="mp-vs">VS</div>`;
 
   // Caster
@@ -898,6 +914,8 @@ function home(league, c) {
   const latestResults = league.matches.filter(m => m.status === 'final' && m.result)
     .sort((x, y) => (y.result.reportedAt || 0) - (x.result.reportedAt || 0) || y.week - x.week)
     .slice(0, 6);
+  // Series being played right now (a map marked won, no final result yet).
+  const liveNow = league.matches.filter(liveScore);
   const body = `
 <section class="hero">
   <div class="wrap hero-inner">
@@ -935,6 +953,11 @@ ${(league.announcements || []).length ? `
   <div class="announce-list">${league.announcements.slice(0, 3).map(a => announcementCard(a, { clamp: true })).join('')}</div>
 </section>` : ''}
 
+${liveNow.length ? `
+<section class="wrap section">
+  <div class="section-head"><h2>Live Now</h2><a href="${u('/schedule/')}">Full schedule →</a></div>
+  <div class="match-grid">${liveNow.map(m => matchCard(m)).join('')}</div>
+</section>` : ''}
 <section class="wrap section">
   <div class="section-head"><h2>Latest Results</h2><a href="${u('/schedule/')}">All results →</a></div>
   ${latestResults.length
