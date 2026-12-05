@@ -2340,17 +2340,32 @@ function overlayPage(c) {
   }
   // Only show the match's mapset page once it exists (a match that just got a caster
   // has no page until the site rebuilds, a minute or two): blank until then, never a 404.
-  var retry = null;
+  var retry = null, shownVersion = null;
+  // The site version a page was built with (its "?v=" asset stamp).
+  var versionOf = function (html) { var m = /[?]v=([0-9a-f]{6,})/.exec(html || ''); return m ? m[1] : null; };
   function open(which) {
     clearTimeout(retry);
     var url = BASE + '/matches/' + which + '/mapset/';
     fetch(url + '?check=' + Date.now(), { cache: 'no-store' }).then(function (r) {
       if (which !== current) return;
       if (!r.ok) { retry = setTimeout(function () { open(which); }, 15000); return; }
-      frame.src = url;
-      frame.hidden = false;
+      return r.text().then(function (html) {
+        shownVersion = versionOf(html);
+        // Load it by version, so OBS's browser never shows an older cached copy.
+        frame.src = url + '?v=' + (shownVersion || Date.now());
+        frame.hidden = false;
+      });
     }).catch(function () { if (which === current) retry = setTimeout(function () { open(which); }, 15000); });
   }
+  // A new site version (layout or style changes): reload the screen once it's out.
+  setInterval(function () {
+    if (!current || frame.hidden) return;
+    var which = current;
+    fetch(BASE + '/matches/' + which + '/mapset/?check=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (html) { var v = versionOf(html); if (v && shownVersion && v !== shownVersion && which === current) open(which); })
+      .catch(function () {});
+  }, 60000);
   function load() {
     fetch(LIVE + '/league.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (league) { show(choose(league)); })
