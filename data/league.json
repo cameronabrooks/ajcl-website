@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796437833914,
+  "generatedAt": 1796438194905,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -635,6 +635,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1578600812177924147",
+      "at": 1796438162608,
+      "team": "kck",
+      "teamName": "Kansas City Kings",
+      "rank": "Ruby",
+      "league": "Academy",
+      "datetime": "2-3 weeks",
+      "accepted": "Kain",
+      "acceptedHash": "fefede4356cbf4c60072"
+    },
     {
       "id": "1578162401436500101",
       "at": 1796333637342,
