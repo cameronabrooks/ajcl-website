@@ -85,14 +85,17 @@ function ffmpeg(args, input) {
     const id = render.matchId(m), dir = path.join(DIST, 'matches', id);
     const key = keyFor(m, id);
     const prev = String((await fetchBuf(`${SITE}/matches/${id}/mapset.key`)) || '').trim();
-    // Same fingerprint, or a finished match whose video (same render version) is out already.
-    const reuse = prev === key || (m.status === 'final' && prev.startsWith(`${RENDER_VERSION}:`));
+    // Same fingerprint, or a finished match whose video (same render version) is out
+    // already, or a video from before fingerprints existed (adopted once, so the first
+    // build with them doesn't re-render everything).
+    const versioned = /^\d+:/.test(prev);
+    const reuse = prev === key || (m.status === 'final' && prev.startsWith(`${RENDER_VERSION}:`)) || !versioned;
     if (reuse) {
       const [mp4, png] = await Promise.all([fetchBuf(`${SITE}/matches/${id}/mapset.mp4`), fetchBuf(`${SITE}/matches/${id}/mapset.png`)]);
       if (mp4 && png && mp4.length > 1000 && png.length > 1000) {
         fs.writeFileSync(path.join(dir, 'mapset.mp4'), mp4);
         fs.writeFileSync(path.join(dir, 'mapset.png'), png);
-        fs.writeFileSync(path.join(dir, 'mapset.key'), prev);
+        fs.writeFileSync(path.join(dir, 'mapset.key'), versioned ? prev : key);
         return console.log('mapset video reused:', id);
       }
     }
