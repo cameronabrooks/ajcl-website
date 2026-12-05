@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796500328215,
+  "generatedAt": 1796503214360,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6697,11 +6697,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1606,
-          "wins": 14,
+          "rating": 1644,
+          "wins": 15,
           "losses": 7,
-          "winPct": 66.7,
-          "streak": 1
+          "winPct": 68.2,
+          "streak": 2
         },
         {
           "name": "Kain",
@@ -6724,11 +6724,11 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1261,
-          "wins": 12,
+          "rating": 1296,
+          "wins": 13,
           "losses": 8,
-          "winPct": 60,
-          "streak": 1
+          "winPct": 61.9,
+          "streak": 2
         },
         {
           "name": "AlwaysOnMyDick",
@@ -6776,21 +6776,30 @@
           "streak": 3
         },
         {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1061,
-          "wins": 9,
-          "losses": 15,
-          "winPct": 37.5,
-          "streak": 1
-        },
-        {
           "name": "Palsy",
           "rank": "Ruby",
           "rating": 1043,
           "wins": 3,
           "losses": 5,
           "winPct": 37.5,
+          "streak": 1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1042,
+          "wins": 9,
+          "losses": 16,
+          "winPct": 36,
+          "streak": -1
+        },
+        {
+          "name": "BooshDaGoat",
+          "rank": "Ruby",
+          "rating": 1033,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
           "streak": 1
         },
         {
@@ -6830,6 +6839,15 @@
           "streak": -1
         },
         {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 1011,
+          "wins": 6,
+          "losses": 4,
+          "winPct": 60,
+          "streak": 1
+        },
+        {
           "name": "cbass",
           "rank": "Amber",
           "rating": 1007,
@@ -6837,24 +6855,6 @@
           "losses": 3,
           "winPct": 50,
           "streak": 1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 1002,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": -3
-        },
-        {
-          "name": "BooshDaGoat",
-          "rank": "Ruby",
-          "rating": 1002,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
         },
         {
           "name": "Divi",
@@ -6893,13 +6893,13 @@
           "streak": -2
         },
         {
-          "name": "ZEUS",
-          "rank": "Ruby",
-          "rating": 994,
-          "wins": 6,
-          "losses": 8,
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 987,
+          "wins": 3,
+          "losses": 4,
           "winPct": 42.9,
-          "streak": -2
+          "streak": -4
         },
         {
           "name": "Tactical Reaper",
@@ -6929,15 +6929,6 @@
           "streak": -1
         },
         {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 981,
-          "wins": 5,
-          "losses": 4,
-          "winPct": 55.6,
-          "streak": -1
-        },
-        {
           "name": "PluWitDaFlu",
           "rank": "Amber",
           "rating": 980,
@@ -6945,6 +6936,15 @@
           "losses": 1,
           "winPct": 0,
           "streak": -1
+        },
+        {
+          "name": "ZEUS",
+          "rank": "Ruby",
+          "rating": 976,
+          "wins": 6,
+          "losses": 9,
+          "winPct": 40,
+          "streak": -3
         },
         {
           "name": "Esca",
@@ -6967,11 +6967,11 @@
         {
           "name": "Twizz",
           "rank": "Amber",
-          "rating": 965,
+          "rating": 945,
           "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": -2
+          "losses": 5,
+          "winPct": 28.6,
+          "streak": -3
         },
         {
           "name": "Pizz",
@@ -6984,6 +6984,71 @@
         }
       ],
       "results": [
+        {
+          "number": 38,
+          "winner": "A",
+          "at": 1796503204033,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": 30,
+              "rating": 1011
+            },
+            {
+              "name": "SlayFS",
+              "delta": 38,
+              "rating": 1644
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 31,
+              "rating": 1033
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 35,
+              "rating": 1296
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -15,
+              "rating": 987
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 1042
+            },
+            {
+              "name": "Twizz",
+              "delta": -20,
+              "rating": 945
+            },
+            {
+              "name": "ZEUS",
+              "delta": -18,
+              "rating": 976
+            }
+          ]
+        },
         {
           "number": 37,
           "winner": "A",
