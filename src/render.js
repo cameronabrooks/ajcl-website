@@ -604,7 +604,7 @@ function mapsetPage(league, m, c) {
     const w = (m.mapResults || {})[i + 1];
     const winner = w === 'home' ? m.home : w === 'away' ? m.away : null;
     const cx = (ix - TL) + S * (h / 2) + P.width / 2, cy = P.ft + h / 2;
-    const win = winner ? `<div class="ms-win" style="left:${cx.toFixed(1)}px;top:${cy.toFixed(1)}px">${winner.logo ? `<img src="${esc(u(winner.logo))}" alt="${esc(winner.name)} won">` : `<span>${esc(winner.abbr)}</span>`}</div>` : '';
+    const win = winner ? `<div class="ms-win" style="left:${cx.toFixed(1)}px;top:${cy.toFixed(1)}px">${winner.logo ? `<img src="${esc(u(winner.logo))}" alt="${esc(winner.name)} won"${teamAnim(winner)}>` : `<span>${esc(winner.abbr)}</span>`}</div>` : '';
     // The overlay video draws the panel frames itself; this only adds the picture and name.
     return `<div class="ms-panel${winner ? ' is-won' : ''}" data-i="${i}" style="left:${TL.toFixed(1)}px;top:${top}px;width:${W.toFixed(1)}px;height:${H}px">
       <div class="ms-pic${a ? '' : ' is-empty'}" style="clip-path:${inner}${a ? `;--map-img:url('${mapImage(a.map)}')` : ''}"></div>${win}
@@ -678,8 +678,8 @@ function mapsetPage(league, m, c) {
   .ms-pic.is-empty { background: linear-gradient(160deg, #2a2b30, #141518); }
   /* Map won: picture a little darker, winner's logo centred on it. */
   .is-won .ms-pic { filter: brightness(.72); }
-  .ms-win { position: absolute; width: 200px; height: 200px; transform: translate(-50%, -50%); display: grid; place-items: center; pointer-events: none; }
-  .ms-win img { max-width: 200px; max-height: 200px; object-fit: contain; filter: drop-shadow(0 4px 14px rgba(0,0,0,.85)); }
+  .ms-win { position: absolute; width: 200px; height: 200px; transform: translate(-50%, -50%); display: grid; place-items: center; pointer-events: none; filter: drop-shadow(0 4px 14px rgba(0,0,0,.85)); }
+  .ms-win img { max-width: 200px; max-height: 200px; object-fit: contain; } /* the team animation (data-anim) drives the logo itself */
   .ms-win span { font-size: 64px; color: #fff; text-shadow: 0 3px 10px rgba(0,0,0,.9); }
   .ms-label { position: absolute; display: grid; justify-items: center; text-align: center; line-height: .95; text-shadow: 0 3px 8px rgba(0,0,0,.9); }
   .ms-label span { font-size: 22px; color: #ffcf5a; letter-spacing: .06em; }
