@@ -7,15 +7,45 @@
 //   - ffmpeg lays those frames over the original stream overlay video (held on its
 //     last frame) -> dist/matches/<id>/mapset.mp4, and the finished frame -> mapset.png.
 // The animation underneath is therefore exactly the original video.
-// Needs: puppeteer-core (installed by the workflow), Chrome, ffmpeg.
+//
+// Rendering takes ~2 minutes per match, so it's only done when something changed:
+// each match's video gets a fingerprint (mapset.key) of everything it's made from,
+// and when the live site already has a video with the same fingerprint, that video
+// and picture are reused. Finished matches keep the video they have. Chrome tooling
+// and ffmpeg are only installed when something actually needs rendering.
+// Needs (only then): puppeteer-core, Chrome, ffmpeg.
 const fs = require('fs');
 const path = require('path');
 const http = require('http');
-const { spawn } = require('child_process');
+const crypto = require('crypto');
+const { spawn, execSync } = require('child_process');
 
 const DIST = path.join(__dirname, 'dist');
+const PUBLIC = path.join(__dirname, 'public');
 const OVERLAY = path.join(DIST, 'mapset', 'overlay.mp4');
 const FPS = 30;
+// Bump to re-render every mapset video (e.g. after changing how they're rendered).
+const RENDER_VERSION = '1';
+
+const sha = buf => crypto.createHash('sha256').update(buf).digest('hex');
+const fileHashes = new Map();
+const hashFile = f => { if (!fileHashes.has(f)) fileHashes.set(f, fs.existsSync(f) ? sha(fs.readFileSync(f)) : '-'); return fileHashes.get(f); };
+// Everything a match's video is made from: its mapset page (minus the site-wide "?v="
+// stamps, which change with any website edit), the mapset artwork, both team logos
+// and the logo animations.
+function keyFor(m, id) {
+  const html = fs.readFileSync(path.join(DIST, 'matches', id, 'mapset', 'index.html'), 'utf8').replace(/\?v=[0-9a-f]+/g, '');
+  const files = [
+    ...fs.readdirSync(path.join(PUBLIC, 'mapset')).sort().map(f => path.join(PUBLIC, 'mapset', f)),
+    path.join(PUBLIC, 'team-anim.css'),
+    path.join(PUBLIC, 'logos', `${m.home.abbr}.png`), path.join(PUBLIC, 'logos', `${m.away.abbr}.png`),
+  ];
+  return `${RENDER_VERSION}:${sha(html + files.map(hashFile).join(','))}`;
+}
+
+async function fetchBuf(url) {
+  try { const r = await fetch(url, { cache: 'no-store' }); return r.ok ? Buffer.from(await r.arrayBuffer()) : null; } catch { return null; }
+}
 
 function serve() {
   const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.svg': 'image/svg+xml' };
@@ -42,12 +72,46 @@ function ffmpeg(args, input) {
   const { hydrate } = require('./src/league');
   const raw = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'league.json'), 'utf8'));
   const league = hydrate(raw, () => true);
-  const todo = league.matches.filter(render.mapsetVideoReady);
-  if (!todo.length) return console.log('mapset videos: none to render');
+  const ready = league.matches.filter(render.mapsetVideoReady);
+  if (!ready.length) return console.log('mapset videos: none to render');
   if (!fs.existsSync(OVERLAY)) return console.log('mapset videos: overlay video missing');
 
+  // Reuse what the live site already has when nothing changed.
+  const content = JSON.parse(fs.readFileSync(path.join(__dirname, 'content.json'), 'utf8'));
+  const SITE = (process.env.SITE_URL || content.siteUrl || 'https://averagejoescodleague.com').replace(/\/+$/, '');
+  const todo = [];
+  const keys = new Map();
+  await Promise.all(ready.map(async m => {
+    const id = render.matchId(m), dir = path.join(DIST, 'matches', id);
+    const key = keyFor(m, id);
+    const prev = String((await fetchBuf(`${SITE}/matches/${id}/mapset.key`)) || '').trim();
+    // Same fingerprint, or a finished match whose video (same render version) is out already.
+    const reuse = prev === key || (m.status === 'final' && prev.startsWith(`${RENDER_VERSION}:`));
+    if (reuse) {
+      const [mp4, png] = await Promise.all([fetchBuf(`${SITE}/matches/${id}/mapset.mp4`), fetchBuf(`${SITE}/matches/${id}/mapset.png`)]);
+      if (mp4 && png && mp4.length > 1000 && png.length > 1000) {
+        fs.writeFileSync(path.join(dir, 'mapset.mp4'), mp4);
+        fs.writeFileSync(path.join(dir, 'mapset.png'), png);
+        fs.writeFileSync(path.join(dir, 'mapset.key'), prev);
+        return console.log('mapset video reused:', id);
+      }
+    }
+    keys.set(id, key);
+    todo.push(m);
+  }));
+  if (!todo.length) return console.log(`mapset videos: all ${ready.length} unchanged, reused`);
+  console.log(`mapset videos: rendering ${todo.length} of ${ready.length}`);
+
+  // Rendering tools, only now that something needs them (on the GitHub build machine).
   let puppeteer;
-  try { puppeteer = require('puppeteer-core'); } catch { return console.log('mapset videos: puppeteer-core not installed, skipping'); }
+  try { puppeteer = require('puppeteer-core'); } catch {
+    try { execSync('npm install --no-save --no-package-lock puppeteer-core@24', { stdio: 'ignore', cwd: __dirname }); puppeteer = require('puppeteer-core'); }
+    catch { return console.log('mapset videos: puppeteer-core not available, skipping'); }
+  }
+  try { execSync('ffmpeg -version', { stdio: 'ignore' }); } catch {
+    try { execSync('sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg', { stdio: 'ignore' }); }
+    catch { return console.log('mapset videos: ffmpeg not available, skipping'); }
+  }
   const chrome = process.env.CHROME_PATH || '/usr/bin/google-chrome';
   const server = await serve();
   const base = `http://127.0.0.1:${server.address().port}`;
@@ -92,6 +156,7 @@ function ffmpeg(args, input) {
       await ffmpeg(['-sseof', '-0.1', '-i', OVERLAY, '-i', layer, '-filter_complex', '[0:v]scale=1920:1080[bg];[bg][1:v]overlay=0:0', '-frames:v', '1', path.join(dir, 'mapset.png')]).done;
       fs.unlinkSync(layer);
       await page.close();
+      fs.writeFileSync(path.join(dir, 'mapset.key'), keys.get(id));
       console.log('mapset video + picture:', id, (fs.statSync(out).size / 1024 / 1024).toFixed(1) + ' MB');
     }
   } finally {

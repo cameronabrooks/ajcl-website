@@ -34,13 +34,11 @@ jobs:
         env:
           SITE_BASE: ${{ steps.pages.outputs.base_path }}
       # Mapset videos (MP4) for casted matches: headless Chrome renders each frame,
-      # ffmpeg encodes. Never blocks the deploy if something goes wrong.
+      # ffmpeg encodes. Unchanged videos are reused from the live site, and the tools are
+      # only installed when something needs rendering. Never blocks the deploy.
       - name: Render mapset videos
         continue-on-error: true
-        run: |
-          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-          npm install --no-save --no-package-lock puppeteer-core@24 >/dev/null
-          node render-mapsets.js
+        run: node render-mapsets.js
         env:
           CHROME_PATH: /usr/bin/google-chrome
       - uses: actions/upload-pages-artifact@v5
