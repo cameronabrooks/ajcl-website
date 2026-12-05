@@ -34,7 +34,13 @@ const hashFile = f => { if (!fileHashes.has(f)) fileHashes.set(f, fs.existsSync(
 // stamps, which change with any website edit), the mapset artwork, both team logos
 // and the logo animations.
 function keyFor(m, id) {
-  const html = fs.readFileSync(path.join(DIST, 'matches', id, 'mapset', 'index.html'), 'utf8').replace(/\?v=[0-9a-f]+/g, '');
+  const html = fs.readFileSync(path.join(DIST, 'matches', id, 'mapset', 'index.html'), 'utf8')
+    .replace(/\?v=[0-9a-f]+/g, '')
+    // Live map results aren't in the video (it shows the pre-match screen), so marking
+    // a map doesn't re-render it.
+    .replace(/<div class="ms-win"[^>]*>[\s\S]*?<\/div>/g, '')
+    .replace(/ is-won/g, '')
+    .replace(/<div class="ms-rec (ms-rec-[lr]) is-series" data-record="([^"]*)">[^<]*<\/div>/g, '<div class="ms-rec $1">$2</div>');
   const files = [
     ...fs.readdirSync(path.join(PUBLIC, 'mapset')).sort().map(f => path.join(PUBLIC, 'mapset', f)),
     path.join(PUBLIC, 'team-anim.css'),

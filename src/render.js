@@ -647,8 +647,8 @@ function mapsetPage(league, m, c) {
       if (!res.length) return `<div class="ms-rec ms-rec-l">${esc(record(left))}</div>
     <div class="ms-rec ms-rec-r">${esc(record(right))}</div>`;
       const wins = team => res.filter(x => (x === 'home' ? m.home : m.away) === team).length;
-      return `<div class="ms-rec ms-rec-l is-series">${wins(left)}</div>
-    <div class="ms-rec ms-rec-r is-series">${wins(right)}</div>`;
+      return `<div class="ms-rec ms-rec-l is-series" data-record="${esc(record(left))}">${wins(left)}</div>
+    <div class="ms-rec ms-rec-r is-series" data-record="${esc(record(right))}">${wins(right)}</div>`;
     })()}
     <div class="ms-logo ms-logo-l">${logo(left)}</div>
     <div class="ms-logo ms-logo-r">${logo(right)}</div>
@@ -836,6 +836,11 @@ function mapsetPage(league, m, c) {
     document.body.style.background = 'transparent';
     var st0 = document.querySelector('[data-ms-stage]'); if (st0) st0.style.background = 'transparent';
     var vv = document.getElementById('ms-video'); if (vv) { vv.pause(); vv.style.display = 'none'; vv.removeAttribute('src'); vv.load(); }
+    // The downloadable video is the pre-match screen: no live map results (winner
+    // logos, series score), the season records instead.
+    document.querySelectorAll('.ms-win').forEach(function (el) { el.remove(); });
+    document.querySelectorAll('.ms-panel.is-won').forEach(function (el) { el.classList.remove('is-won'); });
+    document.querySelectorAll('.ms-rec[data-record]').forEach(function (el) { el.textContent = el.dataset.record; el.classList.remove('is-series'); });
   }
   var t0 = 0, running = false, lastT = 0;
   function tick() {
