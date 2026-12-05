@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796438500690,
+  "generatedAt": 1796485379162,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11593,7 +11593,6 @@
     "Hell",
     "Hell™",
     "henrytheinkling5",
-    "Hidden Illusion",
     "Hoodii",
     "Houndful",
     "Hunna",
@@ -15374,46 +15373,6 @@
       ]
     },
     {
-      "slug": "hidden-illusion",
-      "name": "Hidden Illusion",
-      "discordId": "96449963340361728",
-      "avatar": "https://cdn.discordapp.com/avatars/96449963340361728/61b9d35df392b72cce8110ef7202c48f.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amber",
-      "gamertag": "Hidden Illusion",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.13",
-            "kpm": "23.5",
-            "maps": 43
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "MAN / CAR",
-              "kd": "1.13",
-              "kpm": "24.1",
-              "maps": 36
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "KCK",
-              "kd": "1.14",
-              "kpm": "20.0",
-              "maps": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "pollo",
       "name": "Pollo",
       "discordId": "455475819998085130",
@@ -16087,6 +16046,46 @@
               "kd": "1.32",
               "kpm": "21.7",
               "maps": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hidden-illusion",
+      "name": "hidden_illusion",
+      "team": null,
+      "former": true,
+      "lastTeam": "CAR",
+      "roles": [],
+      "gamertag": "hidden_illusion",
+      "aliases": [
+        "hidden_illusion"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.13",
+            "kpm": "23.5",
+            "maps": 43
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "MAN / CAR",
+              "kd": "1.13",
+              "kpm": "24.1",
+              "maps": 36
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "KCK",
+              "kd": "1.14",
+              "kpm": "20.0",
+              "maps": 7
             }
           ]
         }
