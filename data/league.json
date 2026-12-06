@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796563420269,
+  "generatedAt": 1796573460547,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -9305,7 +9305,7 @@
           "streak": 0
         },
         {
-          "name": "Sophellium",
+          "name": "Former member",
           "rank": null,
           "rating": 1016,
           "wins": 2,
@@ -11566,7 +11566,7 @@
           "maps": null,
           "teamA": [
             {
-              "name": "Sophellium",
+              "name": "Former member",
               "delta": 14,
               "rating": null
             },
@@ -11618,7 +11618,7 @@
           "maps": null,
           "teamA": [
             {
-              "name": "Sophellium",
+              "name": "Former member",
               "delta": 16,
               "rating": null
             },
@@ -12009,7 +12009,6 @@
     "Snoopzzy",
     "Society",
     "Solo",
-    "Sophellium",
     "Space",
     "Spanky Flanky",
     "Spartan Attack",
