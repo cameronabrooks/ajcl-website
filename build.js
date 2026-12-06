@@ -87,6 +87,8 @@ window.AJCL = (function () {
   for (const m of league.matches) write(`matches/${render.matchId(m)}/index.html`, renderPage(render, league, content, `match:${render.matchId(m)}`));
   // Mapset screen for casters (matches that have a caster).
   for (const m of league.matches) if (m.caster) write(`matches/${render.matchId(m)}/mapset/index.html`, renderPage(render, league, content, `mapset:${render.matchId(m)}`));
+  // Caster scoreboard header (Team A left, and swapped).
+  for (const m of league.matches) if (m.caster) for (const v of ['scoreboard', 'scoreboard-swap']) write(`matches/${render.matchId(m)}/${v}/index.html`, renderPage(render, league, content, `${v}:${render.matchId(m)}`));
   for (const player of league.players) write(`players/${player.slug}/index.html`, renderPage(render, league, content, `player:${player.slug}`));
   write('ga-list/index.html', renderPage(render, league, content, 'ga'));
   write('join/index.html', renderPage(render, league, content, 'join'));

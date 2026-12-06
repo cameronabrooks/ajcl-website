@@ -50,6 +50,11 @@ function renderPage(render, league, content, page) {
   if (page === 'stats') return render.statsPage(league, content);
   if (page === 'ga') return render.gaPage(league, content);
   if (page === 'join') return render.joinPage(league, content);
+  if (page && (page.startsWith('scoreboard:') || page.startsWith('scoreboard-swap:'))) {
+    const swap = page.startsWith('scoreboard-swap:');
+    const m = league.matches.find(x => render.matchId(x) === page.slice(page.indexOf(':') + 1));
+    return m ? render.scoreboardPage(league, m, content, swap) : null;
+  }
   if (page && page.startsWith('mapset:')) {
     const m = league.matches.find(x => render.matchId(x) === page.slice(7));
     return m ? render.mapsetPage(league, m, content) : null;

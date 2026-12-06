@@ -327,6 +327,11 @@ function matchPage(league, m, c) {
       <details class="mp-obs"><summary>Add it to OBS / Streamlabs automatically</summary>
         <p>Add a <strong>Browser Source</strong> (width 1920, height 1080) with this link. It switches to your next casted match on its own, and updates live during picks &amp; bans:</p>
         <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}`)}" onclick="this.select()">
+        <p style="margin:10px 0 4px"><strong>Scoreboard header</strong> (team logos, colors and the live series score across the top; same size):</p>
+        <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}&screen=scoreboard`)}" onclick="this.select()">
+        <p style="margin:10px 0 4px">Scoreboard with the teams swapped:</p>
+        <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}&screen=scoreboard&swap`)}" onclick="this.select()">
+        <p style="margin:10px 0 0"><a href="${u(`/matches/${matchId(m)}/scoreboard/`)}" target="_blank" rel="noopener">Scoreboard ↗</a> · <a href="${u(`/matches/${matchId(m)}/scoreboard-swap/`)}" target="_blank" rel="noopener">Swapped ↗</a></p>
       </details>
       ${mapsetVideoReady(m)
         ? `<p style="margin:6px 0 0"><a href="${u(`/matches/${matchId(m)}/mapset.mp4`)}" download="${esc(`${m.home.abbr}-vs-${m.away.abbr}-mapset.mp4`.toLowerCase())}">Download mapset video (MP4) ↓</a></p>
@@ -896,6 +901,108 @@ function mapsetPage(league, m, c) {
   panels(0); neon(0);
   if (frameParam) { var v0 = video(); if (v0) v0.pause(); }
   loaded().then(start);
+})();
+</script>
+${LIVE_URL ? `<script src="${u('/app.js')}?v=${CSS_VERSION}" defer></script>
+<script src="${u('/live.js')}?v=${CSS_VERSION}" defer></script>` : ''}
+</body>
+</html>`;
+}
+
+// Caster scoreboard header (1920x1080, see-through, for OBS): a bar across the top with
+// each team's logo, name and colors, the series score (live, from the map results
+// marked on the match page) and the map being played. Two versions: Team A on the
+// left, or swapped (?swap / scoreboard-swap/) to match the in-game sides.
+const TWO_WORD_CITIES = ['new orleans', 'kansas city', 'st. louis', 'santa fe'];
+// "New Orleans Reapers" -> "Reapers", "Toronto Blue Dragons" -> "Blue Dragons".
+function teamNickname(team) {
+  const name = String(team.name || team.abbr || '');
+  const lower = name.toLowerCase();
+  const city = TWO_WORD_CITIES.find(cty => lower.startsWith(cty + ' '));
+  const rest = city ? name.slice(city.length + 1) : name.split(' ').slice(1).join(' ');
+  return rest || name;
+}
+function scoreboardPage(league, m, c, swap = false) {
+  const p = m.picksBans || null;
+  const a = p && p.teamA === m.away.slug ? m.away : m.home;   // Team A
+  const b = a === m.home ? m.away : m.home;
+  const [left, right] = swap ? [b, a] : [a, b];
+  const final = m.status === 'final' && m.result;
+  const res = m.mapResults || {};
+  const wins = team => final ? (team === m.home ? m.result.homeMaps : m.result.awayMaps)
+    : Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length;
+  // The map being played: the first picked map without a winner yet.
+  const picks = p ? p.actions.filter(x => x.action === 'pick').sort((x, y) => (x.slot || 0) - (y.slot || 0)) : [];
+  const done = Math.max(wins(m.home), wins(m.away)) >= 3;
+  const next = picks.find(x => !res[x.slot]);
+  const nextNum = next ? next.slot : Object.keys(res).length + 1;
+  const mid = final || done
+    ? `<div class="sb-map">Final</div><div class="sb-mapname">Best of 5</div>`
+    : `<div class="sb-map">Map ${nextNum}</div><div class="sb-mapname">${next ? esc(next.map) : 'TBD'}</div>${next ? `<div class="sb-mode">${esc(MODE_SHORT[next.mode] || next.mode)}</div>` : ''}`;
+  const side = (team, cls) => {
+    const [c1, c2] = teamColors(team);
+    const logo = team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : '';
+    return `<div class="sb-team ${cls}" style="--tc:${c1};--tc2:${c2}"><div class="sb-logo">${logo}</div><div class="sb-name" data-fit>${esc(teamNickname(team))}</div></div>`;
+  };
+  const score = (team, cls) => `<div class="sb-score ${cls}" style="--tc:${teamColors(team)[0]}">${wins(team)}</div>`;
+  const body = `<div class="sb-stage" data-sb-stage>
+    <div class="sb-bar">
+      ${side(left, 'sb-l')}${score(left, 'sb-score-l')}
+      <div class="sb-mid"><img class="sb-ajcl" src="${u('/ajcl-logo.png')}?v=${CSS_VERSION}" alt="">${mid}</div>
+      ${score(right, 'sb-score-r')}${side(right, 'sb-r')}
+    </div>
+  </div>`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(m.home.abbr)} vs ${esc(m.away.abbr)} · Scoreboard · AJCL</title>
+<meta name="ajcl-base" content="${esc(BASE)}">
+<meta name="ajcl-live-url" content="${esc(LIVE_URL)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agdasima:wght@400;700&family=Barlow+Condensed:wght@600;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="${u('/team-anim.css')}?v=${CSS_VERSION}">
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+  main { position: fixed; inset: 0; }
+  .sb-stage { position: absolute; left: 50%; top: 0; width: 1920px; height: 1080px; transform: translateX(-50%); transform-origin: top center; }
+  .sb-bar { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); display: flex; height: 100px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.65)); }
+  .sb-team { width: 440px; display: flex; align-items: center; gap: 14px; padding: 0 22px; box-sizing: border-box; color: #fff; }
+  .sb-l { background: linear-gradient(90deg, var(--tc2) 0%, var(--tc) 60%); clip-path: polygon(30px 0, 100% 0, 100% 100%, 0 100%); padding-left: 40px; }
+  .sb-r { background: linear-gradient(270deg, var(--tc2) 0%, var(--tc) 60%); clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 100%, 0 100%); flex-direction: row-reverse; padding-right: 40px; }
+  .sb-logo { width: 84px; height: 84px; flex: none; display: grid; place-items: center; }
+  .sb-logo img { max-width: 84px; max-height: 84px; object-fit: contain; filter: drop-shadow(0 3px 6px rgba(0,0,0,.6)); }
+  .sb-name { flex: 1; min-width: 0; white-space: nowrap; font: 700 48px/1 Agdasima, 'Arial Narrow', sans-serif; letter-spacing: .03em; text-transform: uppercase; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
+  .sb-l .sb-name { text-align: right; }
+  .sb-r .sb-name { text-align: left; }
+  .sb-score { width: 100px; display: grid; place-items: center; background: #0c0c0f; color: #fff; font: 700 72px/1 'Barlow Condensed', sans-serif; box-shadow: inset 0 -6px 0 var(--tc); }
+  .sb-mid { width: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: linear-gradient(180deg, #1b1b20, #0c0c0f); color: #fff; font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase; }
+  .sb-ajcl { position: absolute; top: 100px; left: 50%; width: 64px; transform: translate(-50%, -14px); filter: drop-shadow(0 4px 8px rgba(0,0,0,.7)); }
+  .sb-map { font-size: 26px; font-weight: 700; letter-spacing: .16em; color: #ffcf5a; }
+  .sb-mapname { font-size: 30px; font-weight: 700; line-height: 1; }
+  .sb-mode { font-size: 18px; font-weight: 600; letter-spacing: .12em; color: #b9f98f; }
+</style>
+</head>
+<body data-page="${swap ? 'scoreboard-swap' : 'scoreboard'}:${esc(matchId(m))}">
+<main>${body}</main>
+<script>
+(function () {
+  // Scale the 1920-wide stage to the window, and shrink long team names to fit.
+  function fit() {
+    var st = document.querySelector('[data-sb-stage]');
+    if (st) st.style.transform = 'translateX(-50%) scale(' + Math.min(innerWidth / 1920, innerHeight / 1080) + ')';
+    document.querySelectorAll('[data-fit]').forEach(function (el) {
+      el.style.fontSize = '';
+      var size = 48;
+      while (el.scrollWidth > el.clientWidth && size > 24) { size -= 2; el.style.fontSize = size + 'px'; }
+    });
+  }
+  addEventListener('resize', fit);
+  document.addEventListener('ajcl:league', function () { setTimeout(fit, 0); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  fit();
 })();
 </script>
 ${LIVE_URL ? `<script src="${u('/app.js')}?v=${CSS_VERSION}" defer></script>
@@ -2344,6 +2451,8 @@ function overlayPage(c) {
   var LIVE = ${JSON.stringify(LIVE_URL)}, BASE = ${JSON.stringify(BASE)};
   var q = new URLSearchParams(location.search);
   var who = (q.get('caster') || '').trim().toLowerCase();
+  // Which screen: the mapset (default), or the scoreboard header (&screen=scoreboard, &swap for the teams swapped).
+  var SCREEN = q.get('screen') === 'scoreboard' ? (q.has('swap') ? 'scoreboard-swap' : 'scoreboard') : 'mapset';
   var pin = (q.get('match') || '').trim();
   var debug = q.has('debug');
   var frame = document.getElementById('ov'), note = document.getElementById('note'), current = null;
@@ -2384,7 +2493,7 @@ function overlayPage(c) {
   var versionOf = function (html) { var m = /[?]v=([0-9a-f]{6,})/.exec(html || ''); return m ? m[1] : null; };
   function open(which) {
     clearTimeout(retry);
-    var url = BASE + '/matches/' + which + '/mapset/';
+    var url = BASE + '/matches/' + which + '/' + SCREEN + '/';
     fetch(url + '?check=' + Date.now(), { cache: 'no-store' }).then(function (r) {
       if (which !== current) return;
       if (!r.ok) { retry = setTimeout(function () { open(which); }, 15000); return; }
@@ -2400,7 +2509,7 @@ function overlayPage(c) {
   setInterval(function () {
     if (!current || frame.hidden) return;
     var which = current;
-    fetch(BASE + '/matches/' + which + '/mapset/?check=' + Date.now(), { cache: 'no-store' })
+    fetch(BASE + '/matches/' + which + '/' + SCREEN + '/?check=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.text() : null; })
       .then(function (html) { var v = versionOf(html); if (v && shownVersion && v !== shownVersion && which === current) open(which); })
       .catch(function () {});
@@ -2413,7 +2522,7 @@ function overlayPage(c) {
   // Anything other than a mapset screen in the frame (an error page): hide it and wait for the page.
   setInterval(function () {
     if (!current || frame.hidden) return;
-    try { var doc = frame.contentDocument; if (doc && doc.readyState === 'complete' && !doc.querySelector('[data-ms-stage]')) { frame.hidden = true; frame.removeAttribute('src'); open(current); } } catch (e) {}
+    try { var doc = frame.contentDocument; if (doc && doc.readyState === 'complete' && !doc.querySelector('[data-ms-stage], [data-sb-stage]')) { frame.hidden = true; frame.removeAttribute('src'); open(current); } } catch (e) {}
   }, 30000);
   load();
   setInterval(load, 20000);
@@ -2427,4 +2536,4 @@ function notFound(c) {
   return layout({ title: 'Not found', active: '', body, c });
 }
 
-module.exports = { configure, gaPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
+module.exports = { configure, gaPage, scoreboardPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
