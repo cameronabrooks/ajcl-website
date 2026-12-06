@@ -944,6 +944,7 @@ function scoreboardPage(league, m, c, swap = false) {
     <div class="sb-bo">${pips(left, 'l')}<span class="sb-bo-text">Best of 5</span>${pips(right, 'r')}</div>
     ${scoreLogo(left, 'l')}${scoreLogo(right, 'r')}
     ${banner(right, 'r')}
+    <img class="sb-ajcl" src="${u('/ajcl-logo-trim.png')}?v=${CSS_VERSION}" alt="AJCL">
   </div>`;
   return `<!doctype html>
 <html lang="en">
@@ -995,6 +996,9 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-mlogo-r { left: 1136px; top: 105px; }
   .sb-mlogo img { max-width: 86px; max-height: 84px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
   .sb-mlogo span { color: #fff; font-size: 30px; font-weight: 600; }
+  /* AJCL logo beside the game's player card (bottom right, card at x 1413-1718, y 896-1024):
+     the card's height, 14px to its left. */
+  .sb-ajcl { position: absolute; left: 1263px; top: 896px; width: 136px; height: 128px; object-fit: contain; object-position: right center; filter: drop-shadow(0 3px 8px rgba(0,0,0,.65)); }
 </style>
 </head>
 <body data-page="${swap ? 'scoreboard-swap' : 'scoreboard'}:${esc(matchId(m))}">
