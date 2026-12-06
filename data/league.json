@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796582829989,
+  "generatedAt": 1796582874734,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -545,17 +545,20 @@
         "players": [
           "Gutta",
           "Revert",
-          "SlayFS"
+          "SlayFS",
+          "Tactical Reaper"
         ],
         "nonPlaying": [],
         "ranks": {
           "SlayFS": "Amber",
           "Revert": "Ruby",
+          "Tactical Reaper": "Ruby",
           "Gutta": "Amber"
         },
         "links": {
           "SlayFS": "slayfs",
           "Revert": "revert",
+          "Tactical Reaper": "tactical-reaper",
           "Gutta": "gutta"
         }
       },
@@ -12698,6 +12701,13 @@
         "player"
       ]
     },
+    "df0a34573922bbc62467": {
+      "team": "omh",
+      "name": "Tactical Reaper",
+      "roles": [
+        "player"
+      ]
+    },
     "fb185ee08814ed68a4a9": {
       "team": "omh",
       "name": "Gutta",
@@ -14412,6 +14422,41 @@
       "dropStaff": true
     },
     {
+      "slug": "tactical-reaper",
+      "name": "Tactical Reaper",
+      "discordId": "1102674540439539715",
+      "avatar": "https://cdn.discordapp.com/avatars/1102674540439539715/d432d36a9475eecb35f9c4be1119667c.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "gamertag": "Tactical Reaper",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "20.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "1.09",
+              "kpm": "20.8",
+              "maps": 4
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "gutta",
       "name": "Gutta",
       "discordId": "819030003832193024",
@@ -14817,38 +14862,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
-    },
-    {
-      "slug": "tactical-reaper",
-      "name": "Tactical Reaper",
-      "discordId": "1102674540439539715",
-      "avatar": "https://cdn.discordapp.com/avatars/1102674540439539715/d432d36a9475eecb35f9c4be1119667c.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Tactical Reaper",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.09",
-            "kpm": "20.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "PIT",
-              "kd": "1.09",
-              "kpm": "20.8",
-              "maps": 4
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "kripticshotz",
