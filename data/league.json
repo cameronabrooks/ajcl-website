@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796523069807,
+  "generatedAt": 1796533054528,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -9116,6 +9116,15 @@
           "streak": 1
         },
         {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1051,
+          "wins": 15,
+          "losses": 9,
+          "winPct": 62.5,
+          "streak": 2
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1045,
@@ -9128,6 +9137,15 @@
           "name": "Ant",
           "rank": null,
           "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Dr Juice",
+          "rank": null,
+          "rating": 1036,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -9177,6 +9195,15 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
+        },
+        {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 1018,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Speiddyy",
@@ -9231,15 +9258,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 14,
-          "losses": 9,
-          "winPct": 60.9,
-          "streak": 1
         },
         {
           "name": "AlwaysOnMyDick",
@@ -9386,13 +9404,13 @@
           "streak": 1
         },
         {
-          "name": "⛧ Ƒëﾑr ツ",
+          "name": "Brimington",
           "rank": "Ruby",
-          "rating": 1001,
-          "wins": 3,
-          "losses": 8,
-          "winPct": 27.3,
-          "streak": -1
+          "rating": 1007,
+          "wins": 4,
+          "losses": 4,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Dylann",
@@ -9402,15 +9420,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 996,
-          "wins": 7,
-          "losses": 4,
-          "winPct": 63.6,
-          "streak": -1
         },
         {
           "name": "Evade",
@@ -9465,18 +9474,74 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": 0
-        },
-        {
-          "name": "BamBam",
-          "rank": "Kyanite",
-          "rating": 984,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 27,
+          "winner": "A",
+          "at": 1796533044176,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Brimington",
+              "delta": 32,
+              "rating": 1007
+            },
+            {
+              "name": "Inspire",
+              "delta": 35,
+              "rating": 1051
+            },
+            {
+              "name": "Dr Juice",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": 37,
+              "rating": 1018
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -19,
+              "rating": 982
+            },
+            {
+              "name": "'Nightmare2tuRnt",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Xerxes",
+              "delta": -16,
+              "rating": 980
+            },
+            {
+              "name": "Washed Trav",
+              "delta": -15,
+              "rating": 946
+            }
+          ]
+        },
         {
           "number": 26,
           "winner": "A",
