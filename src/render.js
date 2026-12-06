@@ -978,9 +978,9 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
   /* "BEST OF 5" strip at the top centre, with each team's map wins. */
-  /* Sized and coloured from a capture of the game's own strip: y 18-47, center panel
+  /* Sized and coloured from a capture of the game's own strip: y 18-49 (divider at 48), center panel
      x 899-1024, divider line inset 10px, boxes 11.5px with 5.7px gaps. */
-  .sb-bo { position: absolute; left: 723px; top: 18px; width: 474px; height: 29px; background: #14151b; color: #e9eaeb; }
+  .sb-bo { position: absolute; left: 723px; top: 18px; width: 474px; height: 31px; background: #14151b; color: #e9eaeb; }
   .sb-bo::before { content: ''; position: absolute; left: 176px; width: 125px; top: 0; bottom: 0; background: #23252d; }
   .sb-bo::after { content: ''; position: absolute; left: 10px; right: 10px; bottom: 0; height: 1px; background: #494d55; }
   .sb-bo-text { position: absolute; left: 0; right: 0; top: 2.6px; z-index: 1; text-align: center; font-size: 22px; font-weight: 400; letter-spacing: 0; line-height: 1; }
