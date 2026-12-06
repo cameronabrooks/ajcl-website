@@ -924,6 +924,10 @@ function scoreboardPage(league, m, c, swap = false) {
   // screen), not the reported final score: starts empty, fills in as maps are marked.
   const res = m.mapResults || {};
   const wins = team => Math.min(3, Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length);
+  // Mode of the map being played (the first picked map not marked won yet): Hardpoint /
+  // Hijack scores have 3 digits and reach further toward the logos than S&D's 1 digit.
+  const playing = (p ? p.actions.filter(x => x.action === 'pick').sort((x, y) => (x.slot || 0) - (y.slot || 0)) : []).find(x => !res[x.slot]);
+  const scoreMode = playing && playing.mode === 'search_and_destroy' ? 'snd' : 'obj';
   // Three boxes per team; the ones nearest the centre fill first.
   const pips = (team, side) => {
     const n = wins(team);
@@ -939,7 +943,7 @@ function scoreboardPage(league, m, c, swap = false) {
   // Team logo beside the game's round score in the centre box (covers the game's own
   // placeholder icon there).
   const scoreLogo = (team, side) => `<div class="sb-mlogo sb-mlogo-${side}">${team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : `<span>${esc(team.abbr)}</span>`}</div>`;
-  const body = `<div class="sb-stage" data-sb-stage>
+  const body = `<div class="sb-stage sb-score-${scoreMode}" data-sb-stage>
     ${banner(left, 'l')}
     <div class="sb-bo">${pips(left, 'l')}<span class="sb-bo-text">Best of 5</span>${pips(right, 'r')}</div>
     ${scoreLogo(left, 'l')}${scoreLogo(right, 'r')}
@@ -995,6 +999,12 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-mlogo-l { left: 785px; top: 105px; }
   .sb-mlogo-r { left: 1136px; top: 105px; }
   .sb-mlogo img { max-width: 86px; max-height: 84px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
+  /* Hardpoint / Hijack: 3-digit scores start at x 820 (left) and end at x 1100 (right), so
+     each logo is narrower and centred in the space left: 723-820 and 1100-1197. */
+  .sb-score-obj .sb-mlogo-l { left: 771px; }
+  .sb-score-obj .sb-mlogo-r { left: 1149px; }
+  .sb-score-obj .sb-mlogo { width: 80px; }
+  .sb-score-obj .sb-mlogo img { max-width: 78px; }
   .sb-mlogo span { color: #fff; font-size: 30px; font-weight: 600; }
   /* AJCL logo beside the game's player card (bottom right, card at x 1413-1718, y 896-1024):
      the card's height, 14px to its left. */
