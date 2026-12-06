@@ -38,7 +38,7 @@ const TEAM_COLORS = {
   sfs: ['#c01a1d', '#c01a1d'], tor: ['#1d7289', '#1d7289'], hal: ['#1f87ad', '#277855'], ros: ['#3bc934', '#3bc934'],
   mrd: ['#c32028', '#c32028'], lex: ['#0f83b9', '#c1965f'], nor: ['#4a2188', '#9b7135'], kck: ['#bd911d', '#6011ab'],
   pit: ['#174d76', '#b49041'], mis: ['#ae2d3a', '#11499a'], omh: ['#9f292c', '#1174a7'],
-  // ccc (Calgary Cobra Chickens): no logo yet, so the site's gold for now.
+  ccc: ['#c8202a', '#c8202a'], // Calgary Cobra Chickens: red (no logo to take colors from)
 };
 const teamColors = team => TEAM_COLORS[team && team.slug] || ['#f0782f', '#f0782f'];
 
