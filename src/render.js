@@ -935,9 +935,13 @@ function scoreboardPage(league, m, c, swap = false) {
     const logo = team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : '';
     return `<div class="sb-banner sb-banner-${side}" style="--tc:${c1};--tc2:${c2}"><div class="sb-logo">${logo}</div><div class="sb-name" data-fit>${esc(team.name)}</div></div>`;
   };
+  // Team logo beside the game's round score in the centre box (covers the game's own
+  // placeholder icon there).
+  const scoreLogo = (team, side) => `<div class="sb-mlogo sb-mlogo-${side}">${team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : `<span>${esc(team.abbr)}</span>`}</div>`;
   const body = `<div class="sb-stage" data-sb-stage>
     ${banner(left, 'l')}
     <div class="sb-bo">${pips(left, 'l')}<span class="sb-bo-text">Best of 5</span>${pips(right, 'r')}</div>
+    ${scoreLogo(left, 'l')}${scoreLogo(right, 'r')}
     ${banner(right, 'r')}
   </div>`;
   return `<!doctype html>
@@ -975,6 +979,12 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-pips { display: flex; gap: 5px; }
   .sb-pips span { width: 12px; height: 12px; background: #4a4a50; }
   .sb-pips span.on { background: #fff; }
+  /* Team logos beside the round score (centred where the game shows its icons). */
+  .sb-mlogo { position: absolute; width: 84px; height: 72px; transform: translate(-50%, -50%); display: grid; place-items: center; background: #0e0e10; }
+  .sb-mlogo-l { left: 754px; top: 98px; }
+  .sb-mlogo-r { left: 1149px; top: 101px; }
+  .sb-mlogo img { max-width: 72px; max-height: 66px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
+  .sb-mlogo span { color: #fff; font-size: 30px; font-weight: 600; }
 </style>
 </head>
 <body data-page="${swap ? 'scoreboard-swap' : 'scoreboard'}:${esc(matchId(m))}">
