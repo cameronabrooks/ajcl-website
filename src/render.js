@@ -2477,7 +2477,12 @@ function overlayPage(c) {
       var t = at(m), done = m.result && m.result.reportedAt && now - m.result.reportedAt > 2 * 3600e3;
       return !done && (t ? t > now - 4 * 3600e3 : m.status !== 'final');
     }).sort(function (a, b) { var x = at(a), y = at(b); return (x == null ? 9e15 : x) - (y == null ? 9e15 : y); });
-    return soon[0] || null;
+    if (soon[0]) return soon[0];
+    // Nothing upcoming: keep showing the caster's most recent match instead of a blank
+    // screen (only when the link names a caster).
+    if (!who) return null;
+    var last = function (m) { return (m.result && m.result.reportedAt) || at(m) || 0; };
+    return list.slice().sort(function (a, b) { return last(b) - last(a); })[0] || null;
   }
   function show(m) {
     var next = m ? id(m) : null;
