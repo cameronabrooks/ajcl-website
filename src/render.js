@@ -962,7 +962,7 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform: uppercase; }
   /* Positions measured from stream captures of the game's HUD (the same in every mode):
      team headers at x 43-653 and 1267-1877, y 19-67; centre box x 723-1197, its
-     "BEST OF 5" strip y 14-48; the game's score icons centred at (770, 98) and (1152, 100). */
+     "BEST OF 5" strip y 14-48; the logo slots beside the round score centred at (785, 105) and (1136, 105). */
   /* Team name banners exactly over the game's team headers. */
   .sb-banner { position: absolute; top: 19px; width: 610px; height: 48px; display: flex; align-items: center; box-sizing: border-box; background: var(--tc); color: #fff; overflow: visible; }
   .sb-banner-l { left: 43px; }
@@ -984,8 +984,8 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-pips span.on { background: #fff; }
   /* Team logos beside the round score (centred where the game shows its icons). */
   .sb-mlogo { position: absolute; width: 90px; height: 88px; transform: translate(-50%, -50%); display: grid; place-items: center; }
-  .sb-mlogo-l { left: 770px; top: 98px; }
-  .sb-mlogo-r { left: 1152px; top: 100px; }
+  .sb-mlogo-l { left: 785px; top: 105px; }
+  .sb-mlogo-r { left: 1136px; top: 105px; }
   .sb-mlogo img { max-width: 86px; max-height: 84px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
   .sb-mlogo span { color: #fff; font-size: 30px; font-weight: 600; }
 </style>
