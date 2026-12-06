@@ -924,6 +924,11 @@ function scoreboardPage(league, m, c, swap = false) {
   // screen), not the reported final score: starts empty, fills in as maps are marked.
   const res = m.mapResults || {};
   const wins = team => Math.min(3, Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length);
+  // The game's HUD sits slightly differently per mode (measured from stream captures):
+  // Search & Destroy has its own layout; Hardpoint / Hijack share the other. Which one
+  // follows the map being played (the first picked map not marked won yet).
+  const playing = (p ? p.actions.filter(x => x.action === 'pick').sort((x, y) => (x.slot || 0) - (y.slot || 0)) : []).find(x => !res[x.slot]);
+  const hudMode = playing && playing.mode === 'search_and_destroy' ? 'snd' : 'obj';
   // Three boxes per team; the ones nearest the centre fill first.
   const pips = (team, side) => {
     const n = wins(team);
@@ -938,7 +943,7 @@ function scoreboardPage(league, m, c, swap = false) {
   // Team logo beside the game's round score in the centre box (covers the game's own
   // placeholder icon there).
   const scoreLogo = (team, side) => `<div class="sb-mlogo sb-mlogo-${side}">${team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : `<span>${esc(team.abbr)}</span>`}</div>`;
-  const body = `<div class="sb-stage" data-sb-stage>
+  const body = `<div class="sb-stage sb-hud-${hudMode}" data-sb-stage>
     ${banner(left, 'l')}
     <div class="sb-bo">${pips(left, 'l')}<span class="sb-bo-text">Best of 5</span>${pips(right, 'r')}</div>
     ${scoreLogo(left, 'l')}${scoreLogo(right, 'r')}
@@ -961,29 +966,34 @@ function scoreboardPage(league, m, c, swap = false) {
   main { position: fixed; inset: 0; }
   .sb-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform: uppercase; }
   /* Team name banners over the game's player panels (same width and place). */
-  .sb-banner { position: absolute; top: 17px; width: 631px; height: 49px; display: flex; align-items: center; box-sizing: border-box; background: var(--tc); color: #fff; overflow: hidden; }
-  .sb-banner-l { left: 3px; }
-  .sb-banner-r { left: 1269px; flex-direction: row-reverse; }
+  /* Hardpoint / Hijack HUD (default): headers at x 19-652 and 1267-1899, y 19-67. */
+  .sb-banner { position: absolute; top: 19px; width: 633px; height: 48px; display: flex; align-items: center; box-sizing: border-box; background: var(--tc); color: #fff; overflow: visible; }
+  .sb-banner-l { left: 19px; }
+  .sb-banner-r { left: 1267px; width: 632px; flex-direction: row-reverse; }
+  /* Search & Destroy HUD: headers at x 3-634 and 1269-1900, y 17-66. */
+  .sb-hud-snd .sb-banner { top: 17px; width: 631px; height: 49px; }
+  .sb-hud-snd .sb-banner-l { left: 3px; }
+  .sb-hud-snd .sb-banner-r { left: 1269px; width: 631px; }
   /* Logo on a darker slanted block at the outer end, like the reference. */
   .sb-logo { position: relative; flex: none; width: 140px; height: 100%; display: grid; place-items: center; }
   .sb-logo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.25)); }
   .sb-banner-l .sb-logo::before { clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
   .sb-banner-r .sb-logo::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%); }
-  .sb-logo img { position: relative; max-width: 64px; max-height: 46px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  .sb-logo img { position: relative; max-width: 100px; max-height: 64px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
   .sb-name { flex: 1; min-width: 0; padding: 0 12px; white-space: nowrap; overflow: hidden; font-size: 42px; font-weight: 600; line-height: 49px; letter-spacing: .005em; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
   /* "BEST OF 5" strip at the top centre, with each team's map wins. */
-  .sb-bo { position: absolute; left: 706px; top: 14px; width: 489px; height: 33px; display: flex; align-items: center; justify-content: center; gap: 46px; background: #141416; border-bottom: 1px solid #3c3c40; color: #d8d8d8; }
+  .sb-bo { position: absolute; left: 708px; top: 14px; width: 488px; height: 32px; display: flex; align-items: center; justify-content: center; gap: 46px; background: #141416; border-bottom: 1px solid #3c3c40; color: #d8d8d8; }
   .sb-bo-text { font-size: 25px; font-weight: 500; letter-spacing: .02em; line-height: 1; }
   .sb-pips { display: flex; gap: 5px; }
   .sb-pips span { width: 12px; height: 12px; background: #4a4a50; }
   .sb-pips span.on { background: #fff; }
   /* Team logos beside the round score (centred where the game shows its icons). */
-  .sb-mlogo { position: absolute; width: 84px; height: 72px; transform: translate(-50%, -50%); display: grid; place-items: center; background: #0e0e10; }
+  .sb-mlogo { position: absolute; width: 104px; height: 92px; transform: translate(-50%, -50%); display: grid; place-items: center; }
   .sb-mlogo-l { left: 754px; top: 98px; }
   .sb-mlogo-r { left: 1149px; top: 101px; }
-  .sb-mlogo img { max-width: 72px; max-height: 66px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
+  .sb-mlogo img { max-width: 100px; max-height: 88px; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,.7)); }
   .sb-mlogo span { color: #fff; font-size: 30px; font-weight: 600; }
 </style>
 </head>
