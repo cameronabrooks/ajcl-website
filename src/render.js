@@ -955,7 +955,7 @@ function scoreboardPage(league, m, c, swap = false) {
 <meta name="ajcl-live-url" content="${esc(LIVE_URL)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&display=block" rel="stylesheet">
 <link rel="stylesheet" href="${u('/team-anim.css')}?v=${CSS_VERSION}">
 <style>
   html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
@@ -978,10 +978,16 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
   /* "BEST OF 5" strip at the top centre, with each team's map wins. */
-  .sb-bo { position: absolute; left: 723px; top: 14px; width: 474px; height: 34px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 46px; background: #141416; border-bottom: 1px solid #3c3c40; color: #d8d8d8; }
-  .sb-bo-text { font-size: 25px; font-weight: 500; letter-spacing: .02em; line-height: 1; }
-  .sb-pips { display: flex; gap: 5px; }
-  .sb-pips span { width: 12px; height: 12px; background: #4a4a50; }
+  /* Sized and coloured from a capture of the game's own strip: y 18-47, center panel
+     x 899-1024, divider line inset 10px, boxes 11.5px with 5.7px gaps. */
+  .sb-bo { position: absolute; left: 723px; top: 18px; width: 474px; height: 29px; background: #14151b; color: #e9eaeb; }
+  .sb-bo::before { content: ''; position: absolute; left: 176px; width: 125px; top: 0; bottom: 0; background: #23252d; }
+  .sb-bo::after { content: ''; position: absolute; left: 10px; right: 10px; bottom: 0; height: 1px; background: #494d55; }
+  .sb-bo-text { position: absolute; left: 0; right: 0; top: 2.6px; z-index: 1; text-align: center; font-size: 22px; font-weight: 400; letter-spacing: 0; line-height: 1; }
+  .sb-pips { position: absolute; top: 8.6px; display: flex; gap: 5.7px; z-index: 1; }
+  .sb-pips-l { left: 109.5px; }
+  .sb-pips-r { left: 321px; }
+  .sb-pips span { width: 11.5px; height: 11.5px; background: #4e4f53; }
   .sb-pips span.on { background: #fff; }
   /* Team logos beside the round score (centred where the game shows its icons). */
   .sb-mlogo { position: absolute; width: 90px; height: 88px; transform: translate(-50%, -50%); display: grid; place-items: center; }
