@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796580451494,
+  "generatedAt": 1796581269870,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12754,6 +12754,7 @@
       "team": "omh",
       "name": "SlayFS",
       "roles": [
+        "pickban",
         "player"
       ]
     },
@@ -15245,7 +15246,7 @@
           ]
         }
       ],
-      "dropGm": true,
+      "dropGm": false,
       "dropStaff": true
     },
     {
