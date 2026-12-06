@@ -969,11 +969,11 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-banner-l { left: 43px; }
   .sb-banner-r { left: 1267px; flex-direction: row-reverse; }
   /* Logo on a darker slanted block at the outer end, like the reference. */
-  .sb-logo { position: relative; flex: none; width: 140px; height: 100%; display: grid; place-items: center; }
+  .sb-logo { position: relative; flex: none; width: 140px; height: 100%; display: grid; place-items: center; overflow: hidden; } /* the logo stays inside the header, even mid-animation */
   .sb-logo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.25)); }
   .sb-banner-l .sb-logo::before { clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
   .sb-banner-r .sb-logo::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%); }
-  .sb-logo img { position: relative; max-width: 120px; max-height: 42px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  .sb-logo img { position: relative; max-width: 132px; max-height: 48px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
   .sb-name { flex: 1; min-width: 0; padding: 0 12px; white-space: nowrap; overflow: hidden; font-size: 42px; font-weight: 600; line-height: 49px; letter-spacing: .005em; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
