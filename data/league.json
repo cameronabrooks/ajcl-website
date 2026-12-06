@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796573460547,
+  "generatedAt": 1796579169928,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -707,17 +707,6 @@
       "datetime": "9pm est",
       "accepted": "Kain",
       "acceptedHash": "fefede4356cbf4c60072"
-    },
-    {
-      "id": "1576654565032464415",
-      "at": 1795974141129,
-      "team": "sfs",
-      "teamName": "Santa Fe Scorpions",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "TODAY 9pm",
-      "accepted": "2Nasty 🏅",
-      "acceptedHash": "6a7273a203f444e72a8c"
     }
   ],
   "matches": [
