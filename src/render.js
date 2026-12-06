@@ -909,19 +909,12 @@ ${LIVE_URL ? `<script src="${u('/app.js')}?v=${CSS_VERSION}" defer></script>
 </html>`;
 }
 
-// Caster scoreboard header (1920x1080, see-through, for OBS): a bar across the top with
-// each team's logo, name and colors, the series score (live, from the map results
-// marked on the match page) and the map being played. Two versions: Team A on the
-// left, or swapped (?swap / scoreboard-swap/) to match the in-game sides.
-const TWO_WORD_CITIES = ['new orleans', 'kansas city', 'st. louis', 'santa fe'];
-// "New Orleans Reapers" -> "Reapers", "Toronto Blue Dragons" -> "Blue Dragons".
-function teamNickname(team) {
-  const name = String(team.name || team.abbr || '');
-  const lower = name.toLowerCase();
-  const city = TWO_WORD_CITIES.find(cty => lower.startsWith(cty + ' '));
-  const rest = city ? name.slice(city.length + 1) : name.split(' ').slice(1).join(' ');
-  return rest || name;
-}
+// Caster scoreboard header (1920x1080, see-through, for OBS). The game draws the
+// broadcast HUD itself (player tables, round score, timer, lives); this adds the AJCL
+// parts on top, lined up with it: each team's name banner (team colors + logo) over
+// the left and right panels, and the "BEST OF 5" strip at the top centre with each
+// team's map wins (boxes fill from the centre outward, live from the map results
+// marked on the match page). Team A on the left, or swapped (scoreboard-swap/).
 function scoreboardPage(league, m, c, swap = false) {
   const p = m.picksBans || null;
   const a = p && p.teamA === m.away.slug ? m.away : m.home;   // Team A
@@ -929,28 +922,23 @@ function scoreboardPage(league, m, c, swap = false) {
   const [left, right] = swap ? [b, a] : [a, b];
   const final = m.status === 'final' && m.result;
   const res = m.mapResults || {};
-  const wins = team => final ? (team === m.home ? m.result.homeMaps : m.result.awayMaps)
-    : Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length;
-  // The map being played: the first picked map without a winner yet.
-  const picks = p ? p.actions.filter(x => x.action === 'pick').sort((x, y) => (x.slot || 0) - (y.slot || 0)) : [];
-  const done = Math.max(wins(m.home), wins(m.away)) >= 3;
-  const next = picks.find(x => !res[x.slot]);
-  const nextNum = next ? next.slot : Object.keys(res).length + 1;
-  const mid = final || done
-    ? `<div class="sb-map">Final</div><div class="sb-mapname">Best of 5</div>`
-    : `<div class="sb-map">Map ${nextNum}</div><div class="sb-mapname">${next ? esc(next.map) : 'TBD'}</div>${next ? `<div class="sb-mode">${esc(MODE_SHORT[next.mode] || next.mode)}</div>` : ''}`;
-  const side = (team, cls) => {
+  const wins = team => Math.min(3, final ? (team === m.home ? m.result.homeMaps : m.result.awayMaps)
+    : Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length);
+  // Three boxes per team; the ones nearest the centre fill first.
+  const pips = (team, side) => {
+    const n = wins(team);
+    const boxes = [0, 1, 2].map(i => `<span class="${i < n ? 'on' : ''}"></span>`);
+    return `<div class="sb-pips sb-pips-${side}">${(side === 'l' ? boxes.reverse() : boxes).join('')}</div>`;
+  };
+  const banner = (team, side) => {
     const [c1, c2] = teamColors(team);
     const logo = team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : '';
-    return `<div class="sb-team ${cls}" style="--tc:${c1};--tc2:${c2}"><div class="sb-logo">${logo}</div><div class="sb-name" data-fit>${esc(teamNickname(team))}</div></div>`;
+    return `<div class="sb-banner sb-banner-${side}" style="--tc:${c1};--tc2:${c2}"><div class="sb-logo">${logo}</div><div class="sb-name" data-fit>${esc(team.name)}</div></div>`;
   };
-  const score = (team, cls) => `<div class="sb-score ${cls}" style="--tc:${teamColors(team)[0]}">${wins(team)}</div>`;
   const body = `<div class="sb-stage" data-sb-stage>
-    <div class="sb-bar">
-      ${side(left, 'sb-l')}${score(left, 'sb-score-l')}
-      <div class="sb-mid"><img class="sb-ajcl" src="${u('/ajcl-logo.png')}?v=${CSS_VERSION}" alt="">${mid}</div>
-      ${score(right, 'sb-score-r')}${side(right, 'sb-r')}
-    </div>
+    ${banner(left, 'l')}
+    <div class="sb-bo">${pips(left, 'l')}<span class="sb-bo-text">Best of 5</span>${pips(right, 'r')}</div>
+    ${banner(right, 'r')}
   </div>`;
   return `<!doctype html>
 <html lang="en">
@@ -962,41 +950,45 @@ function scoreboardPage(league, m, c, swap = false) {
 <meta name="ajcl-live-url" content="${esc(LIVE_URL)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Agdasima:wght@400;700&family=Barlow+Condensed:wght@600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&display=block" rel="stylesheet">
 <link rel="stylesheet" href="${u('/team-anim.css')}?v=${CSS_VERSION}">
 <style>
   html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
   main { position: fixed; inset: 0; }
-  .sb-stage { position: absolute; left: 50%; top: 0; width: 1920px; height: 1080px; transform: translateX(-50%); transform-origin: top center; }
-  .sb-bar { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); display: flex; height: 100px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.65)); }
-  .sb-team { width: 440px; display: flex; align-items: center; gap: 14px; padding: 0 22px; box-sizing: border-box; color: #fff; }
-  .sb-l { background: linear-gradient(90deg, var(--tc2) 0%, var(--tc) 60%); clip-path: polygon(30px 0, 100% 0, 100% 100%, 0 100%); padding-left: 40px; }
-  .sb-r { background: linear-gradient(270deg, var(--tc2) 0%, var(--tc) 60%); clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 100%, 0 100%); flex-direction: row-reverse; padding-right: 40px; }
-  .sb-logo { width: 84px; height: 84px; flex: none; display: grid; place-items: center; }
-  .sb-logo img { max-width: 84px; max-height: 84px; object-fit: contain; filter: drop-shadow(0 3px 6px rgba(0,0,0,.6)); }
-  .sb-name { flex: 1; min-width: 0; white-space: nowrap; font: 700 48px/1 Agdasima, 'Arial Narrow', sans-serif; letter-spacing: .03em; text-transform: uppercase; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
-  .sb-l .sb-name { text-align: right; }
-  .sb-r .sb-name { text-align: left; }
-  .sb-score { width: 100px; display: grid; place-items: center; background: #0c0c0f; color: #fff; font: 700 72px/1 'Barlow Condensed', sans-serif; box-shadow: inset 0 -6px 0 var(--tc); }
-  .sb-mid { width: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: linear-gradient(180deg, #1b1b20, #0c0c0f); color: #fff; font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase; }
-  .sb-ajcl { position: absolute; top: 100px; left: 50%; width: 64px; transform: translate(-50%, -14px); filter: drop-shadow(0 4px 8px rgba(0,0,0,.7)); }
-  .sb-map { font-size: 26px; font-weight: 700; letter-spacing: .16em; color: #ffcf5a; }
-  .sb-mapname { font-size: 30px; font-weight: 700; line-height: 1; }
-  .sb-mode { font-size: 18px; font-weight: 600; letter-spacing: .12em; color: #b9f98f; }
+  .sb-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform: uppercase; }
+  /* Team name banners over the game's player panels (same width and place). */
+  .sb-banner { position: absolute; top: 17px; width: 631px; height: 49px; display: flex; align-items: center; box-sizing: border-box; background: var(--tc); color: #fff; overflow: hidden; }
+  .sb-banner-l { left: 3px; }
+  .sb-banner-r { left: 1269px; flex-direction: row-reverse; }
+  /* Logo on a darker slanted block at the outer end, like the reference. */
+  .sb-logo { position: relative; flex: none; width: 140px; height: 100%; display: grid; place-items: center; }
+  .sb-logo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.25)); }
+  .sb-banner-l .sb-logo::before { clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
+  .sb-banner-r .sb-logo::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%); }
+  .sb-logo img { position: relative; max-width: 64px; max-height: 46px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  .sb-name { flex: 1; min-width: 0; padding: 0 12px; white-space: nowrap; overflow: hidden; font-size: 42px; font-weight: 600; line-height: 49px; letter-spacing: .005em; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+  .sb-banner-l .sb-name { text-align: right; }
+  .sb-banner-r .sb-name { text-align: left; }
+  /* "BEST OF 5" strip at the top centre, with each team's map wins. */
+  .sb-bo { position: absolute; left: 706px; top: 14px; width: 489px; height: 33px; display: flex; align-items: center; justify-content: center; gap: 46px; background: #141416; border-bottom: 1px solid #3c3c40; color: #d8d8d8; }
+  .sb-bo-text { font-size: 25px; font-weight: 500; letter-spacing: .02em; line-height: 1; }
+  .sb-pips { display: flex; gap: 5px; }
+  .sb-pips span { width: 12px; height: 12px; background: #4a4a50; }
+  .sb-pips span.on { background: #fff; }
 </style>
 </head>
 <body data-page="${swap ? 'scoreboard-swap' : 'scoreboard'}:${esc(matchId(m))}">
 <main>${body}</main>
 <script>
 (function () {
-  // Scale the 1920-wide stage to the window, and shrink long team names to fit.
+  // Scale the 1920x1080 stage to the window, and shrink long team names to fit.
   function fit() {
     var st = document.querySelector('[data-sb-stage]');
-    if (st) st.style.transform = 'translateX(-50%) scale(' + Math.min(innerWidth / 1920, innerHeight / 1080) + ')';
+    if (st) st.style.transform = 'scale(' + Math.min(innerWidth / 1920, innerHeight / 1080) + ')';
     document.querySelectorAll('[data-fit]').forEach(function (el) {
       el.style.fontSize = '';
-      var size = 48;
-      while (el.scrollWidth > el.clientWidth && size > 24) { size -= 2; el.style.fontSize = size + 'px'; }
+      var size = 42;
+      while (el.scrollWidth > el.clientWidth && size > 22) { size -= 2; el.style.fontSize = size + 'px'; }
     });
   }
   addEventListener('resize', fit);
