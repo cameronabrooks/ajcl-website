@@ -31,6 +31,17 @@ function timeTag(ts) {
 // morph=true marks the crest so the page-transition script can make it glide between
 // the Teams grid and that team's page. The transition name is only assigned at
 // navigation time, to the one team involved (see TRANSITION_SCRIPT).
+// Each team's colors, taken from its logo: [primary, secondary]. Used on the match
+// stats (the team header above each team's player stats).
+const TEAM_COLORS = {
+  atl: ['#c5302a', '#d48c1e'], car: ['#a70a0a', '#a70a0a'], syr: ['#bd6433', '#187aa6'], sln: ['#57ae08', '#0aaaa9'],
+  sfs: ['#c01a1d', '#c01a1d'], tor: ['#1d7289', '#1d7289'], hal: ['#1f87ad', '#277855'], ros: ['#3bc934', '#3bc934'],
+  mrd: ['#c32028', '#c32028'], lex: ['#0f83b9', '#c1965f'], nor: ['#4a2188', '#9b7135'], kck: ['#bd911d', '#6011ab'],
+  pit: ['#174d76', '#b49041'], mis: ['#ae2d3a', '#11499a'], omh: ['#9f292c', '#1174a7'],
+  // ccc (Calgary Cobra Chickens): no logo yet, so the site's gold for now.
+};
+const teamColors = team => TEAM_COLORS[team && team.slug] || ['#f0782f', '#f0782f'];
+
 // Each team logo's animation, based on what the team is (see public/team-anim.css).
 const TEAM_ANIM = {
   atl: 'fire', car: 'carnage', syr: 'roll', sln: 'stalk', sfs: 'strike', ccc: 'peck', tor: 'dragon-blue', hal: 'soar',
@@ -266,7 +277,8 @@ function scorecard(m) {
     const head = (block.headers || []).map(h => `<th class="num">${esc(SC_LABELS[h] || h)}</th>`).join('');
     const rows = (block.rows || []).map(r => `<tr><td class="left">${esc(r[0])}</td>${r.slice(1).map(v => `<td class="num">${esc(v)}</td>`).join('')}</tr>`).join('');
     const total = block.total ? `<tr class="sc-total"><td class="left">Total</td>${block.total.map(v => `<td class="num">${esc(v)}</td>`).join('')}</tr>` : '';
-    return `<div class="sc-team">
+    const [c1, c2] = teamColors(t);
+    return `<div class="sc-team" style="--tc:${c1};--tc2:${c2}">
       <div class="sc-team-head">${t.slug ? crest(t, 'sm') : ''}<strong>${esc(t.name || block.team)}</strong><span class="muted">${kdLabel} <b>${esc(block.kd || '–')}</b></span></div>
       <div class="sc-scroll"><table class="standings sc-data"><thead><tr><th class="left">Player</th>${head}</tr></thead><tbody>${rows}${total}</tbody></table></div>
     </div>`;
