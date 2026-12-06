@@ -932,7 +932,8 @@ function scoreboardPage(league, m, c, swap = false) {
   };
   const banner = (team, side) => {
     const [c1, c2] = teamColors(team);
-    const logo = team.logo ? `<img src="${esc(u(team.logo))}" alt=""${teamAnim(team)}>` : '';
+    // The trimmed copy (logos-trim/, empty margins cut off) so the art fills the header.
+    const logo = team.logo ? `<img src="${esc(u(team.logo.replace('/logos/', '/logos-trim/')))}" alt=""${teamAnim(team)}>` : '';
     return `<div class="sb-banner sb-banner-${side}" style="--tc:${c1};--tc2:${c2}"><div class="sb-logo">${logo}</div><div class="sb-name" data-fit>${esc(team.name)}</div></div>`;
   };
   // Team logo beside the game's round score in the centre box (covers the game's own
@@ -972,7 +973,7 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-logo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.25)); }
   .sb-banner-l .sb-logo::before { clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
   .sb-banner-r .sb-logo::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%); }
-  .sb-logo img { position: relative; max-width: 116px; max-height: 74px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  .sb-logo img { position: relative; max-width: 120px; max-height: 42px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
   .sb-name { flex: 1; min-width: 0; padding: 0 12px; white-space: nowrap; overflow: hidden; font-size: 42px; font-weight: 600; line-height: 49px; letter-spacing: .005em; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
