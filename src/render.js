@@ -920,10 +920,10 @@ function scoreboardPage(league, m, c, swap = false) {
   const a = p && p.teamA === m.away.slug ? m.away : m.home;   // Team A
   const b = a === m.home ? m.away : m.home;
   const [left, right] = swap ? [b, a] : [a, b];
-  const final = m.status === 'final' && m.result;
+  // Map wins come only from the maps marked won on the match page (like the mapset
+  // screen), not the reported final score: starts empty, fills in as maps are marked.
   const res = m.mapResults || {};
-  const wins = team => Math.min(3, final ? (team === m.home ? m.result.homeMaps : m.result.awayMaps)
-    : Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length);
+  const wins = team => Math.min(3, Object.values(res).filter(x => (x === 'home' ? m.home : m.away) === team).length);
   // Three boxes per team; the ones nearest the centre fill first.
   const pips = (team, side) => {
     const n = wins(team);
