@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796600396072,
+  "generatedAt": 1796600471199,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6696,20 +6696,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1644,
-          "wins": 15,
+          "rating": 1690,
+          "wins": 16,
           "losses": 7,
-          "winPct": 68.2,
-          "streak": 2
+          "winPct": 69.6,
+          "streak": 3
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1387,
-          "wins": 11,
+          "rating": 1417,
+          "wins": 12,
           "losses": 14,
-          "winPct": 44,
-          "streak": -2
+          "winPct": 46.2,
+          "streak": 1
         },
         {
           "name": "MaRsH313",
@@ -6723,11 +6723,11 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1296,
+          "rating": 1281,
           "wins": 13,
-          "losses": 8,
-          "winPct": 61.9,
-          "streak": 2
+          "losses": 9,
+          "winPct": 59.1,
+          "streak": -1
         },
         {
           "name": "AlwaysOnMyDick",
@@ -6739,6 +6739,15 @@
           "streak": 1
         },
         {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1182,
+          "wins": 6,
+          "losses": 1,
+          "winPct": 85.7,
+          "streak": 3
+        },
+        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1163,
@@ -6746,15 +6755,6 @@
           "losses": 3,
           "winPct": 72.7,
           "streak": 3
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1134,
-          "wins": 5,
-          "losses": 1,
-          "winPct": 83.3,
-          "streak": 2
         },
         {
           "name": "Inspire",
@@ -6775,6 +6775,15 @@
           "streak": 3
         },
         {
+          "name": "cbass",
+          "rank": "Amber",
+          "rating": 1053,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 2
+        },
+        {
           "name": "Palsy",
           "rank": "Ruby",
           "rating": 1043,
@@ -6782,15 +6791,6 @@
           "losses": 5,
           "winPct": 37.5,
           "streak": 1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1042,
-          "wins": 9,
-          "losses": 16,
-          "winPct": 36,
-          "streak": -1
         },
         {
           "name": "BooshDaGoat",
@@ -6820,6 +6820,15 @@
           "streak": 1
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1026,
+          "wins": 9,
+          "losses": 17,
+          "winPct": 34.6,
+          "streak": -2
+        },
+        {
           "name": "ImAkaii",
           "rank": "Amber",
           "rating": 1017,
@@ -6844,15 +6853,6 @@
           "wins": 6,
           "losses": 4,
           "winPct": 60,
-          "streak": 1
-        },
-        {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 1007,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
           "streak": 1
         },
         {
@@ -6966,23 +6966,88 @@
         {
           "name": "Twizz",
           "rank": "Amber",
-          "rating": 945,
+          "rating": 927,
           "wins": 2,
-          "losses": 5,
-          "winPct": 28.6,
-          "streak": -3
+          "losses": 6,
+          "winPct": 25,
+          "streak": -4
         },
         {
           "name": "Pizz",
           "rank": "Ruby",
-          "rating": 897,
+          "rating": 878,
           "wins": 1,
-          "losses": 7,
-          "winPct": 12.5,
-          "streak": -5
+          "losses": 8,
+          "winPct": 11.1,
+          "streak": -6
         }
       ],
       "results": [
+        {
+          "number": 39,
+          "winner": "B",
+          "at": 1796600460896,
+          "byStaff": true,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Twizz",
+              "delta": -18,
+              "rating": 927
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": 1026
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1281
+            },
+            {
+              "name": "Pizz",
+              "delta": -19,
+              "rating": 878
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Senz",
+              "delta": 48,
+              "rating": 1182
+            },
+            {
+              "name": "cbass",
+              "delta": 46,
+              "rating": 1053
+            },
+            {
+              "name": "SlayFS",
+              "delta": 46,
+              "rating": 1690
+            },
+            {
+              "name": "Kain",
+              "delta": 30,
+              "rating": 1417
+            }
+          ]
+        },
         {
           "number": 38,
           "winner": "A",
