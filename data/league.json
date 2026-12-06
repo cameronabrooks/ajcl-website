@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796549609334,
+  "generatedAt": 1796563420269,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -603,15 +603,12 @@
       "abbr": "OMH",
       "division": "Academy",
       "roster": {
-        "gms": [
-          "unholy draco"
-        ],
+        "gms": [],
         "coaches": [],
         "players": [
           "Gutta",
           "Revert",
-          "SlayFS",
-          "unholy draco"
+          "SlayFS"
         ],
         "nonPlaying": [],
         "kd": {
@@ -619,14 +616,12 @@
           "Gutta": "1.06"
         },
         "ranks": {
-          "unholy draco": "Ruby",
           "SlayFS": "Amber",
           "Revert": "Ruby",
           "Gutta": "Amber"
         },
         "links": {
           "SlayFS": "slayfs",
-          "unholy draco": "unholy-draco",
           "Revert": "revert",
           "Gutta": "gutta"
         }
@@ -12044,7 +12039,6 @@
     "Twisted_Tummyz",
     "Twizz",
     "Unfiltered",
-    "unholy draco",
     "Vaypur",
     "vBorndi",
     "Venom",
@@ -12766,15 +12760,6 @@
       "name": "Racist Guy Marv",
       "roles": [
         "player"
-      ]
-    },
-    "1e795f51e1222c271558": {
-      "team": "omh",
-      "name": "unholy draco",
-      "roles": [
-        "pickban",
-        "player",
-        "gm"
       ]
     },
     "dd16af1b1141a43c70d7": {
@@ -15273,20 +15258,6 @@
         }
       ],
       "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "unholy-draco",
-      "name": "unholy draco",
-      "discordId": "1053836165842739241",
-      "avatar": "https://cdn.discordapp.com/avatars/1053836165842739241/18f23ac8d03e30ee6dd849818bf3997c.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Ruby",
-      "dropGm": false,
       "dropStaff": true
     },
     {
