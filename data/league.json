@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796520212065,
+  "generatedAt": 1796523069807,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -335,7 +335,9 @@
         "gms": [
           "⛧ Ƒëﾑr ツ"
         ],
-        "coaches": [],
+        "coaches": [
+          "ZaaZaa"
+        ],
         "players": [
           "⛧ Ƒëﾑr ツ",
           "BooshDaGoat",
@@ -350,6 +352,7 @@
         },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
+          "ZaaZaa": "Amethyst",
           "Inspire": "Amber",
           "PluWitDaFlu": "Amber",
           "BooshDaGoat": "Ruby"
@@ -358,7 +361,8 @@
           "Inspire": "inspire",
           "⛧ Ƒëﾑr ツ": "e-r",
           "PluWitDaFlu": "pluwitdaflu",
-          "BooshDaGoat": "booshdagoat"
+          "BooshDaGoat": "booshdagoat",
+          "ZaaZaa": "zaazaa"
         }
       },
       "roleId": "1103093877633712198"
@@ -602,9 +606,7 @@
         "gms": [
           "unholy draco"
         ],
-        "coaches": [
-          "ZaaZaa"
-        ],
+        "coaches": [],
         "players": [
           "Gutta",
           "Revert",
@@ -618,7 +620,6 @@
         },
         "ranks": {
           "unholy draco": "Ruby",
-          "ZaaZaa": "Amethyst",
           "SlayFS": "Amber",
           "Revert": "Ruby",
           "Gutta": "Amber"
@@ -627,8 +628,7 @@
           "SlayFS": "slayfs",
           "unholy draco": "unholy-draco",
           "Revert": "revert",
-          "Gutta": "gutta",
-          "ZaaZaa": "zaazaa"
+          "Gutta": "gutta"
         }
       },
       "roleId": "1103094404593491988"
