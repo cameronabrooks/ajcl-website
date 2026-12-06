@@ -981,6 +981,10 @@ function scoreboardPage(league, m, c, swap = false) {
   .sb-banner-l .sb-logo::before { clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
   .sb-banner-r .sb-logo::before { clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%); }
   .sb-logo img { position: relative; height: 78px; width: auto; max-width: 156px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  /* Centred in the dark block as it looks: its inner edge slants in 26px, so the visible
+     shape's middle is 6.5px toward the outer end. */
+  .sb-banner-l .sb-logo img { left: -6.5px; }
+  .sb-banner-r .sb-logo img { left: 6.5px; }
   .sb-name { flex: 1; min-width: 0; padding: 0 12px; white-space: nowrap; overflow: hidden; font-size: 42px; font-weight: 600; line-height: 49px; letter-spacing: .005em; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
   .sb-banner-l .sb-name { text-align: right; }
   .sb-banner-r .sb-name { text-align: left; }
