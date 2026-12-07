@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796606327132,
+  "generatedAt": 1796606540804,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11515,7 +11515,7 @@
           ],
           "teamB": [
             {
-              "name": "c3azaar70",
+              "name": "Reaper",
               "delta": -14,
               "rating": null
             },
@@ -11567,7 +11567,7 @@
           ],
           "teamB": [
             {
-              "name": "c3azaar70",
+              "name": "Reaper",
               "delta": -16,
               "rating": null
             },
@@ -11913,7 +11913,6 @@
     "Butcher",
     "butchiehof",
     "C0d3",
-    "c3azaar70",
     "Cali",
     "Cam",
     "Cat 4hurricane",
@@ -12111,6 +12110,7 @@
     "rallo",
     "Rami",
     "Ray",
+    "Reaper",
     "Reddaza",
     "Refrain",
     "relax",
@@ -16061,14 +16061,36 @@
       "rank": "Amethyst"
     },
     {
-      "slug": "c3azaar70",
-      "name": "c3azaar70",
+      "slug": "reaper",
+      "name": "Reaper",
       "discordId": "692365838141095966",
       "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Ruby"
+      "rank": "Ruby",
+      "gamertag": "Reaper",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "20.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "1.09",
+              "kpm": "20.8",
+              "maps": 4
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "253-2",
