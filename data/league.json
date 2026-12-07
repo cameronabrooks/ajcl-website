@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796620623477,
+  "generatedAt": 1796621260899,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7553,20 +7553,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1858,
-          "wins": 19,
+          "rating": 1938,
+          "wins": 20,
           "losses": 7,
-          "winPct": 73.1,
-          "streak": 6
+          "winPct": 74.1,
+          "streak": 7
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1509,
+          "rating": 1493,
           "wins": 14,
-          "losses": 14,
-          "winPct": 50,
-          "streak": 3
+          "losses": 15,
+          "winPct": 48.3,
+          "streak": -1
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -7580,20 +7580,29 @@
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1293,
+          "rating": 1273,
           "wins": 12,
-          "losses": 13,
-          "winPct": 48,
-          "streak": -1
+          "losses": 14,
+          "winPct": 46.2,
+          "streak": -2
         },
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1242,
+          "rating": 1224,
           "wins": 10,
-          "losses": 5,
-          "winPct": 66.7,
-          "streak": 1
+          "losses": 6,
+          "winPct": 62.5,
+          "streak": -1
+        },
+        {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1215,
+          "wins": 9,
+          "losses": 3,
+          "winPct": 75,
+          "streak": 4
         },
         {
           "name": "Senz",
@@ -7605,13 +7614,13 @@
           "streak": 3
         },
         {
-          "name": "Cam",
+          "name": "cbass",
           "rank": "Amber",
-          "rating": 1163,
-          "wins": 8,
+          "rating": 1155,
+          "wins": 6,
           "losses": 3,
-          "winPct": 72.7,
-          "streak": 3
+          "winPct": 66.7,
+          "streak": 4
         },
         {
           "name": "Inspire",
@@ -7621,15 +7630,6 @@
           "losses": 4,
           "winPct": 55.6,
           "streak": -4
-        },
-        {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 1105,
-          "wins": 5,
-          "losses": 3,
-          "winPct": 62.5,
-          "streak": 3
         },
         {
           "name": "Bandit",
@@ -7740,6 +7740,15 @@
           "streak": -2
         },
         {
+          "name": "Tactical Reaper",
+          "rank": "Ruby",
+          "rating": 999,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": 1
+        },
+        {
           "name": "Christian",
           "rank": "Amber",
           "rating": 999,
@@ -7765,15 +7774,6 @@
           "losses": 10,
           "winPct": 41.2,
           "streak": 1
-        },
-        {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 994,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
         },
         {
           "name": "Fly Tendencies",
@@ -7812,6 +7812,15 @@
           "streak": -1
         },
         {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 977,
+          "wins": 1,
+          "losses": 3,
+          "winPct": 25,
+          "streak": -3
+        },
+        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -7819,15 +7828,6 @@
           "losses": 2,
           "winPct": 0,
           "streak": 0
-        },
-        {
-          "name": "Tactical Reaper",
-          "rank": "Ruby",
-          "rating": 969,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": -2
         },
         {
           "name": "JAYDREAMZ",
@@ -7858,6 +7858,71 @@
         }
       ],
       "results": [
+        {
+          "number": 43,
+          "winner": "A",
+          "at": 1796621250306,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 52,
+              "rating": 1215
+            },
+            {
+              "name": "SlayFS",
+              "delta": 79,
+              "rating": 1938
+            },
+            {
+              "name": "cbass",
+              "delta": 50,
+              "rating": 1155
+            },
+            {
+              "name": "Tactical Reaper",
+              "delta": 30,
+              "rating": 999
+            }
+          ],
+          "teamB": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -18,
+              "rating": 1224
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -20,
+              "rating": 1273
+            },
+            {
+              "name": "Kain",
+              "delta": -16,
+              "rating": 1493
+            },
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -17,
+              "rating": 977
+            }
+          ]
+        },
         {
           "number": 42,
           "winner": "A",
