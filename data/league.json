@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796606540804,
+  "generatedAt": 1796607440840,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -712,17 +712,6 @@
       "datetime": "wenesday9pmet",
       "accepted": "MrOptics",
       "acceptedHash": "f71b8567ab2693ecac6f"
-    },
-    {
-      "id": "1576772913804349501",
-      "at": 1796002357675,
-      "team": "omh",
-      "teamName": "Omaha Bandits",
-      "rank": "Ruby",
-      "league": "Academy",
-      "datetime": "9pm est",
-      "accepted": "Kain",
-      "acceptedHash": "fefede4356cbf4c60072"
     }
   ],
   "matches": [
