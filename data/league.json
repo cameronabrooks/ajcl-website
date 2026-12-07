@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796618273499,
+  "generatedAt": 1796618302770,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -5946,7 +5946,7 @@
       "key": "preseason",
       "label": "Preseason",
       "week": 0,
-      "status": "closed",
+      "status": "open",
       "points": [
         8,
         7,
@@ -5957,47 +5957,47 @@
         2,
         1
       ],
-      "voters": 6,
-      "postedAt": 1795565206281,
+      "voters": 0,
+      "postedAt": 1796618301065,
       "teams": [
         {
           "team": "atl",
-          "points": 45,
-          "firsts": 3
-        },
-        {
-          "team": "hal",
-          "points": 31,
-          "firsts": 1
-        },
-        {
-          "team": "syr",
-          "points": 18,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "car",
-          "points": 18,
+          "points": 0,
           "firsts": 0
         },
         {
-          "team": "tor",
-          "points": 15,
-          "firsts": 1
-        },
-        {
-          "team": "sfs",
-          "points": 12,
-          "firsts": 0
-        },
-        {
-          "team": "ccc",
-          "points": 9,
+          "team": "syr",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "sln",
-          "points": 8,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "sfs",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "ccc",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "tor",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "hal",
+          "points": 0,
           "firsts": 0
         }
       ],
@@ -6006,7 +6006,7 @@
           "key": "preseason",
           "label": "Preseason",
           "week": 0,
-          "status": "closed",
+          "status": "open",
           "points": [
             8,
             7,
@@ -6017,47 +6017,47 @@
             2,
             1
           ],
-          "voters": 6,
-          "postedAt": 1795565206281,
+          "voters": 0,
+          "postedAt": 1796618301065,
           "teams": [
             {
               "team": "atl",
-              "points": 45,
-              "firsts": 3
-            },
-            {
-              "team": "hal",
-              "points": 31,
-              "firsts": 1
-            },
-            {
-              "team": "syr",
-              "points": 18,
-              "firsts": 1
+              "points": 0,
+              "firsts": 0
             },
             {
               "team": "car",
-              "points": 18,
+              "points": 0,
               "firsts": 0
             },
             {
-              "team": "tor",
-              "points": 15,
-              "firsts": 1
-            },
-            {
-              "team": "sfs",
-              "points": 12,
-              "firsts": 0
-            },
-            {
-              "team": "ccc",
-              "points": 9,
+              "team": "syr",
+              "points": 0,
               "firsts": 0
             },
             {
               "team": "sln",
-              "points": 8,
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "sfs",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "ccc",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "tor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "hal",
+              "points": 0,
               "firsts": 0
             }
           ]
@@ -12496,6 +12496,14 @@
   ],
   "announcements": [
     {
+      "id": "1579356362175938662",
+      "title": "🏆 Premier Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1796618299765,
+      "editedAt": null
+    },
+    {
       "id": "1575373221820235827",
       "title": null,
       "text": "If you're coming in and wanting to get ranked whether you're new to the league or a returning player but you didn't play combines, you MUST play 8s and submit 8 map screenshots of your stats (max of 4 8s lobbies) to @AJCL Bot (by DMing) which opens a ModMail ticket and after Week 2 you will be ranked during our rerank/new ranks meeting and eligible to be picked up for the rest of the season. \n\nIf you need to get the role for 8s you can go here #reaction-roles. \n\n@everyone",
@@ -12685,14 +12693,6 @@
       "text": "@everyone\nHey all, we're going to be doing the Draft TONIGHT starting at 6 EST with the wheel spins!\n\nThat being said we would like to announce the GM's for both leagues.\n\nAcademy:\nConnor\nBerry\nSac\nShisui\nSophie\nDelusions\nK1lla\nChristian\n\nPremier:\nNoVa\nMooner\nDeadpool\nSnow\nStokely\nK1lla\nCam\nInspire",
       "images": [],
       "postedAt": 1785707319081,
-      "editedAt": null
-    },
-    {
-      "id": "1533526764951699558",
-      "title": null,
-      "text": "@everyone @Cam #applications-and-szn-registration\nStill needing about 4 GM’s for Premier (Uppers)! If you’re ranked amethyst or kyanite put in an application!\nAnother thing if you register but are not ranked but would like to be DM Cam or submit a ticket by DMing the bot.",
-      "images": [],
-      "postedAt": 1785691672314,
       "editedAt": null
     }
   ],
