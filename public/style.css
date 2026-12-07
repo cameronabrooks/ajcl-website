@@ -444,8 +444,13 @@ html:not(.js) .player-layout .season-tabs, html:not(.js) .player-layout .game-ta
 .power-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--ember), var(--gold)); border-radius: inherit; transition: width .6s ease; }
 .power-pts { text-align: right; font-size: 13px; color: var(--muted); }
 .power-pts strong { font: 600 20px var(--heading); color: var(--text); }
+.week-tabs { margin-top: 12px; }
+.power-list.has-move li { grid-template-columns: 34px minmax(0, 1fr) 36px 90px 64px; }
+.power-move { font: 600 13px var(--heading); text-align: center; color: var(--muted); }
+.power-move.up { color: #3ecf74; }
+.power-move.down { color: #ef5350; }
 .power-meta { margin: 12px 0 0; font-size: 13px; display: flex; align-items: center; gap: 8px; }
-@media (max-width: 560px) { .power-list li { grid-template-columns: 28px minmax(0, 1fr) 56px; } .power-bar { display: none; } }
+@media (max-width: 560px) { .power-list li { grid-template-columns: 28px minmax(0, 1fr) 56px; } .power-list.has-move li { grid-template-columns: 28px minmax(0, 1fr) 30px 56px; } .power-bar { display: none; } }
 
 /* Competitive settings */
 .pool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }

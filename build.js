@@ -79,6 +79,8 @@ window.AJCL = (function () {
   write('players/index.html', renderPage(render, league, content, 'players'));
   write('draft/index.html', renderPage(render, league, content, 'draft'));
   write('power-rankings/index.html', renderPage(render, league, content, 'power-rankings'));
+  // Each earlier week's power rankings (the main page shows the latest).
+  for (const w of render.powerWeeks(league).slice(0, -1)) write(`power-rankings/${w.key}/index.html`, renderPage(render, league, content, `power-rankings:${w.key}`));
   write('settings/index.html', renderPage(render, league, content, 'settings'));
   write('staff/index.html', render.staffPage(league, content));
   write('8s/index.html', renderPage(render, league, content, '8s'));

@@ -43,6 +43,7 @@ function renderPage(render, league, content, page) {
   if (page === 'players') return render.playersPage(league, content);
   if (page === 'draft') return render.draftPage(league, content);
   if (page === 'power-rankings') return render.powerRankingsPage(league, content);
+  if (page && page.startsWith('power-rankings:')) return render.powerRankingsPage(league, content, page.slice(15));
   if (page === 'settings') return render.settingsPage(league, content);
   if (page === '8s') return render.eightsPage(league, content);
   if (page === 'announcements') return render.announcementsPage(league, content);

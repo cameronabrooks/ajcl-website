@@ -1524,44 +1524,90 @@ function settingsPage(league, c) {
 // Updates live: each vote reaches open pages within seconds via the live feed.
 const hasPowerRankings = league => !!(league.powerRankings && (league.powerRankings.Premier || league.powerRankings.Academy));
 
-function powerTable(league, division, { top } = {}) {
+// Every week's voting rounds for one division, oldest first (older data has only
+// the latest round, with no list).
+const prRounds = (league, division) => {
   const pr = league.powerRankings && league.powerRankings[division];
-  if (!pr) return '<p class="muted">No power rankings yet.</p>';
-  const bySlug = Object.fromEntries(league.teams.map(t => [t.slug, t]));
-  // Shared rank for tied points (e.g. 1, 1, 3).
+  if (!pr) return [];
+  return pr.rounds && pr.rounds.length ? pr.rounds : [{ ...pr, key: 'latest', label: 'Latest' }];
+};
+// Shared rank for tied points (e.g. 1, 1, 3).
+const prRanked = round => {
   let rank = 0, prev = null;
-  const rows = pr.teams.map((e, i) => { if (e.points !== prev) { rank = i + 1; prev = e.points; } return { ...e, rank }; });
+  return round.teams.map((e, i) => { if (e.points !== prev) { rank = i + 1; prev = e.points; } return { ...e, rank }; });
+};
+
+// One division's rankings for a week (default: the latest), with each team's move
+// since the week before.
+function powerTable(league, division, { top, week } = {}) {
+  const rounds = prRounds(league, division);
+  const i = week ? rounds.findIndex(r => r.key === week) : rounds.length - 1;
+  const pr = rounds[i];
+  if (!pr) return '<p class="muted">No power rankings this week.</p>';
+  const bySlug = Object.fromEntries(league.teams.map(t => [t.slug, t]));
+  const rows = prRanked(pr);
+  const before = i > 0 ? Object.fromEntries(prRanked(rounds[i - 1]).map(e => [e.team, e.rank])) : null;
+  const move = e => {
+    if (!before[e.team] || !pr.voters) return '<span class="power-move"></span>';
+    const d = before[e.team] - e.rank;
+    return d > 0 ? `<span class="power-move up" title="Up ${d} from last week">▲${d}</span>`
+      : d < 0 ? `<span class="power-move down" title="Down ${-d} from last week">▼${-d}</span>`
+      : '<span class="power-move same" title="Same as last week">–</span>';
+  };
   const shown = top ? rows.slice(0, top) : rows;
   const max = Math.max(1, ...rows.map(r => r.points));
-  return `<ol class="power-list">${shown.map(e => {
+  return `<ol class="power-list${before ? ' has-move' : ''}">${shown.map(e => {
     const t = bySlug[e.team];
     if (!t) return '';
     return `<li class="${e.rank <= 3 && e.points ? `power-top power-${e.rank}` : ''}" data-team="${esc(t.slug)}">
       <span class="power-rank">${e.rank}</span>
       <a class="team-cell" href="${teamHref(t)}">${crest(t, 'xs')}<span>${esc(t.name)}</span></a>
+      ${before ? move(e) : ''}
       <span class="power-bar"><span style="width:${Math.round((e.points / max) * 100)}%"></span></span>
       <span class="power-pts"><strong>${e.points}</strong> pts</span>
     </li>`;
   }).join('')}</ol>
-  <p class="muted power-meta">${pr.status === 'open' ? '<span class="pill pill-live"><span class="live-dot"></span>Voting open</span> ' : '<span class="pill">Final</span> '}${pr.voters} voter${pr.voters === 1 ? '' : 's'}</p>`;
+  <p class="muted power-meta">${pr.status === 'open' ? '<span class="pill pill-live"><span class="live-dot"></span>Voting open</span> ' : '<span class="pill">Final</span> '}${pr.key !== 'latest' ? esc(pr.label) + ' · ' : ''}${pr.voters} voter${pr.voters === 1 ? '' : 's'}</p>`;
 }
 
 const ordinal = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)] || 'th');
 
-function powerRankingsPage(league, c) {
+// Every week that has a voting round in either division, oldest first.
+function powerWeeks(league) {
+  const seen = new Map();
+  for (const d of ['Premier', 'Academy']) for (const r of prRounds(league, d)) {
+    const w = seen.get(r.key);
+    if (!w || r.postedAt > w.postedAt) seen.set(r.key, { key: r.key, label: r.label, week: r.week || 0, postedAt: r.postedAt || 0 });
+  }
+  return [...seen.values()].sort((a, b) => a.week - b.week || a.postedAt - b.postedAt);
+}
+
+// /power-rankings/ shows the latest week; /power-rankings/<week>/ an earlier one.
+function powerRankingsPage(league, c, week = null) {
   // Describe the scoring the bot actually uses (sent with the data).
   const pts = ((league.powerRankings && (league.powerRankings.Premier || league.powerRankings.Academy)) || {}).points || [8, 7, 6, 5, 4, 3, 2, 1];
   const scoring = pts.length > 3
     ? `each voter ranks all ${pts.length} teams (1st = ${pts[0]} pts, down to ${ordinal(pts.length)} = ${pts[pts.length - 1]} pt${pts[pts.length - 1] === 1 ? '' : 's'})`
     : `each voter ranks their top ${pts.length} teams (${pts.map((p, i) => `${ordinal(i + 1)} = ${p} pt${p === 1 ? '' : 's'}`).join(', ')})`;
-  const body = pageHead(c.season || 'Power Rankings', 'Power Rankings', `Voted on in the AJCL Discord: ${scoring}. Updates live as votes come in.`) + `
+  const weeks = powerWeeks(league);
+  const latest = weeks[weeks.length - 1];
+  const cur = weeks.find(w => w.key === week) || latest;
+  const isLatest = !cur || cur === latest;
+  const href = w => u(w === latest ? '/power-rankings/' : `/power-rankings/${w.key}/`);
+  const weekTabs = weeks.length > 1 || (cur && cur.key !== 'latest')
+    ? `<section class="wrap"><div class="tabs week-tabs">${weeks.slice().reverse().map(w =>
+      `<a class="tab${w === cur ? ' active' : ''}" href="${href(w)}">${esc(w.label)}</a>`).join('')}</div></section>`
+    : '';
+  const title = cur && cur.key !== 'latest' ? `Power Rankings · ${cur.label}` : 'Power Rankings';
+  const body = pageHead(c.season || 'Power Rankings', title, `Voted on in the AJCL Discord: ${scoring}. Updates live as votes come in.`) + `
 <section class="wrap"><div class="tabs page-tabs"><a class="tab" href="${u('/standings/')}">Standings</a><a class="tab active" href="${u('/power-rankings/')}">Power Rankings</a></div></section>
+${weekTabs}
 <section class="wrap section two-col">
   ${hasPowerRankings(league)
-    ? ['Premier', 'Academy'].map(d => `<div class="panel"><h2 class="panel-title div-${d.toLowerCase()}-text">${d} Division</h2>${powerTable(league, d)}</div>`).join('')
+    ? ['Premier', 'Academy'].map(d => `<div class="panel"><h2 class="panel-title div-${d.toLowerCase()}-text">${d} Division</h2>${powerTable(league, d, { week: cur && cur.key })}</div>`).join('')
     : '<p class="muted">Power rankings voting hasn\'t started yet.</p>'}
 </section>`;
-  return layout({ title: 'Power Rankings', active: 'standings', body, c, page: 'power-rankings' });
+  return layout({ title, active: 'standings', body, c, page: isLatest ? 'power-rankings' : `power-rankings:${cur.key}` });
 }
 
 function standingsPage(league, c) {
@@ -2573,4 +2619,4 @@ function notFound(c) {
   return layout({ title: 'Not found', active: '', body, c });
 }
 
-module.exports = { configure, gaPage, scoreboardPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
+module.exports = { configure, gaPage, scoreboardPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, powerWeeks, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
