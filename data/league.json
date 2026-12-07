@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796615658926,
+  "generatedAt": 1796616342047,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1419,14 +1419,20 @@
       "division": "Premier",
       "home": "car",
       "away": "hal",
-      "status": "scheduled",
-      "time": 1796612400000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "hal",
+        "homeMaps": 1,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1796616328629
+      },
       "deadline": 1796273999000,
       "key": "Premier::1103093926061166653-1362952070021251102",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796273999000,
         "proposal": null,
         "sidesSet": true
@@ -1439,7 +1445,8 @@
       "mapResults": {
         "1": "away",
         "2": "home",
-        "3": "away"
+        "3": "away",
+        "4": "away"
       },
       "picksBans": {
         "teamA": "hal",
