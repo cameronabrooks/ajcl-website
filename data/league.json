@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796654523748,
+  "generatedAt": 1796656052807,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -125,7 +125,6 @@
         ],
         "players": [
           "butchiehof",
-          "Crouse",
           "Loyal",
           "Nitsua"
         ],
@@ -137,13 +136,11 @@
         },
         "ranks": {
           "butchiehof": "Amethyst",
-          "Crouse": "Amethyst",
           "Loyal": "Amethyst",
           "Nitsua": "Kyanite"
         },
         "links": {
           "butchiehof": "butchiehof",
-          "Crouse": "crouse",
           "Loyal": "loyal",
           "Nitsua": "nitsua",
           "Delusions": "delusions"
@@ -13607,13 +13604,6 @@
         "gm"
       ]
     },
-    "8e3cfea2d2f5ec7336e3": {
-      "team": "syr",
-      "name": "Crouse",
-      "roles": [
-        "player"
-      ]
-    },
     "498e3024effcd57afd25": {
       "team": "syr",
       "name": "Loyal",
@@ -14437,41 +14427,6 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "crouse",
-      "name": "Crouse",
-      "discordId": "255847970702884866",
-      "avatar": "https://cdn.discordapp.com/avatars/255847970702884866/be8872f2edb5e43cd487955481cc0a8c.png?size=128",
-      "team": "syr",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "ExubeTurtle85",
-      "gamertagSource": "linked",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.10",
-            "kpm": "22.4",
-            "maps": 11
-          },
-          "seasons": [
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.10",
-              "kpm": "22.4",
-              "maps": 11
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -17889,6 +17844,38 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
+    },
+    {
+      "slug": "crouse",
+      "name": "Crouse",
+      "discordId": "255847970702884866",
+      "avatar": "https://cdn.discordapp.com/avatars/255847970702884866/be8872f2edb5e43cd487955481cc0a8c.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "ExubeTurtle85",
+      "gamertagSource": "linked",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.10",
+            "kpm": "22.4",
+            "maps": 11
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.10",
+              "kpm": "22.4",
+              "maps": 11
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "spoochfps",
