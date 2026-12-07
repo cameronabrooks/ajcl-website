@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796618547821,
+  "generatedAt": 1796618621116,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -1532,6 +1532,592 @@
             "team": null,
             "slot": 3,
             "map": "Munition"
+          }
+        ]
+      },
+      "codStats": {
+        "matchId": "23d939c3-96f6-45b7-925d-aa98d52ba4c2",
+        "url": "https://cod-stats.com/amateur-leagues/average-joes-cod-league?tab=results&match=23d939c3-96f6-45b7-925d-aa98d52ba4c2",
+        "date": "Dec 6 10:00 PM",
+        "homeMaps": 1,
+        "awayMaps": 3,
+        "mvp": {
+          "name": "g-ter",
+          "team": "HAL",
+          "kills": "98",
+          "deaths": "73",
+          "kd": "1.34"
+        },
+        "overall": [
+          {
+            "team": "CAR",
+            "kd": "0.90",
+            "headers": [
+              "K",
+              "D",
+              "KD",
+              "DMG",
+              "FB",
+              "HILL",
+              "PLANTS",
+              "DEFUSES",
+              "DATA"
+            ],
+            "rows": [
+              [
+                "ceez",
+                "103",
+                "90",
+                "1.14",
+                "11,617",
+                "2",
+                "90",
+                "-",
+                "1",
+                "66"
+              ],
+              [
+                "2nasty",
+                "74",
+                "83",
+                "0.89",
+                "9,836",
+                "-",
+                "160",
+                "1",
+                "1",
+                "38"
+              ],
+              [
+                "quaza",
+                "67",
+                "83",
+                "0.81",
+                "8,310",
+                "1",
+                "105",
+                "1",
+                "-",
+                "-"
+              ],
+              [
+                "amarae",
+                "59",
+                "82",
+                "0.72",
+                "7,686",
+                "1",
+                "133",
+                "-",
+                "-",
+                "37"
+              ]
+            ],
+            "total": [
+              "303",
+              "338",
+              "0.90",
+              "37,449",
+              "4",
+              "488",
+              "2",
+              "2",
+              "141"
+            ]
+          },
+          {
+            "team": "HAL",
+            "kd": "1.10",
+            "headers": [
+              "K",
+              "D",
+              "KD",
+              "DMG",
+              "FB",
+              "HILL",
+              "PLANTS",
+              "DEFUSES",
+              "DATA"
+            ],
+            "rows": [
+              [
+                "g-ter",
+                "98",
+                "73",
+                "1.34",
+                "11,126",
+                "3",
+                "166",
+                "-",
+                "-",
+                "44"
+              ],
+              [
+                "RynoRH",
+                "92",
+                "74",
+                "1.24",
+                "10,446",
+                "-",
+                "198",
+                "1",
+                "-",
+                "103"
+              ],
+              [
+                "MoistQuackers",
+                "79",
+                "81",
+                "0.98",
+                "10,742",
+                "1",
+                "123",
+                "2",
+                "-",
+                "-"
+              ],
+              [
+                "bis",
+                "67",
+                "77",
+                "0.87",
+                "9,296",
+                "-",
+                "166",
+                "-",
+                "-",
+                "77"
+              ]
+            ],
+            "total": [
+              "336",
+              "305",
+              "1.10",
+              "41,610",
+              "4",
+              "653",
+              "3",
+              "-",
+              "224"
+            ]
+          }
+        ],
+        "maps": [
+          {
+            "num": 1,
+            "map": "Munition",
+            "mode": "HARDPOINT",
+            "home": 189,
+            "away": 250,
+            "teams": [
+              {
+                "team": "CAR",
+                "kd": "0.79",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "ceez",
+                    "25",
+                    "22",
+                    "1.14",
+                    "2,981",
+                    "51s"
+                  ],
+                  [
+                    "2nasty",
+                    "22",
+                    "20",
+                    "1.10",
+                    "3,084",
+                    "64s"
+                  ],
+                  [
+                    "amarae",
+                    "11",
+                    "21",
+                    "0.52",
+                    "1,504",
+                    "75s"
+                  ],
+                  [
+                    "quaza",
+                    "10",
+                    "23",
+                    "0.43",
+                    "1,608",
+                    "52s"
+                  ]
+                ]
+              },
+              {
+                "team": "HAL",
+                "kd": "1.26",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "g-ter",
+                    "27",
+                    "14",
+                    "1.93",
+                    "2,336",
+                    "76s"
+                  ],
+                  [
+                    "RynoRH",
+                    "21",
+                    "17",
+                    "1.24",
+                    "2,942",
+                    "94s"
+                  ],
+                  [
+                    "MoistQuackers",
+                    "20",
+                    "17",
+                    "1.18",
+                    "2,653",
+                    "70s"
+                  ],
+                  [
+                    "bis",
+                    "18",
+                    "20",
+                    "0.90",
+                    "2,220",
+                    "100s"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 2,
+            "map": "Rooftops",
+            "mode": "SEARCH AND DESTROY",
+            "home": 6,
+            "away": 2,
+            "teams": [
+              {
+                "team": "CAR",
+                "kd": "1.37",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "2nasty",
+                    "8",
+                    "4",
+                    "2.00",
+                    "797",
+                    "0",
+                    "1",
+                    "1"
+                  ],
+                  [
+                    "ceez",
+                    "9",
+                    "6",
+                    "1.50",
+                    "1,092",
+                    "2",
+                    "0",
+                    "1"
+                  ],
+                  [
+                    "quaza",
+                    "5",
+                    "4",
+                    "1.25",
+                    "707",
+                    "1",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "amarae",
+                    "4",
+                    "5",
+                    "0.80",
+                    "537",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                ]
+              },
+              {
+                "team": "HAL",
+                "kd": "0.70",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "bis",
+                    "8",
+                    "7",
+                    "1.14",
+                    "882",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "g-ter",
+                    "5",
+                    "6",
+                    "0.83",
+                    "988",
+                    "3",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "RynoRH",
+                    "4",
+                    "7",
+                    "0.57",
+                    "318",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "MoistQuackers",
+                    "2",
+                    "7",
+                    "0.29",
+                    "612",
+                    "1",
+                    "2",
+                    "0"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 3,
+            "map": "Munition",
+            "mode": "HIJACK",
+            "home": 141,
+            "away": 224,
+            "teams": [
+              {
+                "team": "CAR",
+                "kd": "0.93",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "DATA"
+                ],
+                "rows": [
+                  [
+                    "quaza",
+                    "32",
+                    "28",
+                    "1.14",
+                    "3,461",
+                    "0"
+                  ],
+                  [
+                    "ceez",
+                    "35",
+                    "35",
+                    "1.00",
+                    "3,882",
+                    "66"
+                  ],
+                  [
+                    "2nasty",
+                    "27",
+                    "32",
+                    "0.84",
+                    "3,413",
+                    "38"
+                  ],
+                  [
+                    "amarae",
+                    "23",
+                    "31",
+                    "0.74",
+                    "2,837",
+                    "37"
+                  ]
+                ]
+              },
+              {
+                "team": "HAL",
+                "kd": "1.08",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "DATA"
+                ],
+                "rows": [
+                  [
+                    "g-ter",
+                    "38",
+                    "27",
+                    "1.41",
+                    "4,540",
+                    "44"
+                  ],
+                  [
+                    "RynoRH",
+                    "34",
+                    "29",
+                    "1.17",
+                    "3,338",
+                    "103"
+                  ],
+                  [
+                    "MoistQuackers",
+                    "36",
+                    "31",
+                    "1.16",
+                    "4,379",
+                    "0"
+                  ],
+                  [
+                    "bis",
+                    "18",
+                    "30",
+                    "0.60",
+                    "3,320",
+                    "77"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 4,
+            "map": "Sentry",
+            "mode": "HARDPOINT",
+            "home": 207,
+            "away": 250,
+            "teams": [
+              {
+                "team": "CAR",
+                "kd": "0.86",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "ceez",
+                    "34",
+                    "27",
+                    "1.26",
+                    "3,662",
+                    "39s"
+                  ],
+                  [
+                    "amarae",
+                    "21",
+                    "25",
+                    "0.84",
+                    "2,808",
+                    "58s"
+                  ],
+                  [
+                    "quaza",
+                    "20",
+                    "28",
+                    "0.71",
+                    "2,534",
+                    "53s"
+                  ],
+                  [
+                    "2nasty",
+                    "17",
+                    "27",
+                    "0.63",
+                    "2,542",
+                    "96s"
+                  ]
+                ]
+              },
+              {
+                "team": "HAL",
+                "kd": "1.13",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "RynoRH",
+                    "33",
+                    "21",
+                    "1.57",
+                    "3,848",
+                    "104s"
+                  ],
+                  [
+                    "bis",
+                    "23",
+                    "20",
+                    "1.15",
+                    "2,874",
+                    "66s"
+                  ],
+                  [
+                    "g-ter",
+                    "28",
+                    "26",
+                    "1.08",
+                    "3,262",
+                    "90s"
+                  ],
+                  [
+                    "MoistQuackers",
+                    "21",
+                    "26",
+                    "0.81",
+                    "3,098",
+                    "53s"
+                  ]
+                ]
+              }
+            ]
           }
         ]
       }
@@ -5960,47 +6546,47 @@
         2,
         1
       ],
-      "voters": 0,
+      "voters": 1,
       "postedAt": 1796618301065,
       "teams": [
         {
           "team": "atl",
-          "points": 0,
-          "firsts": 0
+          "points": 8,
+          "firsts": 1
         },
         {
-          "team": "car",
-          "points": 0,
-          "firsts": 0
-        },
-        {
-          "team": "syr",
-          "points": 0,
-          "firsts": 0
-        },
-        {
-          "team": "sln",
-          "points": 0,
-          "firsts": 0
-        },
-        {
-          "team": "sfs",
-          "points": 0,
+          "team": "hal",
+          "points": 7,
           "firsts": 0
         },
         {
           "team": "ccc",
-          "points": 0,
+          "points": 6,
+          "firsts": 0
+        },
+        {
+          "team": "car",
+          "points": 5,
+          "firsts": 0
+        },
+        {
+          "team": "sln",
+          "points": 4,
+          "firsts": 0
+        },
+        {
+          "team": "sfs",
+          "points": 3,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 0,
+          "points": 2,
           "firsts": 0
         },
         {
-          "team": "hal",
-          "points": 0,
+          "team": "syr",
+          "points": 1,
           "firsts": 0
         }
       ],
@@ -6080,47 +6666,47 @@
             2,
             1
           ],
-          "voters": 0,
+          "voters": 1,
           "postedAt": 1796618301065,
           "teams": [
             {
               "team": "atl",
-              "points": 0,
-              "firsts": 0
+              "points": 8,
+              "firsts": 1
             },
             {
-              "team": "car",
-              "points": 0,
-              "firsts": 0
-            },
-            {
-              "team": "syr",
-              "points": 0,
-              "firsts": 0
-            },
-            {
-              "team": "sln",
-              "points": 0,
-              "firsts": 0
-            },
-            {
-              "team": "sfs",
-              "points": 0,
+              "team": "hal",
+              "points": 7,
               "firsts": 0
             },
             {
               "team": "ccc",
-              "points": 0,
+              "points": 6,
+              "firsts": 0
+            },
+            {
+              "team": "car",
+              "points": 5,
+              "firsts": 0
+            },
+            {
+              "team": "sln",
+              "points": 4,
+              "firsts": 0
+            },
+            {
+              "team": "sfs",
+              "points": 3,
               "firsts": 0
             },
             {
               "team": "tor",
-              "points": 0,
+              "points": 2,
               "firsts": 0
             },
             {
-              "team": "hal",
-              "points": 0,
+              "team": "syr",
+              "points": 1,
               "firsts": 0
             }
           ]
@@ -12629,10 +13215,10 @@
     {
       "id": "1579356362175938662",
       "title": "🏆 Premier Power Rankings",
-      "text": "@everyone\n\nNo votes yet.",
+      "text": "@everyone\n\n🥇 Atlanta Firebirds — **8 pts**\n🥈 Halifax Ospreys — **7 pts**\n🥉 Calgary Cobra Chickens — **6 pts**\n4️⃣ Carolina Carnage — **5 pts**\n5️⃣ St. Louis Night Stalkers — **4 pts**\n6️⃣ Santa Fe Scorpions — **3 pts**\n7️⃣ Toronto Blue Dragons — **2 pts**\n8️⃣ Syracuse Armadillos — **1 pts**",
       "images": [],
       "postedAt": 1796618299765,
-      "editedAt": null
+      "editedAt": 1796618608534
     },
     {
       "id": "1575373221820235827",
