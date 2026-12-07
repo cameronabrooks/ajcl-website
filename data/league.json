@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796663477903,
+  "generatedAt": 1796664821591,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -544,6 +544,7 @@
         "players": [
           "AlwaysOnMyDick",
           "Brimington",
+          "Maddix",
           "Twizz"
         ],
         "nonPlaying": [],
@@ -555,11 +556,13 @@
         "ranks": {
           "Twizz": "Amber",
           "Brimington": "Ruby",
-          "AlwaysOnMyDick": "Amber"
+          "AlwaysOnMyDick": "Amber",
+          "Maddix": "Ruby"
         },
         "links": {
           "Brimington": "brimington",
           "AlwaysOnMyDick": "alwaysonmydick",
+          "Maddix": "maddix",
           "Twizz": "twizz"
         }
       },
@@ -13954,6 +13957,13 @@
         "player"
       ]
     },
+    "953d6a521a3aac6e22c7": {
+      "team": "pit",
+      "name": "Maddix",
+      "roles": [
+        "player"
+      ]
+    },
     "42aa69d5aa2d0882d849": {
       "team": "mis",
       "name": "shooter",
@@ -16747,6 +16757,19 @@
       "dropStaff": true
     },
     {
+      "slug": "maddix",
+      "name": "Maddix",
+      "discordId": "218192247475273733",
+      "avatar": "https://cdn.discordapp.com/avatars/218192247475273733/ef2fb389b97fc8f41a77f9484e1244d2.png?size=128",
+      "team": "pit",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "twizz",
       "name": "Twizz",
       "discordId": "1394934722940899378",
@@ -17834,16 +17857,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
-    },
-    {
-      "slug": "maddix",
-      "name": "Maddix",
-      "discordId": "218192247475273733",
-      "avatar": "https://cdn.discordapp.com/avatars/218192247475273733/ef2fb389b97fc8f41a77f9484e1244d2.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "crouse",
