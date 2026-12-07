@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796621764784,
+  "generatedAt": 1796621824456,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -628,6 +628,7 @@
         "coaches": [],
         "players": [
           "Gutta",
+          "Reaper",
           "SlayFS",
           "Tactical Reaper"
         ],
@@ -639,12 +640,14 @@
         "ranks": {
           "SlayFS": "Amber",
           "Tactical Reaper": "Ruby",
-          "Gutta": "Amber"
+          "Gutta": "Amber",
+          "Reaper": "Ruby"
         },
         "links": {
           "Tactical Reaper": "tactical-reaper",
           "SlayFS": "slayfs",
-          "Gutta": "gutta"
+          "Gutta": "gutta",
+          "Reaper": "reaper"
         }
       },
       "roleId": "1103094404593491988"
@@ -13985,6 +13988,13 @@
       "roles": [
         "player"
       ]
+    },
+    "eaf9768a4ff840a488dd": {
+      "team": "omh",
+      "name": "Reaper",
+      "roles": [
+        "player"
+      ]
     }
   },
   "players": [
@@ -17243,6 +17253,49 @@
       "dropStaff": true
     },
     {
+      "slug": "reaper",
+      "name": "Reaper",
+      "discordId": "692365838141095966",
+      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "gamertag": "Reaper",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.98",
+            "kpm": "18.9",
+            "maps": 35
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "1.01",
+              "kpm": "19.3",
+              "maps": 27
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT / KCK",
+              "kd": "0.88",
+              "kpm": "17.6",
+              "maps": 8
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "faker-bottzy",
       "name": "Faker (Bottzy)",
       "discordId": "1069726280645353523",
@@ -17945,46 +17998,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
-    },
-    {
-      "slug": "reaper",
-      "name": "Reaper",
-      "discordId": "692365838141095966",
-      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Reaper",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.98",
-            "kpm": "18.9",
-            "maps": 35
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "OMH",
-              "kd": "1.01",
-              "kpm": "19.3",
-              "maps": 27
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "PIT / KCK",
-              "kd": "0.88",
-              "kpm": "17.6",
-              "maps": 8
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "connor",
