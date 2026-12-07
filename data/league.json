@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796621260899,
+  "generatedAt": 1796621764784,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -628,26 +628,22 @@
         "coaches": [],
         "players": [
           "Gutta",
-          "Revert",
           "SlayFS",
           "Tactical Reaper"
         ],
         "nonPlaying": [],
         "kd": {
           "SlayFS": "1.26",
-          "Revert": "0.52",
           "Gutta": "1.06"
         },
         "ranks": {
           "SlayFS": "Amber",
           "Tactical Reaper": "Ruby",
-          "Revert": "Ruby",
           "Gutta": "Amber"
         },
         "links": {
           "Tactical Reaper": "tactical-reaper",
           "SlayFS": "slayfs",
-          "Revert": "revert",
           "Gutta": "gutta"
         }
       },
@@ -13983,13 +13979,6 @@
         "player"
       ]
     },
-    "d4e3fbcdccb230412ebd": {
-      "team": "omh",
-      "name": "Revert",
-      "roles": [
-        "player"
-      ]
-    },
     "fb185ee08814ed68a4a9": {
       "team": "omh",
       "name": "Gutta",
@@ -17218,42 +17207,6 @@
       "dropStaff": true
     },
     {
-      "slug": "revert",
-      "name": "Revert",
-      "discordId": "1522443650070483104",
-      "avatar": "https://cdn.discordapp.com/avatars/1522443650070483104/e495cd3f69d4413dd8ae9cf786ca7263.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Revert",
-      "gamertagSource": "name",
-      "kd": "0.52",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.52",
-            "kpm": "9.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "OMH",
-              "kd": "0.52",
-              "kpm": "9.7",
-              "maps": 3
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "gutta",
       "name": "Gutta",
       "discordId": "819030003832193024",
@@ -17684,6 +17637,39 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
+    },
+    {
+      "slug": "revert",
+      "name": "Revert",
+      "discordId": "1522443650070483104",
+      "avatar": "https://cdn.discordapp.com/avatars/1522443650070483104/e495cd3f69d4413dd8ae9cf786ca7263.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Revert",
+      "gamertagSource": "name",
+      "kd": "0.52",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.52",
+            "kpm": "9.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "0.52",
+              "kpm": "9.7",
+              "maps": 3
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "mercy",
