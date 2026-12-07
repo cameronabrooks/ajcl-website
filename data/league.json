@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796618302770,
+  "generatedAt": 1796618324972,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6068,7 +6068,7 @@
       "key": "preseason",
       "label": "Preseason",
       "week": 0,
-      "status": "closed",
+      "status": "open",
       "points": [
         8,
         7,
@@ -6079,48 +6079,48 @@
         2,
         1
       ],
-      "voters": 13,
-      "postedAt": 1795565229593,
+      "voters": 0,
+      "postedAt": 1796618314642,
       "teams": [
         {
           "team": "ros",
-          "points": 78,
-          "firsts": 5
-        },
-        {
-          "team": "omh",
-          "points": 62,
-          "firsts": 2
-        },
-        {
-          "team": "nor",
-          "points": 50,
-          "firsts": 1
-        },
-        {
-          "team": "pit",
-          "points": 46,
-          "firsts": 2
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "mrd",
-          "points": 45,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "lex",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "nor",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "kck",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "pit",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "mis",
-          "points": 40,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
         },
         {
-          "team": "lex",
-          "points": 23,
-          "firsts": 1
-        },
-        {
-          "team": "kck",
-          "points": 19,
-          "firsts": 1
+          "team": "omh",
+          "points": 0,
+          "firsts": 0
         }
       ],
       "rounds": [
@@ -6128,7 +6128,7 @@
           "key": "preseason",
           "label": "Preseason",
           "week": 0,
-          "status": "closed",
+          "status": "open",
           "points": [
             8,
             7,
@@ -6139,48 +6139,48 @@
             2,
             1
           ],
-          "voters": 13,
-          "postedAt": 1795565229593,
+          "voters": 0,
+          "postedAt": 1796618314642,
           "teams": [
             {
               "team": "ros",
-              "points": 78,
-              "firsts": 5
-            },
-            {
-              "team": "omh",
-              "points": 62,
-              "firsts": 2
-            },
-            {
-              "team": "nor",
-              "points": 50,
-              "firsts": 1
-            },
-            {
-              "team": "pit",
-              "points": 46,
-              "firsts": 2
+              "points": 0,
+              "firsts": 0
             },
             {
               "team": "mrd",
-              "points": 45,
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "lex",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "nor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "kck",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "pit",
+              "points": 0,
               "firsts": 0
             },
             {
               "team": "mis",
-              "points": 40,
-              "firsts": 1
+              "points": 0,
+              "firsts": 0
             },
             {
-              "team": "lex",
-              "points": 23,
-              "firsts": 1
-            },
-            {
-              "team": "kck",
-              "points": 19,
-              "firsts": 1
+              "team": "omh",
+              "points": 0,
+              "firsts": 0
             }
           ]
         }
@@ -12496,6 +12496,14 @@
   ],
   "announcements": [
     {
+      "id": "1579356408636252322",
+      "title": "🏆 Academy Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1796618310842,
+      "editedAt": null
+    },
+    {
       "id": "1579356362175938662",
       "title": "🏆 Premier Power Rankings",
       "text": "@everyone\n\nNo votes yet.",
@@ -12685,14 +12693,6 @@
       "text": "@everyone\nExposure is now out of the map pool for overload. https://x.com/CODLeague/status/2084682271252963554?s=20\n\nExposure has been removed from the Map Pool for \\#EWC26 🗺️❌",
       "images": [],
       "postedAt": 1785865419787,
-      "editedAt": null
-    },
-    {
-      "id": "1533592392249376829",
-      "title": null,
-      "text": "@everyone\nHey all, we're going to be doing the Draft TONIGHT starting at 6 EST with the wheel spins!\n\nThat being said we would like to announce the GM's for both leagues.\n\nAcademy:\nConnor\nBerry\nSac\nShisui\nSophie\nDelusions\nK1lla\nChristian\n\nPremier:\nNoVa\nMooner\nDeadpool\nSnow\nStokely\nK1lla\nCam\nInspire",
-      "images": [],
-      "postedAt": 1785707319081,
       "editedAt": null
     }
   ],
