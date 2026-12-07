@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796603696206,
+  "generatedAt": 1796606327132,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11515,7 +11515,7 @@
           ],
           "teamB": [
             {
-              "name": "Ceazaar",
+              "name": "c3azaar70",
               "delta": -14,
               "rating": null
             },
@@ -11567,7 +11567,7 @@
           ],
           "teamB": [
             {
-              "name": "Ceazaar",
+              "name": "c3azaar70",
               "delta": -16,
               "rating": null
             },
@@ -11913,12 +11913,12 @@
     "Butcher",
     "butchiehof",
     "C0d3",
+    "c3azaar70",
     "Cali",
     "Cam",
     "Cat 4hurricane",
     "Cave",
     "Ceasar",
-    "Ceazaar",
     "Ceej",
     "Cerberus",
     "Cglok",
@@ -16059,6 +16059,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
+    },
+    {
+      "slug": "c3azaar70",
+      "name": "c3azaar70",
+      "discordId": "692365838141095966",
+      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "253-2",
