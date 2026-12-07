@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796627197991,
+  "generatedAt": 1796627560823,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -627,25 +627,21 @@
         ],
         "coaches": [],
         "players": [
-          "Gutta",
           "Reaper",
           "SlayFS",
           "Tactical Reaper"
         ],
         "nonPlaying": [],
         "kd": {
-          "SlayFS": "1.26",
-          "Gutta": "1.06"
+          "SlayFS": "1.26"
         },
         "ranks": {
           "SlayFS": "Amber",
           "Tactical Reaper": "Ruby",
-          "Gutta": "Amber",
           "Reaper": "Ruby"
         },
         "links": {
           "Tactical Reaper": "tactical-reaper",
-          "Gutta": "gutta",
           "Reaper": "reaper",
           "SlayFS": "slayfs"
         }
@@ -13982,13 +13978,6 @@
         "player"
       ]
     },
-    "fb185ee08814ed68a4a9": {
-      "team": "omh",
-      "name": "Gutta",
-      "roles": [
-        "player"
-      ]
-    },
     "eaf9768a4ff840a488dd": {
       "team": "omh",
       "name": "Reaper",
@@ -17154,42 +17143,6 @@
       "dropStaff": true
     },
     {
-      "slug": "gutta",
-      "name": "Gutta",
-      "discordId": "819030003832193024",
-      "avatar": "https://cdn.discordapp.com/avatars/819030003832193024/9e59bc112e58111f94921eeba92f1a0c.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Gutta",
-      "gamertagSource": "name",
-      "kd": "1.06",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.06",
-            "kpm": "18.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "OMH",
-              "kd": "1.06",
-              "kpm": "18.7",
-              "maps": 3
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "reaper",
       "name": "Reaper",
       "discordId": "692365838141095966",
@@ -18950,6 +18903,38 @@
               "kd": "1.18",
               "kpm": "22.5",
               "maps": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gutta",
+      "name": "Gutta",
+      "team": null,
+      "former": true,
+      "lastTeam": "OMH",
+      "roles": [],
+      "gamertag": "Gutta",
+      "aliases": [
+        "Gutta"
+      ],
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.06",
+            "kpm": "18.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "1.06",
+              "kpm": "18.7",
+              "maps": 3
             }
           ]
         }
