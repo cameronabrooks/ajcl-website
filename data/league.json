@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796614710225,
+  "generatedAt": 1796614786796,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -66,8 +66,8 @@
           "Speiddyy": "Amethyst"
         },
         "links": {
-          "Xerxes": "xerxes",
           "ZaaZaa": "zaazaa",
+          "Xerxes": "xerxes",
           "Reddaza": "reddaza",
           "Speiddyy": "speiddyy"
         }
@@ -94,14 +94,14 @@
         "ranks": {
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
-          "Zuko": "Amethyst",
-          "007 Quay": "Amethyst"
+          "007 Quay": "Amethyst",
+          "Zuko": "Amethyst"
         },
         "links": {
           "Lil'Ceezars": "lil-ceezars",
           "Ny": "ny",
-          "Zuko": "zuko",
-          "007 Quay": "007-quay"
+          "007 Quay": "007-quay",
+          "Zuko": "zuko"
         }
       },
       "roleId": "1103093926061166653"
@@ -122,25 +122,25 @@
           "butchiehof",
           "Crouse",
           "Loyal",
-          "The Vet"
+          "Nitsua"
         ],
         "nonPlaying": [],
         "kd": {
           "butchiehof": "0.92",
-          "Loyal": "0.91",
-          "The Vet": "0.83"
+          "Nitsua": "0.83",
+          "Loyal": "0.91"
         },
         "ranks": {
           "butchiehof": "Amethyst",
+          "Nitsua": "Kyanite",
           "Crouse": "Amethyst",
-          "Loyal": "Amethyst",
-          "The Vet": "Kyanite"
+          "Loyal": "Amethyst"
         },
         "links": {
+          "Nitsua": "nitsua",
           "butchiehof": "butchiehof",
           "Crouse": "crouse",
           "Loyal": "loyal",
-          "The Vet": "the-vet",
           "Delusions": "delusions"
         }
       },
@@ -240,20 +240,20 @@
         "nonPlaying": [],
         "kd": {
           "Venom": "1.30",
-          "BamBam": "1.13",
-          "Freaky": "0.97"
+          "Freaky": "0.97",
+          "BamBam": "1.13"
         },
         "ranks": {
           "Venom": "Amethyst",
+          "Freaky": "Amethyst",
           "BamBam": "Kyanite",
-          "Crazed": "Amethyst",
-          "Freaky": "Amethyst"
+          "Crazed": "Amethyst"
         },
         "links": {
+          "Freaky": "freaky",
           "BamBam": "bambam",
           "Venom": "venom",
-          "Crazed": "crazed",
-          "Freaky": "freaky"
+          "Crazed": "crazed"
         }
       },
       "roleId": "1573849123738615848"
@@ -319,8 +319,8 @@
         },
         "links": {
           "Bis": "bis",
-          "g-ter": "g-ter",
           "RynoRH": "rynorh",
+          "g-ter": "g-ter",
           "MoistQuackers": "moistquackers"
         }
       },
@@ -511,15 +511,15 @@
         },
         "ranks": {
           "Sac": "Ruby",
-          "cbass": "Amber",
           "Senz": "Amber",
-          "MaRsH313": "Ruby"
+          "MaRsH313": "Ruby",
+          "cbass": "Amber"
         },
         "links": {
-          "Sac": "sac",
-          "cbass": "cbass",
           "Senz": "senz",
           "MaRsH313": "marsh313",
+          "cbass": "cbass",
+          "Sac": "sac",
           "Bgolden": "bgolden"
         }
       },
@@ -579,19 +579,19 @@
         "nonPlaying": [],
         "kd": {
           "Kentucky": "1.12",
-          "ImAkaii": "1.54",
-          "Racist Guy Marv": "0.94"
+          "Racist Guy Marv": "0.94",
+          "ImAkaii": "1.54"
         },
         "ranks": {
           "shooter": "Ruby",
           "Kentucky": "Ruby",
-          "ImAkaii": "Amber",
-          "Racist Guy Marv": "Amber"
+          "Racist Guy Marv": "Amber",
+          "ImAkaii": "Amber"
         },
         "links": {
           "Kentucky": "kentucky",
-          "ImAkaii": "imakaii",
           "Racist Guy Marv": "racist-guy-marv",
+          "ImAkaii": "imakaii",
           "shooter": "shooter"
         }
       },
@@ -621,14 +621,14 @@
         "ranks": {
           "SlayFS": "Amber",
           "Revert": "Ruby",
-          "Tactical Reaper": "Ruby",
-          "Gutta": "Amber"
+          "Gutta": "Amber",
+          "Tactical Reaper": "Ruby"
         },
         "links": {
-          "SlayFS": "slayfs",
           "Revert": "revert",
-          "Tactical Reaper": "tactical-reaper",
-          "Gutta": "gutta"
+          "Gutta": "gutta",
+          "SlayFS": "slayfs",
+          "Tactical Reaper": "tactical-reaper"
         }
       },
       "roleId": "1103094404593491988"
@@ -739,7 +739,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "The Vet",
+        "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -2848,7 +2848,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "The Vet",
+        "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -3448,7 +3448,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "The Vet",
+        "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -6128,8 +6128,8 @@
           "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=64"
         },
         {
-          "name": "The Vet",
-          "slug": "the-vet",
+          "name": "Nitsua",
+          "slug": "nitsua",
           "discordId": "1478045570206666925",
           "rank": "Kyanite",
           "hash": "2157bbb040dac182dbb8",
@@ -6682,8 +6682,2703 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "academy-8s-queue",
-      "name": "Academy 8s Queue",
+      "key": "8s-queue",
+      "name": "8s queue",
+      "legacy": false,
+      "players": [
+        {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1205,
+          "wins": 7,
+          "losses": 3,
+          "winPct": 70,
+          "streak": 3
+        },
+        {
+          "name": "Kuz",
+          "rank": null,
+          "rating": 1168,
+          "wins": 4,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 4
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1134,
+          "wins": 14,
+          "losses": 10,
+          "winPct": 58.3,
+          "streak": 3
+        },
+        {
+          "name": "StrokelySellsSR",
+          "rank": null,
+          "rating": 1110,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 3
+        },
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1098,
+          "wins": 16,
+          "losses": 9,
+          "winPct": 64,
+          "streak": 3
+        },
+        {
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1087,
+          "wins": 4,
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
+          "name": "Fen",
+          "rank": null,
+          "rating": 1083,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 2
+        },
+        {
+          "name": "Nitsua",
+          "rank": "Kyanite",
+          "rating": 1075,
+          "wins": 5,
+          "losses": 2,
+          "winPct": 71.4,
+          "streak": -1
+        },
+        {
+          "name": "Avecti",
+          "rank": null,
+          "rating": 1072,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "Ny",
+          "rank": "Amethyst",
+          "rating": 1059,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 2
+        },
+        {
+          "name": "OGLee",
+          "rank": "Amber",
+          "rating": 1053,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1048,
+          "wins": 5,
+          "losses": 4,
+          "winPct": 55.6,
+          "streak": 2
+        },
+        {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1045,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": -1
+        },
+        {
+          "name": "Ant",
+          "rank": null,
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Dr Juice",
+          "rank": null,
+          "rating": 1036,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Lil'Ceezars",
+          "rank": "Kyanite",
+          "rating": 1035,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 1
+        },
+        {
+          "name": "JAYDREAMZ",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Matt",
+          "rank": null,
+          "rating": 1031,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "DougSZN",
+          "rank": null,
+          "rating": 1020,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -3
+        },
+        {
+          "name": "poottie",
+          "rank": null,
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 1018,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "Speiddyy",
+          "rank": "Amethyst",
+          "rating": 1017,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 0
+        },
+        {
+          "name": "Palsy",
+          "rank": "Ruby",
+          "rating": 1017,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1017,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": 0
+        },
+        {
+          "name": "007 Quay",
+          "rank": "Amethyst",
+          "rating": 1017,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "AlwaysOnMyDick",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 3,
+          "losses": 5,
+          "winPct": 37.5,
+          "streak": 0
+        },
+        {
+          "name": "Crazed",
+          "rank": "Amethyst",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Outlaw",
+          "rank": null,
+          "rating": 1016,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Gravy SZN ʕ͡ټʔ",
+          "rank": "Amethyst",
+          "rating": 1016,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Esca",
+          "rank": "Amethyst",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": 0
+        },
+        {
+          "name": "Former member",
+          "rank": null,
+          "rating": 1016,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "NovaSZN",
+          "rank": null,
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 4,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "ScorpZ III",
+          "rank": null,
+          "rating": 1016,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Zech",
+          "rank": "Amethyst",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "Divi",
+          "rank": "Ruby",
+          "rating": 1016,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 0
+        },
+        {
+          "name": "Former member",
+          "rank": null,
+          "rating": 1016,
+          "wins": 4,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "vis",
+          "rank": "Amethyst",
+          "rating": 1016,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 0
+        },
+        {
+          "name": "Skittles",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1011,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 1
+        },
+        {
+          "name": "Iamenemyy",
+          "rank": null,
+          "rating": 1001,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
+          "name": "Dylann",
+          "rank": null,
+          "rating": 1000,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
+          "name": "Evade",
+          "rank": null,
+          "rating": 984,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": 0
+        },
+        {
+          "name": "Bis",
+          "rank": "Amethyst",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": 0
+        },
+        {
+          "name": "Kyle",
+          "rank": null,
+          "rating": 984,
+          "wins": 1,
+          "losses": 3,
+          "winPct": 25,
+          "streak": 0
+        },
+        {
+          "name": "Reddaza",
+          "rank": "Kyanite",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Connor",
+          "rank": "Ruby",
+          "rating": 984,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 0
+        },
+        {
+          "name": "Bruce",
+          "rank": "Amber",
+          "rating": 984,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": 0
+        }
+      ],
+      "results": [
+        {
+          "number": 28,
+          "winner": "A",
+          "at": 1796535476635,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": 53,
+              "rating": 1134
+            },
+            {
+              "name": "Inspire",
+              "delta": 46,
+              "rating": 1098
+            },
+            {
+              "name": "Brimington",
+              "delta": 41,
+              "rating": 1048
+            },
+            {
+              "name": "SlayFS",
+              "delta": 50,
+              "rating": 1205
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Iamenemyy",
+              "delta": -16,
+              "rating": 1001
+            },
+            {
+              "name": "Xerxes",
+              "delta": -16,
+              "rating": 964
+            },
+            {
+              "name": "'Nightmare2tuRnt",
+              "delta": -19,
+              "rating": 962
+            },
+            {
+              "name": "Washed Trav",
+              "delta": -20,
+              "rating": 926
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "winner": "A",
+          "at": 1796533044176,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Brimington",
+              "delta": 32,
+              "rating": 1007
+            },
+            {
+              "name": "Inspire",
+              "delta": 35,
+              "rating": 1051
+            },
+            {
+              "name": "Dr Juice",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": 37,
+              "rating": 1018
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -19,
+              "rating": 982
+            },
+            {
+              "name": "'Nightmare2tuRnt",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Xerxes",
+              "delta": -16,
+              "rating": 980
+            },
+            {
+              "name": "Washed Trav",
+              "delta": -15,
+              "rating": 946
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "winner": "A",
+          "at": 1796180911428,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Matt",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "Ant",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "Avecti",
+              "delta": 42,
+              "rating": 1072
+            },
+            {
+              "name": "Kuz",
+              "delta": 54,
+              "rating": 1168
+            }
+          ],
+          "teamB": [
+            {
+              "name": "poottie",
+              "delta": -15,
+              "rating": 1020
+            },
+            {
+              "name": "Lowtweaker",
+              "delta": -19,
+              "rating": 982
+            },
+            {
+              "name": "Dylann",
+              "delta": -16,
+              "rating": 1000
+            },
+            {
+              "name": "DougSZN",
+              "delta": -20,
+              "rating": 1020
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "winner": "A",
+          "at": 1796178776984,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Kuz",
+              "delta": 48,
+              "rating": 1114
+            },
+            {
+              "name": "poottie",
+              "delta": 35,
+              "rating": 1035
+            },
+            {
+              "name": "Avecti",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "SlayFS",
+              "delta": 46,
+              "rating": 1156
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Lowtweaker",
+              "delta": -18,
+              "rating": 1001
+            },
+            {
+              "name": "GmanBTW",
+              "delta": -18,
+              "rating": 965
+            },
+            {
+              "name": "Dylann",
+              "delta": -16,
+              "rating": 1016
+            },
+            {
+              "name": "Brimington",
+              "delta": -20,
+              "rating": 975
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "winner": "B",
+          "at": 1796176957918,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lowtweaker",
+              "delta": -17,
+              "rating": 1019
+            },
+            {
+              "name": "GmanBTW",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "DougSZN",
+              "delta": -17,
+              "rating": 1040
+            },
+            {
+              "name": "Kain",
+              "delta": -18,
+              "rating": 1087
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kuz",
+              "delta": 35,
+              "rating": 1066
+            },
+            {
+              "name": "Dylann",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "SlayFS",
+              "delta": 30,
+              "rating": 1109
+            },
+            {
+              "name": "Brimington",
+              "delta": 31,
+              "rating": 995
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "winner": "A",
+          "at": 1796174809263,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lowtweaker",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "Kuz",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "OGLee",
+              "delta": 36,
+              "rating": 1053
+            },
+            {
+              "name": "Kain",
+              "delta": 40,
+              "rating": 1105
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Nightmare",
+              "delta": -18,
+              "rating": 983
+            },
+            {
+              "name": "DougSZN",
+              "delta": -19,
+              "rating": 1057
+            },
+            {
+              "name": "SlayFS",
+              "delta": -16,
+              "rating": 1079
+            },
+            {
+              "name": "Brimington",
+              "delta": -20,
+              "rating": 964
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "winner": "A",
+          "at": 1796171876471,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Lil'Ceezars",
+              "delta": 36,
+              "rating": 1035
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 42,
+              "rating": 1081
+            },
+            {
+              "name": "Ny",
+              "delta": 39,
+              "rating": 1059
+            },
+            {
+              "name": "Inspire",
+              "delta": 32,
+              "rating": 1016
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Reddaza",
+              "delta": -16,
+              "rating": 984
+            },
+            {
+              "name": "Xerxes",
+              "delta": -20,
+              "rating": 996
+            },
+            {
+              "name": "Nightmare",
+              "delta": -19,
+              "rating": 1001
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -16,
+              "rating": 983
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "winner": "B",
+          "at": 1796103896941,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Nitsua",
+              "delta": -15,
+              "rating": 1075
+            },
+            {
+              "name": "Nightmare",
+              "delta": -18,
+              "rating": 1020
+            },
+            {
+              "name": "Wild420",
+              "delta": -19,
+              "rating": 965
+            },
+            {
+              "name": "cbass",
+              "delta": -19,
+              "rating": 946
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 40,
+              "rating": 1039
+            },
+            {
+              "name": "Fen",
+              "delta": 39,
+              "rating": 1083
+            },
+            {
+              "name": "SlayFS",
+              "delta": 42,
+              "rating": 1095
+            },
+            {
+              "name": "DougSZN",
+              "delta": 46,
+              "rating": 1076
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "winner": "A",
+          "at": 1796101750375,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Nitsua",
+              "delta": 36,
+              "rating": 1090
+            },
+            {
+              "name": "Nightmare",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "DougSZN",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "SlayFS",
+              "delta": 39,
+              "rating": 1054
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -19,
+              "rating": 1000
+            },
+            {
+              "name": "cbass",
+              "delta": -19,
+              "rating": 965
+            },
+            {
+              "name": "Wild420",
+              "delta": -16,
+              "rating": 984
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1001
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "winner": "B",
+          "at": 1795843777316,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "BrooksySZN",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Washed Trav",
+              "delta": -19,
+              "rating": 961
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": -19,
+              "rating": 1045
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -18,
+              "rating": 965
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Nitsua",
+              "delta": 37,
+              "rating": 1053
+            },
+            {
+              "name": "SlayFS",
+              "delta": 31,
+              "rating": 1015
+            },
+            {
+              "name": "JAYDREAMZ",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 31,
+              "rating": 1011
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "winner": "A",
+          "at": 1795590316057,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "StrokelySellsSR",
+              "delta": 45,
+              "rating": 1110
+            },
+            {
+              "name": "Fen",
+              "delta": 31,
+              "rating": 1044
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 30,
+              "rating": 1064
+            },
+            {
+              "name": "Ny",
+              "delta": 36,
+              "rating": 1020
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Lil'Ceezars",
+              "delta": -20,
+              "rating": 999
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": -19,
+              "rating": 1019
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -18,
+              "rating": 928
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -16,
+              "rating": 980
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "winner": "B",
+          "at": 1795587744653,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Fen",
+              "delta": -17,
+              "rating": 1013
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -19,
+              "rating": 946
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -20,
+              "rating": 996
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": -15,
+              "rating": 1034
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 40,
+              "rating": 1038
+            },
+            {
+              "name": "Lil'Ceezars",
+              "delta": 35,
+              "rating": 1019
+            },
+            {
+              "name": "StrokelySellsSR",
+              "delta": 45,
+              "rating": 1065
+            },
+            {
+              "name": "Kain",
+              "delta": 45,
+              "rating": 1065
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "winner": "B",
+          "at": 1795583742599,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": -18,
+              "rating": 998
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -19,
+              "rating": 965
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -17,
+              "rating": 999
+            },
+            {
+              "name": "Washed Trav",
+              "delta": -20,
+              "rating": 980
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Fen",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "StrokelySellsSR",
+              "delta": 36,
+              "rating": 1020
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 34,
+              "rating": 1049
+            },
+            {
+              "name": "Kain",
+              "delta": 37,
+              "rating": 1021
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "winner": "B",
+          "at": 1795328888760,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Lil'Ceezars",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Ny",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Kyle",
+              "delta": -15,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Iamenemyy",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 15,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "winner": "A",
+          "at": 1795326736752,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Iamenemyy",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Xerxes",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Connor",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Evade",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "winner": "B",
+          "at": 1795324123770,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Speiddyy",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "OGLee",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Evade",
+              "delta": -15,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Senz",
+              "delta": 15,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "winner": "B",
+          "at": 1795320198276,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "BamBam",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Esca",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Hunna",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": -14,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Gravy SZN ʕ͡ټʔ",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Xerxes",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": 14,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "winner": "A",
+          "at": 1795318197522,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Hunna",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Gravy SZN ʕ͡ټʔ",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Xerxes",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "BamBam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Esca",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Connor",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "winner": "B",
+          "at": 1795316283278,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Senz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Hunna",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Esca",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Gravy SZN ʕ͡ټʔ",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "winner": "A",
+          "at": 1795308289854,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Senz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "SlayFS",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Palsy",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "cbass",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bruce",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "winner": "B",
+          "at": 1795305664108,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Senz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "SlayFS",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Nitsua",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Kain",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "winner": "A",
+          "at": 1795302521451,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "007 Quay",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Senz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "SlayFS",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Kain",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "A",
+          "at": 1795295208559,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Bruce",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "B",
+          "at": 1795292531444,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bruce",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "winner": "A",
+          "at": 1794715962669,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Lil'Ceezars",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": 17,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Bandit",
+              "delta": -17,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "winner": "A",
+          "at": 1794713175434,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "vis",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bandit",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "B",
+          "at": 1794710179479,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -17,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Nitsua",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Bandit",
+              "delta": 17,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "B",
+          "at": 1794707727200,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Nitsua",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Former member",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -17,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Speiddyy",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "OGLee",
+              "delta": 17,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "A",
+          "at": 1794634270033,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Xerxes",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Freaky",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bandit",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "winner": "A",
+          "at": 1794020878174,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "ScorpZ III",
+              "delta": 14,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": -14,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "winner": "A",
+          "at": 1794020872199,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ScorpZ III",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "winner": "A",
+          "at": 1793762407357,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Lil'Ceezars",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Crazed",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Outlaw",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Washed",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "winner": "A",
+          "at": 1793759796899,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Washed",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Outlaw",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "BlackRose_Akuma",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "A",
+          "at": 1793757448347,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Former member",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 14,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Reaper",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Divi",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Washed",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -14,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "A",
+          "at": 1793757443239,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Former member",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Reaper",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Divi",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Washed",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "B",
+          "at": 1793578885746,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "MoistQuackers",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Twizz",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Faker (Bottzy)",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "A",
+          "at": 1793059144112,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Kyle",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "NovaSZN",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZaaZaa",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "YoungIceVanilla",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Pizz",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "A",
+          "at": 1793056978049,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Former member",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Divi",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "Former member",
+              "delta": 14,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 14,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kyle",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -14,
+              "rating": null
+            },
+            {
+              "name": "Pizz",
+              "delta": -14,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "A",
+          "at": 1793056971854,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Former member",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Divi",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Former member",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kyle",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Pizz",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "B",
+          "at": 1792800261736,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "StrokelySellsSR",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Lil'Ceezars",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bis",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Ny",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Zech",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Nitsua",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "vis",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Skittles",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8s-queue-2",
+      "name": "8s queue",
       "legacy": false,
       "players": [
         {
@@ -9012,8 +11707,8 @@
       ]
     },
     {
-      "key": "league-8s-queue",
-      "name": "League 8s Queue",
+      "key": "in-queue",
+      "name": "in-queue",
       "legacy": false,
       "players": [
         {
@@ -9291,2701 +11986,6 @@
               "name": "Kain",
               "delta": -17,
               "rating": 983
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "open-8s-queue",
-      "name": "Open 8s Queue",
-      "legacy": false,
-      "players": [
-        {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1205,
-          "wins": 7,
-          "losses": 3,
-          "winPct": 70,
-          "streak": 3
-        },
-        {
-          "name": "Kuz",
-          "rank": null,
-          "rating": 1168,
-          "wins": 4,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 4
-        },
-        {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 1134,
-          "wins": 14,
-          "losses": 10,
-          "winPct": 58.3,
-          "streak": 3
-        },
-        {
-          "name": "StrokelySellsSR",
-          "rank": null,
-          "rating": 1110,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 3
-        },
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1098,
-          "wins": 16,
-          "losses": 9,
-          "winPct": 64,
-          "streak": 3
-        },
-        {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1087,
-          "wins": 4,
-          "losses": 2,
-          "winPct": 66.7,
-          "streak": -1
-        },
-        {
-          "name": "Fen",
-          "rank": null,
-          "rating": 1083,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 2
-        },
-        {
-          "name": "The Vet",
-          "rank": "Kyanite",
-          "rating": 1075,
-          "wins": 5,
-          "losses": 2,
-          "winPct": 71.4,
-          "streak": -1
-        },
-        {
-          "name": "Avecti",
-          "rank": null,
-          "rating": 1072,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Ny",
-          "rank": "Amethyst",
-          "rating": 1059,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 2
-        },
-        {
-          "name": "OGLee",
-          "rank": "Amber",
-          "rating": 1053,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1048,
-          "wins": 5,
-          "losses": 4,
-          "winPct": 55.6,
-          "streak": 2
-        },
-        {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1045,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -1
-        },
-        {
-          "name": "Ant",
-          "rank": null,
-          "rating": 1038,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Dr Juice",
-          "rank": null,
-          "rating": 1036,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Lil'Ceezars",
-          "rank": "Kyanite",
-          "rating": 1035,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": 1
-        },
-        {
-          "name": "JAYDREAMZ",
-          "rank": "Ruby",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Matt",
-          "rank": null,
-          "rating": 1031,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "DougSZN",
-          "rank": null,
-          "rating": 1020,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": -3
-        },
-        {
-          "name": "poottie",
-          "rank": null,
-          "rating": 1020,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "BrooksySZN",
-          "rank": "Amethyst",
-          "rating": 1018,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "Speiddyy",
-          "rank": "Amethyst",
-          "rating": 1017,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 0
-        },
-        {
-          "name": "Palsy",
-          "rank": "Ruby",
-          "rating": 1017,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1017,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": 0
-        },
-        {
-          "name": "007 Quay",
-          "rank": "Amethyst",
-          "rating": 1017,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "AlwaysOnMyDick",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": 0
-        },
-        {
-          "name": "Crazed",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Outlaw",
-          "rank": null,
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Gravy SZN ʕ͡ټʔ",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Esca",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 0
-        },
-        {
-          "name": "Former member",
-          "rank": null,
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "NovaSZN",
-          "rank": null,
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 4,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "ScorpZ III",
-          "rank": null,
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Zech",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Divi",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 0
-        },
-        {
-          "name": "Former member",
-          "rank": null,
-          "rating": 1016,
-          "wins": 4,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "vis",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": 0
-        },
-        {
-          "name": "Skittles",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1011,
-          "wins": 5,
-          "losses": 3,
-          "winPct": 62.5,
-          "streak": 1
-        },
-        {
-          "name": "Iamenemyy",
-          "rank": null,
-          "rating": 1001,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": -1
-        },
-        {
-          "name": "Dylann",
-          "rank": null,
-          "rating": 1000,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "Evade",
-          "rank": null,
-          "rating": 984,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": 0
-        },
-        {
-          "name": "Bis",
-          "rank": "Amethyst",
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": 0
-        },
-        {
-          "name": "Kyle",
-          "rank": null,
-          "rating": 984,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 0
-        },
-        {
-          "name": "Reddaza",
-          "rank": "Kyanite",
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Connor",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 0
-        },
-        {
-          "name": "Bruce",
-          "rank": "Amber",
-          "rating": 984,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 0
-        }
-      ],
-      "results": [
-        {
-          "number": 28,
-          "winner": "A",
-          "at": 1796535476635,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": 53,
-              "rating": 1134
-            },
-            {
-              "name": "Inspire",
-              "delta": 46,
-              "rating": 1098
-            },
-            {
-              "name": "Brimington",
-              "delta": 41,
-              "rating": 1048
-            },
-            {
-              "name": "SlayFS",
-              "delta": 50,
-              "rating": 1205
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Iamenemyy",
-              "delta": -16,
-              "rating": 1001
-            },
-            {
-              "name": "Xerxes",
-              "delta": -16,
-              "rating": 964
-            },
-            {
-              "name": "'Nightmare2tuRnt",
-              "delta": -19,
-              "rating": 962
-            },
-            {
-              "name": "Washed Trav",
-              "delta": -20,
-              "rating": 926
-            }
-          ]
-        },
-        {
-          "number": 27,
-          "winner": "A",
-          "at": 1796533044176,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Brimington",
-              "delta": 32,
-              "rating": 1007
-            },
-            {
-              "name": "Inspire",
-              "delta": 35,
-              "rating": 1051
-            },
-            {
-              "name": "Dr Juice",
-              "delta": 36,
-              "rating": 1036
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": 37,
-              "rating": 1018
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -19,
-              "rating": 982
-            },
-            {
-              "name": "'Nightmare2tuRnt",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Xerxes",
-              "delta": -16,
-              "rating": 980
-            },
-            {
-              "name": "Washed Trav",
-              "delta": -15,
-              "rating": 946
-            }
-          ]
-        },
-        {
-          "number": 26,
-          "winner": "A",
-          "at": 1796180911428,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Matt",
-              "delta": 31,
-              "rating": 1031
-            },
-            {
-              "name": "Ant",
-              "delta": 38,
-              "rating": 1038
-            },
-            {
-              "name": "Avecti",
-              "delta": 42,
-              "rating": 1072
-            },
-            {
-              "name": "Kuz",
-              "delta": 54,
-              "rating": 1168
-            }
-          ],
-          "teamB": [
-            {
-              "name": "poottie",
-              "delta": -15,
-              "rating": 1020
-            },
-            {
-              "name": "Lowtweaker",
-              "delta": -19,
-              "rating": 982
-            },
-            {
-              "name": "Dylann",
-              "delta": -16,
-              "rating": 1000
-            },
-            {
-              "name": "DougSZN",
-              "delta": -20,
-              "rating": 1020
-            }
-          ]
-        },
-        {
-          "number": 25,
-          "winner": "A",
-          "at": 1796178776984,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Kuz",
-              "delta": 48,
-              "rating": 1114
-            },
-            {
-              "name": "poottie",
-              "delta": 35,
-              "rating": 1035
-            },
-            {
-              "name": "Avecti",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "SlayFS",
-              "delta": 46,
-              "rating": 1156
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Lowtweaker",
-              "delta": -18,
-              "rating": 1001
-            },
-            {
-              "name": "GmanBTW",
-              "delta": -18,
-              "rating": 965
-            },
-            {
-              "name": "Dylann",
-              "delta": -16,
-              "rating": 1016
-            },
-            {
-              "name": "Brimington",
-              "delta": -20,
-              "rating": 975
-            }
-          ]
-        },
-        {
-          "number": 24,
-          "winner": "B",
-          "at": 1796176957918,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Lowtweaker",
-              "delta": -17,
-              "rating": 1019
-            },
-            {
-              "name": "GmanBTW",
-              "delta": -17,
-              "rating": 983
-            },
-            {
-              "name": "DougSZN",
-              "delta": -17,
-              "rating": 1040
-            },
-            {
-              "name": "Kain",
-              "delta": -18,
-              "rating": 1087
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kuz",
-              "delta": 35,
-              "rating": 1066
-            },
-            {
-              "name": "Dylann",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "SlayFS",
-              "delta": 30,
-              "rating": 1109
-            },
-            {
-              "name": "Brimington",
-              "delta": 31,
-              "rating": 995
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "winner": "A",
-          "at": 1796174809263,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Lowtweaker",
-              "delta": 36,
-              "rating": 1036
-            },
-            {
-              "name": "Kuz",
-              "delta": 31,
-              "rating": 1031
-            },
-            {
-              "name": "OGLee",
-              "delta": 36,
-              "rating": 1053
-            },
-            {
-              "name": "Kain",
-              "delta": 40,
-              "rating": 1105
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Nightmare",
-              "delta": -18,
-              "rating": 983
-            },
-            {
-              "name": "DougSZN",
-              "delta": -19,
-              "rating": 1057
-            },
-            {
-              "name": "SlayFS",
-              "delta": -16,
-              "rating": 1079
-            },
-            {
-              "name": "Brimington",
-              "delta": -20,
-              "rating": 964
-            }
-          ]
-        },
-        {
-          "number": 21,
-          "winner": "A",
-          "at": 1796171876471,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": 36,
-              "rating": 1035
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 42,
-              "rating": 1081
-            },
-            {
-              "name": "Ny",
-              "delta": 39,
-              "rating": 1059
-            },
-            {
-              "name": "Inspire",
-              "delta": 32,
-              "rating": 1016
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Reddaza",
-              "delta": -16,
-              "rating": 984
-            },
-            {
-              "name": "Xerxes",
-              "delta": -20,
-              "rating": 996
-            },
-            {
-              "name": "Nightmare",
-              "delta": -19,
-              "rating": 1001
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -16,
-              "rating": 983
-            }
-          ]
-        },
-        {
-          "number": 20,
-          "winner": "B",
-          "at": 1796103896941,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "The Vet",
-              "delta": -15,
-              "rating": 1075
-            },
-            {
-              "name": "Nightmare",
-              "delta": -18,
-              "rating": 1020
-            },
-            {
-              "name": "Wild420",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "cbass",
-              "delta": -19,
-              "rating": 946
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": 40,
-              "rating": 1039
-            },
-            {
-              "name": "Fen",
-              "delta": 39,
-              "rating": 1083
-            },
-            {
-              "name": "SlayFS",
-              "delta": 42,
-              "rating": 1095
-            },
-            {
-              "name": "DougSZN",
-              "delta": 46,
-              "rating": 1076
-            }
-          ]
-        },
-        {
-          "number": 19,
-          "winner": "A",
-          "at": 1796101750375,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "The Vet",
-              "delta": 36,
-              "rating": 1090
-            },
-            {
-              "name": "Nightmare",
-              "delta": 38,
-              "rating": 1038
-            },
-            {
-              "name": "DougSZN",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "SlayFS",
-              "delta": 39,
-              "rating": 1054
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": -19,
-              "rating": 1000
-            },
-            {
-              "name": "cbass",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "Wild420",
-              "delta": -16,
-              "rating": 984
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1001
-            }
-          ]
-        },
-        {
-          "number": 18,
-          "winner": "B",
-          "at": 1795843777316,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "BrooksySZN",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Washed Trav",
-              "delta": -19,
-              "rating": 961
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": -19,
-              "rating": 1045
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -18,
-              "rating": 965
-            }
-          ],
-          "teamB": [
-            {
-              "name": "The Vet",
-              "delta": 37,
-              "rating": 1053
-            },
-            {
-              "name": "SlayFS",
-              "delta": 31,
-              "rating": 1015
-            },
-            {
-              "name": "JAYDREAMZ",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 31,
-              "rating": 1011
-            }
-          ]
-        },
-        {
-          "number": 17,
-          "winner": "A",
-          "at": 1795590316057,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "StrokelySellsSR",
-              "delta": 45,
-              "rating": 1110
-            },
-            {
-              "name": "Fen",
-              "delta": 31,
-              "rating": 1044
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 30,
-              "rating": 1064
-            },
-            {
-              "name": "Ny",
-              "delta": 36,
-              "rating": 1020
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": -20,
-              "rating": 999
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -19,
-              "rating": 1019
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -18,
-              "rating": 928
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -16,
-              "rating": 980
-            }
-          ]
-        },
-        {
-          "number": 16,
-          "winner": "B",
-          "at": 1795587744653,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Fen",
-              "delta": -17,
-              "rating": 1013
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -19,
-              "rating": 946
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -20,
-              "rating": 996
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": -15,
-              "rating": 1034
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": 40,
-              "rating": 1038
-            },
-            {
-              "name": "Lil'Ceezars",
-              "delta": 35,
-              "rating": 1019
-            },
-            {
-              "name": "StrokelySellsSR",
-              "delta": 45,
-              "rating": 1065
-            },
-            {
-              "name": "Kain",
-              "delta": 45,
-              "rating": 1065
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "winner": "B",
-          "at": 1795583742599,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": -18,
-              "rating": 998
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -17,
-              "rating": 999
-            },
-            {
-              "name": "Washed Trav",
-              "delta": -20,
-              "rating": 980
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Fen",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "StrokelySellsSR",
-              "delta": 36,
-              "rating": 1020
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 34,
-              "rating": 1049
-            },
-            {
-              "name": "Kain",
-              "delta": 37,
-              "rating": 1021
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "winner": "B",
-          "at": 1795328888760,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Ny",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Kyle",
-              "delta": -15,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Iamenemyy",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 15,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "winner": "A",
-          "at": 1795326736752,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Iamenemyy",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Connor",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Evade",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "winner": "B",
-          "at": 1795324123770,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Speiddyy",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "OGLee",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Evade",
-              "delta": -15,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": 15,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 11,
-          "winner": "B",
-          "at": 1795320198276,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "BamBam",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Esca",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Hunna",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": -14,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Gravy SZN ʕ͡ټʔ",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 10,
-          "winner": "A",
-          "at": 1795318197522,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Hunna",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Gravy SZN ʕ͡ټʔ",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "BamBam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Esca",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Connor",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 9,
-          "winner": "B",
-          "at": 1795316283278,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Senz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Hunna",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Esca",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Gravy SZN ʕ͡ټʔ",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1795308289854,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Palsy",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "cbass",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bruce",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "winner": "B",
-          "at": 1795305664108,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "The Vet",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "A",
-          "at": 1795302521451,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "007 Quay",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "MaRsH313",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1795295208559,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Bruce",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "B",
-          "at": 1795292531444,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bruce",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "winner": "A",
-          "at": 1794715962669,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Lil'Ceezars",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": -17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "A",
-          "at": 1794713175434,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "vis",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "B",
-          "at": 1794710179479,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "The Vet",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "B",
-          "at": 1794707727200,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "The Vet",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Former member",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Speiddyy",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "OGLee",
-              "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "A",
-          "at": 1794634270033,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Freaky",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1794020878174,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "ScorpZ III",
-              "delta": 14,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": -14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1794020872199,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ScorpZ III",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "winner": "A",
-          "at": 1793762407357,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Crazed",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Outlaw",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Washed",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "A",
-          "at": 1793759796899,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Washed",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Outlaw",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "BlackRose_Akuma",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "A",
-          "at": 1793757448347,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Former member",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 14,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Reaper",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Divi",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Washed",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "A",
-          "at": 1793757443239,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Former member",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Reaper",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Divi",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Washed",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "B",
-          "at": 1793578885746,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "MoistQuackers",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Faker (Bottzy)",
-              "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1793059144112,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Kyle",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "NovaSZN",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Racist Guy Marv",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "YoungIceVanilla",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1793056978049,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Former member",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Divi",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "Former member",
-              "delta": 14,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 14,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kyle",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -14,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": -14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1793056971854,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Former member",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Divi",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Former member",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kyle",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "B",
-          "at": 1792800261736,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "StrokelySellsSR",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Lil'Ceezars",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bis",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Ny",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Zech",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "The Vet",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Skittles",
-              "delta": 16,
-              "rating": null
             }
           ]
         }
@@ -12607,16 +12607,16 @@
         "player"
       ]
     },
-    "5bf7b0bb722756d62fd0": {
+    "62d8fb2a2a45e5404fe2": {
       "team": "car",
-      "name": "Zuko",
+      "name": "007 Quay",
       "roles": [
         "player"
       ]
     },
-    "62d8fb2a2a45e5404fe2": {
+    "5bf7b0bb722756d62fd0": {
       "team": "car",
-      "name": "007 Quay",
+      "name": "Zuko",
       "roles": [
         "player"
       ]
@@ -12630,6 +12630,13 @@
         "gm"
       ]
     },
+    "2157bbb040dac182dbb8": {
+      "team": "syr",
+      "name": "Nitsua",
+      "roles": [
+        "player"
+      ]
+    },
     "8e3cfea2d2f5ec7336e3": {
       "team": "syr",
       "name": "Crouse",
@@ -12640,13 +12647,6 @@
     "498e3024effcd57afd25": {
       "team": "syr",
       "name": "Loyal",
-      "roles": [
-        "player"
-      ]
-    },
-    "2157bbb040dac182dbb8": {
-      "team": "syr",
-      "name": "The Vet",
       "roles": [
         "player"
       ]
@@ -12733,6 +12733,13 @@
         "gm"
       ]
     },
+    "ffd5ab606f8755b6e355": {
+      "team": "ccc",
+      "name": "Freaky",
+      "roles": [
+        "player"
+      ]
+    },
     "3d0ef410f719125d2a0f": {
       "team": "ccc",
       "name": "BamBam",
@@ -12743,13 +12750,6 @@
     "54bf4a99ce7b4e726eb6": {
       "team": "ccc",
       "name": "Crazed",
-      "roles": [
-        "player"
-      ]
-    },
-    "ffd5ab606f8755b6e355": {
-      "team": "ccc",
-      "name": "Freaky",
       "roles": [
         "player"
       ]
@@ -12950,13 +12950,6 @@
         "gm"
       ]
     },
-    "5ccc1b9b1c54bdee1b77": {
-      "team": "kck",
-      "name": "cbass",
-      "roles": [
-        "player"
-      ]
-    },
     "130a45caeccd90e189b1": {
       "team": "kck",
       "name": "Senz",
@@ -12967,6 +12960,13 @@
     "a2a68018498db6357f09": {
       "team": "kck",
       "name": "MaRsH313",
+      "roles": [
+        "player"
+      ]
+    },
+    "5ccc1b9b1c54bdee1b77": {
+      "team": "kck",
+      "name": "cbass",
       "roles": [
         "player"
       ]
@@ -13024,16 +13024,16 @@
         "player"
       ]
     },
-    "d917fafee7d5e1d39edf": {
+    "b1bdf118360ab3670cd5": {
       "team": "mis",
-      "name": "ImAkaii",
+      "name": "Racist Guy Marv",
       "roles": [
         "player"
       ]
     },
-    "b1bdf118360ab3670cd5": {
+    "d917fafee7d5e1d39edf": {
       "team": "mis",
-      "name": "Racist Guy Marv",
+      "name": "ImAkaii",
       "roles": [
         "player"
       ]
@@ -13054,76 +13054,22 @@
         "player"
       ]
     },
-    "df0a34573922bbc62467": {
-      "team": "omh",
-      "name": "Tactical Reaper",
-      "roles": [
-        "player"
-      ]
-    },
     "fb185ee08814ed68a4a9": {
       "team": "omh",
       "name": "Gutta",
       "roles": [
         "player"
       ]
+    },
+    "df0a34573922bbc62467": {
+      "team": "omh",
+      "name": "Tactical Reaper",
+      "roles": [
+        "player"
+      ]
     }
   },
   "players": [
-    {
-      "slug": "xerxes",
-      "name": "Xerxes",
-      "discordId": "1028141588641239110",
-      "avatar": "https://cdn.discordapp.com/avatars/1028141588641239110/3e06696ee8872a8c03967b3fc84c9bff.png?size=128",
-      "team": "atl",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Xerxes",
-      "gamertagSource": "name",
-      "kd": "1.11",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.11",
-            "kpm": "22.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "ATL",
-              "kd": "1.11",
-              "kpm": "22.8",
-              "maps": 4
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.05",
-            "kpm": "21.1",
-            "maps": 7
-          },
-          "seasons": [
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "CAR",
-              "kd": "1.05",
-              "kpm": "21.1",
-              "maps": 7
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
     {
       "slug": "zaazaa",
       "name": "ZaaZaa",
@@ -13186,6 +13132,60 @@
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "xerxes",
+      "name": "Xerxes",
+      "discordId": "1028141588641239110",
+      "avatar": "https://cdn.discordapp.com/avatars/1028141588641239110/3e06696ee8872a8c03967b3fc84c9bff.png?size=128",
+      "team": "atl",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Xerxes",
+      "gamertagSource": "name",
+      "kd": "1.11",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.11",
+            "kpm": "22.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "ATL",
+              "kd": "1.11",
+              "kpm": "22.8",
+              "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.05",
+            "kpm": "21.1",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "CAR",
+              "kd": "1.05",
+              "kpm": "21.1",
+              "maps": 7
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -13341,6 +13341,19 @@
       "dropStaff": true
     },
     {
+      "slug": "007-quay",
+      "name": "007 Quay",
+      "discordId": "370917192738537472",
+      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
+      "team": "car",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "zuko",
       "name": "Zuko",
       "discordId": "1328219896609243253",
@@ -13354,15 +13367,64 @@
       "dropStaff": true
     },
     {
-      "slug": "007-quay",
-      "name": "007 Quay",
-      "discordId": "370917192738537472",
-      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
-      "team": "car",
+      "slug": "nitsua",
+      "name": "Nitsua",
+      "discordId": "1478045570206666925",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=128",
+      "team": "syr",
       "roles": [
         "player"
       ],
-      "rank": "Amethyst",
+      "rank": "Kyanite",
+      "gamertag": "Nitsua",
+      "gamertagSource": "linked",
+      "kd": "0.83",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.83",
+            "kpm": "18.0",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.83",
+              "kpm": "18.0",
+              "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.27",
+            "kpm": "23.7",
+            "maps": 38
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.31",
+              "kpm": "23.6",
+              "maps": 29
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.16",
+              "kpm": "24.0",
+              "maps": 9
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -13485,68 +13547,6 @@
               "kd": "1.25",
               "kpm": "23.4",
               "maps": 28
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "the-vet",
-      "name": "The Vet",
-      "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=128",
-      "team": "syr",
-      "roles": [
-        "player"
-      ],
-      "rank": "Kyanite",
-      "gamertag": "Nitsua",
-      "gamertagSource": "linked",
-      "kd": "0.83",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.83",
-            "kpm": "18.0",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SYR",
-              "kd": "0.83",
-              "kpm": "18.0",
-              "maps": 3
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.27",
-            "kpm": "23.7",
-            "maps": 38
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.31",
-              "kpm": "23.6",
-              "maps": 29
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.16",
-              "kpm": "24.0",
-              "maps": 9
             }
           ]
         }
@@ -13944,6 +13944,68 @@
       "dropStaff": true
     },
     {
+      "slug": "freaky",
+      "name": "Freaky",
+      "discordId": "356468471669719041",
+      "avatar": "https://cdn.discordapp.com/avatars/356468471669719041/5f3e147776174f5dd0ae09a81241b216.png?size=128",
+      "team": "ccc",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Freaky",
+      "gamertagSource": "name",
+      "kd": "0.97",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.97",
+            "kpm": "18.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CCC",
+              "kd": "0.97",
+              "kpm": "18.7",
+              "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.26",
+            "kpm": "22.3",
+            "maps": 13
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "ATL",
+              "kd": "1.22",
+              "kpm": "21.8",
+              "maps": 5
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SFS",
+              "kd": "1.28",
+              "kpm": "22.6",
+              "maps": 8
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "bambam",
       "name": "BamBam",
       "discordId": "313830004301496320",
@@ -14062,68 +14124,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "freaky",
-      "name": "Freaky",
-      "discordId": "356468471669719041",
-      "avatar": "https://cdn.discordapp.com/avatars/356468471669719041/5f3e147776174f5dd0ae09a81241b216.png?size=128",
-      "team": "ccc",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Freaky",
-      "gamertagSource": "name",
-      "kd": "0.97",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.97",
-            "kpm": "18.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CCC",
-              "kd": "0.97",
-              "kpm": "18.7",
-              "maps": 3
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.26",
-            "kpm": "22.3",
-            "maps": 13
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "ATL",
-              "kd": "1.22",
-              "kpm": "21.8",
-              "maps": 5
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SFS",
-              "kd": "1.28",
-              "kpm": "22.6",
-              "maps": 8
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -14280,19 +14280,6 @@
       "dropStaff": true
     },
     {
-      "slug": "g-ter",
-      "name": "g-ter",
-      "discordId": "599477244595011587",
-      "avatar": "https://cdn.discordapp.com/avatars/599477244595011587/6af65662babc5e27d7696eecc4ded2db.png?size=128",
-      "team": "hal",
-      "roles": [
-        "player"
-      ],
-      "rank": "Kyanite",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "rynorh",
       "name": "RynoRH",
       "discordId": "863446447386263552",
@@ -14304,6 +14291,19 @@
       ],
       "rank": "Amethyst",
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "g-ter",
+      "name": "g-ter",
+      "discordId": "599477244595011587",
+      "avatar": "https://cdn.discordapp.com/avatars/599477244595011587/6af65662babc5e27d7696eecc4ded2db.png?size=128",
+      "team": "hal",
+      "roles": [
+        "player"
+      ],
+      "rank": "Kyanite",
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -15082,39 +15082,29 @@
       "dropStaff": true
     },
     {
-      "slug": "sac",
-      "name": "Sac",
-      "discordId": "254802810565033985",
-      "avatar": "https://cdn.discordapp.com/avatars/254802810565033985/91c4d1a0504e4ee844614ce269457534.png?size=128",
+      "slug": "senz",
+      "name": "Senz",
+      "discordId": "1569194325185794134",
+      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/80701f3ea5a19587afaeaa9a9471a0e7.png?size=128",
       "team": "kck",
       "roles": [
-        "player",
-        "gm"
+        "player"
+      ],
+      "rank": "Amber",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "marsh313",
+      "name": "MaRsH313",
+      "discordId": "756741750130999347",
+      "avatar": "https://cdn.discordapp.com/avatars/756741750130999347/df338521673c26935911fd42a0f010b4.png?size=128",
+      "team": "kck",
+      "roles": [
+        "player"
       ],
       "rank": "Ruby",
-      "gamertag": "Sac",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.15",
-            "kpm": "15.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "KCK",
-              "kd": "1.15",
-              "kpm": "15.7",
-              "maps": 3
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -15172,29 +15162,39 @@
       "dropStaff": true
     },
     {
-      "slug": "senz",
-      "name": "Senz",
-      "discordId": "1569194325185794134",
-      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/80701f3ea5a19587afaeaa9a9471a0e7.png?size=128",
+      "slug": "sac",
+      "name": "Sac",
+      "discordId": "254802810565033985",
+      "avatar": "https://cdn.discordapp.com/avatars/254802810565033985/91c4d1a0504e4ee844614ce269457534.png?size=128",
       "team": "kck",
       "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "marsh313",
-      "name": "MaRsH313",
-      "discordId": "756741750130999347",
-      "avatar": "https://cdn.discordapp.com/avatars/756741750130999347/df338521673c26935911fd42a0f010b4.png?size=128",
-      "team": "kck",
-      "roles": [
-        "player"
+        "player",
+        "gm"
       ],
       "rank": "Ruby",
-      "dropGm": true,
+      "gamertag": "Sac",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.15",
+            "kpm": "15.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "KCK",
+              "kd": "1.15",
+              "kpm": "15.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
       "dropStaff": true
     },
     {
@@ -15406,42 +15406,6 @@
       "dropStaff": true
     },
     {
-      "slug": "imakaii",
-      "name": "ImAkaii",
-      "discordId": "337302609910038539",
-      "avatar": "https://cdn.discordapp.com/avatars/337302609910038539/17a299d9fcbb3e98c6b4b3c5c4778ca7.png?size=128",
-      "team": "mis",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "ImAkaii",
-      "gamertagSource": "name",
-      "kd": "1.54",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.54",
-            "kpm": "25.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "MIS",
-              "kd": "1.54",
-              "kpm": "25.7",
-              "maps": 3
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "racist-guy-marv",
       "name": "Racist Guy Marv",
       "discordId": "396870132460290068",
@@ -15478,6 +15442,42 @@
       "dropStaff": true
     },
     {
+      "slug": "imakaii",
+      "name": "ImAkaii",
+      "discordId": "337302609910038539",
+      "avatar": "https://cdn.discordapp.com/avatars/337302609910038539/17a299d9fcbb3e98c6b4b3c5c4778ca7.png?size=128",
+      "team": "mis",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
+      "gamertag": "ImAkaii",
+      "gamertagSource": "name",
+      "kd": "1.54",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.54",
+            "kpm": "25.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "1.54",
+              "kpm": "25.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "shooter",
       "name": "shooter",
       "discordId": "902157908580634645",
@@ -15489,6 +15489,55 @@
       ],
       "rank": "Ruby",
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "revert",
+      "name": "Revert",
+      "discordId": "1522443650070483104",
+      "avatar": "https://cdn.discordapp.com/avatars/1522443650070483104/e495cd3f69d4413dd8ae9cf786ca7263.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "gutta",
+      "name": "Gutta",
+      "discordId": "819030003832193024",
+      "avatar": "https://cdn.discordapp.com/avatars/819030003832193024/9e59bc112e58111f94921eeba92f1a0c.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
+      "gamertag": "Gutta",
+      "gamertagSource": "name",
+      "kd": "1.06",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.06",
+            "kpm": "18.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "1.06",
+              "kpm": "18.7",
+              "maps": 3
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -15547,19 +15596,6 @@
       "dropStaff": true
     },
     {
-      "slug": "revert",
-      "name": "Revert",
-      "discordId": "1522443650070483104",
-      "avatar": "https://cdn.discordapp.com/avatars/1522443650070483104/e495cd3f69d4413dd8ae9cf786ca7263.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "tactical-reaper",
       "name": "Tactical Reaper",
       "discordId": "1102674540439539715",
@@ -15595,40 +15631,83 @@
       "dropStaff": true
     },
     {
-      "slug": "gutta",
-      "name": "Gutta",
-      "discordId": "819030003832193024",
-      "avatar": "https://cdn.discordapp.com/avatars/819030003832193024/9e59bc112e58111f94921eeba92f1a0c.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Gutta",
+      "slug": "faker-bottzy",
+      "name": "Faker (Bottzy)",
+      "discordId": "1069726280645353523",
+      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
+    },
+    {
+      "slug": "2nasty",
+      "name": "2Nasty 🏅",
+      "discordId": "566531015980351499",
+      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "2Nasty 🏅",
       "gamertagSource": "name",
-      "kd": "1.06",
+      "kd": "0.93",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.06",
-            "kpm": "18.7",
-            "maps": 3
+            "kd": "0.93",
+            "kpm": "20.5",
+            "maps": 4
           },
           "seasons": [
             {
-              "name": "SZN X Academy",
+              "name": "SZN X Premier",
               "current": true,
-              "team": "OMH",
-              "kd": "1.06",
-              "kpm": "18.7",
+              "team": "SFS",
+              "kd": "0.93",
+              "kpm": "20.5",
+              "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.13",
+            "kpm": "21.7",
+            "maps": 38
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SFS",
+              "kd": "1.13",
+              "kpm": "21.7",
+              "maps": 35
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "CAR",
+              "kd": "1.12",
+              "kpm": "21.7",
               "maps": 3
             }
           ]
         }
-      ],
-      "dropGm": true,
-      "dropStaff": true
+      ]
+    },
+    {
+      "slug": "kain",
+      "name": "Kain",
+      "discordId": "450198298888896512",
+      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "zech",
@@ -15669,26 +15748,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "kain",
-      "name": "Kain",
-      "discordId": "450198298888896512",
-      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
-    },
-    {
-      "slug": "faker-bottzy",
-      "name": "Faker (Bottzy)",
-      "discordId": "1069726280645353523",
-      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "zay",
@@ -15906,65 +15965,6 @@
       "rank": "Amber"
     },
     {
-      "slug": "2nasty",
-      "name": "2Nasty 🏅",
-      "discordId": "566531015980351499",
-      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "2Nasty 🏅",
-      "gamertagSource": "name",
-      "kd": "0.93",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.93",
-            "kpm": "20.5",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS",
-              "kd": "0.93",
-              "kpm": "20.5",
-              "maps": 4
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.13",
-            "kpm": "21.7",
-            "maps": 38
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SFS",
-              "kd": "1.13",
-              "kpm": "21.7",
-              "maps": 35
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "CAR",
-              "kd": "1.12",
-              "kpm": "21.7",
-              "maps": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "pollo",
       "name": "Pollo",
       "discordId": "455475819998085130",
@@ -16100,6 +16100,38 @@
       "rank": "Ruby"
     },
     {
+      "slug": "reaper",
+      "name": "Reaper",
+      "discordId": "692365838141095966",
+      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Reaper",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "20.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "1.09",
+              "kpm": "20.8",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "connor",
       "name": "Connor",
       "discordId": "1572037258264059935",
@@ -16200,38 +16232,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
-    },
-    {
-      "slug": "reaper",
-      "name": "Reaper",
-      "discordId": "692365838141095966",
-      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Reaper",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.09",
-            "kpm": "20.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "PIT",
-              "kd": "1.09",
-              "kpm": "20.8",
-              "maps": 4
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "253-2",
