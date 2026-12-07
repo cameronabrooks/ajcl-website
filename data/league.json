@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796680782495,
+  "generatedAt": 1796680909100,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -619,7 +619,7 @@
         "players": [
           "Reaper",
           "SlayFS",
-          "Tactical Reaper"
+          "Tac Reaper"
         ],
         "nonPlaying": [],
         "kd": {
@@ -627,11 +627,11 @@
         },
         "ranks": {
           "SlayFS": "Amber",
-          "Tactical Reaper": "Ruby",
+          "Tac Reaper": "Ruby",
           "Reaper": "Ruby"
         },
         "links": {
-          "Tactical Reaper": "tactical-reaper",
+          "Tac Reaper": "tac-reaper",
           "Reaper": "reaper",
           "SlayFS": "slayfs"
         }
@@ -7789,7 +7789,7 @@
           "streak": -2
         },
         {
-          "name": "Tactical Reaper",
+          "name": "Tac Reaper",
           "rank": "Ruby",
           "rating": 999,
           "wins": 1,
@@ -7944,7 +7944,7 @@
               "rating": 1155
             },
             {
-              "name": "Tactical Reaper",
+              "name": "Tac Reaper",
               "delta": 30,
               "rating": 999
             }
@@ -8134,7 +8134,7 @@
               "rating": 1011
             },
             {
-              "name": "Tactical Reaper",
+              "name": "Tac Reaper",
               "delta": -16,
               "rating": 969
             },
@@ -8421,7 +8421,7 @@
               "rating": 1012
             },
             {
-              "name": "Tactical Reaper",
+              "name": "Tac Reaper",
               "delta": -15,
               "rating": 985
             }
@@ -13277,7 +13277,7 @@
     "StrokelySellsSR",
     "Stxhtic",
     "Sumo",
-    "Tactical Reaper",
+    "Tac Reaper",
     "Tanji",
     "Tekksal",
     "Teo",
@@ -14005,7 +14005,7 @@
     },
     "df0a34573922bbc62467": {
       "team": "omh",
-      "name": "Tactical Reaper",
+      "name": "Tac Reaper",
       "roles": [
         "player"
       ]
@@ -17030,8 +17030,8 @@
       "dropStaff": true
     },
     {
-      "slug": "tactical-reaper",
-      "name": "Tactical Reaper",
+      "slug": "tac-reaper",
+      "name": "Tac Reaper",
       "discordId": "1102674540439539715",
       "avatar": "https://cdn.discordapp.com/avatars/1102674540439539715/d432d36a9475eecb35f9c4be1119667c.png?size=128",
       "team": "omh",
@@ -17039,7 +17039,7 @@
         "player"
       ],
       "rank": "Ruby",
-      "gamertag": "Tactical Reaper",
+      "gamertag": "Tac Reaper",
       "gamertagSource": "name",
       "games": [
         {
