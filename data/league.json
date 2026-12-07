@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796646024314,
+  "generatedAt": 1796648450829,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6060,80 +6060,144 @@
       "division": "Premier",
       "home": "syr",
       "away": "atl",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Premier::1185792938761007216-1274921891169308783",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Premier",
       "home": "sfs",
       "away": "car",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Premier::1103093874668339222-1103093926061166653",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Premier",
       "home": "tor",
       "away": "ccc",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Premier::1069798029290389645-1573849123738615848",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Premier",
       "home": "hal",
       "away": "sln",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Premier::1185792927235047524-1362952070021251102",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Academy",
       "home": "nor",
       "away": "ros",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Academy::1103093877633712198-1309752190578982932",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Academy",
       "home": "kck",
       "away": "lex",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Academy::1103093920570810389-1141495563888627722",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Academy",
       "home": "mis",
       "away": "mrd",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Academy::1072357094411485186-1103092820690092112",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 2,
       "division": "Academy",
       "home": "omh",
       "away": "pit",
-      "status": "upcoming",
+      "status": "unscheduled",
       "time": null,
       "result": null,
-      "deadline": 1796878799000
+      "deadline": 1796878799000,
+      "key": "Academy::1103094404593491988-1185796369496162314",
+      "sideA": "home",
+      "sched": {
+        "status": "awaiting_schedule",
+        "deadline": 1796878799000,
+        "proposal": null,
+        "sidesSet": false
+      }
     },
     {
       "week": 3,
