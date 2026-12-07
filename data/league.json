@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796627579494,
+  "generatedAt": 1796629277635,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -276,8 +276,6 @@
         "coaches": [],
         "players": [
           "BrooksySZN",
-          "Hunna",
-          "Luke",
           "Zylixz"
         ],
         "nonPlaying": [],
@@ -287,14 +285,10 @@
         },
         "ranks": {
           "Zylixz": "Kyanite",
-          "Luke": "Amethyst",
-          "Hunna": "Amethyst",
           "BrooksySZN": "Amethyst"
         },
         "links": {
-          "Luke": "luke",
           "Zylixz": "zylixz",
-          "Hunna": "hunna",
           "BrooksySZN": "brooksyszn"
         }
       },
@@ -13686,20 +13680,6 @@
         "gm"
       ]
     },
-    "6a5c63a901b429734107": {
-      "team": "tor",
-      "name": "Luke",
-      "roles": [
-        "player"
-      ]
-    },
-    "3aad8d4d163311f30e8e": {
-      "team": "tor",
-      "name": "Hunna",
-      "roles": [
-        "player"
-      ]
-    },
     "8973811321d65bf3b673": {
       "team": "tor",
       "name": "BrooksySZN",
@@ -15210,19 +15190,6 @@
       "dropStaff": true
     },
     {
-      "slug": "luke",
-      "name": "Luke",
-      "discordId": "179051320580243457",
-      "avatar": "https://cdn.discordapp.com/avatars/179051320580243457/9794fe2f003ac94062efaa6477e20677.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "zylixz",
       "name": "Zylixz",
       "discordId": "810269935845638174",
@@ -15275,19 +15242,6 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "hunna",
-      "name": "Hunna",
-      "discordId": "711011072382861362",
-      "avatar": "https://cdn.discordapp.com/avatars/711011072382861362/5eb7a877cdcec144f8c38ae792c2b36d.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -17248,6 +17202,16 @@
       "dropStaff": true
     },
     {
+      "slug": "luke",
+      "name": "Luke",
+      "discordId": "179051320580243457",
+      "avatar": "https://cdn.discordapp.com/avatars/179051320580243457/9794fe2f003ac94062efaa6477e20677.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
+    },
+    {
       "slug": "zech",
       "name": "Zech",
       "discordId": "373133713262903296",
@@ -17744,6 +17708,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "hunna",
+      "name": "Hunna",
+      "discordId": "711011072382861362",
+      "avatar": "https://cdn.discordapp.com/avatars/711011072382861362/5eb7a877cdcec144f8c38ae792c2b36d.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "pollo",
