@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796618425439,
+  "generatedAt": 1796618471156,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -91,6 +91,9 @@
           "Zuko"
         ],
         "nonPlaying": [],
+        "kd": {
+          "Lil'Ceezars": "1.14"
+        },
         "ranks": {
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
@@ -165,8 +168,7 @@
         "nonPlaying": [],
         "kd": {
           "Primo": "0.92",
-          "Spyder": "1.10",
-          "KJ": "0.79"
+          "Spyder": "1.10"
         },
         "ranks": {
           "Lux": "Kyanite",
@@ -201,11 +203,6 @@
           "vis"
         ],
         "nonPlaying": [],
-        "kd": {
-          "MoonerTheAlcoholic": "0.72",
-          "vis": "0.75",
-          "ilikefeet": "0.77"
-        },
         "ranks": {
           "MoonerTheAlcoholic": "Kyanite",
           "vis": "Amethyst",
@@ -311,6 +308,12 @@
           "RynoRH"
         ],
         "nonPlaying": [],
+        "kd": {
+          "RynoRH": "1.24",
+          "Bis": "0.87",
+          "g-ter": "1.34",
+          "MoistQuackers": "0.98"
+        },
         "ranks": {
           "RynoRH": "Amethyst",
           "Bis": "Amethyst",
@@ -543,7 +546,7 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Twizz": "0.92"
+          "Twizz": "1.12"
         },
         "ranks": {
           "Twizz": "Amber",
@@ -13532,7 +13535,26 @@
       "rank": "Kyanite",
       "gamertag": "ceez",
       "gamertagSource": "linked",
+      "kd": "1.14",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.14",
+            "kpm": "25.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR",
+              "kd": "1.14",
+              "kpm": "25.8",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -13975,29 +13997,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "gamertag": "KJ",
-      "gamertagSource": "name",
-      "kd": "0.79",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.79",
-            "kpm": "16.5",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SLN",
-              "kd": "0.79",
-              "kpm": "16.5",
-              "maps": 4
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -14026,26 +14025,7 @@
       "rank": "Kyanite",
       "gamertag": "MoonerTheAlcoholic",
       "gamertagSource": "name",
-      "kd": "0.72",
       "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.72",
-            "kpm": "16.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS",
-              "kd": "0.72",
-              "kpm": "16.8",
-              "maps": 4
-            }
-          ]
-        },
         {
           "game": "BO7",
           "total": {
@@ -14088,26 +14068,7 @@
       "rank": "Amethyst",
       "gamertag": "vis",
       "gamertagSource": "name",
-      "kd": "0.75",
       "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.75",
-            "kpm": "17.3",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS",
-              "kd": "0.75",
-              "kpm": "17.3",
-              "maps": 4
-            }
-          ]
-        },
         {
           "game": "BO7",
           "total": {
@@ -14140,29 +14101,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "gamertag": "ilikefeet",
-      "gamertagSource": "name",
-      "kd": "0.77",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.77",
-            "kpm": "18.0",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS",
-              "kd": "0.77",
-              "kpm": "18.0",
-              "maps": 4
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -14514,7 +14452,26 @@
       "rank": "Amethyst",
       "gamertag": "Bis",
       "gamertagSource": "name",
+      "kd": "0.87",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.87",
+            "kpm": "16.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "HAL",
+              "kd": "0.87",
+              "kpm": "16.8",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -14547,6 +14504,29 @@
         "player"
       ],
       "rank": "Kyanite",
+      "gamertag": "g-ter",
+      "gamertagSource": "name",
+      "kd": "1.34",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.34",
+            "kpm": "24.5",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "HAL",
+              "kd": "1.34",
+              "kpm": "24.5",
+              "maps": 4
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -14561,6 +14541,29 @@
         "gm"
       ],
       "rank": "Amethyst",
+      "gamertag": "RynoRH",
+      "gamertagSource": "name",
+      "kd": "1.24",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.24",
+            "kpm": "23.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "HAL",
+              "kd": "1.24",
+              "kpm": "23.0",
+              "maps": 4
+            }
+          ]
+        }
+      ],
       "dropGm": false,
       "dropStaff": true
     },
@@ -14574,6 +14577,29 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "MoistQuackers",
+      "gamertagSource": "name",
+      "kd": "0.98",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.98",
+            "kpm": "19.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "HAL",
+              "kd": "0.98",
+              "kpm": "19.8",
+              "maps": 4
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -15551,24 +15577,16 @@
       "rank": "Amber",
       "gamertag": "Twizz",
       "gamertagSource": "name",
-      "kd": "0.92",
+      "kd": "1.12",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.92",
-            "kpm": "18.1",
-            "maps": 9
+            "kd": "1.12",
+            "kpm": "20.4",
+            "maps": 5
           },
           "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.71",
-              "kpm": "15.3",
-              "maps": 4
-            },
             {
               "name": "SZN X Academy",
               "current": true,
@@ -16174,23 +16192,23 @@
       "rank": "Amethyst",
       "gamertag": "2Nasty 🏅",
       "gamertagSource": "name",
-      "kd": "0.93",
+      "kd": "0.91",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.93",
-            "kpm": "20.5",
-            "maps": 4
+            "kd": "0.91",
+            "kpm": "19.5",
+            "maps": 8
           },
           "seasons": [
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "SFS",
-              "kd": "0.93",
-              "kpm": "20.5",
-              "maps": 4
+              "team": "SFS / CAR",
+              "kd": "0.91",
+              "kpm": "19.5",
+              "maps": 8
             }
           ]
         },
