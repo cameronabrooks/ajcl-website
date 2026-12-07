@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796648450829,
+  "generatedAt": 1796654523748,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -547,26 +547,22 @@
         "players": [
           "AlwaysOnMyDick",
           "Brimington",
-          "Pizz",
           "Twizz"
         ],
         "nonPlaying": [],
         "kd": {
           "Twizz": "0.92",
           "Brimington": "0.86",
-          "AlwaysOnMyDick": "1.28",
-          "Pizz": "0.74"
+          "AlwaysOnMyDick": "1.28"
         },
         "ranks": {
           "Twizz": "Amber",
           "Brimington": "Ruby",
-          "AlwaysOnMyDick": "Amber",
-          "Pizz": "Ruby"
+          "AlwaysOnMyDick": "Amber"
         },
         "links": {
           "Brimington": "brimington",
           "AlwaysOnMyDick": "alwaysonmydick",
-          "Pizz": "pizz",
           "Twizz": "twizz"
         }
       },
@@ -13968,13 +13964,6 @@
         "player"
       ]
     },
-    "00e5776d8ebd67070622": {
-      "team": "pit",
-      "name": "Pizz",
-      "roles": [
-        "player"
-      ]
-    },
     "42aa69d5aa2d0882d849": {
       "team": "mis",
       "name": "shooter",
@@ -16803,60 +16792,6 @@
       "dropStaff": true
     },
     {
-      "slug": "pizz",
-      "name": "Pizz",
-      "discordId": "462652116666941482",
-      "avatar": "https://cdn.discordapp.com/avatars/462652116666941482/c6a4480021921fbaef3434ca026992e6.png?size=128",
-      "team": "pit",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Pizz",
-      "gamertagSource": "linked",
-      "kd": "0.74",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.74",
-            "kpm": "12.4",
-            "maps": 5
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "PIT",
-              "kd": "0.74",
-              "kpm": "12.4",
-              "maps": 5
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.66",
-            "kpm": "12.9",
-            "maps": 30
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "CHP",
-              "kd": "0.66",
-              "kpm": "12.9",
-              "maps": 30
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "twizz",
       "name": "Twizz",
       "discordId": "1394934722940899378",
@@ -17569,6 +17504,57 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
+    },
+    {
+      "slug": "pizz",
+      "name": "Pizz",
+      "discordId": "462652116666941482",
+      "avatar": "https://cdn.discordapp.com/avatars/462652116666941482/c6a4480021921fbaef3434ca026992e6.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Pizz",
+      "gamertagSource": "linked",
+      "kd": "0.74",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.74",
+            "kpm": "12.4",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "PIT",
+              "kd": "0.74",
+              "kpm": "12.4",
+              "maps": 5
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.66",
+            "kpm": "12.9",
+            "maps": 30
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CHP",
+              "kd": "0.66",
+              "kpm": "12.9",
+              "maps": 30
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "tuba",
