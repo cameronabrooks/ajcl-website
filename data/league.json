@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796619682887,
+  "generatedAt": 1796619797959,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7546,2623 +7546,8 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "academy-8s-queue",
-      "name": "Academy 8s Queue",
-      "legacy": false,
-      "players": [
-        {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1858,
-          "wins": 19,
-          "losses": 7,
-          "winPct": 73.1,
-          "streak": 6
-        },
-        {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1509,
-          "wins": 14,
-          "losses": 14,
-          "winPct": 50,
-          "streak": 3
-        },
-        {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1313,
-          "wins": 14,
-          "losses": 9,
-          "winPct": 60.9,
-          "streak": 1
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1293,
-          "wins": 12,
-          "losses": 13,
-          "winPct": 48,
-          "streak": -1
-        },
-        {
-          "name": "AlwaysOnMyDick",
-          "rank": "Amber",
-          "rating": 1242,
-          "wins": 10,
-          "losses": 5,
-          "winPct": 66.7,
-          "streak": 1
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1182,
-          "wins": 6,
-          "losses": 1,
-          "winPct": 85.7,
-          "streak": 3
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1163,
-          "wins": 8,
-          "losses": 3,
-          "winPct": 72.7,
-          "streak": 3
-        },
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1106,
-          "wins": 5,
-          "losses": 4,
-          "winPct": 55.6,
-          "streak": -4
-        },
-        {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 1105,
-          "wins": 5,
-          "losses": 3,
-          "winPct": 62.5,
-          "streak": 3
-        },
-        {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 1055,
-          "wins": 4,
-          "losses": 6,
-          "winPct": 40,
-          "streak": -1
-        },
-        {
-          "name": "Palsy",
-          "rank": "Ruby",
-          "rating": 1043,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": 1
-        },
-        {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 1037,
-          "wins": 6,
-          "losses": 6,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "BooshDaGoat",
-          "rank": "Ruby",
-          "rating": 1033,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "Revert",
-          "rank": "Ruby",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Tanji",
-          "rank": "Amber",
-          "rating": 1029,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 1027,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1011,
-          "wins": 9,
-          "losses": 18,
-          "winPct": 33.3,
-          "streak": -3
-        },
-        {
-          "name": "Bruce",
-          "rank": "Amber",
-          "rating": 1011,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 1006,
-          "wins": 7,
-          "losses": 6,
-          "winPct": 53.8,
-          "streak": -2
-        },
-        {
-          "name": "Kib",
-          "rank": "Amber",
-          "rating": 1003,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -1
-        },
-        {
-          "name": "Divi",
-          "rank": "Ruby",
-          "rating": 1001,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 999,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": -1
-        },
-        {
-          "name": "shooter",
-          "rank": "Ruby",
-          "rating": 998,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": -1
-        },
-        {
-          "name": "ZEUS",
-          "rank": "Ruby",
-          "rating": 994,
-          "wins": 7,
-          "losses": 10,
-          "winPct": 41.2,
-          "streak": 1
-        },
-        {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 994,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 987,
-          "wins": 3,
-          "losses": 4,
-          "winPct": 42.9,
-          "streak": -4
-        },
-        {
-          "name": "Reaper",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Sac",
-          "rank": "Ruby",
-          "rating": 982,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "PluWitDaFlu",
-          "rank": "Amber",
-          "rating": 980,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Esca",
-          "rank": "Amethyst",
-          "rating": 969,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": 0
-        },
-        {
-          "name": "Tactical Reaper",
-          "rank": "Ruby",
-          "rating": 969,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": -2
-        },
-        {
-          "name": "JAYDREAMZ",
-          "rank": "Ruby",
-          "rating": 967,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": -2
-        },
-        {
-          "name": "Twizz",
-          "rank": "Amber",
-          "rating": 927,
-          "wins": 2,
-          "losses": 6,
-          "winPct": 25,
-          "streak": -4
-        },
-        {
-          "name": "Pizz",
-          "rank": "Ruby",
-          "rating": 860,
-          "wins": 1,
-          "losses": 9,
-          "winPct": 10,
-          "streak": -7
-        }
-      ],
-      "results": [
-        {
-          "number": 42,
-          "winner": "A",
-          "at": 1796610360720,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 64,
-              "rating": 1858
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 37,
-              "rating": 1037
-            },
-            {
-              "name": "Kain",
-              "delta": 50,
-              "rating": 1509
-            },
-            {
-              "name": "ZEUS",
-              "delta": 38,
-              "rating": 994
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kib",
-              "delta": -16,
-              "rating": 1003
-            },
-            {
-              "name": "Racist Guy Marv",
-              "delta": -20,
-              "rating": 1006
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1293
-            },
-            {
-              "name": "Reaper",
-              "delta": -16,
-              "rating": 984
-            }
-          ]
-        },
-        {
-          "number": 41,
-          "winner": "A",
-          "at": 1796608350600,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 54,
-              "rating": 1795
-            },
-            {
-              "name": "Kib",
-              "delta": 36,
-              "rating": 1019
-            },
-            {
-              "name": "Kain",
-              "delta": 42,
-              "rating": 1459
-            },
-            {
-              "name": "Revert",
-              "delta": 32,
-              "rating": 1032
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": -20,
-              "rating": 1026
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -17,
-              "rating": 1000
-            },
-            {
-              "name": "ZEUS",
-              "delta": -20,
-              "rating": 956
-            },
-            {
-              "name": "Bandit",
-              "delta": -17,
-              "rating": 1055
-            }
-          ]
-        },
-        {
-          "number": 40,
-          "winner": "B",
-          "at": 1796603685888,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": -18,
-              "rating": 1106
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 1011
-            },
-            {
-              "name": "Tactical Reaper",
-              "delta": -16,
-              "rating": 969
-            },
-            {
-              "name": "Pizz",
-              "delta": -18,
-              "rating": 860
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": 35,
-              "rating": 1046
-            },
-            {
-              "name": "SlayFS",
-              "delta": 50,
-              "rating": 1741
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 32,
-              "rating": 1313
-            },
-            {
-              "name": "cbass",
-              "delta": 51,
-              "rating": 1105
-            }
-          ]
-        },
-        {
-          "number": 39,
-          "winner": "B",
-          "at": 1796600460896,
-          "byStaff": true,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Twizz",
-              "delta": -18,
-              "rating": 927
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": 1026
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1281
-            },
-            {
-              "name": "Pizz",
-              "delta": -19,
-              "rating": 878
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Senz",
-              "delta": 48,
-              "rating": 1182
-            },
-            {
-              "name": "cbass",
-              "delta": 46,
-              "rating": 1053
-            },
-            {
-              "name": "SlayFS",
-              "delta": 46,
-              "rating": 1690
-            },
-            {
-              "name": "Kain",
-              "delta": 30,
-              "rating": 1417
-            }
-          ]
-        },
-        {
-          "number": 38,
-          "winner": "A",
-          "at": 1796503204033,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": 30,
-              "rating": 1011
-            },
-            {
-              "name": "SlayFS",
-              "delta": 38,
-              "rating": 1644
-            },
-            {
-              "name": "BooshDaGoat",
-              "delta": 31,
-              "rating": 1033
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 35,
-              "rating": 1296
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -15,
-              "rating": 987
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 1042
-            },
-            {
-              "name": "Twizz",
-              "delta": -20,
-              "rating": 945
-            },
-            {
-              "name": "ZEUS",
-              "delta": -18,
-              "rating": 976
-            }
-          ]
-        },
-        {
-          "number": 37,
-          "winner": "A",
-          "at": 1796500317876,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 38,
-              "rating": 1261
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 56,
-              "rating": 1308
-            },
-            {
-              "name": "Brimington",
-              "delta": 37,
-              "rating": 1061
-            },
-            {
-              "name": "SlayFS",
-              "delta": 34,
-              "rating": 1606
-            }
-          ],
-          "teamB": [
-            {
-              "name": "BooshDaGoat",
-              "delta": -18,
-              "rating": 1002
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -20,
-              "rating": 1002
-            },
-            {
-              "name": "Racist Guy Marv",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "ZEUS",
-              "delta": -18,
-              "rating": 994
-            }
-          ]
-        },
-        {
-          "number": 36,
-          "winner": "A",
-          "at": 1796361361485,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": 32,
-              "rating": 1000
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 35,
-              "rating": 1017
-            },
-            {
-              "name": "Palsy",
-              "delta": 31,
-              "rating": 1043
-            },
-            {
-              "name": "Kentucky",
-              "delta": 30,
-              "rating": 1027
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": -15,
-              "rating": 1572
-            },
-            {
-              "name": "Brimington",
-              "delta": -18,
-              "rating": 1024
-            },
-            {
-              "name": "ZEUS",
-              "delta": -20,
-              "rating": 1012
-            },
-            {
-              "name": "Tactical Reaper",
-              "delta": -15,
-              "rating": 985
-            }
-          ]
-        },
-        {
-          "number": 35,
-          "winner": "B",
-          "at": 1796263204039,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": -20,
-              "rating": 967
-            },
-            {
-              "name": "SlayFS",
-              "delta": -18,
-              "rating": 1587
-            },
-            {
-              "name": "Christian",
-              "delta": -16,
-              "rating": 999
-            },
-            {
-              "name": "Kain",
-              "delta": -15,
-              "rating": 1387
-            }
-          ],
-          "teamB": [
-            {
-              "name": "MaRsH313",
-              "delta": 42,
-              "rating": 1253
-            },
-            {
-              "name": "Senz",
-              "delta": 43,
-              "rating": 1134
-            },
-            {
-              "name": "Brimington",
-              "delta": 31,
-              "rating": 1042
-            },
-            {
-              "name": "ZEUS",
-              "delta": 35,
-              "rating": 1032
-            }
-          ]
-        },
-        {
-          "number": 34,
-          "winner": "A",
-          "at": 1796256354598,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "MaRsH313",
-              "delta": 35,
-              "rating": 1211
-            },
-            {
-              "name": "SlayFS",
-              "delta": 75,
-              "rating": 1605
-            },
-            {
-              "name": "Senz",
-              "delta": 35,
-              "rating": 1090
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 30,
-              "rating": 1242
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": -15,
-              "rating": 1124
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -17,
-              "rating": 1223
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 1402
-            }
-          ]
-        },
-        {
-          "number": 33,
-          "winner": "B",
-          "at": 1796170115690,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Pizz",
-              "delta": -17,
-              "rating": 897
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -15,
-              "rating": 1212
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 1011
-            },
-            {
-              "name": "Divi",
-              "delta": -19,
-              "rating": 1001
-            }
-          ],
-          "teamB": [
-            {
-              "name": "MaRsH313",
-              "delta": 30,
-              "rating": 1176
-            },
-            {
-              "name": "Kain",
-              "delta": 80,
-              "rating": 1419
-            },
-            {
-              "name": "SlayFS",
-              "delta": 68,
-              "rating": 1530
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 32,
-              "rating": 982
-            }
-          ]
-        },
-        {
-          "number": 32,
-          "winner": "B",
-          "at": 1796098464113,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "ZEUS",
-              "delta": -18,
-              "rating": 997
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 1026
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1146
-            },
-            {
-              "name": "BooshDaGoat",
-              "delta": -20,
-              "rating": 1020
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": 63,
-              "rating": 1463
-            },
-            {
-              "name": "Kain",
-              "delta": 63,
-              "rating": 1339
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 36,
-              "rating": 1227
-            },
-            {
-              "name": "cbass",
-              "delta": 40,
-              "rating": 1007
-            }
-          ]
-        },
-        {
-          "number": 31,
-          "winner": "B",
-          "at": 1796095279903,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 1041
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -17,
-              "rating": 1191
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -20,
-              "rating": 1161
-            },
-            {
-              "name": "Kib",
-              "delta": -17,
-              "rating": 983
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 35,
-              "rating": 1240
-            },
-            {
-              "name": "BooshDaGoat",
-              "delta": 40,
-              "rating": 1040
-            },
-            {
-              "name": "SlayFS",
-              "delta": 75,
-              "rating": 1400
-            },
-            {
-              "name": "Kain",
-              "delta": 79,
-              "rating": 1277
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "winner": "A",
-          "at": 1796093462256,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Kain",
-              "delta": 55,
-              "rating": 1198
-            },
-            {
-              "name": "SlayFS",
-              "delta": 62,
-              "rating": 1325
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 34,
-              "rating": 1181
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 58,
-              "rating": 1208
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Brimington",
-              "delta": -18,
-              "rating": 1056
-            },
-            {
-              "name": "Inspire",
-              "delta": -18,
-              "rating": 1139
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1205
-            },
-            {
-              "name": "Pizz",
-              "delta": -15,
-              "rating": 914
-            }
-          ]
-        },
-        {
-          "number": 29,
-          "winner": "B",
-          "at": 1796003937827,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Silkworm",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Kentucky",
-              "delta": -19,
-              "rating": 997
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -16,
-              "rating": 950
-            },
-            {
-              "name": "Racist Guy Marv",
-              "delta": -15,
-              "rating": 987
-            },
-            {
-              "name": "shooter",
-              "delta": -18,
-              "rating": 998
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": 55,
-              "rating": 1263
-            },
-            {
-              "name": "Cam",
-              "delta": 40,
-              "rating": 1163
-            },
-            {
-              "name": "Kain",
-              "delta": 52,
-              "rating": 1143
-            },
-            {
-              "name": "Bandit",
-              "delta": 40,
-              "rating": 1072
-            }
-          ]
-        },
-        {
-          "number": 27,
-          "winner": "A",
-          "at": 1795999740131,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 36,
-              "rating": 1123
-            },
-            {
-              "name": "SlayFS",
-              "delta": 50,
-              "rating": 1208
-            },
-            {
-              "name": "Kain",
-              "delta": 58,
-              "rating": 1091
-            },
-            {
-              "name": "Bandit",
-              "delta": 36,
-              "rating": 1032
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Senz",
-              "delta": -17,
-              "rating": 1055
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 1074
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": 1147
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1220
-            }
-          ]
-        },
-        {
-          "number": 26,
-          "winner": "B",
-          "at": 1795997239784,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Faker (Bottzy)",
-              "delta": -19,
-              "rating": 994
-            },
-            {
-              "name": "Palsy",
-              "delta": -15,
-              "rating": 1012
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -17,
-              "rating": 1235
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -18,
-              "rating": 1164
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": 56,
-              "rating": 1158
-            },
-            {
-              "name": "Brimington",
-              "delta": 36,
-              "rating": 1093
-            },
-            {
-              "name": "Kain",
-              "delta": 53,
-              "rating": 1033
-            },
-            {
-              "name": "Bandit",
-              "delta": 37,
-              "rating": 996
-            }
-          ]
-        },
-        {
-          "number": 25,
-          "winner": "A",
-          "at": 1795993619998,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Silkworm",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 42,
-              "rating": 1102
-            },
-            {
-              "name": "Kain",
-              "delta": 36,
-              "rating": 980
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 48,
-              "rating": 1182
-            },
-            {
-              "name": "Palsy",
-              "delta": 31,
-              "rating": 1027
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Twizz",
-              "delta": -20,
-              "rating": 965
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": 1252
-            },
-            {
-              "name": "Bandit",
-              "delta": -19,
-              "rating": 959
-            },
-            {
-              "name": "Faker (Bottzy)",
-              "delta": -17,
-              "rating": 1013
-            }
-          ]
-        },
-        {
-          "number": 24,
-          "winner": "B",
-          "at": 1795912512188,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "cbass",
-              "delta": -18,
-              "rating": 968
-            },
-            {
-              "name": "Inspire",
-              "delta": -20,
-              "rating": 1157
-            },
-            {
-              "name": "Pizz",
-              "delta": -18,
-              "rating": 929
-            },
-            {
-              "name": "Bandit",
-              "delta": -16,
-              "rating": 978
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": 41,
-              "rating": 1061
-            },
-            {
-              "name": "Brimington",
-              "delta": 40,
-              "rating": 1057
-            },
-            {
-              "name": "Kain",
-              "delta": 32,
-              "rating": 944
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 70,
-              "rating": 1268
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "winner": "A",
-          "at": 1795839712549,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Silkworm",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 35,
-              "rating": 1087
-            },
-            {
-              "name": "Senz",
-              "delta": 40,
-              "rating": 1072
-            },
-            {
-              "name": "SlayFS",
-              "delta": 36,
-              "rating": 1020
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 56,
-              "rating": 1197
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Twizz",
-              "delta": -15,
-              "rating": 985
-            },
-            {
-              "name": "Brimington",
-              "delta": -18,
-              "rating": 1017
-            },
-            {
-              "name": "Kain",
-              "delta": -15,
-              "rating": 911
-            },
-            {
-              "name": "Bandit",
-              "delta": -19,
-              "rating": 994
-            }
-          ]
-        },
-        {
-          "number": 21,
-          "winner": "A",
-          "at": 1795672280949,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Silkworm",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 50,
-              "rating": 1150
-            },
-            {
-              "name": "Brimington",
-              "delta": 34,
-              "rating": 1035
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 42,
-              "rating": 1134
-            },
-            {
-              "name": "Kain",
-              "delta": 32,
-              "rating": 926
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": 1022
-            },
-            {
-              "name": "Sac",
-              "delta": -18,
-              "rating": 982
-            },
-            {
-              "name": "SlayFS",
-              "delta": -18,
-              "rating": 984
-            },
-            {
-              "name": "JAYDREAMZ",
-              "delta": -16,
-              "rating": 967
-            }
-          ]
-        },
-        {
-          "number": 20,
-          "winner": "A",
-          "at": 1795669130855,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 36,
-              "rating": 1101
-            },
-            {
-              "name": "Inspire",
-              "delta": 60,
-              "rating": 1177
-            },
-            {
-              "name": "SlayFS",
-              "delta": 36,
-              "rating": 1002
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 32,
-              "rating": 1092
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": 1039
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": 1001
-            },
-            {
-              "name": "Palsy",
-              "delta": -19,
-              "rating": 996
-            },
-            {
-              "name": "Kain",
-              "delta": -20,
-              "rating": 894
-            }
-          ]
-        },
-        {
-          "number": 19,
-          "winner": "A",
-          "at": 1795667279064,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 54,
-              "rating": 1117
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 40,
-              "rating": 1056
-            },
-            {
-              "name": "Palsy",
-              "delta": 30,
-              "rating": 1015
-            },
-            {
-              "name": "Brimington",
-              "delta": 38,
-              "rating": 1017
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": 1052
-            },
-            {
-              "name": "SlayFS",
-              "delta": -15,
-              "rating": 966
-            },
-            {
-              "name": "Kain",
-              "delta": -16,
-              "rating": 914
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -18,
-              "rating": 1060
-            }
-          ]
-        },
-        {
-          "number": 18,
-          "winner": "A",
-          "at": 1795657088112,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 30,
-              "rating": 981
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 36,
-              "rating": 1064
-            },
-            {
-              "name": "Brimington",
-              "delta": 30,
-              "rating": 980
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 49,
-              "rating": 1141
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 930
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1078
-            },
-            {
-              "name": "Divi",
-              "delta": -16,
-              "rating": 1020
-            },
-            {
-              "name": "Pizz",
-              "delta": -18,
-              "rating": 947
-            }
-          ]
-        },
-        {
-          "number": 17,
-          "winner": "A",
-          "at": 1795654082119,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 35,
-              "rating": 1068
-            },
-            {
-              "name": "Divi",
-              "delta": 36,
-              "rating": 1036
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 46,
-              "rating": 1093
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 42,
-              "rating": 1093
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ImAkaii",
-              "delta": -18,
-              "rating": 966
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 950
-            },
-            {
-              "name": "Kain",
-              "delta": -20,
-              "rating": 947
-            },
-            {
-              "name": "Pizz",
-              "delta": -19,
-              "rating": 965
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "winner": "A",
-          "at": 1795578720989,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 29,
-              "rating": 1046
-            },
-            {
-              "name": "Tanji",
-              "delta": 29,
-              "rating": 1029
-            },
-            {
-              "name": "Christian",
-              "delta": 29,
-              "rating": 1015
-            },
-            {
-              "name": "Bandit",
-              "delta": 29,
-              "rating": 1013
-            }
-          ],
-          "teamB": [
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -17,
-              "rating": 1028
-            },
-            {
-              "name": "SlayFS",
-              "delta": -17,
-              "rating": 951
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 967
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -17,
-              "rating": 984
-            }
-          ]
-        },
-        {
-          "number": 16,
-          "winner": "B",
-          "at": 1795576135866,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 969
-            },
-            {
-              "name": "Bruce",
-              "delta": -19,
-              "rating": 1011
-            },
-            {
-              "name": "JAYDREAMZ",
-              "delta": -17,
-              "rating": 983
-            },
-            {
-              "name": "ZEUS",
-              "delta": -16,
-              "rating": 1015
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 32,
-              "rating": 1017
-            },
-            {
-              "name": "Kain",
-              "delta": 35,
-              "rating": 984
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 45,
-              "rating": 1045
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 37,
-              "rating": 1051
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "winner": "A",
-          "at": 1795484262785,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": 15,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Palsy",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "winner": "A",
-          "at": 1795480878373,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Christian",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 9,
-          "winner": "B",
-          "at": 1795478748216,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 7,
-          "winner": "B",
-          "at": 1795405843533,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "cbass",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": -15,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "shooter",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Racist Guy Marv",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Kentucky",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 15,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "B",
-          "at": 1795402195743,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Twizz",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Racist Guy Marv",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "winner": "B",
-          "at": 1795398419788,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "MaRsH313",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": -16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Twizz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1795386117859,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Esca",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Palsy",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "league-8s-queue",
-      "name": "League 8s Queue",
-      "legacy": false,
-      "players": [
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1114,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 3
-        },
-        {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1068,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1058,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "PluWitDaFlu",
-          "rank": "Amber",
-          "rating": 1055,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1020,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 1014,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1008,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 949,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": -3
-        },
-        {
-          "name": "BrooksySZN",
-          "rank": "Amethyst",
-          "rating": 944,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": -3
-        }
-      ],
-      "results": [
-        {
-          "number": 4,
-          "winner": "B",
-          "at": 1795750605237,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -20,
-              "rating": 1014
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 944
-            },
-            {
-              "name": "Brimington",
-              "delta": -17,
-              "rating": 949
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1008
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 45,
-              "rating": 1114
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": 39,
-              "rating": 1055
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 38,
-              "rating": 1068
-            },
-            {
-              "name": "Kain",
-              "delta": 43,
-              "rating": 1058
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "B",
-          "at": 1795749127784,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": 1020
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -16,
-              "rating": 964
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": 1023
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 966
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 36,
-              "rating": 1069
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": 36,
-              "rating": 1016
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 34,
-              "rating": 1034
-            },
-            {
-              "name": "Kain",
-              "delta": 31,
-              "rating": 1014
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "A",
-          "at": 1795746061892,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "Xerxes",
-              "delta": 37,
-              "rating": 1037
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 40,
-              "rating": 1040
-            }
-          ],
-          "teamB": [
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "PluWitDaFlu",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 983
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "open-8s-queue",
-      "name": "Open 8s Queue",
+      "key": "8s-queue",
+      "name": "8s queue",
       "legacy": false,
       "players": [
         {
@@ -12854,6 +10239,2621 @@
           ]
         }
       ]
+    },
+    {
+      "key": "8s-queue-2",
+      "name": "8s queue",
+      "legacy": false,
+      "players": [
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1114,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 3
+        },
+        {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1068,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1058,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "PluWitDaFlu",
+          "rank": "Amber",
+          "rating": 1055,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 1014,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1008,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 949,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
+          "streak": -3
+        },
+        {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 944,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
+          "streak": -3
+        }
+      ],
+      "results": [
+        {
+          "number": 4,
+          "winner": "B",
+          "at": 1795750605237,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -20,
+              "rating": 1014
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 944
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": 949
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1008
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 45,
+              "rating": 1114
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": 39,
+              "rating": 1055
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 38,
+              "rating": 1068
+            },
+            {
+              "name": "Kain",
+              "delta": 43,
+              "rating": 1058
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "B",
+          "at": 1795749127784,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1020
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -16,
+              "rating": 964
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1023
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 966
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 36,
+              "rating": 1069
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": 36,
+              "rating": 1016
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 34,
+              "rating": 1034
+            },
+            {
+              "name": "Kain",
+              "delta": 31,
+              "rating": 1014
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "A",
+          "at": 1795746061892,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Xerxes",
+              "delta": 37,
+              "rating": 1037
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 40,
+              "rating": 1040
+            }
+          ],
+          "teamB": [
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 983
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8s-queue-2-2",
+      "name": "8s queue",
+      "legacy": false,
+      "players": [
+        {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1858,
+          "wins": 19,
+          "losses": 7,
+          "winPct": 73.1,
+          "streak": 6
+        },
+        {
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1509,
+          "wins": 14,
+          "losses": 14,
+          "winPct": 50,
+          "streak": 3
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1313,
+          "wins": 14,
+          "losses": 9,
+          "winPct": 60.9,
+          "streak": 1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1293,
+          "wins": 12,
+          "losses": 13,
+          "winPct": 48,
+          "streak": -1
+        },
+        {
+          "name": "AlwaysOnMyDick",
+          "rank": "Amber",
+          "rating": 1242,
+          "wins": 10,
+          "losses": 5,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1182,
+          "wins": 6,
+          "losses": 1,
+          "winPct": 85.7,
+          "streak": 3
+        },
+        {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1163,
+          "wins": 8,
+          "losses": 3,
+          "winPct": 72.7,
+          "streak": 3
+        },
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1106,
+          "wins": 5,
+          "losses": 4,
+          "winPct": 55.6,
+          "streak": -4
+        },
+        {
+          "name": "cbass",
+          "rank": "Amber",
+          "rating": 1105,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 3
+        },
+        {
+          "name": "Bandit",
+          "rank": "Ruby",
+          "rating": 1055,
+          "wins": 4,
+          "losses": 6,
+          "winPct": 40,
+          "streak": -1
+        },
+        {
+          "name": "Palsy",
+          "rank": "Ruby",
+          "rating": 1043,
+          "wins": 3,
+          "losses": 5,
+          "winPct": 37.5,
+          "streak": 1
+        },
+        {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1037,
+          "wins": 6,
+          "losses": 6,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "BooshDaGoat",
+          "rank": "Ruby",
+          "rating": 1033,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "Revert",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Tanji",
+          "rank": "Amber",
+          "rating": 1029,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 1027,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1011,
+          "wins": 9,
+          "losses": 18,
+          "winPct": 33.3,
+          "streak": -3
+        },
+        {
+          "name": "Bruce",
+          "rank": "Amber",
+          "rating": 1011,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 1006,
+          "wins": 7,
+          "losses": 6,
+          "winPct": 53.8,
+          "streak": -2
+        },
+        {
+          "name": "Kib",
+          "rank": "Amber",
+          "rating": 1003,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -1
+        },
+        {
+          "name": "Divi",
+          "rank": "Ruby",
+          "rating": 1001,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 999,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -1
+        },
+        {
+          "name": "shooter",
+          "rank": "Ruby",
+          "rating": 998,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
+          "name": "ZEUS",
+          "rank": "Ruby",
+          "rating": 994,
+          "wins": 7,
+          "losses": 10,
+          "winPct": 41.2,
+          "streak": 1
+        },
+        {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 994,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
+        },
+        {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 987,
+          "wins": 3,
+          "losses": 4,
+          "winPct": 42.9,
+          "streak": -4
+        },
+        {
+          "name": "Reaper",
+          "rank": "Ruby",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Sac",
+          "rank": "Ruby",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "PluWitDaFlu",
+          "rank": "Amber",
+          "rating": 980,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Esca",
+          "rank": "Amethyst",
+          "rating": 969,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": 0
+        },
+        {
+          "name": "Tactical Reaper",
+          "rank": "Ruby",
+          "rating": 969,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": -2
+        },
+        {
+          "name": "JAYDREAMZ",
+          "rank": "Ruby",
+          "rating": 967,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": -2
+        },
+        {
+          "name": "Twizz",
+          "rank": "Amber",
+          "rating": 927,
+          "wins": 2,
+          "losses": 6,
+          "winPct": 25,
+          "streak": -4
+        },
+        {
+          "name": "Pizz",
+          "rank": "Ruby",
+          "rating": 860,
+          "wins": 1,
+          "losses": 9,
+          "winPct": 10,
+          "streak": -7
+        }
+      ],
+      "results": [
+        {
+          "number": 42,
+          "winner": "A",
+          "at": 1796610360720,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 64,
+              "rating": 1858
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 37,
+              "rating": 1037
+            },
+            {
+              "name": "Kain",
+              "delta": 50,
+              "rating": 1509
+            },
+            {
+              "name": "ZEUS",
+              "delta": 38,
+              "rating": 994
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kib",
+              "delta": -16,
+              "rating": 1003
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": -20,
+              "rating": 1006
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1293
+            },
+            {
+              "name": "Reaper",
+              "delta": -16,
+              "rating": 984
+            }
+          ]
+        },
+        {
+          "number": 41,
+          "winner": "A",
+          "at": 1796608350600,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 54,
+              "rating": 1795
+            },
+            {
+              "name": "Kib",
+              "delta": 36,
+              "rating": 1019
+            },
+            {
+              "name": "Kain",
+              "delta": 42,
+              "rating": 1459
+            },
+            {
+              "name": "Revert",
+              "delta": 32,
+              "rating": 1032
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": -20,
+              "rating": 1026
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -17,
+              "rating": 1000
+            },
+            {
+              "name": "ZEUS",
+              "delta": -20,
+              "rating": 956
+            },
+            {
+              "name": "Bandit",
+              "delta": -17,
+              "rating": 1055
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "winner": "B",
+          "at": 1796603685888,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": -18,
+              "rating": 1106
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 1011
+            },
+            {
+              "name": "Tactical Reaper",
+              "delta": -16,
+              "rating": 969
+            },
+            {
+              "name": "Pizz",
+              "delta": -18,
+              "rating": 860
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": 35,
+              "rating": 1046
+            },
+            {
+              "name": "SlayFS",
+              "delta": 50,
+              "rating": 1741
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 32,
+              "rating": 1313
+            },
+            {
+              "name": "cbass",
+              "delta": 51,
+              "rating": 1105
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "winner": "B",
+          "at": 1796600460896,
+          "byStaff": true,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Twizz",
+              "delta": -18,
+              "rating": 927
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": 1026
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1281
+            },
+            {
+              "name": "Pizz",
+              "delta": -19,
+              "rating": 878
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Senz",
+              "delta": 48,
+              "rating": 1182
+            },
+            {
+              "name": "cbass",
+              "delta": 46,
+              "rating": 1053
+            },
+            {
+              "name": "SlayFS",
+              "delta": 46,
+              "rating": 1690
+            },
+            {
+              "name": "Kain",
+              "delta": 30,
+              "rating": 1417
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "winner": "A",
+          "at": 1796503204033,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": 30,
+              "rating": 1011
+            },
+            {
+              "name": "SlayFS",
+              "delta": 38,
+              "rating": 1644
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 31,
+              "rating": 1033
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 35,
+              "rating": 1296
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -15,
+              "rating": 987
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 1042
+            },
+            {
+              "name": "Twizz",
+              "delta": -20,
+              "rating": 945
+            },
+            {
+              "name": "ZEUS",
+              "delta": -18,
+              "rating": 976
+            }
+          ]
+        },
+        {
+          "number": 37,
+          "winner": "A",
+          "at": 1796500317876,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 38,
+              "rating": 1261
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 56,
+              "rating": 1308
+            },
+            {
+              "name": "Brimington",
+              "delta": 37,
+              "rating": 1061
+            },
+            {
+              "name": "SlayFS",
+              "delta": 34,
+              "rating": 1606
+            }
+          ],
+          "teamB": [
+            {
+              "name": "BooshDaGoat",
+              "delta": -18,
+              "rating": 1002
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -20,
+              "rating": 1002
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "ZEUS",
+              "delta": -18,
+              "rating": 994
+            }
+          ]
+        },
+        {
+          "number": 36,
+          "winner": "A",
+          "at": 1796361361485,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": 32,
+              "rating": 1000
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 35,
+              "rating": 1017
+            },
+            {
+              "name": "Palsy",
+              "delta": 31,
+              "rating": 1043
+            },
+            {
+              "name": "Kentucky",
+              "delta": 30,
+              "rating": 1027
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": 1572
+            },
+            {
+              "name": "Brimington",
+              "delta": -18,
+              "rating": 1024
+            },
+            {
+              "name": "ZEUS",
+              "delta": -20,
+              "rating": 1012
+            },
+            {
+              "name": "Tactical Reaper",
+              "delta": -15,
+              "rating": 985
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "winner": "B",
+          "at": 1796263204039,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": -20,
+              "rating": 967
+            },
+            {
+              "name": "SlayFS",
+              "delta": -18,
+              "rating": 1587
+            },
+            {
+              "name": "Christian",
+              "delta": -16,
+              "rating": 999
+            },
+            {
+              "name": "Kain",
+              "delta": -15,
+              "rating": 1387
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": 42,
+              "rating": 1253
+            },
+            {
+              "name": "Senz",
+              "delta": 43,
+              "rating": 1134
+            },
+            {
+              "name": "Brimington",
+              "delta": 31,
+              "rating": 1042
+            },
+            {
+              "name": "ZEUS",
+              "delta": 35,
+              "rating": 1032
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "winner": "A",
+          "at": 1796256354598,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "MaRsH313",
+              "delta": 35,
+              "rating": 1211
+            },
+            {
+              "name": "SlayFS",
+              "delta": 75,
+              "rating": 1605
+            },
+            {
+              "name": "Senz",
+              "delta": 35,
+              "rating": 1090
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 30,
+              "rating": 1242
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": -15,
+              "rating": 1124
+            },
+            {
+              "name": "PluWitDaFlu",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -17,
+              "rating": 1223
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 1402
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "winner": "B",
+          "at": 1796170115690,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Pizz",
+              "delta": -17,
+              "rating": 897
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -15,
+              "rating": 1212
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 1011
+            },
+            {
+              "name": "Divi",
+              "delta": -19,
+              "rating": 1001
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": 30,
+              "rating": 1176
+            },
+            {
+              "name": "Kain",
+              "delta": 80,
+              "rating": 1419
+            },
+            {
+              "name": "SlayFS",
+              "delta": 68,
+              "rating": 1530
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 32,
+              "rating": 982
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "winner": "B",
+          "at": 1796098464113,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZEUS",
+              "delta": -18,
+              "rating": 997
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 1026
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1146
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": -20,
+              "rating": 1020
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 63,
+              "rating": 1463
+            },
+            {
+              "name": "Kain",
+              "delta": 63,
+              "rating": 1339
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 36,
+              "rating": 1227
+            },
+            {
+              "name": "cbass",
+              "delta": 40,
+              "rating": 1007
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "winner": "B",
+          "at": 1796095279903,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 1041
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -17,
+              "rating": 1191
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -20,
+              "rating": 1161
+            },
+            {
+              "name": "Kib",
+              "delta": -17,
+              "rating": 983
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 35,
+              "rating": 1240
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 40,
+              "rating": 1040
+            },
+            {
+              "name": "SlayFS",
+              "delta": 75,
+              "rating": 1400
+            },
+            {
+              "name": "Kain",
+              "delta": 79,
+              "rating": 1277
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "winner": "A",
+          "at": 1796093462256,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Kain",
+              "delta": 55,
+              "rating": 1198
+            },
+            {
+              "name": "SlayFS",
+              "delta": 62,
+              "rating": 1325
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 34,
+              "rating": 1181
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 58,
+              "rating": 1208
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Brimington",
+              "delta": -18,
+              "rating": 1056
+            },
+            {
+              "name": "Inspire",
+              "delta": -18,
+              "rating": 1139
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1205
+            },
+            {
+              "name": "Pizz",
+              "delta": -15,
+              "rating": 914
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "winner": "B",
+          "at": 1796003937827,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Kentucky",
+              "delta": -19,
+              "rating": 997
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -16,
+              "rating": 950
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": -15,
+              "rating": 987
+            },
+            {
+              "name": "shooter",
+              "delta": -18,
+              "rating": 998
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 55,
+              "rating": 1263
+            },
+            {
+              "name": "Cam",
+              "delta": 40,
+              "rating": 1163
+            },
+            {
+              "name": "Kain",
+              "delta": 52,
+              "rating": 1143
+            },
+            {
+              "name": "Bandit",
+              "delta": 40,
+              "rating": 1072
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "winner": "A",
+          "at": 1795999740131,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 36,
+              "rating": 1123
+            },
+            {
+              "name": "SlayFS",
+              "delta": 50,
+              "rating": 1208
+            },
+            {
+              "name": "Kain",
+              "delta": 58,
+              "rating": 1091
+            },
+            {
+              "name": "Bandit",
+              "delta": 36,
+              "rating": 1032
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Senz",
+              "delta": -17,
+              "rating": 1055
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 1074
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1147
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1220
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "winner": "B",
+          "at": 1795997239784,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -19,
+              "rating": 994
+            },
+            {
+              "name": "Palsy",
+              "delta": -15,
+              "rating": 1012
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -17,
+              "rating": 1235
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 1164
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 56,
+              "rating": 1158
+            },
+            {
+              "name": "Brimington",
+              "delta": 36,
+              "rating": 1093
+            },
+            {
+              "name": "Kain",
+              "delta": 53,
+              "rating": 1033
+            },
+            {
+              "name": "Bandit",
+              "delta": 37,
+              "rating": 996
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "winner": "A",
+          "at": 1795993619998,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 42,
+              "rating": 1102
+            },
+            {
+              "name": "Kain",
+              "delta": 36,
+              "rating": 980
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 48,
+              "rating": 1182
+            },
+            {
+              "name": "Palsy",
+              "delta": 31,
+              "rating": 1027
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Twizz",
+              "delta": -20,
+              "rating": 965
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": 1252
+            },
+            {
+              "name": "Bandit",
+              "delta": -19,
+              "rating": 959
+            },
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -17,
+              "rating": 1013
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "winner": "B",
+          "at": 1795912512188,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "cbass",
+              "delta": -18,
+              "rating": 968
+            },
+            {
+              "name": "Inspire",
+              "delta": -20,
+              "rating": 1157
+            },
+            {
+              "name": "Pizz",
+              "delta": -18,
+              "rating": 929
+            },
+            {
+              "name": "Bandit",
+              "delta": -16,
+              "rating": 978
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 41,
+              "rating": 1061
+            },
+            {
+              "name": "Brimington",
+              "delta": 40,
+              "rating": 1057
+            },
+            {
+              "name": "Kain",
+              "delta": 32,
+              "rating": 944
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 70,
+              "rating": 1268
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "winner": "A",
+          "at": 1795839712549,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 35,
+              "rating": 1087
+            },
+            {
+              "name": "Senz",
+              "delta": 40,
+              "rating": 1072
+            },
+            {
+              "name": "SlayFS",
+              "delta": 36,
+              "rating": 1020
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 56,
+              "rating": 1197
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Twizz",
+              "delta": -15,
+              "rating": 985
+            },
+            {
+              "name": "Brimington",
+              "delta": -18,
+              "rating": 1017
+            },
+            {
+              "name": "Kain",
+              "delta": -15,
+              "rating": 911
+            },
+            {
+              "name": "Bandit",
+              "delta": -19,
+              "rating": 994
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "winner": "A",
+          "at": 1795672280949,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 50,
+              "rating": 1150
+            },
+            {
+              "name": "Brimington",
+              "delta": 34,
+              "rating": 1035
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 42,
+              "rating": 1134
+            },
+            {
+              "name": "Kain",
+              "delta": 32,
+              "rating": 926
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -17,
+              "rating": 1022
+            },
+            {
+              "name": "Sac",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "SlayFS",
+              "delta": -18,
+              "rating": 984
+            },
+            {
+              "name": "JAYDREAMZ",
+              "delta": -16,
+              "rating": 967
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "winner": "A",
+          "at": 1795669130855,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 36,
+              "rating": 1101
+            },
+            {
+              "name": "Inspire",
+              "delta": 60,
+              "rating": 1177
+            },
+            {
+              "name": "SlayFS",
+              "delta": 36,
+              "rating": 1002
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 32,
+              "rating": 1092
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -17,
+              "rating": 1039
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": 1001
+            },
+            {
+              "name": "Palsy",
+              "delta": -19,
+              "rating": 996
+            },
+            {
+              "name": "Kain",
+              "delta": -20,
+              "rating": 894
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "winner": "A",
+          "at": 1795667279064,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 54,
+              "rating": 1117
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 40,
+              "rating": 1056
+            },
+            {
+              "name": "Palsy",
+              "delta": 30,
+              "rating": 1015
+            },
+            {
+              "name": "Brimington",
+              "delta": 38,
+              "rating": 1017
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": 1052
+            },
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": 966
+            },
+            {
+              "name": "Kain",
+              "delta": -16,
+              "rating": 914
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 1060
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "winner": "A",
+          "at": 1795657088112,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 30,
+              "rating": 981
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 36,
+              "rating": 1064
+            },
+            {
+              "name": "Brimington",
+              "delta": 30,
+              "rating": 980
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 49,
+              "rating": 1141
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 930
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1078
+            },
+            {
+              "name": "Divi",
+              "delta": -16,
+              "rating": 1020
+            },
+            {
+              "name": "Pizz",
+              "delta": -18,
+              "rating": 947
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "winner": "A",
+          "at": 1795654082119,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 35,
+              "rating": 1068
+            },
+            {
+              "name": "Divi",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 46,
+              "rating": 1093
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 42,
+              "rating": 1093
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ImAkaii",
+              "delta": -18,
+              "rating": 966
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 950
+            },
+            {
+              "name": "Kain",
+              "delta": -20,
+              "rating": 947
+            },
+            {
+              "name": "Pizz",
+              "delta": -19,
+              "rating": 965
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "winner": "A",
+          "at": 1795578720989,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 29,
+              "rating": 1046
+            },
+            {
+              "name": "Tanji",
+              "delta": 29,
+              "rating": 1029
+            },
+            {
+              "name": "Christian",
+              "delta": 29,
+              "rating": 1015
+            },
+            {
+              "name": "Bandit",
+              "delta": 29,
+              "rating": 1013
+            }
+          ],
+          "teamB": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -17,
+              "rating": 1028
+            },
+            {
+              "name": "SlayFS",
+              "delta": -17,
+              "rating": 951
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 967
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -17,
+              "rating": 984
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "winner": "B",
+          "at": 1795576135866,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 969
+            },
+            {
+              "name": "Bruce",
+              "delta": -19,
+              "rating": 1011
+            },
+            {
+              "name": "JAYDREAMZ",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "ZEUS",
+              "delta": -16,
+              "rating": 1015
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 32,
+              "rating": 1017
+            },
+            {
+              "name": "Kain",
+              "delta": 35,
+              "rating": 984
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 45,
+              "rating": 1045
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 37,
+              "rating": 1051
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "winner": "A",
+          "at": 1795484262785,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Pizz",
+              "delta": 15,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Palsy",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "winner": "A",
+          "at": 1795480878373,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Christian",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Kain",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Pizz",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "winner": "B",
+          "at": 1795478748216,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Inspire",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Christian",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 17,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "winner": "B",
+          "at": 1795405843533,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "cbass",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": -15,
+              "rating": null
+            },
+            {
+              "name": "Kain",
+              "delta": -15,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "shooter",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Racist Guy Marv",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "Kentucky",
+              "delta": 15,
+              "rating": null
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 15,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "winner": "B",
+          "at": 1795402195743,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Twizz",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": null
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "cbass",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "Cam",
+              "delta": 17,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": 17,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "winner": "B",
+          "at": 1795398419788,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "MaRsH313",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": -16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Twizz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Brimington",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 16,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "winner": "A",
+          "at": 1795386117859,
+          "byStaff": false,
+          "format": null,
+          "maps": null,
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "Senz",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 16,
+              "rating": null
+            },
+            {
+              "name": "ZEUS",
+              "delta": 16,
+              "rating": null
+            }
+          ],
+          "teamB": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Esca",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Bandit",
+              "delta": -16,
+              "rating": null
+            },
+            {
+              "name": "Palsy",
+              "delta": -16,
+              "rating": null
+            }
+          ]
+        }
+      ]
     }
   ],
   "eightsMembers": [
@@ -13969,18 +13969,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.05",
-            "kpm": "21.1",
-            "maps": 7
+            "kd": "0.92",
+            "kpm": "19.3",
+            "maps": 42
           },
           "seasons": [
             {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT / SLN",
+              "kd": "0.93",
+              "kpm": "19.8",
+              "maps": 29
+            },
+            {
               "name": "Premier Mini SZN",
               "current": false,
-              "team": "CAR",
-              "kd": "1.05",
-              "kpm": "21.1",
-              "maps": 7
+              "team": "CAR / SLN",
+              "kd": "0.88",
+              "kpm": "18.2",
+              "maps": 13
             }
           ]
         }
@@ -14215,18 +14223,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.67",
-            "kpm": "28.8",
-            "maps": 7
+            "kd": "1.18",
+            "kpm": "21.6",
+            "maps": 15
           },
           "seasons": [
             {
               "name": "Premier Mini SZN",
               "current": false,
-              "team": "SLN",
-              "kd": "1.22",
-              "kpm": "20.7",
-              "maps": 3
+              "team": "SLN / CAR / SFS",
+              "kd": "0.91",
+              "kpm": "16.7",
+              "maps": 11
             },
             {
               "name": "Academy Mini SZN",
@@ -14321,6 +14329,24 @@
               "kd": "0.92",
               "kpm": "19.7",
               "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.90",
+            "kpm": "17.1",
+            "maps": 12
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "IMK / SFS",
+              "kd": "0.90",
+              "kpm": "17.1",
+              "maps": 12
             }
           ]
         }
@@ -14801,9 +14827,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.11",
-            "kpm": "21.8",
-            "maps": 28
+            "kd": "1.09",
+            "kpm": "21.7",
+            "maps": 31
           },
           "seasons": [
             {
@@ -14813,6 +14839,14 @@
               "kd": "1.11",
               "kpm": "21.8",
               "maps": 28
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "HAL",
+              "kd": "0.92",
+              "kpm": "20.3",
+              "maps": 3
             }
           ]
         }
@@ -14849,6 +14883,24 @@
               "kd": "0.77",
               "kpm": "18.0",
               "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.92",
+            "kpm": "19.6",
+            "maps": 10
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "0.92",
+              "kpm": "19.6",
+              "maps": 10
             }
           ]
         }
@@ -14926,18 +14978,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.26",
-            "kpm": "22.3",
-            "maps": 13
+            "kd": "1.16",
+            "kpm": "20.6",
+            "maps": 29
           },
           "seasons": [
             {
               "name": "Season 9 Premier",
               "current": false,
-              "team": "ATL",
-              "kd": "1.22",
-              "kpm": "21.8",
-              "maps": 5
+              "team": "ATL / SLN",
+              "kd": "1.11",
+              "kpm": "19.8",
+              "maps": 21
             },
             {
               "name": "Premier Mini SZN",
@@ -14988,9 +15040,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.23",
-            "kpm": "21.2",
-            "maps": 17
+            "kd": "1.15",
+            "kpm": "20.7",
+            "maps": 20
           },
           "seasons": [
             {
@@ -15000,6 +15052,14 @@
               "kd": "1.23",
               "kpm": "21.2",
               "maps": 17
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "0.78",
+              "kpm": "17.7",
+              "maps": 3
             }
           ]
         }
@@ -15072,6 +15132,28 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "Crazed",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.02",
+            "kpm": "20.6",
+            "maps": 20
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "1.02",
+              "kpm": "20.6",
+              "maps": 20
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -15118,6 +15200,24 @@
               "kd": "1.36",
               "kpm": "26.5",
               "maps": 4
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.72",
+            "kpm": "14.0",
+            "maps": 11
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX / MIS",
+              "kd": "0.72",
+              "kpm": "14.0",
+              "maps": 11
             }
           ]
         }
@@ -15173,18 +15273,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.04",
-            "kpm": "19.4",
-            "maps": 5
+            "kd": "0.88",
+            "kpm": "18.9",
+            "maps": 38
           },
           "seasons": [
             {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.86",
+              "kpm": "18.6",
+              "maps": 30
+            },
+            {
               "name": "Premier Mini SZN",
               "current": false,
-              "team": "IMK",
-              "kd": "1.04",
-              "kpm": "19.4",
-              "maps": 5
+              "team": "IMK / SPS",
+              "kd": "0.96",
+              "kpm": "20.0",
+              "maps": 8
             }
           ]
         }
@@ -15227,18 +15335,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.11",
-            "kpm": "19.9",
-            "maps": 29
+            "kd": "1.07",
+            "kpm": "19.2",
+            "maps": 41
           },
           "seasons": [
             {
               "name": "Season 9 Premier",
               "current": false,
-              "team": "SFS",
-              "kd": "1.11",
-              "kpm": "19.9",
-              "maps": 29
+              "team": "SFS / TOR",
+              "kd": "1.10",
+              "kpm": "19.5",
+              "maps": 36
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "0.88",
+              "kpm": "17.0",
+              "maps": 5
             }
           ]
         }
@@ -15350,6 +15466,24 @@
               "maps": 4
             }
           ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.07",
+            "kpm": "21.1",
+            "maps": 37
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SFS",
+              "kd": "1.07",
+              "kpm": "21.1",
+              "maps": 37
+            }
+          ]
         }
       ],
       "dropGm": true,
@@ -15438,6 +15572,24 @@
               "kd": "1.54",
               "kpm": "26.7",
               "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.75",
+            "kpm": "13.9",
+            "maps": 29
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "0.75",
+              "kpm": "13.9",
+              "maps": 29
             }
           ]
         }
@@ -15535,18 +15687,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.10",
-            "kpm": "19.7",
-            "maps": 24
+            "kd": "1.02",
+            "kpm": "19.4",
+            "maps": 36
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "OMH / WAS",
-              "kd": "1.10",
-              "kpm": "19.7",
-              "maps": 24
+              "team": "OMH / WAS / AUS / MAN",
+              "kd": "1.07",
+              "kpm": "19.8",
+              "maps": 32
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "KCK",
+              "kd": "0.71",
+              "kpm": "16.5",
+              "maps": 4
             }
           ]
         }
@@ -15590,11 +15750,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.00",
-            "kpm": "18.1",
-            "maps": 13
+            "kd": "0.86",
+            "kpm": "17.6",
+            "maps": 30
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MRD / KNX",
+              "kd": "0.77",
+              "kpm": "17.2",
+              "maps": 17
+            },
             {
               "name": "Premier Mini SZN",
               "current": false,
@@ -15652,11 +15820,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.07",
+            "kd": "0.94",
             "kpm": "20.9",
-            "maps": 7
+            "maps": 11
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MRD",
+              "kd": "0.77",
+              "kpm": "20.8",
+              "maps": 4
+            },
             {
               "name": "Academy Mini SZN",
               "current": false,
@@ -15706,26 +15882,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.14",
-            "kpm": "21.3",
-            "maps": 37
+            "kd": "1.05",
+            "kpm": "20.9",
+            "maps": 52
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "MAN",
-              "kd": "1.13",
-              "kpm": "21.5",
-              "maps": 34
+              "team": "MAN / KCK / BOS / WAS",
+              "kd": "1.05",
+              "kpm": "21.4",
+              "maps": 46
             },
             {
               "name": "Academy Mini SZN",
               "current": false,
-              "team": "SYR",
-              "kd": "1.29",
-              "kpm": "19.3",
-              "maps": 3
+              "team": "SYR / PIT",
+              "kd": "1.08",
+              "kpm": "16.8",
+              "maps": 6
             }
           ]
         }
@@ -15761,6 +15937,32 @@
               "team": "MRD",
               "kd": "1.17",
               "kpm": "16.0",
+              "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.92",
+            "kpm": "16.8",
+            "maps": 35
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "BOS",
+              "kd": "0.96",
+              "kpm": "17.3",
+              "maps": 32
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MRD",
+              "kd": "0.54",
+              "kpm": "11.0",
               "maps": 3
             }
           ]
@@ -15816,11 +16018,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.29",
-            "kpm": "22.4",
-            "maps": 9
+            "kd": "0.90",
+            "kpm": "17.9",
+            "maps": 45
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SFS / MIS",
+              "kd": "0.81",
+              "kpm": "16.8",
+              "maps": 36
+            },
             {
               "name": "Premier Mini SZN",
               "current": false,
@@ -15911,6 +16121,32 @@
               "maps": 3
             }
           ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.71",
+            "kpm": "16.7",
+            "maps": 16
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS",
+              "kd": "0.51",
+              "kpm": "11.2",
+              "maps": 5
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "DEL / MAN / MRD",
+              "kd": "0.79",
+              "kpm": "19.2",
+              "maps": 11
+            }
+          ]
         }
       ],
       "dropGm": false,
@@ -15945,6 +16181,32 @@
               "kd": "0.75",
               "kpm": "13.3",
               "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.98",
+            "kpm": "21.2",
+            "maps": 44
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "AUS / CHP",
+              "kd": "1.03",
+              "kpm": "21.8",
+              "maps": 36
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "DEL",
+              "kd": "0.77",
+              "kpm": "18.6",
+              "maps": 8
             }
           ]
         }
@@ -15987,9 +16249,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.05",
-            "kpm": "19.3",
-            "maps": 26
+            "kd": "0.99",
+            "kpm": "18.2",
+            "maps": 33
           },
           "seasons": [
             {
@@ -15999,6 +16261,14 @@
               "kd": "1.05",
               "kpm": "19.3",
               "maps": 26
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "SYR",
+              "kd": "0.78",
+              "kpm": "13.9",
+              "maps": 7
             }
           ]
         }
@@ -16140,9 +16410,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.10",
-            "kpm": "21.5",
-            "maps": 19
+            "kd": "1.02",
+            "kpm": "20.7",
+            "maps": 26
           },
           "seasons": [
             {
@@ -16152,6 +16422,14 @@
               "kd": "1.10",
               "kpm": "21.5",
               "maps": 19
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "0.84",
+              "kpm": "18.6",
+              "maps": 7
             }
           ]
         }
@@ -16188,6 +16466,32 @@
               "kd": "0.65",
               "kpm": "12.3",
               "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.96",
+            "kpm": "21.3",
+            "maps": 44
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CAR",
+              "kd": "1.01",
+              "kpm": "22.1",
+              "maps": 36
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "NOR",
+              "kd": "0.76",
+              "kpm": "17.5",
+              "maps": 8
             }
           ]
         }
@@ -16230,18 +16534,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.20",
-            "kpm": "21.2",
-            "maps": 26
+            "kd": "1.06",
+            "kpm": "20.3",
+            "maps": 37
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "WAS",
-              "kd": "1.20",
-              "kpm": "21.2",
-              "maps": 26
+              "team": "WAS / CAR",
+              "kd": "1.17",
+              "kpm": "20.7",
+              "maps": 29
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "DEL",
+              "kd": "0.79",
+              "kpm": "18.9",
+              "maps": 8
             }
           ]
         }
@@ -16266,11 +16578,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.15",
-            "kpm": "15.7",
-            "maps": 3
+            "kd": "0.99",
+            "kpm": "18.5",
+            "maps": 37
           },
           "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "KCK",
+              "kd": "0.98",
+              "kpm": "18.8",
+              "maps": 34
+            },
             {
               "name": "Academy Mini SZN",
               "current": false,
@@ -16313,18 +16633,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.20",
-            "kpm": "17.4",
-            "maps": 11
+            "kd": "1.09",
+            "kpm": "18.8",
+            "maps": 32
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "MAN",
-              "kd": "1.09",
-              "kpm": "17.8",
-              "maps": 4
+              "team": "MAN / OMH",
+              "kd": "1.05",
+              "kpm": "19.2",
+              "maps": 25
             },
             {
               "name": "Academy Mini SZN",
@@ -16443,6 +16763,24 @@
               "maps": 5
             }
           ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.66",
+            "kpm": "12.9",
+            "maps": 30
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CHP",
+              "kd": "0.66",
+              "kpm": "12.9",
+              "maps": 30
+            }
+          ]
         }
       ],
       "dropGm": true,
@@ -16492,11 +16830,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.35",
-            "kpm": "24.0",
-            "maps": 4
+            "kd": "0.92",
+            "kpm": "15.2",
+            "maps": 19
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS",
+              "kd": "0.80",
+              "kpm": "12.9",
+              "maps": 15
+            },
             {
               "name": "Academy Mini SZN",
               "current": false,
@@ -16640,6 +16986,24 @@
               "maps": 3
             }
           ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.80",
+            "kpm": "12.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.80",
+              "kpm": "12.3",
+              "maps": 3
+            }
+          ]
         }
       ],
       "dropGm": true,
@@ -16698,18 +17062,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.09",
-            "kpm": "20.8",
-            "maps": 4
+            "kd": "0.98",
+            "kpm": "18.9",
+            "maps": 35
           },
           "seasons": [
             {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "1.01",
+              "kpm": "19.3",
+              "maps": 27
+            },
+            {
               "name": "Academy Mini SZN",
               "current": false,
-              "team": "PIT",
-              "kd": "1.09",
-              "kpm": "20.8",
-              "maps": 4
+              "team": "PIT / KCK",
+              "kd": "0.88",
+              "kpm": "17.6",
+              "maps": 8
             }
           ]
         }
@@ -16753,9 +17125,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.19",
-            "kpm": "24.3",
-            "maps": 35
+            "kd": "1.16",
+            "kpm": "23.8",
+            "maps": 39
           },
           "seasons": [
             {
@@ -16765,6 +17137,14 @@
               "kd": "1.19",
               "kpm": "24.3",
               "maps": 35
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "DEL",
+              "kd": "0.90",
+              "kpm": "19.5",
+              "maps": 4
             }
           ]
         }
@@ -16885,7 +17265,29 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Ruby"
+      "rank": "Ruby",
+      "gamertag": "Kain",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.86",
+            "kpm": "20.1",
+            "maps": 20
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "AUS / OMH / KCK",
+              "kd": "0.86",
+              "kpm": "20.1",
+              "maps": 20
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "zech",
@@ -16902,11 +17304,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.47",
-            "kpm": "28.1",
-            "maps": 11
+            "kd": "1.26",
+            "kpm": "25.9",
+            "maps": 15
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.82",
+              "kpm": "19.8",
+              "maps": 4
+            },
             {
               "name": "Premier Mini SZN",
               "current": false,
@@ -16985,7 +17395,29 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amethyst"
+      "rank": "Amethyst",
+      "gamertag": "TruNova",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.84",
+            "kpm": "17.0",
+            "maps": 11
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MIS",
+              "kd": "0.84",
+              "kpm": "17.0",
+              "maps": 11
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "infunyy",
@@ -17002,18 +17434,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.40",
-            "kpm": "24.7",
-            "maps": 11
+            "kd": "1.17",
+            "kpm": "22.3",
+            "maps": 26
           },
           "seasons": [
             {
               "name": "Season 9 Premier",
               "current": false,
-              "team": "TOR / STS",
-              "kd": "1.40",
-              "kpm": "24.7",
-              "maps": 11
+              "team": "TOR / STS / BAL",
+              "kd": "1.22",
+              "kpm": "22.7",
+              "maps": 23
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "HAL",
+              "kd": "0.83",
+              "kpm": "19.7",
+              "maps": 3
             }
           ]
         }
@@ -17109,6 +17549,24 @@
               "maps": 3
             }
           ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.96",
+            "kpm": "17.8",
+            "maps": 10
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "0.96",
+              "kpm": "17.8",
+              "maps": 10
+            }
+          ]
         }
       ]
     },
@@ -17120,7 +17578,37 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amethyst"
+      "rank": "Amethyst",
+      "gamertag": "Deadpool",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.03",
+            "kpm": "18.1",
+            "maps": 33
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS",
+              "kd": "1.06",
+              "kpm": "18.0",
+              "maps": 30
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "HAL",
+              "kd": "0.82",
+              "kpm": "18.7",
+              "maps": 3
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "yuno",
@@ -17176,9 +17664,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.13",
-            "kpm": "21.7",
-            "maps": 38
+            "kd": "1.09",
+            "kpm": "21.3",
+            "maps": 42
           },
           "seasons": [
             {
@@ -17192,10 +17680,10 @@
             {
               "name": "Premier Mini SZN",
               "current": false,
-              "team": "CAR",
-              "kd": "1.12",
-              "kpm": "21.7",
-              "maps": 3
+              "team": "CAR / ATL",
+              "kd": "0.91",
+              "kpm": "19.3",
+              "maps": 7
             }
           ]
         }
@@ -17216,11 +17704,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.25",
-            "kpm": "25.0",
-            "maps": 4
+            "kd": "1.05",
+            "kpm": "23.3",
+            "maps": 7
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "BAL",
+              "kd": "0.83",
+              "kpm": "21.0",
+              "maps": 3
+            },
             {
               "name": "Academy Mini SZN",
               "current": false,
@@ -17261,6 +17757,24 @@
               "kd": "0.87",
               "kpm": "18.3",
               "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.73",
+            "kpm": "15.4",
+            "maps": 21
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "BAL",
+              "kd": "0.73",
+              "kpm": "15.4",
+              "maps": 21
             }
           ]
         }
@@ -17347,7 +17861,29 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amber"
+      "rank": "Amber",
+      "gamertag": "Skittles",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.76",
+            "kpm": "16.3",
+            "maps": 12
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "ATL / PIT / MIS",
+              "kd": "0.76",
+              "kpm": "16.3",
+              "maps": 12
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "kripticshotz",
@@ -17374,18 +17910,26 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.09",
-            "kpm": "20.8",
-            "maps": 4
+            "kd": "0.98",
+            "kpm": "18.9",
+            "maps": 35
           },
           "seasons": [
             {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "1.01",
+              "kpm": "19.3",
+              "maps": 27
+            },
+            {
               "name": "Academy Mini SZN",
               "current": false,
-              "team": "PIT",
-              "kd": "1.09",
-              "kpm": "20.8",
-              "maps": 4
+              "team": "PIT / KCK",
+              "kd": "0.88",
+              "kpm": "17.6",
+              "maps": 8
             }
           ]
         }
@@ -17436,11 +17980,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.00",
-            "kpm": "18.1",
-            "maps": 15
+            "kd": "1.05",
+            "kpm": "20.1",
+            "maps": 36
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "BAL",
+              "kd": "1.09",
+              "kpm": "21.5",
+              "maps": 21
+            },
             {
               "name": "Premier Mini SZN",
               "current": false,
@@ -17494,6 +18046,70 @@
       "rank": "Amethyst"
     },
     {
+      "slug": "actionix",
+      "name": "ACTIONIX",
+      "team": null,
+      "former": true,
+      "lastTeam": "LEX",
+      "roles": [],
+      "gamertag": "ACTIONIX",
+      "aliases": [
+        "ACTIONIX"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.39",
+            "kpm": "8.3",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "LEX",
+              "kd": "0.39",
+              "kpm": "8.3",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alonebirch1",
+      "name": "AloneBirch1",
+      "team": null,
+      "former": true,
+      "lastTeam": "OMH",
+      "roles": [],
+      "gamertag": "AloneBirch1",
+      "aliases": [
+        "AloneBirch1"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.85",
+            "kpm": "17.1",
+            "maps": 25
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "BOS / MAN / OMH",
+              "kd": "0.85",
+              "kpm": "17.1",
+              "maps": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "ant",
       "name": "Ant",
       "team": null,
@@ -17528,6 +18144,70 @@
               "kd": "0.94",
               "kpm": "18.6",
               "maps": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bakugo",
+      "name": "Bakugo",
+      "team": null,
+      "former": true,
+      "lastTeam": "CAR",
+      "roles": [],
+      "gamertag": "Bakugo",
+      "aliases": [
+        "Bakugo"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.40",
+            "kpm": "7.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CAR",
+              "kd": "0.40",
+              "kpm": "7.8",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bennybot",
+      "name": "BennyBot",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "BennyBot",
+      "aliases": [
+        "BennyBot"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.75",
+            "kpm": "15.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.75",
+              "kpm": "15.3",
+              "maps": 3
             }
           ]
         }
@@ -17598,6 +18278,38 @@
       ]
     },
     {
+      "slug": "bigyank34",
+      "name": "BigYank34",
+      "team": null,
+      "former": true,
+      "lastTeam": "CHP",
+      "roles": [],
+      "gamertag": "BigYank34",
+      "aliases": [
+        "BigYank34"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.68",
+            "kpm": "15.4",
+            "maps": 17
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "AUS / OMH / CHP",
+              "kd": "0.68",
+              "kpm": "15.4",
+              "maps": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "bodiez",
       "name": "Bodiez",
       "team": null,
@@ -17630,6 +18342,70 @@
       ]
     },
     {
+      "slug": "brutal",
+      "name": "BruTal",
+      "team": null,
+      "former": true,
+      "lastTeam": "PIT",
+      "roles": [],
+      "gamertag": "BruTal",
+      "aliases": [
+        "BruTaL"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.88",
+            "kpm": "17.1",
+            "maps": 27
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "TOR / ATL / PIT",
+              "kd": "0.88",
+              "kpm": "17.1",
+              "maps": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bruxo",
+      "name": "Bruxo",
+      "team": null,
+      "former": true,
+      "lastTeam": "STS",
+      "roles": [],
+      "gamertag": "Bruxo",
+      "aliases": [
+        "Bruxo"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.70",
+            "kpm": "14.3",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS",
+              "kd": "0.70",
+              "kpm": "14.3",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "bubblzoid",
       "name": "Bubblzoid",
       "team": null,
@@ -17656,6 +18432,166 @@
               "kd": "1.04",
               "kpm": "18.6",
               "maps": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bunzoszn",
+      "name": "BunZoszn",
+      "team": null,
+      "former": true,
+      "lastTeam": "CHP",
+      "roles": [],
+      "gamertag": "BunZoszn",
+      "aliases": [
+        "BunZoszn"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.88",
+            "kpm": "19.7",
+            "maps": 33
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CHP",
+              "kd": "0.88",
+              "kpm": "19.7",
+              "maps": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "butcher",
+      "name": "Butcher",
+      "team": null,
+      "former": true,
+      "lastTeam": "NOR",
+      "roles": [],
+      "gamertag": "Butcher",
+      "aliases": [
+        "Butcher"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.79",
+            "kpm": "16.3",
+            "maps": 24
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "NOR",
+              "kd": "0.79",
+              "kpm": "16.3",
+              "maps": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cmoore",
+      "name": "Cmoore",
+      "team": null,
+      "former": true,
+      "lastTeam": "NOR",
+      "roles": [],
+      "gamertag": "Cmoore",
+      "aliases": [
+        "Cmoore"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.90",
+            "kpm": "20.6",
+            "maps": 8
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "NOR",
+              "kd": "0.90",
+              "kpm": "20.6",
+              "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commandocantu",
+      "name": "CommandoCantu",
+      "team": null,
+      "former": true,
+      "lastTeam": "ATL",
+      "roles": [],
+      "gamertag": "CommandoCantu",
+      "aliases": [
+        "CommandoCantu"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.88",
+            "kpm": "17.2",
+            "maps": 20
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "ATL",
+              "kd": "0.88",
+              "kpm": "17.2",
+              "maps": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "daxxy",
+      "name": "Daxxy",
+      "team": null,
+      "former": true,
+      "lastTeam": "STS",
+      "roles": [],
+      "gamertag": "Daxxy",
+      "aliases": [
+        "Daxxy"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.04",
+            "kpm": "21.6",
+            "maps": 24
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MRD / STS",
+              "kd": "1.04",
+              "kpm": "21.6",
+              "maps": 24
             }
           ]
         }
@@ -17726,6 +18662,38 @@
       ]
     },
     {
+      "slug": "dottz",
+      "name": "Dottz",
+      "team": null,
+      "former": true,
+      "lastTeam": "PIT",
+      "roles": [],
+      "gamertag": "Dottz",
+      "aliases": [
+        "Dottz"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.70",
+            "kpm": "17.0",
+            "maps": 13
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT",
+              "kd": "0.70",
+              "kpm": "17.0",
+              "maps": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "drjuice",
       "name": "DrJuice",
       "team": null,
@@ -17758,11 +18726,115 @@
       ]
     },
     {
+      "slug": "dz-top",
+      "name": "DZ TOP",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "DZ TOP",
+      "aliases": [
+        "DZ TOP"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.81",
+            "kpm": "15.5",
+            "maps": 17
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.81",
+              "kpm": "15.5",
+              "maps": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "evade",
+      "name": "Evade",
+      "team": null,
+      "former": true,
+      "lastTeam": "VAN",
+      "roles": [],
+      "gamertag": "Evade",
+      "aliases": [
+        "Evade"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.73",
+            "kpm": "14.5",
+            "maps": 28
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT / VAN",
+              "kd": "0.67",
+              "kpm": "13.8",
+              "maps": 21
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "LEX / MRD",
+              "kd": "0.89",
+              "kpm": "16.7",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fantaa",
+      "name": "fantaa",
+      "team": null,
+      "former": true,
+      "lastTeam": "KCK",
+      "roles": [],
+      "gamertag": "fantaa",
+      "aliases": [
+        "fantaa"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.52",
+            "kpm": "9.4",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "KCK",
+              "kd": "0.52",
+              "kpm": "9.4",
+              "maps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "float",
       "name": "Float",
       "team": null,
       "former": true,
-      "lastTeam": "TOR",
+      "lastTeam": "SFS",
       "roles": [],
       "gamertag": "Float",
       "aliases": [
@@ -17772,18 +18844,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.32",
-            "kpm": "21.7",
-            "maps": 13
+            "kd": "1.18",
+            "kpm": "22.5",
+            "maps": 21
           },
           "seasons": [
             {
               "name": "Season 9 Premier",
               "current": false,
-              "team": "TOR",
-              "kd": "1.32",
-              "kpm": "21.7",
-              "maps": 13
+              "team": "TOR / SFS",
+              "kd": "1.18",
+              "kpm": "22.5",
+              "maps": 21
             }
           ]
         }
@@ -17844,9 +18916,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.20",
-            "kpm": "23.2",
-            "maps": 17
+            "kd": "1.10",
+            "kpm": "22.4",
+            "maps": 25
           },
           "seasons": [
             {
@@ -17856,6 +18928,46 @@
               "kd": "1.20",
               "kpm": "23.2",
               "maps": 17
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "ATL / MAR",
+              "kd": "0.92",
+              "kpm": "20.6",
+              "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "im-trash",
+      "name": "Im Trash",
+      "team": null,
+      "former": true,
+      "lastTeam": "CHP",
+      "roles": [],
+      "gamertag": "Im Trash",
+      "aliases": [
+        "Im Trash"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.89",
+            "kpm": "19.2",
+            "maps": 10
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "WAS / CHP",
+              "kd": "0.89",
+              "kpm": "19.2",
+              "maps": 10
             }
           ]
         }
@@ -17894,11 +19006,83 @@
       ]
     },
     {
+      "slug": "kiwi",
+      "name": "KiWi",
+      "team": null,
+      "former": true,
+      "lastTeam": "CAR",
+      "roles": [],
+      "gamertag": "KiWi",
+      "aliases": [
+        "KiWi"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.71",
+            "kpm": "16.4",
+            "maps": 39
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "CAR",
+              "kd": "0.75",
+              "kpm": "16.5",
+              "maps": 31
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MAN / PIT",
+              "kd": "0.59",
+              "kpm": "15.9",
+              "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "klutchphreek",
+      "name": "klutchphreek",
+      "team": null,
+      "former": true,
+      "lastTeam": "SFS",
+      "roles": [],
+      "gamertag": "klutchphreek",
+      "aliases": [
+        "klutchphreek"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.72",
+            "kpm": "15.6",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT / SFS",
+              "kd": "0.72",
+              "kpm": "15.6",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "kmoney0303",
       "name": "kmoney0303",
       "team": null,
       "former": true,
-      "lastTeam": "BOS",
+      "lastTeam": "VAN",
       "roles": [],
       "gamertag": "kmoney0303",
       "aliases": [
@@ -17908,11 +19092,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.27",
-            "kpm": "23.5",
-            "maps": 28
+            "kd": "1.19",
+            "kpm": "22.2",
+            "maps": 32
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "VAN",
+              "kd": "0.67",
+              "kpm": "13.0",
+              "maps": 4
+            },
             {
               "name": "Season 9 Academy",
               "current": false,
@@ -17938,7 +19130,7 @@
       "name": "Kosmos",
       "team": null,
       "former": true,
-      "lastTeam": "MRD",
+      "lastTeam": "BAL",
       "roles": [],
       "gamertag": "Kosmos",
       "aliases": [
@@ -17948,11 +19140,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.60",
-            "kpm": "25.3",
-            "maps": 4
+            "kd": "0.95",
+            "kpm": "18.2",
+            "maps": 25
           },
           "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT / MRD / STS / BAL",
+              "kd": "0.85",
+              "kpm": "16.9",
+              "maps": 21
+            },
             {
               "name": "Academy Mini SZN",
               "current": false,
@@ -17960,6 +19160,150 @@
               "kd": "1.60",
               "kpm": "25.3",
               "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kylanszn",
+      "name": "KylanSZN",
+      "team": null,
+      "former": true,
+      "lastTeam": "TOR",
+      "roles": [],
+      "gamertag": "KylanSZN",
+      "aliases": [
+        "KylanSZN"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.74",
+            "kpm": "12.7",
+            "maps": 24
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "TOR",
+              "kd": "0.71",
+              "kpm": "11.4",
+              "maps": 20
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "DEL",
+              "kd": "0.85",
+              "kpm": "19.0",
+              "maps": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lil-tjay",
+      "name": "Lil Tjay",
+      "team": null,
+      "former": true,
+      "lastTeam": "MIS",
+      "roles": [],
+      "gamertag": "Lil Tjay",
+      "aliases": [
+        "Lil Tjay"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.83",
+            "kpm": "15.9",
+            "maps": 11
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MIS",
+              "kd": "0.83",
+              "kpm": "15.9",
+              "maps": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lowtalker",
+      "name": "Lowtalker",
+      "team": null,
+      "former": true,
+      "lastTeam": "VAN",
+      "roles": [],
+      "gamertag": "Lowtalker",
+      "aliases": [
+        "Lowtalker"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.80",
+            "kpm": "17.6",
+            "maps": 25
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "VAN",
+              "kd": "0.81",
+              "kpm": "17.6",
+              "maps": 22
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "0.77",
+              "kpm": "17.7",
+              "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "m3",
+      "name": "M3",
+      "team": null,
+      "former": true,
+      "lastTeam": "MRD",
+      "roles": [],
+      "gamertag": "M3",
+      "aliases": [
+        "M3"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.82",
+            "kpm": "13.3",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MRD",
+              "kd": "0.82",
+              "kpm": "13.3",
+              "maps": 7
             }
           ]
         }
@@ -17980,9 +19324,9 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.05",
-            "kpm": "20.1",
-            "maps": 46
+            "kd": "1.02",
+            "kpm": "19.8",
+            "maps": 49
           },
           "seasons": [
             {
@@ -17992,6 +19336,14 @@
               "kd": "1.04",
               "kpm": "19.4",
               "maps": 38
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "0.65",
+              "kpm": "14.3",
+              "maps": 3
             },
             {
               "name": "Academy Mini SZN",
@@ -18006,11 +19358,75 @@
       ]
     },
     {
+      "slug": "neo",
+      "name": "Neo",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "Neo",
+      "aliases": [
+        "Neo"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.89",
+            "kpm": "15.0",
+            "maps": 6
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.89",
+              "kpm": "15.0",
+              "maps": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ninja-snips",
+      "name": "Ninja_Snips",
+      "team": null,
+      "former": true,
+      "lastTeam": "CHP",
+      "roles": [],
+      "gamertag": "Ninja_Snips",
+      "aliases": [
+        "Ninja_Snips"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.38",
+            "kpm": "8.3",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "KCK / CHP",
+              "kd": "0.38",
+              "kpm": "8.3",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "nova",
       "name": "NoVa",
       "team": null,
       "former": true,
-      "lastTeam": "STS",
+      "lastTeam": "MRD",
       "roles": [],
       "gamertag": "NoVa",
       "aliases": [
@@ -18021,18 +19437,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.09",
-            "kpm": "20.0",
-            "maps": 8
+            "kd": "1.06",
+            "kpm": "20.8",
+            "maps": 30
           },
           "seasons": [
             {
               "name": "Season 9 Premier",
               "current": false,
-              "team": "STS",
-              "kd": "1.13",
-              "kpm": "18.6",
-              "maps": 5
+              "team": "STS / MRD",
+              "kd": "1.06",
+              "kpm": "20.6",
+              "maps": 27
             },
             {
               "name": "Premier Mini SZN",
@@ -18051,7 +19467,7 @@
       "name": "Outlaw",
       "team": null,
       "former": true,
-      "lastTeam": "MAN",
+      "lastTeam": "BOS",
       "roles": [],
       "gamertag": "Outlaw",
       "aliases": [
@@ -18061,17 +19477,98 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.22",
-            "kpm": "22.3",
-            "maps": 4
+            "kd": "0.96",
+            "kpm": "18.7",
+            "maps": 42
           },
           "seasons": [
             {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "BOS",
+              "kd": "0.94",
+              "kpm": "18.2",
+              "maps": 34
+            },
+            {
               "name": "Academy Mini SZN",
               "current": false,
-              "team": "MAN",
-              "kd": "1.22",
-              "kpm": "22.3",
+              "team": "MAN / LEX",
+              "kd": "1.06",
+              "kpm": "20.8",
+              "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "paradoxab",
+      "name": "ParadoxAB",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "ParadoxAB",
+      "aliases": [
+        "ParadoxAB"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.00",
+            "kpm": "22.6",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "1.00",
+              "kpm": "22.6",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perc",
+      "name": "Percッ",
+      "team": null,
+      "former": true,
+      "lastTeam": "TOR",
+      "roles": [],
+      "gamertag": "Percッ",
+      "aliases": [
+        "Percッ",
+        "Perc"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.95",
+            "kpm": "18.8",
+            "maps": 25
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "PIT / TOR",
+              "kd": "0.96",
+              "kpm": "18.5",
+              "maps": 21
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "MAR",
+              "kd": "0.92",
+              "kpm": "20.3",
               "maps": 4
             }
           ]
@@ -18105,6 +19602,142 @@
               "kd": "1.08",
               "kpm": "20.9",
               "maps": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pvtpete",
+      "name": "PvtPete",
+      "team": null,
+      "former": true,
+      "lastTeam": "KCK",
+      "roles": [],
+      "gamertag": "PvtPete",
+      "aliases": [
+        "PvtPete"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.42",
+            "kpm": "9.3",
+            "maps": 36
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "KCK",
+              "kd": "0.43",
+              "kpm": "9.7",
+              "maps": 33
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "0.27",
+              "kpm": "5.3",
+              "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reloadz-xo",
+      "name": "Reloadz_xo",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "Reloadz_xo",
+      "aliases": [
+        "Reloadz_xo"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.85",
+            "kpm": "21.1",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.85",
+              "kpm": "21.1",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rivalsgamer36",
+      "name": "rivalsgamer36",
+      "team": null,
+      "former": true,
+      "lastTeam": "SPS",
+      "roles": [],
+      "gamertag": "rivalsgamer36",
+      "aliases": [
+        "rivalsgamer36"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.85",
+            "kpm": "17.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "0.85",
+              "kpm": "17.7",
+              "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roe",
+      "name": "Roe",
+      "team": null,
+      "former": true,
+      "lastTeam": "PIT",
+      "roles": [],
+      "gamertag": "Roe",
+      "aliases": [
+        "Roe"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.89",
+            "kpm": "16.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "0.89",
+              "kpm": "16.7",
+              "maps": 3
             }
           ]
         }
@@ -18147,7 +19780,7 @@
       "name": "Shadow",
       "team": null,
       "former": true,
-      "lastTeam": "CHP",
+      "lastTeam": "AUS",
       "roles": [],
       "gamertag": "Shadow",
       "aliases": [
@@ -18157,18 +19790,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.12",
-            "kpm": "22.3",
-            "maps": 11
+            "kd": "1.02",
+            "kpm": "21.7",
+            "maps": 22
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "KCK / CHP",
-              "kd": "1.12",
-              "kpm": "22.3",
-              "maps": 11
+              "team": "KCK / CHP / BOS / AUS",
+              "kd": "1.02",
+              "kpm": "21.7",
+              "maps": 22
             }
           ]
         }
@@ -18215,6 +19848,38 @@
       ]
     },
     {
+      "slug": "simpllee",
+      "name": "SiMplLeE",
+      "team": null,
+      "former": true,
+      "lastTeam": "MIS",
+      "roles": [],
+      "gamertag": "SiMplLeE",
+      "aliases": [
+        "SiMplLeE"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.77",
+            "kpm": "16.4",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "MIS",
+              "kd": "0.77",
+              "kpm": "16.4",
+              "maps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "skippy",
       "name": "Skippy",
       "team": null,
@@ -18247,11 +19912,43 @@
       ]
     },
     {
+      "slug": "skitzo59",
+      "name": "SkitZo59",
+      "team": null,
+      "former": true,
+      "lastTeam": "KCK",
+      "roles": [],
+      "gamertag": "SkitZo59",
+      "aliases": [
+        "SkitZo59"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.78",
+            "kpm": "16.6",
+            "maps": 48
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH / AUS / KCK",
+              "kd": "0.78",
+              "kpm": "16.6",
+              "maps": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "skyline",
       "name": "Skyline",
       "team": null,
       "former": true,
-      "lastTeam": "OMH",
+      "lastTeam": "BOS",
       "roles": [],
       "gamertag": "Skyline",
       "aliases": [
@@ -18261,18 +19958,18 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.08",
-            "kpm": "24.9",
-            "maps": 8
+            "kd": "0.98",
+            "kpm": "21.2",
+            "maps": 26
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "OMH",
-              "kd": "1.08",
-              "kpm": "24.9",
-              "maps": 8
+              "team": "OMH / CHP / BOS",
+              "kd": "0.98",
+              "kpm": "21.2",
+              "maps": 26
             }
           ]
         }
@@ -18327,6 +20024,38 @@
       ]
     },
     {
+      "slug": "society",
+      "name": "Society",
+      "team": null,
+      "former": true,
+      "lastTeam": "NOR",
+      "roles": [],
+      "gamertag": "Society",
+      "aliases": [
+        "Society"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.63",
+            "kpm": "12.4",
+            "maps": 8
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS / NOR",
+              "kd": "0.63",
+              "kpm": "12.4",
+              "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "sperfection",
       "name": "Sperfection",
       "team": null,
@@ -18353,6 +20082,78 @@
               "kd": "1.10",
               "kpm": "19.2",
               "maps": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spirometry",
+      "name": "Spirometry",
+      "team": null,
+      "former": true,
+      "lastTeam": "BAL",
+      "roles": [],
+      "gamertag": "Spirometry",
+      "aliases": [
+        "Spirometry"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.97",
+            "kpm": "18.4",
+            "maps": 24
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "ATL / BAL",
+              "kd": "0.97",
+              "kpm": "18.4",
+              "maps": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "stokely",
+      "name": "Stokely",
+      "team": null,
+      "former": true,
+      "lastTeam": "ATL",
+      "roles": [],
+      "gamertag": "Stokely",
+      "aliases": [
+        "Stokely"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.94",
+            "kpm": "17.6",
+            "maps": 12
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "ATL",
+              "kd": "1.06",
+              "kpm": "18.5",
+              "maps": 8
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "ATL",
+              "kd": "0.75",
+              "kpm": "15.8",
+              "maps": 4
             }
           ]
         }
@@ -18391,6 +20192,38 @@
       ]
     },
     {
+      "slug": "tobiiascod",
+      "name": "TobiiasCOD",
+      "team": null,
+      "former": true,
+      "lastTeam": "SLN",
+      "roles": [],
+      "gamertag": "TobiiasCOD",
+      "aliases": [
+        "TobiiasCOD"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.90",
+            "kpm": "17.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "0.90",
+              "kpm": "17.7",
+              "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "unholy-draco",
       "name": "Unholy Draco",
       "team": null,
@@ -18417,6 +20250,78 @@
               "kd": "0.57",
               "kpm": "10.0",
               "maps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unholy-ra",
+      "name": "Unholy_Ra",
+      "team": null,
+      "former": true,
+      "lastTeam": "OMH",
+      "roles": [],
+      "gamertag": "Unholy_Ra",
+      "aliases": [
+        "Unholy_Ra"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.87",
+            "kpm": "16.8",
+            "maps": 17
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "0.87",
+              "kpm": "16.8",
+              "maps": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vetra",
+      "name": "Vetra",
+      "team": null,
+      "former": true,
+      "lastTeam": "NOR",
+      "roles": [],
+      "gamertag": "Vetra",
+      "aliases": [
+        "Vetra"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.95",
+            "kpm": "20.5",
+            "maps": 40
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "NOR",
+              "kd": "0.98",
+              "kpm": "20.8",
+              "maps": 28
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "IMK / SPS / SLN",
+              "kd": "0.87",
+              "kpm": "19.8",
+              "maps": 12
             }
           ]
         }
