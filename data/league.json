@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796696852865,
+  "generatedAt": 1796698497014,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -10437,6 +10437,15 @@
           "streak": 2
         },
         {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1071,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -10473,6 +10482,15 @@
           "streak": -1
         },
         {
+          "name": "Kib",
+          "rank": "Amber",
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "Ant",
           "rank": null,
           "rating": 1038,
@@ -10494,15 +10512,6 @@
           "name": "Dr Juice",
           "rank": null,
           "rating": 1036,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1035,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -10770,24 +10779,6 @@
           "streak": -2
         },
         {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 997,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "shooter",
-          "rank": "Ruby",
-          "rating": 985,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
           "name": "Evade",
           "rank": null,
           "rating": 984,
@@ -10804,9 +10795,83 @@
           "losses": 1,
           "winPct": 0,
           "streak": 0
+        },
+        {
+          "name": "Reddaza",
+          "rank": "Kyanite",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 31,
+          "winner": "A",
+          "at": 1796698486492,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "'Nightmare2tuRnt",
+              "delta": 38,
+              "rating": 981
+            },
+            {
+              "name": "Washed Trav",
+              "delta": 35,
+              "rating": 961
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 36,
+              "rating": 1071
+            },
+            {
+              "name": "Kib",
+              "delta": 38,
+              "rating": 1038
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": -19,
+              "rating": 978
+            },
+            {
+              "name": "shooter",
+              "delta": -20,
+              "rating": 965
+            },
+            {
+              "name": "Kentucky",
+              "delta": -15,
+              "rating": 968
+            },
+            {
+              "name": "Birch",
+              "delta": -19,
+              "rating": 981
+            }
+          ]
+        },
         {
           "number": 30,
           "winner": "A",
