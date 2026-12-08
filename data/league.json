@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796764735608,
+  "generatedAt": 1796765074406,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6150,6 +6150,11 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "SlayFS",
+        "stream": "https://twitch.tv/xSelltics",
+        "hash": "dd16af1b1141a43c70d7"
       },
       "picksBans": {
         "teamA": "nor",
