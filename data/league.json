@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796691907111,
+  "generatedAt": 1796692207098,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -10443,7 +10443,7 @@
         },
         {
           "name": "DougSZN",
-          "rank": "Amber",
+          "rank": null,
           "rating": 1020,
           "wins": 2,
           "losses": 3,
