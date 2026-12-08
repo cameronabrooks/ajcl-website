@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796764648158,
+  "generatedAt": 1796764661509,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6150,6 +6150,11 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "ZaaZaa",
+        "stream": "https://www.twitch.tv/zaazaaszn",
+        "hash": "e5bff57d28cd2185c135"
       },
       "picksBans": {
         "teamA": "nor",
