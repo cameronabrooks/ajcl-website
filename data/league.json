@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796762691968,
+  "generatedAt": 1796763761498,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6268,6 +6268,11 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": false
+      },
+      "caster": {
+        "name": "ZaaZaa",
+        "stream": "https://www.twitch.tv/zaazaaszn",
+        "hash": "e5bff57d28cd2185c135"
       },
       "pbSides": {
         "home": "omh",
