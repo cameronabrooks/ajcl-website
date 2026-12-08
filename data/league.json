@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796702143722,
+  "generatedAt": 1796702625245,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -14827,7 +14827,7 @@
       "slug": "lux",
       "name": "Lux",
       "discordId": "1013527461524418690",
-      "avatar": "https://cdn.discordapp.com/avatars/1013527461524418690/79488ca33133fb53c49c8e73cbdd2ed4.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1013527461524418690/c08f63bb924107413c81a0adbe857ead.png?size=128",
       "team": "sln",
       "roles": [
         "player"
