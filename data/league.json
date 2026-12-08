@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796692727853,
+  "generatedAt": 1796693158644,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -617,6 +617,7 @@
         ],
         "coaches": [],
         "players": [
+          "Kyle",
           "Reaper",
           "SlayFS",
           "Tac Reaper"
@@ -632,6 +633,7 @@
         },
         "links": {
           "Tac Reaper": "tac-reaper",
+          "Kyle": "kyle",
           "Reaper": "reaper",
           "SlayFS": "slayfs"
         }
@@ -14080,6 +14082,13 @@
         "player"
       ]
     },
+    "c75b4f238733d43d8380": {
+      "team": "omh",
+      "name": "Kyle",
+      "roles": [
+        "player"
+      ]
+    },
     "eaf9768a4ff840a488dd": {
       "team": "omh",
       "name": "Reaper",
@@ -17138,6 +17147,18 @@
             }
           ]
         }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "kyle",
+      "name": "Kyle",
+      "discordId": "1373181920225263626",
+      "avatar": "https://cdn.discordapp.com/avatars/1373181920225263626/c74d370bccdb0ae131d7ce17fde7e427.png?size=128",
+      "team": "omh",
+      "roles": [
+        "player"
       ],
       "dropGm": true,
       "dropStaff": true
