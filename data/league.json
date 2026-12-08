@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796694255935,
+  "generatedAt": 1796696852865,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -10358,11 +10358,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1205,
-          "wins": 7,
+          "rating": 1265,
+          "wins": 8,
           "losses": 3,
-          "winPct": 70,
-          "streak": 3
+          "winPct": 72.7,
+          "streak": 4
         },
         {
           "name": "Kuz",
@@ -10482,9 +10482,27 @@
           "streak": 1
         },
         {
+          "name": "Death_Curry",
+          "rank": null,
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "Dr Juice",
           "rank": null,
           "rating": 1036,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1035,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -10515,6 +10533,15 @@
           "wins": 1,
           "losses": 0,
           "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Kyle",
+          "rank": null,
+          "rating": 1024,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
           "streak": 1
         },
         {
@@ -10680,15 +10707,6 @@
           "streak": 0
         },
         {
-          "name": "Racist Guy Marv",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
           "name": "Divi",
           "rank": "Ruby",
           "rating": 1016,
@@ -10752,6 +10770,24 @@
           "streak": -2
         },
         {
+          "name": "Racist Guy Marv",
+          "rank": "Amber",
+          "rating": 997,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "shooter",
+          "rank": "Ruby",
+          "rating": 985,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
           "name": "Evade",
           "rank": null,
           "rating": 984,
@@ -10768,45 +10804,74 @@
           "losses": 1,
           "winPct": 0,
           "streak": 0
-        },
-        {
-          "name": "Kyle",
-          "rank": null,
-          "rating": 984,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 0
-        },
-        {
-          "name": "Reddaza",
-          "rank": "Kyanite",
-          "rating": 984,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Connor",
-          "rank": "Ruby",
-          "rating": 984,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 0
-        },
-        {
-          "name": "Bruce",
-          "rank": "Amber",
-          "rating": 984,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 30,
+          "winner": "A",
+          "at": 1796696842307,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 59,
+              "rating": 1265
+            },
+            {
+              "name": "Kyle",
+              "delta": 40,
+              "rating": 1024
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 35,
+              "rating": 1035
+            },
+            {
+              "name": "Death_Curry",
+              "delta": 38,
+              "rating": 1038
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Racist Guy Marv",
+              "delta": -19,
+              "rating": 997
+            },
+            {
+              "name": "Kentucky",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "shooter",
+              "delta": -15,
+              "rating": 985
+            },
+            {
+              "name": "'Nightmare2tuRnt",
+              "delta": -19,
+              "rating": 943
+            }
+          ]
+        },
         {
           "number": 28,
           "winner": "A",
