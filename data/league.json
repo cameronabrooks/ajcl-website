@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796705370467,
+  "generatedAt": 1796705410876,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6171,19 +6171,35 @@
             "team": "nor",
             "slot": 1,
             "map": "Sentry"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "ros",
+            "slot": 4,
+            "map": "Reactor U92"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "ros",
+            "slot": null,
+            "map": "Rooftops"
           }
         ],
         "next": {
-          "team": "ros",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "team": "nor",
+          "action": "ban",
+          "mode": "search_and_destroy",
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
+            "Coal",
+            "Lotus",
             "Munition",
             "Reactor U92",
-            "Rooftops"
+            "Silkworm"
           ]
         }
       },
