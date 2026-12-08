@@ -74,6 +74,7 @@ window.AJCL = (function () {
   write('index.html', renderPage(render, league, content, 'home'));
   write('schedule/index.html', renderPage(render, league, content, 'schedule'));
   write('standings/index.html', renderPage(render, league, content, 'standings'));
+  write('standings/playoffs/index.html', renderPage(render, league, content, 'playoffs'));
   write('teams/index.html', renderPage(render, league, content, 'teams'));
   for (const team of league.teams) write(`teams/${team.slug}/index.html`, renderPage(render, league, content, `team:${team.slug}`));
   write('players/index.html', renderPage(render, league, content, 'players'));

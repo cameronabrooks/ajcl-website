@@ -1600,7 +1600,7 @@ function powerRankingsPage(league, c, week = null) {
     : '';
   const title = cur && cur.key !== 'latest' ? `Power Rankings · ${cur.label}` : 'Power Rankings';
   const body = pageHead(c.season || 'Power Rankings', title, `Voted on in the AJCL Discord: ${scoring}. Updates live as votes come in.`) + `
-<section class="wrap"><div class="tabs page-tabs"><a class="tab" href="${u('/standings/')}">Standings</a><a class="tab active" href="${u('/power-rankings/')}">Power Rankings</a></div></section>
+${standingsTabs('power')}
 ${weekTabs}
 <section class="wrap section two-col">
   ${hasPowerRankings(league)
@@ -1610,9 +1610,64 @@ ${weekTabs}
   return layout({ title, active: 'standings', body, c, page: isLatest ? 'power-rankings' : `power-rankings:${cur.key}` });
 }
 
+// Tabs shared by the standings pages.
+function standingsTabs(active) {
+  return `<section class="wrap"><div class="tabs page-tabs">${[['standings', '/standings/', 'Standings'], ['playoffs', '/standings/playoffs/', 'Playoff Picture'], ['power', '/power-rankings/', 'Power Rankings']]
+    .map(([k, href, label]) => `<a class="tab${k === active ? ' active' : ''}" href="${u(href)}">${label}</a>`).join('')}</div></section>`;
+}
+
+// ---- Playoff picture: each division's 8-team double-elimination bracket, seeded
+// from the current standings ("if the season ended today"). Same layout and match
+// numbers as the league's cod-stats bracket.
+const PLAYOFF_BRACKET = {
+  winners: [
+    ['Round 1', [[1, ['s1', 's8']], [2, ['s4', 's5']], [3, ['s2', 's7']], [4, ['s3', 's6']]]],
+    ['Round 2', [[7, ['w1', 'w2']], [8, ['w3', 'w4']]]],
+    ['Semifinals', [[12, ['w7', 'w8']]]],
+    ['Finals', [[14, ['w12', 'w13']]]],
+    ['If necessary', [[15, ['w14', 'l14']]]],
+  ],
+  losers: [
+    ['Losers Round 1', [[5, ['l1', 'l2']], [6, ['l3', 'l4']]]],
+    ['Losers Round 2', [[10, ['l8', 'w5']], [9, ['l7', 'w6']]]],
+    ['Losers Round 3', [[11, ['w10', 'w9']]]],
+    ['Losers Round 4', [[13, ['l12', 'w11']]]],
+  ],
+};
+
+function playoffBracket(rows) {
+  const slot = ref => {
+    const n = Number(ref.slice(1));
+    if (ref[0] === 's') {
+      const r = rows[n - 1];
+      if (!r) return `<div class="po-slot po-tbd"><span class="po-seed">${n}</span><span class="po-from">${ordinal(n)} seed</span></div>`;
+      return `<div class="po-slot" data-team="${esc(r.team.slug)}"><span class="po-seed">${n}</span><a class="team-cell" href="${teamHref(r.team)}">${crest(r.team, 'xs')}<span>${esc(r.team.name)}</span></a><span class="po-rec">${r.w}-${r.l}</span></div>`;
+    }
+    const label = ref === 'w13' ? 'Winner of Losers Bracket' : `${ref[0] === 'w' ? 'Winner' : 'Loser'} of ${n}`;
+    return `<div class="po-slot po-tbd"><span class="po-seed"></span><span class="po-from">${label}</span></div>`;
+  };
+  const section = (rounds, cls) => `<div class="po-bracket ${cls}">${rounds.map(([name, games]) => `<div class="po-round">
+      <h4 class="po-round-name">${name}</h4>
+      <div class="po-games">${games.map(([num, refs]) => `<div class="po-game"><span class="po-num">${num}</span><div class="po-pair">${refs.map(slot).join('')}</div></div>`).join('')}</div>
+    </div>`).join('')}</div>`;
+  return `<h3 class="po-label">Winners bracket</h3>${section(PLAYOFF_BRACKET.winners, 'po-winners')}
+  <h3 class="po-label">Losers bracket</h3>${section(PLAYOFF_BRACKET.losers, 'po-losers')}`;
+}
+
+function playoffPicturePage(league, c) {
+  const played = league.matches.filter(m => m.status === 'final').length;
+  const body = pageHead(c.season || 'Playoff Picture', 'Playoff Picture',
+    `If the season ended today. Seeds come from the current standings (series wins, then map differential) and change as results come in.${played ? '' : ' No games played yet, so seeds are by name for now.'}`) +
+    standingsTabs('playoffs') + `
+<section class="wrap section">
+  ${['Premier', 'Academy'].map(d => `<div class="panel po-panel"><h2 class="panel-title div-${d.toLowerCase()}-text">${d} Division</h2>${playoffBracket(league.standings[d] || [])}</div>`).join('')}
+</section>`;
+  return layout({ title: 'Playoff Picture', active: 'standings', body, c, page: 'playoffs' });
+}
+
 function standingsPage(league, c) {
   const body = pageHead(c.season || 'Standings', 'Standings', 'Ranked by series wins, then map differential.') + `
-<section class="wrap"><div class="tabs page-tabs"><a class="tab active" href="${u('/standings/')}">Standings</a><a class="tab" href="${u('/power-rankings/')}">Power Rankings</a></div></section>` + `
+` + standingsTabs('standings') + `
 <section class="wrap section two-col">
   ${['Premier', 'Academy'].map(d => `<div class="panel"><h2 class="panel-title div-${d.toLowerCase()}-text">${d} Division</h2>${standingsTable(league.standings[d])}</div>`).join('')}
 </section>`;
@@ -2619,4 +2674,4 @@ function notFound(c) {
   return layout({ title: 'Not found', active: '', body, c });
 }
 
-module.exports = { configure, gaPage, scoreboardPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, powerWeeks, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };
+module.exports = { configure, gaPage, scoreboardPage, setRankIcons, overlayPage, matchId, matchPage, mapsetPage, mapsetVideoReady, MAPSET_SECONDS, staffPage, eightsPage, announcementsPage, powerRankingsPage, powerWeeks, playoffPicturePage, settingsPage, freeAgentsPage, home, teamsPage, teamPage, playerPage, playersPage, draftPage, schedulePage, standingsPage, statsPage, joinPage, authPage, notFound };

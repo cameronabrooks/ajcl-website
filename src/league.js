@@ -39,6 +39,7 @@ function renderPage(render, league, content, page) {
   if (page === 'home') return render.home(league, content);
   if (page === 'schedule') return render.schedulePage(league, content);
   if (page === 'standings') return render.standingsPage(league, content);
+  if (page === 'playoffs') return render.playoffPicturePage(league, content);
   if (page === 'teams') return render.teamsPage(league, content);
   if (page === 'players') return render.playersPage(league, content);
   if (page === 'draft') return render.draftPage(league, content);

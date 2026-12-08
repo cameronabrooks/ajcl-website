@@ -864,3 +864,25 @@ button.btn { font: inherit; cursor: pointer; }
 /* Live series score (maps marked won while the series is played) */
 .mp-score.mp-live { position: relative; }
 .mp-score.mp-live::after { content: "LIVE"; position: absolute; left: 0; right: 0; top: 100%; margin-top: 6px; font-size: 13px; letter-spacing: .14em; color: #ff5a5a; text-align: center; }
+
+/* Playoff picture: double-elimination bracket per division (seeded from standings). */
+.po-panel { margin-bottom: 20px; overflow-x: auto; }
+.po-label { margin: 18px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.po-bracket { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr); gap: 14px; min-width: 760px; }
+.po-winners { grid-template-columns: minmax(270px, 1.7fr) repeat(4, minmax(180px, 1fr)); min-width: 1100px; }
+.po-losers { grid-template-columns: repeat(4, minmax(200px, 1fr)); min-width: 860px; }
+.po-round { display: flex; flex-direction: column; }
+.po-round-name { margin: 0 0 8px; padding: 6px 8px; font: 600 13px var(--heading); text-transform: uppercase; letter-spacing: .06em; text-align: center; background: var(--panel-2); border-radius: 6px; }
+.po-games { flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: 10px; }
+.po-winners .po-games { min-height: 420px; }
+.po-losers .po-games { min-height: 210px; }
+.po-game { display: flex; align-items: center; gap: 6px; }
+.po-num { flex: none; width: 18px; font-size: 11px; color: var(--muted); text-align: right; }
+.po-pair { flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-2); }
+.po-slot { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 4px 10px 4px 0; font-size: 14px; }
+.po-slot + .po-slot { border-top: 1px solid var(--line); }
+.po-slot .team-cell { flex: 1; min-width: 0; }
+.po-slot .team-cell span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.po-seed { flex: none; align-self: stretch; display: grid; place-items: center; width: 26px; font: 700 14px var(--heading); color: var(--gold); background: var(--panel-2); }
+.po-rec { flex: none; font-size: 12px; color: var(--muted); }
+.po-tbd .po-from { font-style: italic; color: var(--muted); font-size: 13px; }
