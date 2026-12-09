@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796846442230,
+  "generatedAt": 1796846991782,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6246,21 +6246,41 @@
       "division": "Academy",
       "home": "kck",
       "away": "lex",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1797042600000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Academy::1103093920570810389-1141495563888627722",
       "sideA": "home",
       "sched": {
-        "status": "proposed",
+        "status": "confirmed",
         "deadline": 1796878799000,
-        "proposal": {
-          "at": 1797042600000,
-          "by": "away"
-        },
-        "sidesSet": false
-      }
+        "proposal": null,
+        "sidesSet": true
+      },
+      "picksBans": {
+        "teamA": "kck",
+        "teamB": "lex",
+        "inProgress": true,
+        "actions": [],
+        "next": {
+          "team": "kck",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
+      },
+      "pbKey": "Academy::1103093920570810389-1141495563888627722"
     },
     {
       "week": 2,
