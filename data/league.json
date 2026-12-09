@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796777991668,
+  "generatedAt": 1796779733202,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -10445,11 +10445,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1329,
-          "wins": 9,
+          "rating": 1388,
+          "wins": 10,
           "losses": 3,
-          "winPct": 75,
-          "streak": 5
+          "winPct": 76.9,
+          "streak": 6
         },
         {
           "name": "Kuz",
@@ -10463,20 +10463,20 @@
         {
           "name": "ZaaZaa",
           "rank": "Amethyst",
-          "rating": 1119,
-          "wins": 14,
+          "rating": 1150,
+          "wins": 15,
           "losses": 11,
-          "winPct": 56,
-          "streak": -1
+          "winPct": 57.7,
+          "streak": 1
         },
         {
-          "name": "StrokelySellsSR",
-          "rank": null,
-          "rating": 1095,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -1
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1120,
+          "wins": 17,
+          "losses": 10,
+          "winPct": 63,
+          "streak": 1
         },
         {
           "name": "Kain",
@@ -10497,13 +10497,13 @@
           "streak": 2
         },
         {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1083,
-          "wins": 16,
-          "losses": 10,
-          "winPct": 61.5,
-          "streak": -1
+          "name": "StrokelySellsSR",
+          "rank": null,
+          "rating": 1076,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": -2
         },
         {
           "name": "Nitsua",
@@ -10533,15 +10533,6 @@
           "streak": 2
         },
         {
-          "name": "BrooksySZN",
-          "rank": "Amethyst",
-          "rating": 1063,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -10549,15 +10540,6 @@
           "losses": 2,
           "winPct": 50,
           "streak": 2
-        },
-        {
-          "name": "DougSZN",
-          "rank": null,
-          "rating": 1057,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": 1
         },
         {
           "name": "OGLee",
@@ -10578,6 +10560,15 @@
           "streak": 2
         },
         {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 1046,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1045,
@@ -10587,6 +10578,15 @@
           "streak": -1
         },
         {
+          "name": "Iamenemyy",
+          "rank": null,
+          "rating": 1040,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 1
+        },
+        {
           "name": "Kib",
           "rank": "Amber",
           "rating": 1038,
@@ -10594,6 +10594,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 1
+        },
+        {
+          "name": "DougSZN",
+          "rank": null,
+          "rating": 1038,
+          "wins": 3,
+          "losses": 4,
+          "winPct": 42.9,
+          "streak": -1
         },
         {
           "name": "Ant",
@@ -10848,15 +10857,6 @@
           "streak": 1
         },
         {
-          "name": "Iamenemyy",
-          "rank": null,
-          "rating": 1001,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": -1
-        },
-        {
           "name": "Dylann",
           "rank": null,
           "rating": 1000,
@@ -10894,6 +10894,71 @@
         }
       ],
       "results": [
+        {
+          "number": 34,
+          "winner": "B",
+          "at": 1796779722536,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "BrooksySZN",
+              "delta": -17,
+              "rating": 1046
+            },
+            {
+              "name": "StrokelySellsSR",
+              "delta": -19,
+              "rating": 1076
+            },
+            {
+              "name": "bubblemelts",
+              "delta": -16,
+              "rating": 964
+            },
+            {
+              "name": "DougSZN",
+              "delta": -19,
+              "rating": 1038
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 31,
+              "rating": 1150
+            },
+            {
+              "name": "Iamenemyy",
+              "delta": 40,
+              "rating": 1040
+            },
+            {
+              "name": "Inspire",
+              "delta": 37,
+              "rating": 1120
+            },
+            {
+              "name": "SlayFS",
+              "delta": 59,
+              "rating": 1388
+            }
+          ]
+        },
         {
           "number": 32,
           "winner": "B",
