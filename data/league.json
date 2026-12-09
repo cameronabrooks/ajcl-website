@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796846991782,
+  "generatedAt": 1796857531821,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -14493,6 +14493,14 @@
         "player"
       ]
     },
+    "b1bdf118360ab3670cd5": {
+      "team": "mis",
+      "name": "Racist Guy Marv",
+      "roles": [
+        "pickban",
+        "player"
+      ]
+    },
     "42aa69d5aa2d0882d849": {
       "team": "mis",
       "name": "shooter",
@@ -14512,13 +14520,6 @@
     "d917fafee7d5e1d39edf": {
       "team": "mis",
       "name": "ImAkaii",
-      "roles": [
-        "player"
-      ]
-    },
-    "b1bdf118360ab3670cd5": {
-      "team": "mis",
-      "name": "Racist Guy Marv",
       "roles": [
         "player"
       ]
@@ -17532,7 +17533,7 @@
           ]
         }
       ],
-      "dropGm": true,
+      "dropGm": false,
       "dropStaff": true
     },
     {
