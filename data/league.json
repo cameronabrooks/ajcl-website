@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796839073794,
+  "generatedAt": 1796845957868,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -463,27 +463,27 @@
           "Lil'Ceezars"
         ],
         "players": [
-          "Divi",
           "Fly Tendencies",
           "Leisure",
+          "Sir Divi",
           "Tanji"
         ],
         "nonPlaying": [],
         "kd": {
           "Leisure": "0.90",
-          "Divi": "0.98",
+          "Sir Divi": "0.98",
           "Fly Tendencies": "0.88",
           "Tanji": "1.12"
         },
         "ranks": {
           "Leisure": "Ruby",
           "Lil'Ceezars": "Kyanite",
-          "Divi": "Ruby",
+          "Sir Divi": "Ruby",
           "Fly Tendencies": "Amber",
           "Tanji": "Amber"
         },
         "links": {
-          "Divi": "divi",
+          "Sir Divi": "sir-divi",
           "Fly Tendencies": "fly-tendencies",
           "Tanji": "tanji",
           "Leisure": "leisure",
@@ -7138,14 +7138,6 @@
           "avatar": "https://cdn.discordapp.com/avatars/266558189107937280/a_7d8f1004d324403cc228c4bd54b8b11a.gif?size=64"
         },
         {
-          "name": "Divi",
-          "slug": "divi",
-          "discordId": "430541542504267777",
-          "rank": "Ruby",
-          "hash": "53a50678dbe66a4491de",
-          "avatar": "https://cdn.discordapp.com/avatars/430541542504267777/8e839b1426c6f1f4cecbcf16dfa934a8.png?size=64"
-        },
-        {
           "name": "Esca",
           "slug": "esca",
           "discordId": "536403923557285898",
@@ -7160,6 +7152,14 @@
           "rank": "Kyanite",
           "hash": "2157bbb040dac182dbb8",
           "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=64"
+        },
+        {
+          "name": "Sir Divi",
+          "slug": "sir-divi",
+          "discordId": "430541542504267777",
+          "rank": "Ruby",
+          "hash": "53a50678dbe66a4491de",
+          "avatar": "https://cdn.discordapp.com/avatars/430541542504267777/8e839b1426c6f1f4cecbcf16dfa934a8.png?size=64"
         },
         {
           "name": "Xerxes",
@@ -7893,7 +7893,7 @@
           "streak": -1
         },
         {
-          "name": "Divi",
+          "name": "Sir Divi",
           "rank": "Ruby",
           "rating": 1001,
           "wins": 1,
@@ -8777,7 +8777,7 @@
               "rating": 1011
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": -19,
               "rating": 1001
             }
@@ -9626,7 +9626,7 @@
               "rating": 1078
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": -16,
               "rating": 1020
             },
@@ -9664,7 +9664,7 @@
               "rating": 1068
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": 36,
               "rating": 1036
             },
@@ -10832,7 +10832,7 @@
           "streak": 0
         },
         {
-          "name": "Divi",
+          "name": "Sir Divi",
           "rank": "Ruby",
           "rating": 1016,
           "wins": 2,
@@ -13147,7 +13147,7 @@
               "rating": null
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": -14,
               "rating": null
             },
@@ -13199,7 +13199,7 @@
               "rating": null
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": -16,
               "rating": null
             },
@@ -13333,7 +13333,7 @@
               "rating": null
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": 14,
               "rating": null
             },
@@ -13385,7 +13385,7 @@
               "rating": null
             },
             {
-              "name": "Divi",
+              "name": "Sir Divi",
               "delta": 16,
               "rating": null
             },
@@ -13565,7 +13565,6 @@
     "Dirt",
     "dirtygoose_",
     "Diversityy",
-    "Divi",
     "Dizzle",
     "Donny",
     "DougSZN",
@@ -13763,6 +13762,7 @@
     "Seanny",
     "Shi",
     "Silentwolf",
+    "Sir Divi",
     "skippz",
     "Skittles",
     "SkitZo",
@@ -14387,7 +14387,7 @@
     },
     "53a50678dbe66a4491de": {
       "team": "nor",
-      "name": "Divi",
+      "name": "Sir Divi",
       "roles": [
         "player"
       ]
@@ -16762,8 +16762,8 @@
       "dropStaff": true
     },
     {
-      "slug": "divi",
-      "name": "Divi",
+      "slug": "sir-divi",
+      "name": "Sir Divi",
       "discordId": "430541542504267777",
       "avatar": "https://cdn.discordapp.com/guilds/1069723212025450548/users/430541542504267777/avatars/a893290f8d54b6dcd4d16e5a974dcdd4.png?size=128",
       "team": "nor",
@@ -16771,8 +16771,8 @@
         "player"
       ],
       "rank": "Ruby",
-      "gamertag": "jdot",
-      "gamertagSource": "linked",
+      "gamertag": "Sir Divi",
+      "gamertagSource": "name",
       "kd": "0.98",
       "games": [
         {
