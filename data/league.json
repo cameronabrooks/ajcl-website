@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796869492752,
+  "generatedAt": 1796870623253,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6363,20 +6363,26 @@
             "team": "pit",
             "slot": null,
             "map": "Rooftops"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "omh",
+            "slot": 1,
+            "map": "Sentry"
           }
         ],
         "next": {
-          "team": "omh",
+          "team": "pit",
           "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
-          "step": 3,
+          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
+          "step": 4,
           "steps": 10,
           "available": [
             "Lotus",
             "Lithium",
-            "Munition",
-            "Sentry"
+            "Munition"
           ]
         }
       },
