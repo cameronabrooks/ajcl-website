@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796865177306,
+  "generatedAt": 1796866933958,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6115,11 +6115,29 @@
         "status": "confirmed",
         "deadline": 1796878799000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
-      "pbSides": {
-        "home": "hal",
-        "away": "sln"
+      "picksBans": {
+        "teamA": "hal",
+        "teamB": "sln",
+        "inProgress": true,
+        "actions": [],
+        "next": {
+          "team": "hal",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Premier::1185792927235047524-1362952070021251102"
     },
