@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796878153904,
+  "generatedAt": 1796878573600,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6063,20 +6063,26 @@
             "team": "atl",
             "slot": null,
             "map": "Lotus"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "syr",
+            "slot": null,
+            "map": "Rooftops"
           }
         ],
         "next": {
-          "team": "syr",
-          "action": "ban",
+          "team": "atl",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
           "steps": 10,
           "available": [
             "Lithium",
             "Munition",
             "Reactor U92",
-            "Rooftops",
             "Sentry"
           ]
         }
