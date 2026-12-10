@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796871622117,
+  "generatedAt": 1796871962713,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -14032,12 +14032,12 @@
     "Loyal",
     "LQWD",
     "Luke",
+    "M3",
     "Maddix",
     "Maloso33_",
     "MaRsH313",
     "Matt",
     "Mclovin",
-    "MeRcY",
     "MetricXD (EX)",
     "MidwestCultivators",
     "MistC",
@@ -18595,14 +18595,36 @@
       ]
     },
     {
-      "slug": "mercy",
-      "name": "MeRcY",
+      "slug": "m3",
+      "name": "M3",
       "discordId": "390436940261883916",
       "avatar": "https://cdn.discordapp.com/avatars/390436940261883916/80cb4c006156ba359bbab65453c6b87c.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amber"
+      "rank": "Amber",
+      "gamertag": "M3",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.82",
+            "kpm": "13.3",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MRD",
+              "kd": "0.82",
+              "kpm": "13.3",
+              "maps": 7
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "2nasty",
@@ -20228,38 +20250,6 @@
               "kd": "0.77",
               "kpm": "17.7",
               "maps": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "m3",
-      "name": "M3",
-      "team": null,
-      "former": true,
-      "lastTeam": "MRD",
-      "roles": [],
-      "gamertag": "M3",
-      "aliases": [
-        "M3"
-      ],
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.82",
-            "kpm": "13.3",
-            "maps": 7
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "MRD",
-              "kd": "0.82",
-              "kpm": "13.3",
-              "maps": 7
             }
           ]
         }
