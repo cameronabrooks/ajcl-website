@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796872101098,
+  "generatedAt": 1796872164507,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6391,19 +6391,25 @@
             "team": "omh",
             "slot": null,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "pit",
+            "slot": 2,
+            "map": "Rooftops"
           }
         ],
         "next": {
-          "team": "pit",
+          "team": "omh",
           "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team B picks Map 2 — Game 2 S&D",
-          "step": 7,
+          "desc": "Team A picks Map 5 — Game 5 S&D",
+          "step": 8,
           "steps": 10,
           "available": [
             "Lotus",
             "Munition",
-            "Rooftops",
             "Silkworm"
           ]
         }
