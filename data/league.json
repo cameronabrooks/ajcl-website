@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796878573600,
+  "generatedAt": 1796879672098,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6094,39 +6094,46 @@
       "division": "Premier",
       "home": "sfs",
       "away": "car",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1797811200000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Premier::1103093874668339222-1103093926061166653",
       "sideA": "home",
       "sched": {
-        "status": "awaiting_schedule",
+        "status": "auto_scheduled",
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "sfs",
+        "away": "car"
+      },
+      "pbKey": "Premier::1103093874668339222-1103093926061166653"
     },
     {
       "week": 2,
       "division": "Premier",
       "home": "tor",
       "away": "ccc",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1797811200000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Premier::1069798029290389645-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "proposed",
+        "status": "auto_scheduled",
         "deadline": 1796878799000,
-        "proposal": {
-          "at": 1797210000000,
-          "by": "away"
-        },
+        "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "tor",
+        "away": "ccc"
+      },
+      "pbKey": "Premier::1069798029290389645-1573849123738615848"
     },
     {
       "week": 2,
