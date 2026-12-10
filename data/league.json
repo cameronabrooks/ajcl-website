@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796934197707,
+  "generatedAt": 1796935932661,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -690,17 +690,6 @@
       "datetime": "toady 930 est",
       "accepted": "253",
       "acceptedHash": "3c3ec40be53825ee4597"
-    },
-    {
-      "id": "1578151313114538095",
-      "at": 1796330993680,
-      "team": "syr",
-      "teamName": "Syracuse Armadillos",
-      "rank": "Kyanite",
-      "league": "Premier",
-      "datetime": "today 930 est",
-      "accepted": null,
-      "acceptedHash": null
     }
   ],
   "matches": [
@@ -6253,19 +6242,26 @@
             "team": "sln",
             "slot": 2,
             "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "hal",
+            "slot": 5,
+            "map": "Reactor U92"
           }
         ],
         "next": {
           "team": "hal",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team A picks Map 5 — Game 5 S&D",
-          "step": 8,
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team A bans one Hijack map",
+          "step": 9,
           "steps": 10,
           "available": [
-            "Coal",
-            "Reactor U92",
-            "Rooftops"
+            "Lotus",
+            "Lithium",
+            "Munition"
           ]
         }
       },
