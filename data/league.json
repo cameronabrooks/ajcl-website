@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796863753859,
+  "generatedAt": 1796864744527,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7755,29 +7755,29 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2003,
+          "rating": 1988,
           "wins": 21,
-          "losses": 7,
-          "winPct": 75,
-          "streak": 8
+          "losses": 8,
+          "winPct": 72.4,
+          "streak": -1
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1493,
-          "wins": 14,
+          "rating": 1524,
+          "wins": 15,
           "losses": 15,
-          "winPct": 48.3,
-          "streak": -1
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1297,
-          "wins": 14,
+          "rating": 1331,
+          "wins": 15,
           "losses": 10,
-          "winPct": 58.3,
-          "streak": -1
+          "winPct": 60,
+          "streak": 1
         },
         {
           "name": "MaRsH313",
@@ -7791,11 +7791,11 @@
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1224,
+          "rating": 1204,
           "wins": 10,
-          "losses": 6,
-          "winPct": 62.5,
-          "streak": -1
+          "losses": 7,
+          "winPct": 58.8,
+          "streak": -2
         },
         {
           "name": "Cam",
@@ -7852,11 +7852,11 @@
           "streak": 1
         },
         {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 1037,
-          "wins": 6,
-          "losses": 6,
+          "name": "Sir Divi",
+          "rank": "Ruby",
+          "rating": 1035,
+          "wins": 2,
+          "losses": 2,
           "winPct": 50,
           "streak": 1
         },
@@ -7906,6 +7906,24 @@
           "streak": 1
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1025,
+          "wins": 10,
+          "losses": 19,
+          "winPct": 34.5,
+          "streak": 1
+        },
+        {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1019,
+          "wins": 6,
+          "losses": 7,
+          "winPct": 46.2,
+          "streak": -1
+        },
+        {
           "name": "Bruce",
           "rank": "Amber",
           "rating": 1011,
@@ -7931,15 +7949,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -1
-        },
-        {
-          "name": "Sir Divi",
-          "rank": "Ruby",
-          "rating": 1001,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
         },
         {
           "name": "Tac Reaper",
@@ -7976,15 +7985,6 @@
           "losses": 10,
           "winPct": 41.2,
           "streak": 1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 992,
-          "wins": 9,
-          "losses": 19,
-          "winPct": 32.1,
-          "streak": -4
         },
         {
           "name": "Fly Tendencies",
@@ -8032,15 +8032,6 @@
           "streak": -1
         },
         {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 977,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": -3
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -8068,6 +8059,15 @@
           "streak": 1
         },
         {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 957,
+          "wins": 1,
+          "losses": 4,
+          "winPct": 20,
+          "streak": -4
+        },
+        {
           "name": "Pizz",
           "rank": "Ruby",
           "rating": 860,
@@ -8078,6 +8078,71 @@
         }
       ],
       "results": [
+        {
+          "number": 48,
+          "winner": "A",
+          "at": 1796864733976,
+          "byStaff": false,
+          "format": "All Search & Destroy",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 34,
+              "rating": 1331
+            },
+            {
+              "name": "Brimington",
+              "delta": 32,
+              "rating": 1025
+            },
+            {
+              "name": "Sir Divi",
+              "delta": 34,
+              "rating": 1035
+            },
+            {
+              "name": "Kain",
+              "delta": 31,
+              "rating": 1524
+            }
+          ],
+          "teamB": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -20,
+              "rating": 1204
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -18,
+              "rating": 1019
+            },
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": 1988
+            },
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -20,
+              "rating": 957
+            }
+          ]
+        },
         {
           "number": 45,
           "winner": "B",
