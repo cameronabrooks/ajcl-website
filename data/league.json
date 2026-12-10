@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796935947745,
+  "generatedAt": 1796938454017,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -679,17 +679,6 @@
       "datetime": "2-3 weeks",
       "accepted": "Kain",
       "acceptedHash": "fefede4356cbf4c60072"
-    },
-    {
-      "id": "1578162401436500101",
-      "at": 1796333637342,
-      "team": "syr",
-      "teamName": "Syracuse Armadillos",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "toady 930 est",
-      "accepted": "253",
-      "acceptedHash": "3c3ec40be53825ee4597"
     }
   ],
   "matches": [
