@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796860831802,
+  "generatedAt": 1796862496395,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6304,16 +6304,34 @@
         "status": "confirmed",
         "deadline": 1796878799000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
       "caster": {
         "name": "ZaaZaa",
         "stream": "https://www.twitch.tv/zaazaaszn",
         "hash": "e5bff57d28cd2185c135"
       },
-      "pbSides": {
-        "home": "omh",
-        "away": "pit"
+      "picksBans": {
+        "teamA": "omh",
+        "teamB": "pit",
+        "inProgress": true,
+        "actions": [],
+        "next": {
+          "team": "omh",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Academy::1103094404593491988-1185796369496162314"
     },
