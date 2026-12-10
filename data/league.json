@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796868360502,
+  "generatedAt": 1796868849395,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -688,28 +688,6 @@
       "rank": "Kyanite",
       "league": "Premier",
       "datetime": "today 930 est",
-      "accepted": null,
-      "acceptedHash": null
-    },
-    {
-      "id": "1577870479908274209",
-      "at": 1796264037826,
-      "team": "tor",
-      "teamName": "Toronto Blue Dragons",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "NOW",
-      "accepted": null,
-      "acceptedHash": null
-    },
-    {
-      "id": "1577870396546486303",
-      "at": 1796264017951,
-      "team": "tor",
-      "teamName": "Toronto Blue Dragons",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "9:00",
       "accepted": null,
       "acceptedHash": null
     }
@@ -7795,20 +7773,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1988,
-          "wins": 21,
+          "rating": 2024,
+          "wins": 22,
           "losses": 8,
-          "winPct": 72.4,
-          "streak": -1
+          "winPct": 73.3,
+          "streak": 1
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1524,
-          "wins": 15,
+          "rating": 1568,
+          "wins": 16,
           "losses": 15,
-          "winPct": 50,
-          "streak": 1
+          "winPct": 51.6,
+          "streak": 2
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -7829,15 +7807,6 @@
           "streak": -2
         },
         {
-          "name": "AlwaysOnMyDick",
-          "rank": "Amber",
-          "rating": 1204,
-          "wins": 10,
-          "losses": 7,
-          "winPct": 58.8,
-          "streak": -2
-        },
-        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1200,
@@ -7845,6 +7814,15 @@
           "losses": 4,
           "winPct": 69.2,
           "streak": -1
+        },
+        {
+          "name": "AlwaysOnMyDick",
+          "rank": "Amber",
+          "rating": 1187,
+          "wins": 10,
+          "losses": 8,
+          "winPct": 55.6,
+          "streak": -3
         },
         {
           "name": "Senz",
@@ -7874,6 +7852,15 @@
           "streak": 1
         },
         {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1059,
+          "wins": 7,
+          "losses": 7,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Bandit",
           "rank": "Ruby",
           "rating": 1055,
@@ -7892,13 +7879,13 @@
           "streak": 1
         },
         {
-          "name": "Sir Divi",
+          "name": "Tac Reaper",
           "rank": "Ruby",
-          "rating": 1035,
+          "rating": 1037,
           "wins": 2,
           "losses": 2,
           "winPct": 50,
-          "streak": 1
+          "streak": 2
         },
         {
           "name": "Maddix",
@@ -7937,30 +7924,12 @@
           "streak": 1
         },
         {
-          "name": "Kentucky",
+          "name": "Sir Divi",
           "rank": "Ruby",
-          "rating": 1027,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1025,
-          "wins": 10,
-          "losses": 19,
-          "winPct": 34.5,
-          "streak": 1
-        },
-        {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 1019,
-          "wins": 6,
-          "losses": 7,
-          "winPct": 46.2,
+          "rating": 1018,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
           "streak": -1
         },
         {
@@ -7970,6 +7939,24 @@
           "wins": 1,
           "losses": 1,
           "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1010,
+          "wins": 10,
+          "losses": 20,
+          "winPct": 33.3,
+          "streak": -1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 1010,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
           "streak": -1
         },
         {
@@ -7989,15 +7976,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -1
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 999,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 1
         },
         {
           "name": "Christian",
@@ -8118,6 +8096,71 @@
         }
       ],
       "results": [
+        {
+          "number": 49,
+          "winner": "A",
+          "at": 1796868838834,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 36,
+              "rating": 2024
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 40,
+              "rating": 1059
+            },
+            {
+              "name": "Kain",
+              "delta": 43,
+              "rating": 1568
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 38,
+              "rating": 1037
+            }
+          ],
+          "teamB": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -17,
+              "rating": 1187
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 1010
+            },
+            {
+              "name": "Sir Divi",
+              "delta": -17,
+              "rating": 1018
+            },
+            {
+              "name": "Kentucky",
+              "delta": -17,
+              "rating": 1010
+            }
+          ]
+        },
         {
           "number": 48,
           "winner": "A",
