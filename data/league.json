@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796872805072,
+  "generatedAt": 1796872818552,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6405,17 +6405,23 @@
             "team": "omh",
             "slot": 5,
             "map": "Silkworm"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "omh",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "omh",
+          "team": "pit",
           "action": "ban",
           "mode": "hijack",
-          "desc": "Team A bans one Hijack map",
-          "step": 9,
+          "desc": "Team B bans one Hijack map",
+          "step": 10,
           "steps": 10,
           "available": [
-            "Lotus",
             "Lithium",
             "Munition"
           ]
