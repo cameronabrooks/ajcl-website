@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796881487943,
+  "generatedAt": 1796881534711,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -655,8 +655,8 @@
       "rank": "Amethyst",
       "league": "Academy",
       "datetime": "Sunday 8pm est",
-      "accepted": "253",
-      "acceptedHash": "3c3ec40be53825ee4597"
+      "accepted": null,
+      "acceptedHash": null
     },
     {
       "id": "1579281190672933006",
