@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796872411987,
+  "generatedAt": 1796872805072,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6398,19 +6398,26 @@
             "team": "pit",
             "slot": 2,
             "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "omh",
+            "slot": 5,
+            "map": "Silkworm"
           }
         ],
         "next": {
           "team": "omh",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team A picks Map 5 — Game 5 S&D",
-          "step": 8,
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team A bans one Hijack map",
+          "step": 9,
           "steps": 10,
           "available": [
             "Lotus",
-            "Munition",
-            "Silkworm"
+            "Lithium",
+            "Munition"
           ]
         }
       },
@@ -15491,7 +15498,7 @@
       "slug": "lux",
       "name": "Lux",
       "discordId": "1013527461524418690",
-      "avatar": "https://cdn.discordapp.com/avatars/1013527461524418690/79488ca33133fb53c49c8e73cbdd2ed4.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1013527461524418690/e1a07beed7e7aaa2b534357012198024.png?size=128",
       "team": "sln",
       "roles": [
         "player"
