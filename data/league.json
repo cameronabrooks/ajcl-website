@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796978154249,
+  "generatedAt": 1796983672521,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -273,6 +273,7 @@
         "coaches": [],
         "players": [
           "BrooksySZN",
+          "Washed",
           "Zylixz"
         ],
         "nonPlaying": [],
@@ -282,11 +283,13 @@
         },
         "ranks": {
           "Zylixz": "Kyanite",
-          "BrooksySZN": "Amethyst"
+          "BrooksySZN": "Amethyst",
+          "Washed": "Amethyst"
         },
         "links": {
           "Zylixz": "zylixz",
-          "BrooksySZN": "brooksyszn"
+          "BrooksySZN": "brooksyszn",
+          "Washed": "washed"
         }
       },
       "roleId": "1069798029290389645"
@@ -15663,6 +15666,13 @@
         "player"
       ]
     },
+    "02131dfca254f456b94a": {
+      "team": "tor",
+      "name": "Washed",
+      "roles": [
+        "player"
+      ]
+    },
     "e63655325df0bd70629d": {
       "team": "hal",
       "name": "RynoRH",
@@ -17259,6 +17269,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "washed",
+      "name": "Washed",
+      "discordId": "415103922697404416",
+      "avatar": "https://cdn.discordapp.com/avatars/415103922697404416/fec248c0d6949ae41a8781da3b7e299a.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
       "dropGm": true,
       "dropStaff": true
     },
@@ -20016,16 +20039,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
-    },
-    {
-      "slug": "washed",
-      "name": "Washed",
-      "discordId": "415103922697404416",
-      "avatar": "https://cdn.discordapp.com/avatars/415103922697404416/fec248c0d6949ae41a8781da3b7e299a.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "gmanbtw",
