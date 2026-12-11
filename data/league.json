@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796949900466,
+  "generatedAt": 1796949936716,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6144,13 +6144,13 @@
       "home": "tor",
       "away": "ccc",
       "status": "scheduled",
-      "time": 1797811200000,
+      "time": 1797213600000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Premier::1069798029290389645-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "auto_scheduled",
+        "status": "confirmed",
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": false
