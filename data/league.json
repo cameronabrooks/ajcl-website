@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796962733077,
+  "generatedAt": 1796963762605,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -549,9 +549,10 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Twizz": "0.92",
-          "AlwaysOnMyDick": "1.28",
-          "Brimington": "0.86"
+          "Twizz": "1.02",
+          "AlwaysOnMyDick": "1.53",
+          "Brimington": "0.89",
+          "Maddix": "0.96"
         },
         "ranks": {
           "Twizz": "Amber",
@@ -626,7 +627,10 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "SlayFS": "1.26"
+          "SlayFS": "1.02",
+          "Tac Reaper": "0.81",
+          "Skittles": "1.02",
+          "Reaper": "0.81"
         },
         "ranks": {
           "SlayFS": "Amber",
@@ -17980,14 +17984,14 @@
       "rank": "Amber",
       "gamertag": "Twizz",
       "gamertagSource": "name",
-      "kd": "0.92",
+      "kd": "1.02",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.92",
-            "kpm": "18.1",
-            "maps": 9
+            "kd": "1.02",
+            "kpm": "20.4",
+            "maps": 13
           },
           "seasons": [
             {
@@ -18002,9 +18006,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "PIT",
-              "kd": "1.12",
-              "kpm": "20.4",
-              "maps": 5
+              "kd": "1.17",
+              "kpm": "22.7",
+              "maps": 9
             }
           ]
         },
@@ -18050,23 +18054,23 @@
       "rank": "Amber",
       "gamertag": "sleezyelite",
       "gamertagSource": "linked",
-      "kd": "1.28",
+      "kd": "1.53",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.28",
-            "kpm": "22.2",
-            "maps": 5
+            "kd": "1.53",
+            "kpm": "26.8",
+            "maps": 9
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "PIT",
-              "kd": "1.28",
-              "kpm": "22.2",
-              "maps": 5
+              "kd": "1.53",
+              "kpm": "26.8",
+              "maps": 9
             }
           ]
         }
@@ -18086,23 +18090,23 @@
       "rank": "Ruby",
       "gamertag": "BR1MGOD",
       "gamertagSource": "linked",
-      "kd": "0.86",
+      "kd": "0.89",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.86",
-            "kpm": "16.4",
-            "maps": 5
+            "kd": "0.89",
+            "kpm": "17.6",
+            "maps": 14
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "PIT",
-              "kd": "0.86",
-              "kpm": "16.4",
-              "maps": 5
+              "kd": "0.89",
+              "kpm": "17.6",
+              "maps": 14
             }
           ]
         }
@@ -18120,6 +18124,29 @@
         "player"
       ],
       "rank": "Ruby",
+      "gamertag": "Maddix",
+      "gamertagSource": "name",
+      "kd": "0.96",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.96",
+            "kpm": "19.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "PIT",
+              "kd": "0.96",
+              "kpm": "19.0",
+              "maps": 4
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -18324,7 +18351,26 @@
       "rank": "Ruby",
       "gamertag": "Tac Reaper",
       "gamertagSource": "name",
+      "kd": "0.81",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.81",
+            "kpm": "19.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "0.81",
+              "kpm": "19.8",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -18367,7 +18413,26 @@
       "rank": "Amber",
       "gamertag": "Skittles",
       "gamertagSource": "name",
+      "kd": "1.02",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.02",
+            "kpm": "25.5",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "1.02",
+              "kpm": "25.5",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -18402,7 +18467,26 @@
       "rank": "Ruby",
       "gamertag": "Reaper",
       "gamertagSource": "name",
+      "kd": "0.81",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.81",
+            "kpm": "19.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "0.81",
+              "kpm": "19.8",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -18446,23 +18530,23 @@
       "rank": "Amber",
       "gamertag": "SlayFS",
       "gamertagSource": "name",
-      "kd": "1.26",
+      "kd": "1.02",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.26",
-            "kpm": "22.3",
-            "maps": 3
+            "kd": "1.02",
+            "kpm": "21.6",
+            "maps": 7
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "OMH",
-              "kd": "1.26",
-              "kpm": "22.3",
-              "maps": 3
+              "kd": "1.02",
+              "kpm": "21.6",
+              "maps": 7
             }
           ]
         },
