@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796963978848,
+  "generatedAt": 1796966143955,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8053,7 +8053,7 @@
           "discordId": "473617086808326145",
           "rank": "Amethyst",
           "hash": "e5bff57d28cd2185c135",
-          "avatar": "https://cdn.discordapp.com/avatars/473617086808326145/3176d4ca84a04ba93457775ef34023e2.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/473617086808326145/d23fae26d2317e97154923ce610bfa9d.png?size=64"
         }
       ]
     }
@@ -15958,7 +15958,7 @@
       "slug": "zaazaa",
       "name": "ZaaZaa",
       "discordId": "473617086808326145",
-      "avatar": "https://cdn.discordapp.com/avatars/473617086808326145/3176d4ca84a04ba93457775ef34023e2.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/473617086808326145/d23fae26d2317e97154923ce610bfa9d.png?size=128",
       "team": "atl",
       "roles": [
         "player",
