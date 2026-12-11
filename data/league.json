@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796950615911,
+  "generatedAt": 1796950851682,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7154,7 +7154,7 @@
       "key": "week-2",
       "label": "Week 2",
       "week": 2,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -7274,7 +7274,7 @@
           "key": "week-2",
           "label": "Week 2",
           "week": 2,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -14435,11 +14435,11 @@
   "announcements": [
     {
       "id": "1579356408636252322",
-      "title": "🏆 Academy Power Rankings",
+      "title": "🏆 Academy Power Rankings — Final",
       "text": "@everyone\n\n🥇 Roswell Aliens — **73 pts**\n🥈 Lexington Majestic — **64 pts**\n🥉 Montreal Red Dragons — **56 pts**\n4️⃣ Michigan Samurai — **43 pts**\n5️⃣ Kansas City Kings — **34 pts**\n6️⃣ Pittsburgh Nocturnal — **34 pts**\n7️⃣ New Orleans Reapers — **32 pts**\n8️⃣ Omaha Bandits — **24 pts**",
       "images": [],
       "postedAt": 1796618310842,
-      "editedAt": 1796665930900
+      "editedAt": 1796950838725
     },
     {
       "id": "1579356362175938662",
