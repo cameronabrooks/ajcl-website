@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797030580915,
+  "generatedAt": 1797031116560,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6475,11 +6475,6 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
-      },
-      "caster": {
-        "name": "⛧ Ƒëﾑr ツ",
-        "stream": "https://kick.com/fear-nox",
-        "hash": "456afdd22adc0c988950"
       },
       "picksBans": {
         "teamA": "kck",
