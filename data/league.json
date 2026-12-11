@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796950851682,
+  "generatedAt": 1796950873699,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6972,7 +6972,7 @@
       "key": "week-2",
       "label": "Week 2",
       "week": 2,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -7092,7 +7092,7 @@
           "key": "week-2",
           "label": "Week 2",
           "week": 2,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -14443,11 +14443,11 @@
     },
     {
       "id": "1579356362175938662",
-      "title": "🏆 Premier Power Rankings",
+      "title": "🏆 Premier Power Rankings — Final",
       "text": "@everyone\n\n🥇 Atlanta Firebirds — **16 pts**\n🥈 Halifax Ospreys — **14 pts**\n🥉 Calgary Cobra Chickens — **12 pts**\n4️⃣ Carolina Carnage — **10 pts**\n5️⃣ Santa Fe Scorpions — **7 pts**\n6️⃣ St. Louis Night Stalkers — **6 pts**\n7️⃣ Syracuse Armadillos — **4 pts**\n8️⃣ Toronto Blue Dragons — **3 pts**",
       "images": [],
       "postedAt": 1796618299765,
-      "editedAt": 1796645874051
+      "editedAt": 1796950860766
     },
     {
       "id": "1575373221820235827",
