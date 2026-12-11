@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796954218302,
+  "generatedAt": 1796956455644,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8002,28 +8002,19 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1353,
-          "wins": 16,
+          "rating": 1384,
+          "wins": 17,
           "losses": 11,
-          "winPct": 59.3,
-          "streak": -1
+          "winPct": 60.7,
+          "streak": 1
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1309,
+          "rating": 1294,
           "wins": 13,
-          "losses": 14,
-          "winPct": 48.1,
-          "streak": 1
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1197,
-          "wins": 10,
-          "losses": 6,
-          "winPct": 62.5,
+          "losses": 15,
+          "winPct": 46.4,
           "streak": -1
         },
         {
@@ -8045,6 +8036,15 @@
           "streak": 3
         },
         {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1181,
+          "wins": 10,
+          "losses": 7,
+          "winPct": 58.8,
+          "streak": -2
+        },
+        {
           "name": "cbass",
           "rank": "Amber",
           "rating": 1155,
@@ -8052,6 +8052,15 @@
           "losses": 3,
           "winPct": 66.7,
           "streak": 4
+        },
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1135,
+          "wins": 7,
+          "losses": 6,
+          "winPct": 53.8,
+          "streak": 1
         },
         {
           "name": "Tac Reaper",
@@ -8063,13 +8072,13 @@
           "streak": 1
         },
         {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1101,
-          "wins": 6,
-          "losses": 6,
-          "winPct": 50,
-          "streak": -2
+          "name": "BooshDaGoat",
+          "rank": "Ruby",
+          "rating": 1076,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": 2
         },
         {
           "name": "Brimington",
@@ -8126,15 +8135,6 @@
           "streak": 1
         },
         {
-          "name": "BooshDaGoat",
-          "rank": "Ruby",
-          "rating": 1033,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Revert",
           "rank": "Ruby",
           "rating": 1032,
@@ -8171,6 +8171,15 @@
           "streak": -1
         },
         {
+          "name": "Twizz",
+          "rank": "Amber",
+          "rating": 1002,
+          "wins": 4,
+          "losses": 6,
+          "winPct": 40,
+          "streak": 2
+        },
+        {
           "name": "Christian",
           "rank": "Amber",
           "rating": 999,
@@ -8187,15 +8196,6 @@
           "losses": 1,
           "winPct": 66.7,
           "streak": -1
-        },
-        {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 995,
-          "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": 1
         },
         {
           "name": "ZEUS",
@@ -8223,6 +8223,15 @@
           "losses": 4,
           "winPct": 42.9,
           "streak": -4
+        },
+        {
+          "name": "Wild420",
+          "rank": "Amber",
+          "rating": 985,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
         },
         {
           "name": "Reaper",
@@ -8270,6 +8279,15 @@
           "streak": -1
         },
         {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 977,
+          "wins": 2,
+          "losses": 5,
+          "winPct": 28.6,
+          "streak": -1
+        },
+        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -8286,15 +8304,6 @@
           "losses": 2,
           "winPct": 0,
           "streak": -2
-        },
-        {
-          "name": "Twizz",
-          "rank": "Amber",
-          "rating": 967,
-          "wins": 3,
-          "losses": 6,
-          "winPct": 33.3,
-          "streak": 1
         },
         {
           "name": "Kentucky",
@@ -8316,6 +8325,71 @@
         }
       ],
       "results": [
+        {
+          "number": 55,
+          "winner": "A",
+          "at": 1796956445348,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 34,
+              "rating": 1135
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 31,
+              "rating": 1384
+            },
+            {
+              "name": "Twizz",
+              "delta": 35,
+              "rating": 1002
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 43,
+              "rating": 1076
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Cam",
+              "delta": -16,
+              "rating": 1181
+            },
+            {
+              "name": "Wild420",
+              "delta": -15,
+              "rating": 985
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1294
+            },
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -18,
+              "rating": 977
+            }
+          ]
+        },
         {
           "number": 54,
           "winner": "B",
