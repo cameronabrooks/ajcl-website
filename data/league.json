@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796959411116,
+  "generatedAt": 1796959447424,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -579,27 +579,27 @@
         ],
         "coaches": [],
         "players": [
+          "GA Comish",
           "ImAkaii",
           "Kentucky",
-          "Racist Guy Marv",
           "shooter"
         ],
         "nonPlaying": [],
         "kd": {
           "shooter": "0.43",
           "Kentucky": "1.12",
-          "Racist Guy Marv": "0.94",
+          "GA Comish": "0.94",
           "ImAkaii": "1.54"
         },
         "ranks": {
           "shooter": "Ruby",
           "Kentucky": "Ruby",
-          "Racist Guy Marv": "Amber",
+          "GA Comish": "Amber",
           "ImAkaii": "Amber"
         },
         "links": {
           "Kentucky": "kentucky",
-          "Racist Guy Marv": "racist-guy-marv",
+          "GA Comish": "ga-comish",
           "ImAkaii": "imakaii",
           "shooter": "shooter"
         }
@@ -8210,7 +8210,7 @@
           "streak": 1
         },
         {
-          "name": "Racist Guy Marv",
+          "name": "GA Comish",
           "rank": "Amber",
           "rating": 988,
           "wins": 7,
@@ -8420,7 +8420,7 @@
               "rating": 1197
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -18,
               "rating": 988
             },
@@ -8884,7 +8884,7 @@
               "rating": 1003
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -20,
               "rating": 1006
             },
@@ -8944,7 +8944,7 @@
           ],
           "teamB": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -20,
               "rating": 1026
             },
@@ -9009,7 +9009,7 @@
           ],
           "teamB": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 35,
               "rating": 1046
             },
@@ -9117,7 +9117,7 @@
           ],
           "teamA": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 30,
               "rating": 1011
             },
@@ -9214,7 +9214,7 @@
               "rating": 1002
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -19,
               "rating": 981
             },
@@ -9247,7 +9247,7 @@
           ],
           "teamA": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 32,
               "rating": 1000
             },
@@ -9312,7 +9312,7 @@
           ],
           "teamA": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -20,
               "rating": 967
             },
@@ -9712,7 +9712,7 @@
               "rating": 950
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -15,
               "rating": 987
             },
@@ -10678,7 +10678,7 @@
               "rating": null
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 15,
               "rating": null
             },
@@ -10725,7 +10725,7 @@
           ],
           "teamB": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 17,
               "rating": null
             },
@@ -11898,7 +11898,7 @@
           ],
           "teamB": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -19,
               "rating": 978
             },
@@ -11963,7 +11963,7 @@
           ],
           "teamB": [
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": -19,
               "rating": 997
             },
@@ -14031,7 +14031,7 @@
               "rating": null
             },
             {
-              "name": "Racist Guy Marv",
+              "name": "GA Comish",
               "delta": 16,
               "rating": null
             },
@@ -14338,6 +14338,7 @@
     "FrogMop",
     "Future_dT",
     "g-ter",
+    "GA Comish",
     "Galant",
     "Gee",
     "GhxstVI",
@@ -14475,7 +14476,6 @@
     "Quartz",
     "quinnfury",
     "R3AP9",
-    "Racist Guy Marv",
     "ragu",
     "RAIFORD",
     "rallo",
@@ -15218,7 +15218,7 @@
     },
     "b1bdf118360ab3670cd5": {
       "team": "mis",
-      "name": "Racist Guy Marv",
+      "name": "GA Comish",
       "roles": [
         "pickban",
         "player"
@@ -18170,8 +18170,8 @@
       "dropStaff": true
     },
     {
-      "slug": "racist-guy-marv",
-      "name": "Racist Guy Marv",
+      "slug": "ga-comish",
+      "name": "GA Comish",
       "discordId": "396870132460290068",
       "avatar": "https://cdn.discordapp.com/avatars/396870132460290068/1163b9677f47ab2f5d1bfbd6567172be.png?size=128",
       "team": "mis",
@@ -18179,7 +18179,7 @@
         "player"
       ],
       "rank": "Amber",
-      "gamertag": "Racist Guy Marv",
+      "gamertag": "GA Comish",
       "gamertagSource": "name",
       "kd": "0.94",
       "games": [
