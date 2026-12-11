@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796966143955,
+  "generatedAt": 1796966686121,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8593,20 +8593,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2164,
-          "wins": 25,
+          "rating": 2228,
+          "wins": 26,
           "losses": 8,
-          "winPct": 75.8,
-          "streak": 4
+          "winPct": 76.5,
+          "streak": 5
         },
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1568,
+          "rating": 1548,
           "wins": 16,
-          "losses": 15,
-          "winPct": 51.6,
-          "streak": 2
+          "losses": 16,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -8620,11 +8620,20 @@
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1294,
-          "wins": 13,
+          "rating": 1326,
+          "wins": 14,
           "losses": 15,
-          "winPct": 46.4,
-          "streak": -1
+          "winPct": 48.3,
+          "streak": 1
+        },
+        {
+          "name": "Senz",
+          "rank": "Amber",
+          "rating": 1234,
+          "wins": 7,
+          "losses": 1,
+          "winPct": 87.5,
+          "streak": 4
         },
         {
           "name": "AlwaysOnMyDick",
@@ -8636,15 +8645,6 @@
           "streak": -3
         },
         {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1182,
-          "wins": 6,
-          "losses": 1,
-          "winPct": 85.7,
-          "streak": 3
-        },
-        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1181,
@@ -8652,6 +8652,15 @@
           "losses": 7,
           "winPct": 58.8,
           "streak": -2
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1155,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 2
         },
         {
           "name": "cbass",
@@ -8669,15 +8678,6 @@
           "wins": 7,
           "losses": 6,
           "winPct": 53.8,
-          "streak": 1
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1112,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
           "streak": 1
         },
         {
@@ -8852,15 +8852,6 @@
           "streak": -1
         },
         {
-          "name": "M3",
-          "rank": "Amber",
-          "rating": 983,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
           "name": "Sac",
           "rank": "Ruby",
           "rating": 982,
@@ -8888,15 +8879,6 @@
           "streak": -1
         },
         {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
-          "rating": 977,
-          "wins": 2,
-          "losses": 5,
-          "winPct": 28.6,
-          "streak": -1
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -8915,13 +8897,31 @@
           "streak": -2
         },
         {
+          "name": "M3",
+          "rank": "Amber",
+          "rating": 967,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": -2
+        },
+        {
+          "name": "Faker (Bottzy)",
+          "rank": "Ruby",
+          "rating": 962,
+          "wins": 2,
+          "losses": 6,
+          "winPct": 25,
+          "streak": -2
+        },
+        {
           "name": "Kentucky",
           "rank": "Ruby",
-          "rating": 957,
+          "rating": 938,
           "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": -4
+          "losses": 6,
+          "winPct": 33.3,
+          "streak": -5
         },
         {
           "name": "Pizz",
@@ -8934,6 +8934,71 @@
         }
       ],
       "results": [
+        {
+          "number": 56,
+          "winner": "A",
+          "at": 1796966675587,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 64,
+              "rating": 2228
+            },
+            {
+              "name": "Senz",
+              "delta": 52,
+              "rating": 1234
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 43,
+              "rating": 1155
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 31,
+              "rating": 1326
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Faker (Bottzy)",
+              "delta": -15,
+              "rating": 962
+            },
+            {
+              "name": "Kentucky",
+              "delta": -19,
+              "rating": 938
+            },
+            {
+              "name": "Kain",
+              "delta": -20,
+              "rating": 1548
+            },
+            {
+              "name": "M3",
+              "delta": -16,
+              "rating": 967
+            }
+          ]
+        },
         {
           "number": 55,
           "winner": "A",
