@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797025913720,
+  "generatedAt": 1797026252362,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6161,6 +6161,11 @@
         "proposal": null,
         "sidesSet": true
       },
+      "caster": {
+        "name": "Nitsua",
+        "stream": "https://www.twitch.tv/nitsuafps",
+        "hash": "2157bbb040dac182dbb8"
+      },
       "picksBans": {
         "teamA": "sfs",
         "teamB": "car",
@@ -6172,17 +6177,23 @@
             "team": "sfs",
             "slot": null,
             "map": "Rooftops"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "car",
-          "action": "ban",
+          "team": "sfs",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
           "steps": 10,
           "available": [
-            "Lotus",
             "Lithium",
             "Munition",
             "Reactor U92",
