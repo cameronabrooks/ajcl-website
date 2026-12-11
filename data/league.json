@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797029895136,
+  "generatedAt": 1797030580915,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6465,7 +6465,7 @@
       "home": "kck",
       "away": "lex",
       "status": "scheduled",
-      "time": 1797042600000,
+      "time": 1797046200000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Academy::1103093920570810389-1141495563888627722",
