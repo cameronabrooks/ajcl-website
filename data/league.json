@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796966686121,
+  "generatedAt": 1796966828502,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8906,8 +8906,8 @@
           "streak": -2
         },
         {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
+          "name": "Former member",
+          "rank": null,
           "rating": 962,
           "wins": 2,
           "losses": 6,
@@ -8978,7 +8978,7 @@
           ],
           "teamB": [
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -15,
               "rating": 962
             },
@@ -9058,7 +9058,7 @@
               "rating": 1294
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -18,
               "rating": 977
             }
@@ -9188,7 +9188,7 @@
               "rating": 2108
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": 38,
               "rating": 995
             }
@@ -9383,7 +9383,7 @@
               "rating": 1988
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -20,
               "rating": 957
             }
@@ -9500,7 +9500,7 @@
               "rating": 1493
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -17,
               "rating": 977
             }
@@ -10490,7 +10490,7 @@
           "maps": null,
           "teamA": [
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -19,
               "rating": 994
             },
@@ -10592,7 +10592,7 @@
               "rating": 959
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": -17,
               "rating": 1013
             }
@@ -12093,8 +12093,8 @@
           "streak": 0
         },
         {
-          "name": "Faker (Bottzy)",
-          "rank": "Ruby",
+          "name": "Former member",
+          "rank": null,
           "rating": 1016,
           "wins": 1,
           "losses": 0,
@@ -14677,7 +14677,7 @@
               "rating": null
             },
             {
-              "name": "Faker (Bottzy)",
+              "name": "Former member",
               "delta": 16,
               "rating": null
             }
@@ -19244,39 +19244,6 @@
       "dropStaff": false
     },
     {
-      "slug": "faker-bottzy",
-      "name": "Faker (Bottzy)",
-      "discordId": "1069726280645353523",
-      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Mvp",
-      "gamertagSource": "linked",
-      "kd": "0.77",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.77",
-            "kpm": "13.7",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "KCK",
-              "kd": "0.77",
-              "kpm": "13.7",
-              "maps": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "kain",
       "name": "Kain",
       "discordId": "450198298888896512",
@@ -21437,6 +21404,38 @@
               "kd": "1.07",
               "kpm": "23.5",
               "maps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mvp",
+      "name": "Mvp",
+      "team": null,
+      "former": true,
+      "lastTeam": "KCK",
+      "roles": [],
+      "gamertag": "Mvp",
+      "aliases": [
+        "Mvp"
+      ],
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.77",
+            "kpm": "13.7",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "KCK",
+              "kd": "0.77",
+              "kpm": "13.7",
+              "maps": 3
             }
           ]
         }
