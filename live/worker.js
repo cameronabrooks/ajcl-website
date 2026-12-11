@@ -215,7 +215,7 @@ export class League {
       if (text.length > 2000) return new Response('{"error":"too large"}', { status: 413, headers });
       let body;
       try { body = JSON.parse(text); } catch { return new Response('{"error":"bad json"}', { status: 400, headers }); }
-      const OPS = ['start', 'stop', 'lock', 'unlock', 'rename', 'testmode', 'clear', 'kick', 'decide_method', 'decide_format', 'end_captain_vote',
+      const OPS = ['start', 'stop', 'lock', 'unlock', 'rename', 'testmode', 'clear', 'kick', 'add', 'remove', 'decide_method', 'decide_format', 'end_captain_vote',
         'random_captains', 'winner', 'cancel_match', 'sub', 'ban', 'unban', 'ban_check', 'view_stats', 'set_stats', 'add_stats', 'reset_player', 'reset_all'];
       if (!body || !OPS.includes(body.op)) return new Response('{"error":"unknown tool"}', { status: 400, headers });
       const action = { id: crypto.randomUUID(), type: '8s', by: who, at: Date.now(), status: 'pending' };

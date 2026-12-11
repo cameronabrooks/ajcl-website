@@ -1,0 +1,1658 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+  location.replace('https:' + location.href.slice(5));
+}
+</script>
+<title>8s · AJCL</title>
+<meta name="description" content="Average Joe&#39;s is a COD league designed to give lesser skilled or new players a chance to compete in a competitive environment away from higher skilled players.">
+<link rel="icon" href="/ajcl-logo.png?v=ccd8632d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=ccd8632d">
+<link rel="stylesheet" href="/team-anim.css?v=ccd8632d">
+<link rel="expect" href="#page-end" blocking="render">
+<meta name="ajcl-base" content="">
+<meta name="ajcl-discord-client" content="1515789275961098291">
+<meta name="ajcl-live-url" content="https://ajcl-live.ajcl-live.workers.dev">
+<meta name="ajcl-site-url" content="https://averagejoescodleague.com">
+<meta name="ajcl-data-version" content="1796580451494">
+<script>
+(function () {
+  function teamSlug(url) {
+    var m = /\/teams\/([a-z0-9-]+)\/?$/.exec(new URL(url, location.href).pathname);
+    return m ? m[1] : null;
+  }
+  function tag(slug, vt) {
+    if (!vt) return;
+    // A skipped transition (e.g. clicking again mid-animation) rejects these; that's expected.
+    vt.ready.catch(function () {});
+    if (!slug) return;
+    var el = document.querySelector('[data-morph="' + slug + '"]');
+    if (!el) return;
+    el.style.viewTransitionName = 'team-crest';
+    var clear = function () { el.style.viewTransitionName = ''; };
+    vt.finished.then(clear, clear);
+  }
+  addEventListener('pageswap', function (e) {
+    if (!e.viewTransition) return;
+    var to = e.activation && e.activation.entry ? teamSlug(e.activation.entry.url) : null;
+    tag(to || teamSlug(location.href), e.viewTransition);
+  });
+  addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition) return;
+    var from = window.navigation && navigation.activation && navigation.activation.from;
+    tag(teamSlug(location.href) || (from && teamSlug(from.url)), e.viewTransition);
+  });
+})();
+</script>
+</head>
+<body data-page="8s">
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/"><img src="/ajcl-logo.png?v=ccd8632d" alt=""><span><strong>AJCL</strong><small>Average Joe's CoD League</small></span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/schedule/">Schedule</a><a href="/standings/">Standings</a><a href="/teams/">Teams</a><a href="/players/">Players</a><a href="/draft/">Draft</a><a href="/stats/">Stats</a><a href="/8s/" aria-current="page">8s</a><a href="/settings/">Settings</a><a href="/ga-list/">GA List</a><a href="/join/">Join</a></nav>
+    <a class="btn btn-gold btn-sm" href="https://discord.gg/4QvBDgPqQ2" target="_blank" rel="noopener">Discord</a>
+    <div class="account" data-account></div>
+  </div>
+</header>
+<main><section class="pagehead"><div class="wrap">
+  <p class="eyebrow">8s</p>
+  <h1>8s Queue</h1>
+  <p class="lede">Live queues from the AJCL Discord and the 8s leaderboard. Updates live.</p>
+</div></section>
+<section class="wrap section">
+  <h2 class="panel-title">Live queues</h2>
+  <p class="muted" data-queues-loading>Connecting to the live queue…</p>
+</section>
+<section class="wrap section staff-block" id="staff-tools" data-live-keep>
+  <details class="panel st-panel" open>
+    <summary><span>8s staff tools</span><span class="pill">Staff only</span></summary>
+    <datalist id="st-players"><option value="&#39;Nightmare2tuRnt"><option value="@exotic"><option value="*"><option value="⛧ Ƒëﾑr ツ"><option value="007 Quay"><option value="253"><option value="2Nasty 🏅"><option value="2Tonettv"><option value="6BluntKilla"><option value="Afroman"><option value="AJ"><option value="Alex"><option value="Alive"><option value="AlwaysOnMyDick"><option value="Amiri"><option value="Ant"><option value="ArcanExZ"><option value="Aspect"><option value="Assaults"><option value="athral"><option value="AustinJustDifferent"><option value="Avecti"><option value="𝘼𝙫𝙚𝙧𝙮 𖹭"><option value="Avxesia"><option value="BadKarma556"><option value="BamBam"><option value="Bandit"><option value="Barb Jr"><option value="Bearbut"><option value="BearXO"><option value="Benny"><option value="Berggaming2000"><option value="berry"><option value="BerserkCA"><option value="Bgolden"><option value="bickle"><option value="bigdud"><option value="Birch"><option value="Bis"><option value="Bizz"><option value="BizZo"><option value="Blackout"><option value="Blank"><option value="Blessed_Aim"><option value="Bloodz"><option value="Blurr"><option value="Bodiezz"><option value="Boosh&#39;s Son"><option value="BooshDaGoat"><option value="Bowlcut Sully"><option value="Brad"><option value="brady"><option value="Brimington"><option value="BrooksySZN"><option value="Bruce"><option value="Bruxo"><option value="BT"><option value="bubblemelts"><option value="Bubblzoid"><option value="Bunnii"><option value="Butcher"><option value="butchiehof"><option value="C0d3"><option value="Cali"><option value="Cam"><option value="Cat 4hurricane"><option value="Cave"><option value="cbass"><option value="Ceasar"><option value="Ceej"><option value="Cerberus"><option value="Cglok"><option value="Cheetah"><option value="ChiliMxc"><option value="Christian"><option value="Chrollo"><option value="Cliz 🏅"><option value="ClutCh"><option value="cmoore"><option value="Connor"><option value="Coop"><option value="crashh"><option value="Crazed"><option value="Crouse"><option value="CWarren"><option value="Daddy Dash"><option value="Deadpool"><option value="Delusions"><option value="Dexter"><option value="Dirt"><option value="dirtygoose_"><option value="Diversityy"><option value="Divi"><option value="Dizzle"><option value="Donny"><option value="DougSZN"><option value="Dr Juice"><option value="dr overspy"><option value="Drakioo"><option value="DrewPeaBalls (Rob)"><option value="DrJuice"><option value="dropout"><option value="dusk"><option value="Dylann"><option value="DZ_TOP"><option value="envylaking"><option value="Esca"><option value="Evade"><option value="Exelsss"><option value="Exquisite"><option value="Faker (Bottzy)"><option value="Felix Palencia"><option value="Fen"><option value="Fern"><option value="fettii"><option value="Flick"><option value="Float"><option value="Fly Tendencies"><option value="FlyTheW"><option value="𝙁𝙤𝙯𝙨𝙮"><option value="Franny"><option value="Freaky"><option value="FrogMop"><option value="Future_dT"><option value="g-ter"><option value="Galant"><option value="Gee"><option value="GhxstVI"><option value="GmanBTW"><option value="Godly"><option value="GoreMandir"><option value="Gravy SZN ʕ͡ټʔ"><option value="Griff"><option value="Grimothe"><option value="Guncites"><option value="Gunned"><option value="GunSage"><option value="Gutta"><option value="Haight"><option value="Hell"><option value="Hell™"><option value="henrytheinkling5"><option value="Hoodii"><option value="Houndful"><option value="Hunna"><option value="Iamenemyy"><option value="iiSustain"><option value="ilikefeet"><option value="ImAkaii"><option value="Immola7eHD"><option value="ImWarmer🇨🇦"><option value="Incise"><option value="Inferno"><option value="Infunyy"><option value="Inspire"><option value="Intrvrt"><option value="𝐼𝓃𝓋𝒾𝒸𝓉𝓊𝓈"><option value="ItwasLuck 🥷"><option value="J T Ā X"><option value="Jantehhhhh"><option value="Jay"><option value="JAYDREAMZ"><option value="JD"><option value="Jerby"><option value="Jerome"><option value="Jestrose"><option value="John Cena"><option value="John Wick"><option value="Joltcy"><option value="jonathan"><option value="JTy"><option value="justtomonkey"><option value="K1lla"><option value="Kachigga"><option value="Kain"><option value="Kaptiankush44"><option value="Kay"><option value="Kenster"><option value="Kentucky"><option value="Kev"><option value="Kevoh"><option value="Kib"><option value="Killua"><option value="King"><option value="King Soop"><option value="KiwiSZN"><option value="KJ"><option value="KlutchPhreek"><option value="Kmoney0303 🥇"><option value="Kosmos"><option value="Kozah"><option value="KPKev"><option value="KreativityTV"><option value="Kreaux"><option value="kripticshotz"><option value="Krypto"><option value="Kugo"><option value="Kuuuji"><option value="Kuz"><option value="Kyanite Kosm"><option value="Kyle"><option value="KYRO"><option value="L e T H a L"><option value="Lakas"><option value="Laser"><option value="Leisure"><option value="Lil&#39;Ceezars"><option value="Lion"><option value="Logical"><option value="LordFrieza"><option value="Lovell"><option value="Lowtweaker"><option value="Loyal"><option value="LQWD"><option value="Luke"><option value="Lux"><option value="Maddix"><option value="Maloso33_"><option value="MaRsH313"><option value="Matt"><option value="Mclovin"><option value="MeRcY"><option value="MetricXD (EX)"><option value="MidwestCultivators"><option value="MistC"><option value="Mizzro"><option value="model"><option value="MoistQuackers"><option value="mollyjanesapphi"><option value="MoonerTheAlcoholic"><option value="MrOptics"><option value="Msn"><option value="Mute"><option value="Mxnny"><option value="nashi"><option value="NavyYeti"><option value="Nemo"><option value="Nicko"><option value="Nightmare"><option value="Noah"><option value="Nolzii"><option value="Noted"><option value="NovaSZN"><option value="Nuggies"><option value="Nuke"><option value="Ny"><option value="OG RaZoR"><option value="OGBunz"><option value="OGLee"><option value="OrLeX"><option value="Outlaw"><option value="Palsy"><option value="Paradise"><option value="PARZIII"><option value="Pavidion"><option value="PeanutEx"><option value="PegAsus"><option value="Pete"><option value="Pistol"><option value="Pizz"><option value="PluWitDaFlu"><option value="poisontv"><option value="Pollo"><option value="poottie"><option value="𝒑͋𝒓𝒆𝒔𝒔"><option value="Presto"><option value="Primo"><option value="ProRex"><option value="Psychic"><option value="pyp"><option value="pyth0n freezy"><option value="Quartz"><option value="quinnfury"><option value="R3AP9"><option value="Racist Guy Marv"><option value="ragu"><option value="RAIFORD"><option value="rallo"><option value="Rami"><option value="Ray"><option value="Reddaza"><option value="Refrain"><option value="relax"><option value="repeallz"><option value="Retribution"><option value="Revert"><option value="rez.."><option value="Rhinø"><option value="rhixc6"><option value="Rigo👑"><option value="RTFCod"><option value="Ryan"><option value="RynoRH"><option value="Sac"><option value="saint420"><option value="Santini"><option value="Saphy"><option value="Scayed"><option value="ScorpZ III"><option value="Scrxwnee"><option value="scumbag"><option value="Seanny"><option value="Senz"><option value="Shi"><option value="shooter"><option value="Show"><option value="shrumps"><option value="Silentwolf"><option value="skippz"><option value="Skittles"><option value="SkitZo"><option value="Slammie"><option value="SlayFS"><option value="Smacc"><option value="Snipez"><option value="Snoopzzy"><option value="Society"><option value="Solo"><option value="Space"><option value="Spanky Flanky"><option value="Spartan Attack"><option value="Speiddyy"><option value="spoochfps"><option value="Spyde"><option value="Spyder"><option value="Stezi"><option value="Stives"><option value="Stobs"><option value="STOMPN"><option value="𝖘𝖙𝖗𝖆𝖚𝖙𝖔"><option value="StrokelySellsSR"><option value="Stxhtic"><option value="Sumo"><option value="Tactical Reaper"><option value="Tanji"><option value="Tekksal"><option value="Teo"><option value="The Vet"><option value="Theftz"><option value="theylovederek"><option value="Thuggy Cheeks"><option value="Thumpa"><option value="Tmanyyy"><option value="Trendz"><option value="TruNova"><option value="Tuba"><option value="Twisted_Tummyz"><option value="Twizz"><option value="Unfiltered"><option value="Vaypur"><option value="vBorndi"><option value="Venom"><option value="Villain Galde-145"><option value="Vinjay"><option value="Vinny hacker"><option value="vis"><option value="VixSZN"><option value="Void"><option value="Voltain"><option value="Wade"><option value="Washed"><option value="Washed Trav"><option value="Wet Willy Fingers"><option value="Wild420"><option value="Windend 👾Bald Cheeks"><option value="Winter ❄️"><option value="Wronghand"><option value="xASSinNINEx"><option value="Xerxes"><option value="Xolbo"><option value="xShisui"><option value="XTheJW"><option value="Xyn"><option value="Yolkz"><option value="YoungIceVanilla"><option value="Yuno"><option value="Yuriomadness"><option value="yvvA"><option value="ZaaZaa"><option value="Zay"><option value="Zech"><option value="Zero Dark Berty"><option value="Zet"><option value="ZEUS"><option value="ZombieMercenary"><option value="Zuko"><option value="zyleex"><option value="Zylixz"><option value="Zyn"><option value="Zyvex"><option value="᲼"></datalist>
+    <div class="st-grid">
+      <div class="st-group"><h4>Queue</h4>
+        <label class="st-queue st-group-queue">Which queue <select data-group-queue><option value="1532249725380591676">Open 8s Queue</option><option value="1532289923141472296">League 8s Queue</option><option value="1532290092096295104">Academy 8s Queue</option></select></label>
+        <form class="st-form"><div class="st-row"><button type="submit" class="btn btn-sm" value="start">Start</button><button type="submit" class="btn btn-sm" value="stop" data-confirm="Stop {queue}? This removes the queue embed.">Stop</button><button type="submit" class="btn btn-sm" value="lock">Lock</button><button type="submit" class="btn btn-sm" value="unlock">Unlock</button><button type="submit" class="btn btn-sm" value="testmode">Test mode on/off</button><button type="submit" class="btn btn-sm" value="clear" data-confirm="Remove everyone from {queue}?">Clear queue</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Rename</h5><div class="st-row"><input name="name" placeholder="New queue name" required maxlength="80"><button type="submit" class="btn btn-sm" value="rename">Rename</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Add a player</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><button type="submit" class="btn btn-sm" value="add">Add to queue</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Remove a player</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><button type="submit" class="btn btn-sm" value="kick">Remove from queue</button></div><p class="st-out muted" aria-live="polite"></p></form>
+      </div>
+      <div class="st-group"><h4>Match</h4>
+        <label class="st-queue st-group-queue">Which queue <select data-st-queue><option value="1532249725380591676">Open 8s Queue</option><option value="1532289923141472296">League 8s Queue</option><option value="1532290092096295104">Academy 8s Queue</option></select></label>
+        <div class="st-matches" data-st-matches data-queues="[]"></div>
+        <form class="st-form"><h5>Votes</h5><div class="st-row"><button type="submit" class="btn btn-sm" value="decide_method">Decide captain method</button><button type="submit" class="btn btn-sm" value="decide_format">Decide format</button><button type="submit" class="btn btn-sm" value="end_captain_vote">End captain vote</button><button type="submit" class="btn btn-sm" value="random_captains">Random captains</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Set winner</h5><div class="st-row"><input type="hidden" name="winner" value="A"><button type="submit" class="btn btn-sm" value="winner" data-confirm="Set Team 1 as the winner in {queue}? This updates ratings and ends the match.">🔵 Team 1 won</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><div class="st-row"><input type="hidden" name="winner" value="B"><button type="submit" class="btn btn-sm" value="winner" data-confirm="Set Team 2 as the winner in {queue}? This updates ratings and ends the match.">🔴 Team 2 won</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><div class="st-row"><button type="submit" class="btn btn-sm btn-danger" value="cancel_match" data-confirm="Cancel the match in {queue}? No result is recorded.">Cancel match</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Substitute</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player out" autocomplete="off" required><input name="substitute" list="st-players" placeholder="Player in" autocomplete="off" required><button type="submit" class="btn btn-sm" value="sub">Sub</button></div><p class="st-out muted" aria-live="polite"></p></form>
+      </div>
+      <div class="st-group"><h4>Bans</h4>
+        <form class="st-form"><h5>Ban</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><input name="reason" placeholder="Reason (optional)" maxlength="300"><input name="duration" type="number" min="1" placeholder="Length"><select name="unit"><option value="">Permanent</option><option value="minutes">Minutes</option><option value="hours">Hours</option><option value="days">Days</option></select><button type="submit" class="btn btn-sm btn-danger" value="ban" data-confirm="Ban {player} from 8s?">Ban</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Unban / check</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><button type="submit" class="btn btn-sm" value="unban">Unban</button><button type="submit" class="btn btn-sm" value="ban_check">Check ban</button></div><p class="st-out muted" aria-live="polite"></p></form>
+      </div>
+      <div class="st-group"><h4>Ratings</h4>
+        <label class="st-queue st-group-queue">Queue for ratings <select data-group-queue><option value="1532249725380591676">Open 8s Queue</option><option value="1532289923141472296">League 8s Queue</option><option value="1532290092096295104">Academy 8s Queue</option></select></label>
+        <form class="st-form"><h5>View</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><button type="submit" class="btn btn-sm" value="view_stats">View stats</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Edit stats</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><input name="mmr" type="number" step="any" placeholder="MMR"><input name="wins" type="number" placeholder="Wins"><input name="losses" type="number" placeholder="Losses"><input name="streak" type="number" placeholder="Streak (set only)"><button type="submit" class="btn btn-sm" value="set_stats">Set to these</button><button type="submit" class="btn btn-sm" value="add_stats">Add these</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Reset a player</h5><div class="st-row"><input name="player" list="st-players" placeholder="Player name" autocomplete="off" required><label class="st-check"><input type="checkbox" name="mmrOnly"> MMR only</label><button type="submit" class="btn btn-sm btn-danger" value="reset_player" data-confirm="Reset {player}&#39;s rating in {queue}?">Reset player</button></div><p class="st-out muted" aria-live="polite"></p></form>
+        <form class="st-form"><h5>Reset everyone in the queue</h5><div class="st-row"><input name="confirm" placeholder="Type the queue name to confirm" required><label class="st-check"><input type="checkbox" name="mmrOnly"> MMR only</label><button type="submit" class="btn btn-sm btn-danger" value="reset_all" data-confirm="Reset ALL ratings in {queue}? This cannot be undone.">Reset whole queue</button></div><p class="st-out muted" aria-live="polite"></p></form>
+      </div>
+    </div>
+  </details>
+</section>
+<section class="wrap section" id="results">
+  <div class="section-head"><h2>Queue results</h2><span class="muted">Pick a queue</span></div>
+  
+  <div class="tabs qr-tabs"><a class="tab" href="#lb-academy-8s-queue" data-lb-tab="academy-8s-queue">Academy 8s Queue</a><a class="tab" href="#lb-league-8s-queue" data-lb-tab="league-8s-queue">League 8s Queue</a><a class="tab" href="#lb-open-8s-queue" data-lb-tab="open-8s-queue">Open 8s Queue</a></div>
+  <div class="qr-panel" data-lb="academy-8s-queue"><h3 class="sub qr-title">Academy 8s Queue results <span class="muted">· 29 matches</span></h3>
+    <div class="qr-list"><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #38</strong><span class="muted">Dec 5 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Racist Guy Marv</span><em class="pos">+30</em></li><li><span>SlayFS</span><em class="pos">+38</em></li><li><span>BooshDaGoat</span><em class="pos">+31</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+35</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Fly Tendencies</span><em class="neg">-15</em></li><li><span>Brimington</span><em class="neg">-19</em></li><li><span>Twizz</span><em class="neg">-20</em></li><li><span>ZEUS</span><em class="neg">-18</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #37</strong><span class="muted">Dec 5 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+38</em></li><li><span>MaRsH313</span><em class="pos">+56</em></li><li><span>Brimington</span><em class="pos">+37</em></li><li><span>SlayFS</span><em class="pos">+34</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>BooshDaGoat</span><em class="neg">-18</em></li><li><span>Fly Tendencies</span><em class="neg">-20</em></li><li><span>Racist Guy Marv</span><em class="neg">-19</em></li><li><span>ZEUS</span><em class="neg">-18</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #36</strong><span class="muted">Dec 4 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Racist Guy Marv</span><em class="pos">+32</em></li><li><span>ImAkaii</span><em class="pos">+35</em></li><li><span>Palsy</span><em class="pos">+31</em></li><li><span>Kentucky</span><em class="pos">+30</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>SlayFS</span><em class="neg">-15</em></li><li><span>Brimington</span><em class="neg">-18</em></li><li><span>ZEUS</span><em class="neg">-20</em></li><li><span>Tactical Reaper</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #35</strong><span class="muted">Dec 2 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Racist Guy Marv</span><em class="neg">-20</em></li><li><span>SlayFS</span><em class="neg">-18</em></li><li><span>Christian</span><em class="neg">-16</em></li><li><span>Kain</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>MaRsH313</span><em class="pos">+42</em></li><li><span>Senz</span><em class="pos">+43</em></li><li><span>Brimington</span><em class="pos">+31</em></li><li><span>ZEUS</span><em class="pos">+35</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #34</strong><span class="muted">Dec 2 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>MaRsH313</span><em class="pos">+35</em></li><li><span>SlayFS</span><em class="pos">+75</em></li><li><span>Senz</span><em class="pos">+35</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+30</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Inspire</span><em class="neg">-15</em></li><li><span>PluWitDaFlu</span><em class="neg">-20</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-17</em></li><li><span>Kain</span><em class="neg">-17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #33</strong><span class="muted">Dec 1 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Pizz</span><em class="neg">-17</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-15</em></li><li><span>Brimington</span><em class="neg">-15</em></li><li><span>Divi</span><em class="neg">-19</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>MaRsH313</span><em class="pos">+30</em></li><li><span>Kain</span><em class="pos">+80</em></li><li><span>SlayFS</span><em class="pos">+68</em></li><li><span>ImAkaii</span><em class="pos">+32</em></li></ul>
+      </div></div>
+    </article></div>
+    <details class="qr-more"><summary>Show all 29 results</summary><div class="qr-list"><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #32</strong><span class="muted">Nov 30 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>ZEUS</span><em class="neg">-18</em></li><li><span>Brimington</span><em class="neg">-15</em></li><li><span>MaRsH313</span><em class="neg">-15</em></li><li><span>BooshDaGoat</span><em class="neg">-20</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+63</em></li><li><span>Kain</span><em class="pos">+63</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+36</em></li><li><span>cbass</span><em class="pos">+40</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #31</strong><span class="muted">Nov 30 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Brimington</span><em class="neg">-15</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-20</em></li><li><span>Kib</span><em class="neg">-17</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+35</em></li><li><span>BooshDaGoat</span><em class="pos">+40</em></li><li><span>SlayFS</span><em class="pos">+75</em></li><li><span>Kain</span><em class="pos">+79</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #30</strong><span class="muted">Nov 30 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Kain</span><em class="pos">+55</em></li><li><span>SlayFS</span><em class="pos">+62</em></li><li><span>MaRsH313</span><em class="pos">+34</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+58</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Brimington</span><em class="neg">-18</em></li><li><span>Inspire</span><em class="neg">-18</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-15</em></li><li><span>Pizz</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #29</strong><span class="muted">Nov 29 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Kentucky</span><em class="neg">-19</em></li><li><span>ImAkaii</span><em class="neg">-16</em></li><li><span>Racist Guy Marv</span><em class="neg">-15</em></li><li><span>shooter</span><em class="neg">-18</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+55</em></li><li><span>Cam</span><em class="pos">+40</em></li><li><span>Kain</span><em class="pos">+52</em></li><li><span>Bandit</span><em class="pos">+40</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #27</strong><span class="muted">Nov 29 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+36</em></li><li><span>SlayFS</span><em class="pos">+50</em></li><li><span>Kain</span><em class="pos">+58</em></li><li><span>Bandit</span><em class="pos">+36</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Senz</span><em class="neg">-17</em></li><li><span>Brimington</span><em class="neg">-19</em></li><li><span>MaRsH313</span><em class="neg">-17</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #26</strong><span class="muted">Nov 29 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Faker (Bottzy)</span><em class="neg">-19</em></li><li><span>Palsy</span><em class="neg">-15</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-18</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+56</em></li><li><span>Brimington</span><em class="pos">+36</em></li><li><span>Kain</span><em class="pos">+53</em></li><li><span>Bandit</span><em class="pos">+37</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #25</strong><span class="muted">Nov 29 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+42</em></li><li><span>Kain</span><em class="pos">+36</em></li><li><span>MaRsH313</span><em class="pos">+48</em></li><li><span>Palsy</span><em class="pos">+31</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Twizz</span><em class="neg">-20</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li><li><span>Bandit</span><em class="neg">-19</em></li><li><span>Faker (Bottzy)</span><em class="neg">-17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #24</strong><span class="muted">Nov 28 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>cbass</span><em class="neg">-18</em></li><li><span>Inspire</span><em class="neg">-20</em></li><li><span>Pizz</span><em class="neg">-18</em></li><li><span>Bandit</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+41</em></li><li><span>Brimington</span><em class="pos">+40</em></li><li><span>Kain</span><em class="pos">+32</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+70</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #22</strong><span class="muted">Nov 27 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+35</em></li><li><span>Senz</span><em class="pos">+40</em></li><li><span>SlayFS</span><em class="pos">+36</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+56</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Twizz</span><em class="neg">-15</em></li><li><span>Brimington</span><em class="neg">-18</em></li><li><span>Kain</span><em class="neg">-15</em></li><li><span>Bandit</span><em class="neg">-19</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #21</strong><span class="muted">Nov 26 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>AlwaysOnMyDick</span><em class="pos">+50</em></li><li><span>Brimington</span><em class="pos">+34</em></li><li><span>MaRsH313</span><em class="pos">+42</em></li><li><span>Kain</span><em class="pos">+32</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Fly Tendencies</span><em class="neg">-17</em></li><li><span>Sac</span><em class="neg">-18</em></li><li><span>SlayFS</span><em class="neg">-18</em></li><li><span>JAYDREAMZ</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #20</strong><span class="muted">Nov 25 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>AlwaysOnMyDick</span><em class="pos">+36</em></li><li><span>Inspire</span><em class="pos">+60</em></li><li><span>SlayFS</span><em class="pos">+36</em></li><li><span>MaRsH313</span><em class="pos">+32</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Fly Tendencies</span><em class="neg">-17</em></li><li><span>Brimington</span><em class="neg">-16</em></li><li><span>Palsy</span><em class="neg">-19</em></li><li><span>Kain</span><em class="neg">-20</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #19</strong><span class="muted">Nov 25 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+54</em></li><li><span>Fly Tendencies</span><em class="pos">+40</em></li><li><span>Palsy</span><em class="pos">+30</em></li><li><span>Brimington</span><em class="pos">+38</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Cam</span><em class="neg">-16</em></li><li><span>SlayFS</span><em class="neg">-15</em></li><li><span>Kain</span><em class="neg">-16</em></li><li><span>MaRsH313</span><em class="neg">-18</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #18</strong><span class="muted">Nov 25 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>SlayFS</span><em class="pos">+30</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+36</em></li><li><span>Brimington</span><em class="pos">+30</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+49</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Kain</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-15</em></li><li><span>Divi</span><em class="neg">-16</em></li><li><span>Pizz</span><em class="neg">-18</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #17</strong><span class="muted">Nov 25 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+35</em></li><li><span>Divi</span><em class="pos">+36</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+46</em></li><li><span>MaRsH313</span><em class="pos">+42</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>ImAkaii</span><em class="neg">-18</em></li><li><span>Brimington</span><em class="neg">-19</em></li><li><span>Kain</span><em class="neg">-20</em></li><li><span>Pizz</span><em class="neg">-19</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #14</strong><span class="muted">Nov 24</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+29</em></li><li><span>Tanji</span><em class="pos">+29</em></li><li><span>Christian</span><em class="pos">+29</em></li><li><span>Bandit</span><em class="pos">+29</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>AlwaysOnMyDick</span><em class="neg">-17</em></li><li><span>SlayFS</span><em class="neg">-17</em></li><li><span>Kain</span><em class="neg">-17</em></li><li><span>ImAkaii</span><em class="neg">-17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #16</strong><span class="muted">Nov 24</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Brimington</span><em class="neg">-15</em></li><li><span>Bruce</span><em class="neg">-19</em></li><li><span>JAYDREAMZ</span><em class="neg">-17</em></li><li><span>ZEUS</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+32</em></li><li><span>Kain</span><em class="pos">+35</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+45</em></li><li><span>MaRsH313</span><em class="pos">+37</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #13</strong><span class="muted">Nov 23</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+15</em></li><li><span>Inspire</span><em class="pos">+15</em></li><li><span>MaRsH313</span><em class="pos">+15</em></li><li><span>Pizz</span><em class="pos">+15</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-15</em></li><li><span>Christian</span><em class="neg">-15</em></li><li><span>Palsy</span><em class="neg">-15</em></li><li><span>Brimington</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #12</strong><span class="muted">Nov 23</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+16</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+16</em></li><li><span>MaRsH313</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Christian</span><em class="neg">-16</em></li><li><span>Kain</span><em class="neg">-16</em></li><li><span>Brimington</span><em class="neg">-16</em></li><li><span>Pizz</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #9</strong><span class="muted">Nov 23</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Kain</span><em class="neg">-17</em></li><li><span>Cam</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-17</em></li><li><span>Brimington</span><em class="neg">-17</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+17</em></li><li><span>Inspire</span><em class="pos">+17</em></li><li><span>Christian</span><em class="pos">+17</em></li><li><span>ImAkaii</span><em class="pos">+17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #7</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>cbass</span><em class="neg">-15</em></li><li><span>SlayFS</span><em class="neg">-15</em></li><li><span>ZEUS</span><em class="neg">-15</em></li><li><span>Kain</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>shooter</span><em class="pos">+15</em></li><li><span>Racist Guy Marv</span><em class="pos">+15</em></li><li><span>Kentucky</span><em class="pos">+15</em></li><li><span>ImAkaii</span><em class="pos">+15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #6</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Twizz</span><em class="neg">-17</em></li><li><span>Brimington</span><em class="neg">-17</em></li><li><span>Kain</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-17</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Racist Guy Marv</span><em class="pos">+17</em></li><li><span>cbass</span><em class="pos">+17</em></li><li><span>Cam</span><em class="pos">+17</em></li><li><span>ZEUS</span><em class="pos">+17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #5</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>MaRsH313</span><em class="neg">-16</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-16</em></li><li><span>ImAkaii</span><em class="neg">-16</em></li><li><span>ZEUS</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Twizz</span><em class="pos">+16</em></li><li><span>Brimington</span><em class="pos">+16</em></li><li><span>Fly Tendencies</span><em class="pos">+16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+16</em></li><li><span>Senz</span><em class="pos">+16</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+16</em></li><li><span>ZEUS</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li><li><span>Esca</span><em class="neg">-16</em></li><li><span>Bandit</span><em class="neg">-16</em></li><li><span>Palsy</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article></div></details></div><div class="qr-panel" data-lb="league-8s-queue"><h3 class="sub qr-title">League 8s Queue results <span class="muted">· 3 matches</span></h3>
+    <div class="qr-list"><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #4</strong><span class="muted">Nov 26 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Fly Tendencies</span><em class="neg">-20</em></li><li><span>BrooksySZN</span><em class="neg">-20</em></li><li><span>Brimington</span><em class="neg">-17</em></li><li><span>MaRsH313</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+45</em></li><li><span>PluWitDaFlu</span><em class="pos">+39</em></li><li><span>Jantehhhhh</span><em class="pos">+38</em></li><li><span>Kain</span><em class="pos">+43</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #3</strong><span class="muted">Nov 26 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Xerxes</span><em class="neg">-17</em></li><li><span>BrooksySZN</span><em class="neg">-16</em></li><li><span>MaRsH313</span><em class="neg">-17</em></li><li><span>Brimington</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+36</em></li><li><span>PluWitDaFlu</span><em class="pos">+36</em></li><li><span>Fly Tendencies</span><em class="pos">+34</em></li><li><span>Kain</span><em class="pos">+31</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #1</strong><span class="muted">Nov 26 · Mixed (HP / S&amp;D / Hijack)</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+32</em></li><li><span>Xerxes</span><em class="pos">+37</em></li><li><span>Jantehhhhh</span><em class="pos">+30</em></li><li><span>MaRsH313</span><em class="pos">+40</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>BrooksySZN</span><em class="neg">-20</em></li><li><span>PluWitDaFlu</span><em class="neg">-20</em></li><li><span>Brimington</span><em class="neg">-19</em></li><li><span>Kain</span><em class="neg">-17</em></li></ul>
+      </div></div>
+    </article></div>
+    </div><div class="qr-panel" data-lb="open-8s-queue"><h3 class="sub qr-title">Open 8s Queue results <span class="muted">· 40 matches</span></h3>
+    <div class="qr-list"><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #28</strong><span class="muted">Dec 6 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+53</em></li><li><span>Inspire</span><em class="pos">+46</em></li><li><span>Brimington</span><em class="pos">+41</em></li><li><span>SlayFS</span><em class="pos">+50</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Iamenemyy</span><em class="neg">-16</em></li><li><span>Xerxes</span><em class="neg">-16</em></li><li><span>&#39;Nightmare2tuRnt</span><em class="neg">-19</em></li><li><span>Washed Trav</span><em class="neg">-20</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #27</strong><span class="muted">Dec 5 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Brimington</span><em class="pos">+32</em></li><li><span>Inspire</span><em class="pos">+35</em></li><li><span>Dr Juice</span><em class="pos">+36</em></li><li><span>BrooksySZN</span><em class="pos">+37</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-19</em></li><li><span>&#39;Nightmare2tuRnt</span><em class="neg">-19</em></li><li><span>Xerxes</span><em class="neg">-16</em></li><li><span>Washed Trav</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #26</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Matt</span><em class="pos">+31</em></li><li><span>Ant</span><em class="pos">+38</em></li><li><span>Avecti</span><em class="pos">+42</em></li><li><span>Kuz</span><em class="pos">+54</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>poottie</span><em class="neg">-15</em></li><li><span>Lowtweaker</span><em class="neg">-19</em></li><li><span>Dylann</span><em class="neg">-16</em></li><li><span>DougSZN</span><em class="neg">-20</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #25</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Kuz</span><em class="pos">+48</em></li><li><span>poottie</span><em class="pos">+35</em></li><li><span>Avecti</span><em class="pos">+30</em></li><li><span>SlayFS</span><em class="pos">+46</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Lowtweaker</span><em class="neg">-18</em></li><li><span>GmanBTW</span><em class="neg">-18</em></li><li><span>Dylann</span><em class="neg">-16</em></li><li><span>Brimington</span><em class="neg">-20</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #24</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Lowtweaker</span><em class="neg">-17</em></li><li><span>GmanBTW</span><em class="neg">-17</em></li><li><span>DougSZN</span><em class="neg">-17</em></li><li><span>Kain</span><em class="neg">-18</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Kuz</span><em class="pos">+35</em></li><li><span>Dylann</span><em class="pos">+32</em></li><li><span>SlayFS</span><em class="pos">+30</em></li><li><span>Brimington</span><em class="pos">+31</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #22</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Lowtweaker</span><em class="pos">+36</em></li><li><span>Kuz</span><em class="pos">+31</em></li><li><span>OGLee</span><em class="pos">+36</em></li><li><span>Kain</span><em class="pos">+40</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Nightmare</span><em class="neg">-18</em></li><li><span>DougSZN</span><em class="neg">-19</em></li><li><span>SlayFS</span><em class="neg">-16</em></li><li><span>Brimington</span><em class="neg">-20</em></li></ul>
+      </div></div>
+    </article></div>
+    <details class="qr-more"><summary>Show all 40 results</summary><div class="qr-list"><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #21</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Lil&#39;Ceezars</span><em class="pos">+36</em></li><li><span>ZaaZaa</span><em class="pos">+42</em></li><li><span>Ny</span><em class="pos">+39</em></li><li><span>Inspire</span><em class="pos">+32</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Reddaza</span><em class="neg">-16</em></li><li><span>Xerxes</span><em class="neg">-20</em></li><li><span>Nightmare</span><em class="neg">-19</em></li><li><span>PluWitDaFlu</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #20</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>The Vet</span><em class="neg">-15</em></li><li><span>Nightmare</span><em class="neg">-18</em></li><li><span>Wild420</span><em class="neg">-19</em></li><li><span>cbass</span><em class="neg">-19</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+40</em></li><li><span>Fen</span><em class="pos">+39</em></li><li><span>SlayFS</span><em class="pos">+42</em></li><li><span>DougSZN</span><em class="pos">+46</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #19</strong><span class="muted">Dec 1 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>The Vet</span><em class="pos">+36</em></li><li><span>Nightmare</span><em class="pos">+38</em></li><li><span>DougSZN</span><em class="pos">+30</em></li><li><span>SlayFS</span><em class="pos">+39</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>ZaaZaa</span><em class="neg">-19</em></li><li><span>cbass</span><em class="neg">-19</em></li><li><span>Wild420</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #18</strong><span class="muted">Nov 28 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>BrooksySZN</span><em class="neg">-19</em></li><li><span>Washed Trav</span><em class="neg">-19</em></li><li><span>Jantehhhhh</span><em class="neg">-19</em></li><li><span>Fly Tendencies</span><em class="neg">-18</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>The Vet</span><em class="pos">+37</em></li><li><span>SlayFS</span><em class="pos">+31</em></li><li><span>JAYDREAMZ</span><em class="pos">+32</em></li><li><span>MaRsH313</span><em class="pos">+31</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #17</strong><span class="muted">Nov 25 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>StrokelySellsSR</span><em class="pos">+45</em></li><li><span>Fen</span><em class="pos">+31</em></li><li><span>Jantehhhhh</span><em class="pos">+30</em></li><li><span>Ny</span><em class="pos">+36</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Lil&#39;Ceezars</span><em class="neg">-20</em></li><li><span>ZaaZaa</span><em class="neg">-19</em></li><li><span>2Nasty 🏅</span><em class="neg">-18</em></li><li><span>MaRsH313</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #16</strong><span class="muted">Nov 25 · All Hardpoint</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Fen</span><em class="neg">-17</em></li><li><span>2Nasty 🏅</span><em class="neg">-19</em></li><li><span>MaRsH313</span><em class="neg">-20</em></li><li><span>Jantehhhhh</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+40</em></li><li><span>Lil&#39;Ceezars</span><em class="pos">+35</em></li><li><span>StrokelySellsSR</span><em class="pos">+45</em></li><li><span>Kain</span><em class="pos">+45</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #15</strong><span class="muted">Nov 25</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>ZaaZaa</span><em class="neg">-18</em></li><li><span>2Nasty 🏅</span><em class="neg">-19</em></li><li><span>PluWitDaFlu</span><em class="neg">-17</em></li><li><span>Washed Trav</span><em class="neg">-20</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Fen</span><em class="pos">+30</em></li><li><span>StrokelySellsSR</span><em class="pos">+36</em></li><li><span>Jantehhhhh</span><em class="pos">+34</em></li><li><span>Kain</span><em class="pos">+37</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #14</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Lil&#39;Ceezars</span><em class="neg">-15</em></li><li><span>2Nasty 🏅</span><em class="neg">-15</em></li><li><span>Ny</span><em class="neg">-15</em></li><li><span>Kyle</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+15</em></li><li><span>Iamenemyy</span><em class="pos">+15</em></li><li><span>Jantehhhhh</span><em class="pos">+15</em></li><li><span>MaRsH313</span><em class="pos">+15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #13</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+16</em></li><li><span>Iamenemyy</span><em class="pos">+16</em></li><li><span>Xerxes</span><em class="pos">+16</em></li><li><span>Connor</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>ZaaZaa</span><em class="neg">-16</em></li><li><span>Inspire</span><em class="neg">-16</em></li><li><span>PluWitDaFlu</span><em class="neg">-16</em></li><li><span>Evade</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #12</strong><span class="muted">Nov 22</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Speiddyy</span><em class="neg">-15</em></li><li><span>ZaaZaa</span><em class="neg">-15</em></li><li><span>OGLee</span><em class="neg">-15</em></li><li><span>Evade</span><em class="neg">-15</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Xerxes</span><em class="pos">+15</em></li><li><span>Inspire</span><em class="pos">+15</em></li><li><span>PluWitDaFlu</span><em class="pos">+15</em></li><li><span>Senz</span><em class="pos">+15</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #11</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>BamBam</span><em class="neg">-14</em></li><li><span>Esca</span><em class="neg">-14</em></li><li><span>Hunna</span><em class="neg">-14</em></li><li><span>cbass</span><em class="neg">-14</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+14</em></li><li><span>Gravy SZN ʕ͡ټʔ</span><em class="pos">+14</em></li><li><span>Xerxes</span><em class="pos">+14</em></li><li><span>Christian</span><em class="pos">+14</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #10</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Hunna</span><em class="pos">+16</em></li><li><span>Gravy SZN ʕ͡ټʔ</span><em class="pos">+16</em></li><li><span>Xerxes</span><em class="pos">+16</em></li><li><span>Christian</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>AlwaysOnMyDick</span><em class="neg">-16</em></li><li><span>BamBam</span><em class="neg">-16</em></li><li><span>Esca</span><em class="neg">-16</em></li><li><span>Connor</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #9</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Senz</span><em class="neg">-16</em></li><li><span>Hunna</span><em class="neg">-16</em></li><li><span>Twizz</span><em class="neg">-16</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+16</em></li><li><span>Esca</span><em class="pos">+16</em></li><li><span>Gravy SZN ʕ͡ټʔ</span><em class="pos">+16</em></li><li><span>Brimington</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #6</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+16</em></li><li><span>Senz</span><em class="pos">+16</em></li><li><span>SlayFS</span><em class="pos">+16</em></li><li><span>Palsy</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>cbass</span><em class="neg">-16</em></li><li><span>Bruce</span><em class="neg">-16</em></li><li><span>Brimington</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #5</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Inspire</span><em class="neg">-16</em></li><li><span>Senz</span><em class="neg">-16</em></li><li><span>SlayFS</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>The Vet</span><em class="pos">+16</em></li><li><span>Brimington</span><em class="pos">+16</em></li><li><span>cbass</span><em class="pos">+16</em></li><li><span>Kain</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #4</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+16</em></li><li><span>007 Quay</span><em class="pos">+16</em></li><li><span>Senz</span><em class="pos">+16</em></li><li><span>ZEUS</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>MaRsH313</span><em class="neg">-16</em></li><li><span>cbass</span><em class="neg">-16</em></li><li><span>SlayFS</span><em class="neg">-16</em></li><li><span>Kain</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+16</em></li><li><span>ZaaZaa</span><em class="pos">+16</em></li><li><span>Bruce</span><em class="pos">+16</em></li><li><span>MaRsH313</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Cam</span><em class="neg">-16</em></li><li><span>Fly Tendencies</span><em class="neg">-16</em></li><li><span>Twizz</span><em class="neg">-16</em></li><li><span>ZEUS</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #1</strong><span class="muted">Nov 21</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Inspire</span><em class="neg">-16</em></li><li><span>Cam</span><em class="neg">-16</em></li><li><span>ZEUS</span><em class="neg">-16</em></li><li><span>Bruce</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+16</em></li><li><span>Twizz</span><em class="pos">+16</em></li><li><span>Fly Tendencies</span><em class="pos">+16</em></li><li><span>MaRsH313</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #5</strong><span class="muted">Nov 14</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+17</em></li><li><span>Lil&#39;Ceezars</span><em class="pos">+17</em></li><li><span>Fly Tendencies</span><em class="pos">+17</em></li><li><span>Cam</span><em class="pos">+17</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Xerxes</span><em class="neg">-17</em></li><li><span>vis</span><em class="neg">-17</em></li><li><span>ZaaZaa</span><em class="neg">-17</em></li><li><span>Bandit</span><em class="neg">-17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #4</strong><span class="muted">Nov 14</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>vis</span><em class="pos">+16</em></li><li><span>ZaaZaa</span><em class="pos">+16</em></li><li><span>Fly Tendencies</span><em class="pos">+16</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Xerxes</span><em class="neg">-16</em></li><li><span>Cam</span><em class="neg">-16</em></li><li><span>Inspire</span><em class="neg">-16</em></li><li><span>Bandit</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #3</strong><span class="muted">Nov 14</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>Inspire</span><em class="neg">-17</em></li><li><span>ZaaZaa</span><em class="neg">-17</em></li><li><span>Xerxes</span><em class="neg">-17</em></li><li><span>Fly Tendencies</span><em class="neg">-17</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Cam</span><em class="pos">+17</em></li><li><span>The Vet</span><em class="pos">+17</em></li><li><span>vis</span><em class="pos">+17</em></li><li><span>Bandit</span><em class="pos">+17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Nov 14</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>ZaaZaa</span><em class="neg">-17</em></li><li><span>The Vet</span><em class="neg">-17</em></li><li><span>Former member</span><em class="neg">-17</em></li><li><span>Fly Tendencies</span><em class="neg">-17</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Xerxes</span><em class="pos">+17</em></li><li><span>Speiddyy</span><em class="pos">+17</em></li><li><span>Cam</span><em class="pos">+17</em></li><li><span>OGLee</span><em class="pos">+17</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #1</strong><span class="muted">Nov 14</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+16</em></li><li><span>2Nasty 🏅</span><em class="pos">+16</em></li><li><span>Xerxes</span><em class="pos">+16</em></li><li><span>MaRsH313</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Cam</span><em class="neg">-16</em></li><li><span>Freaky</span><em class="neg">-16</em></li><li><span>ZaaZaa</span><em class="neg">-16</em></li><li><span>Bandit</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #6</strong><span class="muted">Nov 6</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+14</em></li><li><span>ZaaZaa</span><em class="pos">+14</em></li><li><span>Christian</span><em class="pos">+14</em></li><li><span>ScorpZ III</span><em class="pos">+14</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Cam</span><em class="neg">-14</em></li><li><span>vis</span><em class="neg">-14</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-14</em></li><li><span>cbass</span><em class="neg">-14</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #6</strong><span class="muted">Nov 6</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Inspire</span><em class="pos">+16</em></li><li><span>ZaaZaa</span><em class="pos">+16</em></li><li><span>Christian</span><em class="pos">+16</em></li><li><span>ScorpZ III</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Cam</span><em class="neg">-16</em></li><li><span>vis</span><em class="neg">-16</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-16</em></li><li><span>cbass</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #5</strong><span class="muted">Nov 3</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Lil&#39;Ceezars</span><em class="pos">+16</em></li><li><span>Crazed</span><em class="pos">+16</em></li><li><span>Inspire</span><em class="pos">+16</em></li><li><span>Outlaw</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>ZaaZaa</span><em class="neg">-16</em></li><li><span>Twizz</span><em class="neg">-16</em></li><li><span>Washed</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #4</strong><span class="muted">Nov 3</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>ZaaZaa</span><em class="pos">+16</em></li><li><span>Twizz</span><em class="pos">+16</em></li><li><span>Washed</span><em class="pos">+16</em></li><li><span>Outlaw</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Inspire</span><em class="neg">-16</em></li><li><span>AlwaysOnMyDick</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li><li><span>BlackRose_Akuma</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #3</strong><span class="muted">Nov 3</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Former member</span><em class="pos">+14</em></li><li><span>Inspire</span><em class="pos">+14</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+14</em></li><li><span>ZaaZaa</span><em class="pos">+14</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Former member</span><em class="neg">-14</em></li><li><span>Divi</span><em class="neg">-14</em></li><li><span>Washed</span><em class="neg">-14</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-14</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #3</strong><span class="muted">Nov 3</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Former member</span><em class="pos">+16</em></li><li><span>Inspire</span><em class="pos">+16</em></li><li><span>AlwaysOnMyDick</span><em class="pos">+16</em></li><li><span>ZaaZaa</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Former member</span><em class="neg">-16</em></li><li><span>Divi</span><em class="neg">-16</em></li><li><span>Washed</span><em class="neg">-16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #1</strong><span class="muted">Nov 1</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>MoistQuackers</span><em class="neg">-16</em></li><li><span>2Nasty 🏅</span><em class="neg">-16</em></li><li><span>Twizz</span><em class="neg">-16</em></li><li><span>Brimington</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Xerxes</span><em class="pos">+16</em></li><li><span>vis</span><em class="pos">+16</em></li><li><span>Inspire</span><em class="pos">+16</em></li><li><span>Faker (Bottzy)</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Oct 26</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Kyle</span><em class="pos">+16</em></li><li><span>NovaSZN</span><em class="pos">+16</em></li><li><span>Racist Guy Marv</span><em class="pos">+16</em></li><li><span>ZaaZaa</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>⛧ Ƒëﾑr ツ</span><em class="neg">-16</em></li><li><span>Inspire</span><em class="neg">-16</em></li><li><span>YoungIceVanilla</span><em class="neg">-16</em></li><li><span>Pizz</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Oct 26</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Former member</span><em class="pos">+14</em></li><li><span>Divi</span><em class="pos">+14</em></li><li><span>Former member</span><em class="pos">+14</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+14</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Kyle</span><em class="neg">-14</em></li><li><span>Inspire</span><em class="neg">-14</em></li><li><span>ImAkaii</span><em class="neg">-14</em></li><li><span>Pizz</span><em class="neg">-14</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #2</strong><span class="muted">Oct 26</span></div>
+      <div class="qr-teams"><div class="qr-team is-win">
+        <h5>🔵 Team 1 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Former member</span><em class="pos">+16</em></li><li><span>Divi</span><em class="pos">+16</em></li><li><span>Former member</span><em class="pos">+16</em></li><li><span>⛧ Ƒëﾑr ツ</span><em class="pos">+16</em></li></ul>
+      </div><div class="qr-team">
+        <h5>🔴 Team 2</h5>
+        <ul><li><span>Kyle</span><em class="neg">-16</em></li><li><span>Inspire</span><em class="neg">-16</em></li><li><span>ImAkaii</span><em class="neg">-16</em></li><li><span>Pizz</span><em class="neg">-16</em></li></ul>
+      </div></div>
+    </article><article class="panel qr-card">
+      <div class="qr-head"><strong>Match #1</strong><span class="muted">Oct 23</span></div>
+      <div class="qr-teams"><div class="qr-team">
+        <h5>🔵 Team 1</h5>
+        <ul><li><span>StrokelySellsSR</span><em class="neg">-16</em></li><li><span>Lil&#39;Ceezars</span><em class="neg">-16</em></li><li><span>Bis</span><em class="neg">-16</em></li><li><span>Ny</span><em class="neg">-16</em></li></ul>
+      </div><div class="qr-team is-win">
+        <h5>🔴 Team 2 <span class="pill pill-win">Won</span></h5>
+        <ul><li><span>Zech</span><em class="pos">+16</em></li><li><span>The Vet</span><em class="pos">+16</em></li><li><span>vis</span><em class="pos">+16</em></li><li><span>Skittles</span><em class="pos">+16</em></li></ul>
+      </div></div>
+    </article></div></details></div>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2>Leaderboards</h2><span class="muted">Pick a queue</span></div>
+  
+  <div class="tabs lb-tabs"><a class="tab" href="#lb-academy-8s-queue" data-lb-tab="academy-8s-queue">Academy 8s Queue</a><a class="tab" href="#lb-league-8s-queue" data-lb-tab="league-8s-queue">League 8s Queue</a><a class="tab" href="#lb-open-8s-queue" data-lb-tab="open-8s-queue">Open 8s Queue</a></div>
+  <div class="lb-panel" data-lb="academy-8s-queue">
+    <h3 class="sub">Academy 8s Queue leaderboard <span class="muted">· top 32 by MMR</span></h3>
+    <div class="panel table-wrap"><table class="standings lb-table">
+    <thead><tr><th>#</th><th class="left">Player</th><th>MMR</th><th>W-L</th><th>Win %</th><th>Streak</th></tr></thead>
+    <tbody><tr class="lb-top lb-1">
+      <td class="rank">1</td>
+      <td class="left"><span class="lb-name">SlayFS</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1644</strong></td>
+      <td>15-7</td>
+      <td>68.2%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="lb-top lb-2">
+      <td class="rank">2</td>
+      <td class="left"><span class="lb-name">Kain</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1387</strong></td>
+      <td>11-14</td>
+      <td>44%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="lb-top lb-3">
+      <td class="rank">3</td>
+      <td class="left"><span class="lb-name">MaRsH313</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1308</strong></td>
+      <td>12-12</td>
+      <td>50%</td>
+      <td><span class="pos">W4</span></td>
+    </tr><tr class="">
+      <td class="rank">4</td>
+      <td class="left"><span class="lb-name">⛧ Ƒëﾑr ツ</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1296</strong></td>
+      <td>13-8</td>
+      <td>61.9%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">5</td>
+      <td class="left"><span class="lb-name">AlwaysOnMyDick</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1242</strong></td>
+      <td>10-5</td>
+      <td>66.7%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">6</td>
+      <td class="left"><span class="lb-name">Cam</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1163</strong></td>
+      <td>8-3</td>
+      <td>72.7%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="">
+      <td class="rank">7</td>
+      <td class="left"><span class="lb-name">Senz</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1134</strong></td>
+      <td>5-1</td>
+      <td>83.3%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">8</td>
+      <td class="left"><span class="lb-name">Inspire</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1124</strong></td>
+      <td>5-3</td>
+      <td>62.5%</td>
+      <td><span class="neg">L3</span></td>
+    </tr><tr class="">
+      <td class="rank">9</td>
+      <td class="left"><span class="lb-name">Bandit</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1072</strong></td>
+      <td>4-5</td>
+      <td>44.4%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="">
+      <td class="rank">10</td>
+      <td class="left"><span class="lb-name">Palsy</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1043</strong></td>
+      <td>3-5</td>
+      <td>37.5%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">11</td>
+      <td class="left"><span class="lb-name">Brimington</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1042</strong></td>
+      <td>9-16</td>
+      <td>36%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">12</td>
+      <td class="left"><span class="lb-name">BooshDaGoat</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1033</strong></td>
+      <td>2-2</td>
+      <td>50%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">13</td>
+      <td class="left"><span class="lb-name">Tanji</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1029</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">14</td>
+      <td class="left"><span class="lb-name">Kentucky</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1027</strong></td>
+      <td>3-1</td>
+      <td>75%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">15</td>
+      <td class="left"><span class="lb-name">ImAkaii</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1017</strong></td>
+      <td>5-5</td>
+      <td>50%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">16</td>
+      <td class="left"><span class="lb-name">Bruce</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1011</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">17</td>
+      <td class="left"><span class="lb-name">Racist Guy Marv</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1011</strong></td>
+      <td>6-4</td>
+      <td>60%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">18</td>
+      <td class="left"><span class="lb-name">cbass</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1007</strong></td>
+      <td>3-3</td>
+      <td>50%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">19</td>
+      <td class="left"><span class="lb-name">Divi</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1001</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="">
+      <td class="rank">20</td>
+      <td class="left"><span class="lb-name">Christian</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>999</strong></td>
+      <td>2-3</td>
+      <td>40%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">21</td>
+      <td class="left"><span class="lb-name">shooter</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>998</strong></td>
+      <td>2-1</td>
+      <td>66.7%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">22</td>
+      <td class="left"><span class="lb-name">Faker (Bottzy)</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>994</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="">
+      <td class="rank">23</td>
+      <td class="left"><span class="lb-name">Fly Tendencies</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>987</strong></td>
+      <td>3-4</td>
+      <td>42.9%</td>
+      <td><span class="neg">L4</span></td>
+    </tr><tr class="">
+      <td class="rank">24</td>
+      <td class="left"><span class="lb-name">Tactical Reaper</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>985</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">25</td>
+      <td class="left"><span class="lb-name">Kib</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>983</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">26</td>
+      <td class="left"><span class="lb-name">Sac</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>982</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">27</td>
+      <td class="left"><span class="lb-name">PluWitDaFlu</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>980</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">28</td>
+      <td class="left"><span class="lb-name">ZEUS</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>976</strong></td>
+      <td>6-9</td>
+      <td>40%</td>
+      <td><span class="neg">L3</span></td>
+    </tr><tr class="">
+      <td class="rank">29</td>
+      <td class="left"><span class="lb-name">Esca</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>969</strong></td>
+      <td>0-2</td>
+      <td>0%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">30</td>
+      <td class="left"><span class="lb-name">JAYDREAMZ</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>967</strong></td>
+      <td>0-2</td>
+      <td>0%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="">
+      <td class="rank">31</td>
+      <td class="left"><span class="lb-name">Twizz</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>945</strong></td>
+      <td>2-5</td>
+      <td>28.6%</td>
+      <td><span class="neg">L3</span></td>
+    </tr><tr class="">
+      <td class="rank">32</td>
+      <td class="left"><span class="lb-name">Pizz</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>897</strong></td>
+      <td>1-7</td>
+      <td>12.5%</td>
+      <td><span class="neg">L5</span></td>
+    </tr></tbody>
+  </table></div>
+  </div><div class="lb-panel" data-lb="league-8s-queue">
+    <h3 class="sub">League 8s Queue leaderboard <span class="muted">· top 9 by MMR</span></h3>
+    <div class="panel table-wrap"><table class="standings lb-table">
+    <thead><tr><th>#</th><th class="left">Player</th><th>MMR</th><th>W-L</th><th>Win %</th><th>Streak</th></tr></thead>
+    <tbody><tr class="lb-top lb-1">
+      <td class="rank">1</td>
+      <td class="left"><span class="lb-name">Inspire</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1114</strong></td>
+      <td>3-0</td>
+      <td>100%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="lb-top lb-2">
+      <td class="rank">2</td>
+      <td class="left"><span class="lb-name">Jantehhhhh</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1068</strong></td>
+      <td>2-0</td>
+      <td>100%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="lb-top lb-3">
+      <td class="rank">3</td>
+      <td class="left"><span class="lb-name">Kain</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1058</strong></td>
+      <td>2-1</td>
+      <td>66.7%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">4</td>
+      <td class="left"><span class="lb-name">PluWitDaFlu</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1055</strong></td>
+      <td>2-1</td>
+      <td>66.7%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">5</td>
+      <td class="left"><span class="lb-name">Xerxes</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1020</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">6</td>
+      <td class="left"><span class="lb-name">Fly Tendencies</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1014</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">7</td>
+      <td class="left"><span class="lb-name">MaRsH313</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1008</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="">
+      <td class="rank">8</td>
+      <td class="left"><span class="lb-name">Brimington</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>949</strong></td>
+      <td>0-3</td>
+      <td>0%</td>
+      <td><span class="neg">L3</span></td>
+    </tr><tr class="">
+      <td class="rank">9</td>
+      <td class="left"><span class="lb-name">BrooksySZN</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>944</strong></td>
+      <td>0-3</td>
+      <td>0%</td>
+      <td><span class="neg">L3</span></td>
+    </tr></tbody>
+  </table></div>
+  </div><div class="lb-panel" data-lb="open-8s-queue">
+    <h3 class="sub">Open 8s Queue leaderboard <span class="muted">· top 50 by MMR</span></h3>
+    <div class="panel table-wrap"><table class="standings lb-table">
+    <thead><tr><th>#</th><th class="left">Player</th><th>MMR</th><th>W-L</th><th>Win %</th><th>Streak</th></tr></thead>
+    <tbody><tr class="lb-top lb-1">
+      <td class="rank">1</td>
+      <td class="left"><span class="lb-name">SlayFS</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1205</strong></td>
+      <td>7-3</td>
+      <td>70%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="lb-top lb-2">
+      <td class="rank">2</td>
+      <td class="left"><span class="lb-name">Kuz</span></td>
+      <td><strong>1168</strong></td>
+      <td>4-0</td>
+      <td>100%</td>
+      <td><span class="pos">W4</span></td>
+    </tr><tr class="lb-top lb-3">
+      <td class="rank">3</td>
+      <td class="left"><span class="lb-name">ZaaZaa</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1134</strong></td>
+      <td>14-10</td>
+      <td>58.3%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="">
+      <td class="rank">4</td>
+      <td class="left"><span class="lb-name">StrokelySellsSR</span></td>
+      <td><strong>1110</strong></td>
+      <td>3-1</td>
+      <td>75%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="">
+      <td class="rank">5</td>
+      <td class="left"><span class="lb-name">Inspire</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1098</strong></td>
+      <td>16-9</td>
+      <td>64%</td>
+      <td><span class="pos">W3</span></td>
+    </tr><tr class="">
+      <td class="rank">6</td>
+      <td class="left"><span class="lb-name">Kain</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1087</strong></td>
+      <td>4-2</td>
+      <td>66.7%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">7</td>
+      <td class="left"><span class="lb-name">Fen</span></td>
+      <td><strong>1083</strong></td>
+      <td>3-1</td>
+      <td>75%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">8</td>
+      <td class="left"><span class="lb-name">The Vet</span> <span class="tier tier-kyanite" title="Kyanite rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1090620742602866698/9c960bc5c059ce949dcee671791643f3.png?size=64" alt="" width="16" height="16" decoding="async">Kyanite</span></td>
+      <td><strong>1075</strong></td>
+      <td>5-2</td>
+      <td>71.4%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">9</td>
+      <td class="left"><span class="lb-name">Avecti</span></td>
+      <td><strong>1072</strong></td>
+      <td>2-0</td>
+      <td>100%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">10</td>
+      <td class="left"><span class="lb-name">Ny</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1059</strong></td>
+      <td>2-2</td>
+      <td>50%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">11</td>
+      <td class="left"><span class="lb-name">OGLee</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1053</strong></td>
+      <td>2-1</td>
+      <td>66.7%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">12</td>
+      <td class="left"><span class="lb-name">Brimington</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1048</strong></td>
+      <td>5-4</td>
+      <td>55.6%</td>
+      <td><span class="pos">W2</span></td>
+    </tr><tr class="">
+      <td class="rank">13</td>
+      <td class="left"><span class="lb-name">Jantehhhhh</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1045</strong></td>
+      <td>3-2</td>
+      <td>60%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">14</td>
+      <td class="left"><span class="lb-name">Ant</span></td>
+      <td><strong>1038</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">15</td>
+      <td class="left"><span class="lb-name">Dr Juice</span></td>
+      <td><strong>1036</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">16</td>
+      <td class="left"><span class="lb-name">Lil&#39;Ceezars</span> <span class="tier tier-kyanite" title="Kyanite rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1090620742602866698/9c960bc5c059ce949dcee671791643f3.png?size=64" alt="" width="16" height="16" decoding="async">Kyanite</span></td>
+      <td><strong>1035</strong></td>
+      <td>4-3</td>
+      <td>57.1%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">17</td>
+      <td class="left"><span class="lb-name">JAYDREAMZ</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1032</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">18</td>
+      <td class="left"><span class="lb-name">Matt</span></td>
+      <td><strong>1031</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">19</td>
+      <td class="left"><span class="lb-name">DougSZN</span></td>
+      <td><strong>1020</strong></td>
+      <td>2-3</td>
+      <td>40%</td>
+      <td><span class="neg">L3</span></td>
+    </tr><tr class="">
+      <td class="rank">20</td>
+      <td class="left"><span class="lb-name">poottie</span></td>
+      <td><strong>1020</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">21</td>
+      <td class="left"><span class="lb-name">BrooksySZN</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1018</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">22</td>
+      <td class="left"><span class="lb-name">Speiddyy</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1017</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">23</td>
+      <td class="left"><span class="lb-name">Palsy</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1017</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">24</td>
+      <td class="left"><span class="lb-name">Senz</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1017</strong></td>
+      <td>3-2</td>
+      <td>60%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">25</td>
+      <td class="left"><span class="lb-name">007 Quay</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1017</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">26</td>
+      <td class="left"><span class="lb-name">Faker (Bottzy)</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">27</td>
+      <td class="left"><span class="lb-name">AlwaysOnMyDick</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1016</strong></td>
+      <td>3-5</td>
+      <td>37.5%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">28</td>
+      <td class="left"><span class="lb-name">Crazed</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">29</td>
+      <td class="left"><span class="lb-name">Outlaw</span></td>
+      <td><strong>1016</strong></td>
+      <td>2-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">30</td>
+      <td class="left"><span class="lb-name">Gravy SZN ʕ͡ټʔ</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1016</strong></td>
+      <td>3-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">31</td>
+      <td class="left"><span class="lb-name">Esca</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">32</td>
+      <td class="left"><span class="lb-name">Former member</span></td>
+      <td><strong>1016</strong></td>
+      <td>2-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">33</td>
+      <td class="left"><span class="lb-name">NovaSZN</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">34</td>
+      <td class="left"><span class="lb-name">Christian</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1016</strong></td>
+      <td>4-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">35</td>
+      <td class="left"><span class="lb-name">ScorpZ III</span></td>
+      <td><strong>1016</strong></td>
+      <td>2-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">36</td>
+      <td class="left"><span class="lb-name">Zech</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">37</td>
+      <td class="left"><span class="lb-name">Racist Guy Marv</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">38</td>
+      <td class="left"><span class="lb-name">Divi</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1016</strong></td>
+      <td>2-2</td>
+      <td>50%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">39</td>
+      <td class="left"><span class="lb-name">Former member</span></td>
+      <td><strong>1016</strong></td>
+      <td>4-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">40</td>
+      <td class="left"><span class="lb-name">vis</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>1016</strong></td>
+      <td>4-3</td>
+      <td>57.1%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">41</td>
+      <td class="left"><span class="lb-name">Skittles</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>1016</strong></td>
+      <td>1-0</td>
+      <td>100%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">42</td>
+      <td class="left"><span class="lb-name">MaRsH313</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>1011</strong></td>
+      <td>5-3</td>
+      <td>62.5%</td>
+      <td><span class="pos">W1</span></td>
+    </tr><tr class="">
+      <td class="rank">43</td>
+      <td class="left"><span class="lb-name">Iamenemyy</span></td>
+      <td><strong>1001</strong></td>
+      <td>2-1</td>
+      <td>66.7%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">44</td>
+      <td class="left"><span class="lb-name">Dylann</span></td>
+      <td><strong>1000</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="neg">L2</span></td>
+    </tr><tr class="">
+      <td class="rank">45</td>
+      <td class="left"><span class="lb-name">Evade</span></td>
+      <td><strong>984</strong></td>
+      <td>0-2</td>
+      <td>0%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">46</td>
+      <td class="left"><span class="lb-name">Bis</span> <span class="tier tier-amethyst" title="Amethyst rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231400658436177/e286ed811e2692c41de56f2f2a26023b.png?size=64" alt="" width="16" height="16" decoding="async">Amethyst</span></td>
+      <td><strong>984</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">47</td>
+      <td class="left"><span class="lb-name">Kyle</span></td>
+      <td><strong>984</strong></td>
+      <td>1-3</td>
+      <td>25%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">48</td>
+      <td class="left"><span class="lb-name">Reddaza</span> <span class="tier tier-kyanite" title="Kyanite rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1090620742602866698/9c960bc5c059ce949dcee671791643f3.png?size=64" alt="" width="16" height="16" decoding="async">Kyanite</span></td>
+      <td><strong>984</strong></td>
+      <td>0-1</td>
+      <td>0%</td>
+      <td><span class="neg">L1</span></td>
+    </tr><tr class="">
+      <td class="rank">49</td>
+      <td class="left"><span class="lb-name">Connor</span> <span class="tier tier-ruby" title="Ruby rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1072231347369803828/8cf80c99c519b33e4cea0b07a80fadbd.png?size=64" alt="" width="16" height="16" decoding="async">Ruby</span></td>
+      <td><strong>984</strong></td>
+      <td>1-1</td>
+      <td>50%</td>
+      <td><span class="muted">–</span></td>
+    </tr><tr class="">
+      <td class="rank">50</td>
+      <td class="left"><span class="lb-name">Bruce</span> <span class="tier tier-amber" title="Amber rank"><img class="tier-icon" src="https://cdn.discordapp.com/role-icons/1176328117476917339/40effcbb67d0ea1f4b46e1d93f3c6724.png?size=64" alt="" width="16" height="16" decoding="async">Amber</span></td>
+      <td><strong>984</strong></td>
+      <td>1-2</td>
+      <td>33.3%</td>
+      <td><span class="muted">–</span></td>
+    </tr></tbody>
+  </table></div>
+  </div>
+</section><span id="page-end"></span></main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Average Joe's CoD League · <a href="/staff/">League staff</a></span>
+    <span class="muted">Schedules, results and rosters update automatically from the AJCL Discord.</span>
+  </div>
+</footer>
+<script>
+(function () {
+  function apply() {
+    var keys = [].map.call(document.querySelectorAll('[data-lb-tab]'), function (t) { return t.dataset.lbTab; });
+    if (!keys.length) return;
+    var want = location.hash.replace(/^#lb-/, '');
+    var cur = keys.indexOf(want) >= 0 ? want : keys[0];
+    document.querySelectorAll('[data-lb]').forEach(function (p) { p.hidden = p.dataset.lb !== cur; });
+    document.querySelectorAll('[data-lb-tab]').forEach(function (t) { t.classList.toggle('active', t.dataset.lbTab === cur); });
+    return cur;
+  }
+  // Bring the chosen queue's leaderboard into view (the tabs sit below the live queues).
+  function showChosen() {
+    if (!/^#lb-/.test(location.hash)) return;
+    var cur = apply();
+    var target = document.querySelector('.lb-tabs') || document.querySelector('[data-lb="' + cur + '"]');
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.documentElement.classList.add('js');
+  // Only a real address change scrolls; live.js fires a synthetic one after each update.
+  addEventListener('hashchange', function (e) { if (e.isTrusted) showChosen(); else apply(); });
+  // Clicking a link to the tab that's already in the address bar doesn't fire hashchange.
+  document.addEventListener('click', function (e) {
+    // The queue tabs themselves just switch in place (no jump to the leaderboard).
+    var tab = e.target.closest && e.target.closest('[data-lb-tab]');
+    if (tab) { e.preventDefault(); history.replaceState(null, '', '#lb-' + tab.dataset.lbTab); apply(); return; }
+    var a = e.target.closest && e.target.closest('a[href^="#lb-"]');
+    if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); showChosen(); }
+  });
+  document.addEventListener('ajcl:league', function () { setTimeout(apply, 0); });
+  apply();
+  if (/^#lb-/.test(location.hash)) setTimeout(showChosen, 300);
+})();
+</script><script>
+(function () {
+  var LIVE = (document.querySelector('meta[name="ajcl-live-url"]') || {}).content || '';
+  var toast = document.createElement('div');
+  toast.className = 'staff-toast'; toast.hidden = true;
+  document.addEventListener('DOMContentLoaded', function () { document.body.appendChild(toast); });
+  if (document.body) document.body.appendChild(toast);
+  var hideTimer;
+  function say(msg, kind) {
+    toast.textContent = msg; toast.className = 'staff-toast' + (kind ? ' is-' + kind : ''); toast.hidden = false;
+    clearTimeout(hideTimer); if (kind) hideTimer = setTimeout(function () { toast.hidden = true; }, 8000);
+  }
+  function token() { try { var t = JSON.parse(localStorage.getItem('ajcl_token')); return t && t.exp > Date.now() ? t.t : null; } catch (e) { return null; } }
+  function setBusy(box, busy) { box.querySelectorAll('button').forEach(function (b) { b.disabled = busy; }); }
+  document.addEventListener('click', async function (e) {
+    var btn = e.target.closest('.q-staff [data-winner]');
+    if (!btn) return;
+    var box = btn.closest('.q-staff');
+    var team = btn.dataset.winner === 'A' ? 'Team 1' : 'Team 2';
+    var what = box.dataset.queue + ' match #' + box.dataset.match;
+    if (!confirm('Set ' + team + ' as the winner of ' + what + '? This updates ratings and ends the match.')) return;
+    var t = token();
+    if (!t) return say('Log in with Discord first (log out and back in if you already are).', 'err');
+    setBusy(box, true);
+    say('Sending to the bot...');
+    try {
+      var r = await fetch(LIVE + '/private/8s-winner', { method: 'POST', headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify({ queue: box.dataset.queue, match: Number(box.dataset.match), winner: btn.dataset.winner }) });
+      var d = await r.json().catch(function () { return {}; });
+      if (!r.ok) {
+        setBusy(box, false);
+        return say(r.status === 403 ? 'Only staff can do that.' : r.status === 401 ? 'Your Discord login expired. Log out and back in.' : (d.error || 'Could not send it.'), 'err');
+      }
+      say('Sent. Waiting for the bot to apply it...');
+      for (var i = 0; i < 20; i++) {
+        await new Promise(function (res) { setTimeout(res, 3000); });
+        var s = await fetch(LIVE + '/private/8s-winner?id=' + encodeURIComponent(d.id), { headers: { Authorization: 'Bearer ' + t }, cache: 'no-store' })
+          .then(function (x) { return x.json(); }).catch(function () { return {}; });
+        if (s.status && s.status !== 'pending') return say(s.message || ('Result: ' + s.status), s.status === 'done' ? 'ok' : 'err');
+      }
+      say('The bot has not picked it up yet. It may be restarting; check Discord.', 'err');
+    } catch (err) {
+      setBusy(box, false);
+      say('Could not reach the server. Try again.', 'err');
+    }
+  });
+})();
+</script><script>
+(function () {
+  var LIVE = (document.querySelector('meta[name="ajcl-live-url"]') || {}).content || '';
+  function token() { try { var t = JSON.parse(localStorage.getItem('ajcl_token')); return t && t.exp > Date.now() ? t.t : null; } catch (e) { return null; } }
+  function panel() { return document.getElementById('staff-tools'); }
+  function out(form, msg, kind) {
+    var o = form.querySelector('.st-out');
+    if (!o) return;
+    o.textContent = msg; o.className = 'st-out' + (kind ? ' is-' + kind : '');
+  }
+  document.addEventListener('submit', async function (e) {
+    var form = e.target.closest && e.target.closest('#staff-tools form.st-form');
+    if (!form) return;
+    e.preventDefault();
+    var btn = e.submitter && e.submitter.closest('button');
+    var op = (btn && btn.value) || form.dataset.op;
+    if (!op) return;
+    var body = { op: op };
+    // A section with its own queue picker (Ratings) uses that; the rest use the top one.
+    var group = form.closest('.st-group');
+    var q = (group && group.querySelector('[data-group-queue]')) || panel().querySelector('[data-st-queue]');
+    if (q) body.queue = q.value;
+    new FormData(form).forEach(function (v, k) { if (k !== 'op') body[k] = typeof v === 'string' ? v.trim() : v; });
+    form.querySelectorAll('input[type=checkbox]').forEach(function (c) { body[c.name] = c.checked; });
+    var qLabel = q ? q.options[q.selectedIndex].text : '';
+    var ask = btn && btn.dataset.confirm;
+    if (ask && !confirm(ask.replace('{queue}', qLabel).replace('{player}', body.player || 'this player'))) return;
+    var t = token();
+    if (!t) return out(form, 'Log in with Discord first (log out and back in if you already are).', 'err');
+    var buttons = form.querySelectorAll('button');
+    buttons.forEach(function (b) { b.disabled = true; });
+    out(form, 'Sending to the bot...');
+    try {
+      var r = await fetch(LIVE + '/private/8s-action', { method: 'POST', headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      var d = await r.json().catch(function () { return {}; });
+      if (!r.ok) return out(form, r.status === 403 ? 'Only staff can do that.' : r.status === 401 ? 'Your Discord login expired. Log out and back in.' : (d.error || 'Could not send it.'), 'err');
+      for (var i = 0; i < 20; i++) {
+        await new Promise(function (res) { setTimeout(res, 2500); });
+        var s = await fetch(LIVE + '/private/8s-action?id=' + encodeURIComponent(d.id), { headers: { Authorization: 'Bearer ' + t }, cache: 'no-store' })
+          .then(function (x) { return x.json(); }).catch(function () { return {}; });
+        if (s.status && s.status !== 'pending') return out(form, s.message || ('Result: ' + s.status), s.status === 'done' ? 'ok' : 'err');
+        out(form, 'Waiting for the bot...');
+      }
+      out(form, 'The bot has not picked it up yet. It may be restarting.', 'err');
+    } catch (err) {
+      out(form, 'Could not reach the server. Try again.', 'err');
+    } finally {
+      buttons.forEach(function (b) { b.disabled = false; });
+    }
+  });
+})();
+</script><script>
+(function () {
+  var QUEUES = [["1532249725380591676","Open 8s Queue"],["1532289923141472296","League 8s Queue"],["1532290092096295104","Academy 8s Queue"]];
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
+  // Which queue (channel ID) a live queue entry is: its own ID, else its name.
+  function idOf(q) {
+    if (q.id) return q.id;
+    var hit = QUEUES.filter(function (x) { return x[1].toLowerCase() === String(q.name || '').toLowerCase(); })[0];
+    return hit ? hit[0] : null;
+  }
+  var latest = null;
+  function draw() {
+    var box = document.querySelector('[data-st-matches]');
+    if (!box) return;
+    var queues = latest;
+    if (!queues) { try { queues = JSON.parse(box.dataset.queues || '[]'); } catch (e) { queues = []; } }
+    var sel = document.querySelector('[data-st-queue]');
+    var cur = sel ? sel.value : '';
+    var live = queues.filter(function (q) { return q.match; });
+    if (!live.length) { box.innerHTML = '<p class="muted st-nomatch">No matches going on right now.</p>'; return; }
+    box.innerHTML = '<h5>Active matches</h5>' + live.map(function (q) {
+      var m = q.match, id = idOf(q);
+      var team = function (label, list) { return '<div><strong>' + label + '</strong><span>' + (list && list.length ? list.map(esc).join(', ') : '<em class="muted">Picking...</em>') + '</span></div>'; };
+      return '<button type="button" class="st-match' + (id && id === cur ? ' is-selected' : '') + '" data-st-pick="' + esc(id || '') + '"' + (id ? '' : ' disabled') + '>' +
+        '<span class="st-match-head"><strong>' + esc(q.name) + (m.number ? ' · #' + esc(m.number) : '') + '</strong><span class="pill pill-live">' + esc(m.phase || '') + '</span></span>' +
+        ((m.teamA && m.teamA.length) || (m.teamB && m.teamB.length)
+          ? '<span class="st-match-teams">' + team('🔵 Team 1', m.teamA) + team('🔴 Team 2', m.teamB) + '</span>'
+          : (m.players && m.players.length ? '<span class="st-match-teams"><div><strong>Players</strong><span>' + m.players.map(esc).join(', ') + '</span></div></span>' : '')) +
+        (id && id === cur ? '<span class="st-match-note">Selected: the buttons below act on this match</span>' : '<span class="st-match-note">Click to select this match</span>') +
+        '</button>';
+    }).join('');
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-st-pick]');
+    if (!b || !b.dataset.stPick) return;
+    var sel = document.querySelector('[data-st-queue]');
+    if (sel) { sel.value = b.dataset.stPick; draw(); }
+  });
+  document.addEventListener('change', function (e) { if (e.target.matches && e.target.matches('[data-st-queue]')) draw(); });
+  document.addEventListener('ajcl:league', function (e) {
+    latest = (e.detail && e.detail.queues) || latest;
+    setTimeout(draw, 0);
+    // Add any new 8mans-role / queue names to the player suggestions.
+    var dl = document.getElementById('st-players');
+    if (dl && e.detail) {
+      var have = {};
+      [].forEach.call(dl.options, function (o) { have[o.value] = 1; });
+      var add = (e.detail.eightsMembers || []).slice();
+      (e.detail.queues || []).forEach(function (q) { add = add.concat(q.players || []); });
+      add.forEach(function (n) { if (n && !have[n]) { var o = document.createElement('option'); o.value = n; dl.appendChild(o); have[n] = 1; } });
+    }
+  });
+  draw();
+})();
+</script><script>
+(function () {
+  // Staff parts stay hidden until the AJCL server confirms this visitor is staff
+  // (account.js fires ajcl:staff). Anyone else gets them removed from the page.
+  var staff = null;
+  function prune() {
+    if (staff === true) return;
+    var noLogin = !localStorage.getItem('ajcl_token');
+    if (staff === false || noLogin) document.querySelectorAll('#staff-tools, .q-staff').forEach(function (el) { el.remove(); });
+  }
+  document.addEventListener('ajcl:staff', function (e) { staff = !!e.detail; prune(); });
+  document.addEventListener('ajcl:league', function () { setTimeout(prune, 0); });
+  prune();
+})();
+</script>
+<script src="/account.js?v=ccd8632d" defer></script>
+<script>
+// LIVE NOW: a scheduled match (no result yet) is live from its start time for up to 4h.
+(function () {
+  function mark() {
+    var now = Date.now();
+    document.querySelectorAll('[data-start]').forEach(function (el) {
+      var start = Number(el.getAttribute('data-start'));
+      var live = start && now >= start && now < start + 14400000;
+      if (live && !el.classList.contains('pill-now')) {
+        el.classList.add('pill-now');
+        el.innerHTML = '<span class="live-dot"></span>LIVE NOW';
+        var card = el.closest('.match'); if (card) card.classList.add('is-live');
+      }
+    });
+  }
+  mark();
+  setInterval(mark, 30000);
+  document.addEventListener('ajcl:league', function () { setTimeout(mark, 0); });
+})();
+</script>
+<script src="/app.js?v=ccd8632d" defer></script>
+<script src="/live.js?v=ccd8632d" defer></script>
+</body>
+</html>
