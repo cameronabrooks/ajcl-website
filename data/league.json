@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797005744198,
+  "generatedAt": 1797005843976,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -654,6 +654,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1580981623061745748",
+      "at": 1797005792156,
+      "team": "sfs",
+      "teamName": "Santa Fe Scorpions",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "TODAY 10pm",
+      "accepted": "253",
+      "acceptedHash": "3c3ec40be53825ee4597"
+    },
     {
       "id": "1580760868029734913",
       "at": 1796953160055,
