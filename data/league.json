@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796962414774,
+  "generatedAt": 1796962733077,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -579,7 +579,7 @@
         ],
         "coaches": [],
         "players": [
-          "GA Comish",
+          "GA Commish",
           "ImAkaii",
           "Kentucky",
           "shooter"
@@ -588,18 +588,18 @@
         "kd": {
           "shooter": "0.43",
           "Kentucky": "1.12",
-          "GA Comish": "0.94",
+          "GA Commish": "0.94",
           "ImAkaii": "1.54"
         },
         "ranks": {
           "shooter": "Ruby",
           "Kentucky": "Ruby",
-          "GA Comish": "Amber",
+          "GA Commish": "Amber",
           "ImAkaii": "Amber"
         },
         "links": {
           "Kentucky": "kentucky",
-          "GA Comish": "ga-comish",
+          "GA Commish": "ga-commish",
           "ImAkaii": "imakaii",
           "shooter": "shooter"
         }
@@ -8226,7 +8226,7 @@
           "streak": 1
         },
         {
-          "name": "GA Comish",
+          "name": "GA Commish",
           "rank": "Amber",
           "rating": 988,
           "wins": 7,
@@ -8436,7 +8436,7 @@
               "rating": 1197
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -18,
               "rating": 988
             },
@@ -8900,7 +8900,7 @@
               "rating": 1003
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -20,
               "rating": 1006
             },
@@ -8960,7 +8960,7 @@
           ],
           "teamB": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -20,
               "rating": 1026
             },
@@ -9025,7 +9025,7 @@
           ],
           "teamB": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 35,
               "rating": 1046
             },
@@ -9133,7 +9133,7 @@
           ],
           "teamA": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 30,
               "rating": 1011
             },
@@ -9230,7 +9230,7 @@
               "rating": 1002
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -19,
               "rating": 981
             },
@@ -9263,7 +9263,7 @@
           ],
           "teamA": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 32,
               "rating": 1000
             },
@@ -9328,7 +9328,7 @@
           ],
           "teamA": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -20,
               "rating": 967
             },
@@ -9728,7 +9728,7 @@
               "rating": 950
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -15,
               "rating": 987
             },
@@ -10694,7 +10694,7 @@
               "rating": null
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 15,
               "rating": null
             },
@@ -10741,7 +10741,7 @@
           ],
           "teamB": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 17,
               "rating": null
             },
@@ -11914,7 +11914,7 @@
           ],
           "teamB": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -19,
               "rating": 978
             },
@@ -11979,7 +11979,7 @@
           ],
           "teamB": [
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": -19,
               "rating": 997
             },
@@ -14047,7 +14047,7 @@
               "rating": null
             },
             {
-              "name": "GA Comish",
+              "name": "GA Commish",
               "delta": 16,
               "rating": null
             },
@@ -14354,7 +14354,7 @@
     "FrogMop",
     "Future_dT",
     "g-ter",
-    "GA Comish",
+    "GA Commish",
     "Galant",
     "Gee",
     "GhxstVI",
@@ -15234,7 +15234,7 @@
     },
     "b1bdf118360ab3670cd5": {
       "team": "mis",
-      "name": "GA Comish",
+      "name": "GA Commish",
       "roles": [
         "pickban",
         "player"
@@ -18186,8 +18186,8 @@
       "dropStaff": true
     },
     {
-      "slug": "ga-comish",
-      "name": "GA Comish",
+      "slug": "ga-commish",
+      "name": "GA Commish",
       "discordId": "396870132460290068",
       "avatar": "https://cdn.discordapp.com/avatars/396870132460290068/1163b9677f47ab2f5d1bfbd6567172be.png?size=128",
       "team": "mis",
@@ -18195,7 +18195,7 @@
         "player"
       ],
       "rank": "Amber",
-      "gamertag": "GA Comish",
+      "gamertag": "GA Commish",
       "gamertagSource": "name",
       "kd": "0.94",
       "games": [
