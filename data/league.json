@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796960679263,
+  "generatedAt": 1796961675649,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6501,7 +6501,8 @@
       },
       "mapResults": {
         "1": "home",
-        "2": "away"
+        "2": "away",
+        "3": "away"
       },
       "picksBans": {
         "teamA": "omh",
