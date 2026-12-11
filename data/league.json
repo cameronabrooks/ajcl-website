@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796956574468,
+  "generatedAt": 1796956714365,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6132,7 +6132,7 @@
       "home": "sfs",
       "away": "car",
       "status": "scheduled",
-      "time": 1797211800000,
+      "time": 1797044400000,
       "result": null,
       "deadline": 1796878799000,
       "key": "Premier::1103093874668339222-1103093926061166653",
