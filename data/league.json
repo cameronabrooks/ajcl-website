@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796952286174,
+  "generatedAt": 1796953176440,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -647,6 +647,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1580760868029734913",
+      "at": 1796953160055,
+      "team": "lex",
+      "teamName": "Lexington Majestic (Academy)",
+      "rank": "Amber",
+      "league": "Academy",
+      "datetime": "10:30est (tentative)",
+      "accepted": "Wild420",
+      "acceptedHash": "2b09d9ed298c9bd6e1f7"
+    },
     {
       "id": "1580440992425971797",
       "at": 1796876895768,
