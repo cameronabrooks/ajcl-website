@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796947123996,
+  "generatedAt": 1796947993443,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -645,7 +645,15 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [],
+  "rosterMoves": [
+    {
+      "id": "mxi89elut1p9",
+      "type": "offer",
+      "team": "tor",
+      "player": "Washed",
+      "playerHash": "02131dfca254f456b94a"
+    }
+  ],
   "esubs": [
     {
       "id": "1580440992425971797",
