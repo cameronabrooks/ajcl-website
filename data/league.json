@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797005843976,
+  "generatedAt": 1797012044166,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7995,7 +7995,7 @@
           "discordId": "1563229944190861373",
           "rank": "Amber",
           "hash": "487171bde66caaf9a017",
-          "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/cc9020466c7c65fc8ec8a928cee26d6a.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/f2fde60402ec640479fecb6ede3f7238.png?size=64"
         },
         {
           "name": "Pizz",
@@ -17507,7 +17507,7 @@
       "slug": "inspire",
       "name": "Inspire",
       "discordId": "1563229944190861373",
-      "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/cc9020466c7c65fc8ec8a928cee26d6a.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/f2fde60402ec640479fecb6ede3f7238.png?size=128",
       "team": "ros",
       "roles": [
         "player"
