@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797044789862,
+  "generatedAt": 1797044810270,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8836,8 +8836,8 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "8s-queue",
-      "name": "8s queue",
+      "key": "academy-8s-queue",
+      "name": "Academy 8s Queue",
       "legacy": false,
       "players": [
         {
@@ -11978,8 +11978,8 @@
       ]
     },
     {
-      "key": "in-queue",
-      "name": "in-queue",
+      "key": "league-8s-queue",
+      "name": "League 8s Queue",
       "legacy": false,
       "players": [
         {
@@ -12263,8 +12263,8 @@
       ]
     },
     {
-      "key": "mw4",
-      "name": "MW4",
+      "key": "open-8s-queue",
+      "name": "Open 8s Queue",
       "legacy": false,
       "players": [
         {
