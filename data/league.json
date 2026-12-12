@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797043761111,
+  "generatedAt": 1797043798982,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6184,7 +6184,7 @@
       "picksBans": {
         "teamA": "sfs",
         "teamB": "car",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -6241,23 +6241,30 @@
             "team": "sfs",
             "slot": 5,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "sfs",
+            "slot": null,
+            "map": "Lotus"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lithium"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Munition"
           }
-        ],
-        "next": {
-          "team": "sfs",
-          "action": "ban",
-          "mode": "hijack",
-          "desc": "Team A bans one Hijack map",
-          "step": 9,
-          "steps": 10,
-          "available": [
-            "Lotus",
-            "Lithium",
-            "Munition"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093874668339222-1103093926061166653"
+        ]
+      }
     },
     {
       "week": 2,
