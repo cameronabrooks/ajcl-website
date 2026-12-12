@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797106765947,
+  "generatedAt": 1797108345397,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -437,9 +437,9 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Kib": "1.10",
-          "Cam": "1.62",
-          "Palsy": "1.14",
+          "Kib": "1.00",
+          "Cam": "1.23",
+          "Palsy": "1.01",
           "Bandit": "0.72"
         },
         "ranks": {
@@ -19261,23 +19261,23 @@
       "rank": "Amber",
       "gamertag": "Cam",
       "gamertagSource": "linked",
-      "kd": "1.62",
+      "kd": "1.23",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.62",
-            "kpm": "22.7",
-            "maps": 3
+            "kd": "1.23",
+            "kpm": "19.4",
+            "maps": 8
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "LEX",
-              "kd": "1.62",
-              "kpm": "22.7",
-              "maps": 3
+              "kd": "1.23",
+              "kpm": "19.4",
+              "maps": 8
             }
           ]
         },
@@ -19331,23 +19331,23 @@
       "rank": "Ruby",
       "gamertag": "Palsy",
       "gamertagSource": "name",
-      "kd": "1.14",
+      "kd": "1.01",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.14",
-            "kpm": "16.0",
-            "maps": 3
+            "kd": "1.01",
+            "kpm": "15.5",
+            "maps": 8
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "LEX",
-              "kd": "1.14",
-              "kpm": "16.0",
-              "maps": 3
+              "kd": "1.01",
+              "kpm": "15.5",
+              "maps": 8
             }
           ]
         }
@@ -19368,23 +19368,23 @@
       "rank": "Amber",
       "gamertag": "Kib",
       "gamertagSource": "name",
-      "kd": "1.10",
+      "kd": "1.00",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.10",
-            "kpm": "18.7",
-            "maps": 3
+            "kd": "1.00",
+            "kpm": "17.4",
+            "maps": 8
           },
           "seasons": [
             {
               "name": "SZN X Academy",
               "current": true,
               "team": "LEX",
-              "kd": "1.10",
-              "kpm": "18.7",
-              "maps": 3
+              "kd": "1.00",
+              "kpm": "17.4",
+              "maps": 8
             }
           ]
         },
