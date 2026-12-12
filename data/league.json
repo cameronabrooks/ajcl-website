@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797033947320,
+  "generatedAt": 1797035247772,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -654,6 +654,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1581104218880741459",
+      "at": 1797035021277,
+      "team": "kck",
+      "teamName": "Kansas City Kings",
+      "rank": "Amber",
+      "league": "Academy",
+      "datetime": "1030 est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1580981623061745748",
       "at": 1797005792156,
