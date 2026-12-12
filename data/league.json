@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797044765408,
+  "generatedAt": 1797044789862,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -93,19 +93,19 @@
         "nonPlaying": [],
         "kd": {
           "Lil'Ceezars": "1.14",
-          "007 Quay": "0.81",
-          "Ny": "0.72"
+          "Ny": "0.72",
+          "007 Quay": "0.81"
         },
         "ranks": {
           "Lil'Ceezars": "Kyanite",
-          "007 Quay": "Amethyst",
           "Ny": "Amethyst",
+          "007 Quay": "Amethyst",
           "Zuko": "Amethyst"
         },
         "links": {
-          "007 Quay": "007-quay",
           "Lil'Ceezars": "lil-ceezars",
           "Ny": "ny",
+          "007 Quay": "007-quay",
           "Zuko": "zuko"
         }
       },
@@ -8836,8 +8836,8 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "academy-8s-queue",
-      "name": "Academy 8s Queue",
+      "key": "8s-queue",
+      "name": "8s queue",
       "legacy": false,
       "players": [
         {
@@ -11978,8 +11978,8 @@
       ]
     },
     {
-      "key": "league-8s-queue",
-      "name": "League 8s Queue",
+      "key": "in-queue",
+      "name": "in-queue",
       "legacy": false,
       "players": [
         {
@@ -12263,8 +12263,8 @@
       ]
     },
     {
-      "key": "open-8s-queue",
-      "name": "Open 8s Queue",
+      "key": "mw4",
+      "name": "MW4",
       "legacy": false,
       "players": [
         {
@@ -15955,16 +15955,16 @@
         "coach"
       ]
     },
-    "62d8fb2a2a45e5404fe2": {
+    "4569722f38e61fb3b813": {
       "team": "car",
-      "name": "007 Quay",
+      "name": "Ny",
       "roles": [
         "player"
       ]
     },
-    "4569722f38e61fb3b813": {
+    "62d8fb2a2a45e5404fe2": {
       "team": "car",
-      "name": "Ny",
+      "name": "007 Quay",
       "roles": [
         "player"
       ]
@@ -16625,42 +16625,6 @@
       "dropStaff": true
     },
     {
-      "slug": "007-quay",
-      "name": "007 Quay",
-      "discordId": "370917192738537472",
-      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
-      "team": "car",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Quaza",
-      "gamertagSource": "linked",
-      "kd": "0.81",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.81",
-            "kpm": "16.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CAR",
-              "kd": "0.81",
-              "kpm": "16.8",
-              "maps": 4
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "lil-ceezars",
       "name": "Lil'Ceezars",
       "discordId": "633101005139083264",
@@ -16770,6 +16734,42 @@
               "team": "PIT",
               "kd": "1.99",
               "kpm": "34.8",
+              "maps": 4
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "007-quay",
+      "name": "007 Quay",
+      "discordId": "370917192738537472",
+      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
+      "team": "car",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Quaza",
+      "gamertagSource": "linked",
+      "kd": "0.81",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.81",
+            "kpm": "16.8",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR",
+              "kd": "0.81",
+              "kpm": "16.8",
               "maps": 4
             }
           ]
@@ -19762,6 +19762,116 @@
       "dropStaff": false
     },
     {
+      "slug": "2nasty",
+      "name": "2Nasty 🏅",
+      "discordId": "566531015980351499",
+      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "2Nasty 🏅",
+      "gamertagSource": "name",
+      "kd": "0.91",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.91",
+            "kpm": "19.5",
+            "maps": 8
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SFS / CAR",
+              "kd": "0.91",
+              "kpm": "19.5",
+              "maps": 8
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "21.3",
+            "maps": 42
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SFS",
+              "kd": "1.13",
+              "kpm": "21.7",
+              "maps": 35
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "CAR / ATL",
+              "kd": "0.91",
+              "kpm": "19.3",
+              "maps": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "253",
+      "name": "253",
+      "discordId": "344125740817842207",
+      "avatar": "https://cdn.discordapp.com/avatars/344125740817842207/eec67b36abb19fc049e4767fec6d6a69.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "253",
+      "gamertagSource": "name",
+      "kd": "0.87",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.87",
+            "kpm": "18.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.87",
+              "kpm": "18.3",
+              "maps": 3
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.73",
+            "kpm": "15.4",
+            "maps": 21
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "BAL",
+              "kd": "0.73",
+              "kpm": "15.4",
+              "maps": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "luke",
       "name": "Luke",
       "discordId": "179051320580243457",
@@ -20251,65 +20361,6 @@
       ]
     },
     {
-      "slug": "2nasty",
-      "name": "2Nasty 🏅",
-      "discordId": "566531015980351499",
-      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "2Nasty 🏅",
-      "gamertagSource": "name",
-      "kd": "0.91",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.91",
-            "kpm": "19.5",
-            "maps": 8
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS / CAR",
-              "kd": "0.91",
-              "kpm": "19.5",
-              "maps": 8
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.09",
-            "kpm": "21.3",
-            "maps": 42
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SFS",
-              "kd": "1.13",
-              "kpm": "21.7",
-              "maps": 35
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "CAR / ATL",
-              "kd": "0.91",
-              "kpm": "19.3",
-              "maps": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "hunna",
       "name": "Hunna",
       "discordId": "711011072382861362",
@@ -20354,57 +20405,6 @@
               "kd": "1.25",
               "kpm": "25.0",
               "maps": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "253",
-      "name": "253",
-      "discordId": "344125740817842207",
-      "avatar": "https://cdn.discordapp.com/avatars/344125740817842207/eec67b36abb19fc049e4767fec6d6a69.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "253",
-      "gamertagSource": "name",
-      "kd": "0.87",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.87",
-            "kpm": "18.3",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SYR",
-              "kd": "0.87",
-              "kpm": "18.3",
-              "maps": 3
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.73",
-            "kpm": "15.4",
-            "maps": 21
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "BAL",
-              "kd": "0.73",
-              "kpm": "15.4",
-              "maps": 21
             }
           ]
         }
