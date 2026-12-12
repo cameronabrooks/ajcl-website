@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797040388989,
+  "generatedAt": 1797040437173,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -658,6 +658,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1581126874631901265",
+      "at": 1797040422829,
+      "team": "car",
+      "teamName": "Carolina Carnage",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "tonight 10pm est",
+      "accepted": "2Nasty 🏅",
+      "acceptedHash": "6a7273a203f444e72a8c"
+    },
     {
       "id": "1581104218880741459",
       "at": 1797035021277,
