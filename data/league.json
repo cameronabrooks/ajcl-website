@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797040437173,
+  "generatedAt": 1797041833363,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8787,11 +8787,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2228,
+          "rating": 2213,
           "wins": 26,
-          "losses": 8,
-          "winPct": 76.5,
-          "streak": 5
+          "losses": 9,
+          "winPct": 74.3,
+          "streak": -1
         },
         {
           "name": "Kain",
@@ -8823,29 +8823,29 @@
         {
           "name": "Senz",
           "rank": "Amber",
-          "rating": 1217,
-          "wins": 7,
+          "rating": 1248,
+          "wins": 8,
           "losses": 2,
-          "winPct": 77.8,
-          "streak": -1
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1211,
-          "wins": 11,
-          "losses": 7,
-          "winPct": 61.1,
+          "winPct": 80,
           "streak": 1
         },
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1187,
-          "wins": 10,
+          "rating": 1226,
+          "wins": 11,
           "losses": 8,
-          "winPct": 55.6,
-          "streak": -3
+          "winPct": 57.9,
+          "streak": 1
+        },
+        {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1193,
+          "wins": 11,
+          "losses": 8,
+          "winPct": 57.9,
+          "streak": -1
         },
         {
           "name": "Tac Reaper",
@@ -8893,6 +8893,15 @@
           "streak": 2
         },
         {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 1071,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 2
+        },
+        {
           "name": "ImAkaii",
           "rank": "Amber",
           "rating": 1059,
@@ -8917,15 +8926,6 @@
           "wins": 3,
           "losses": 5,
           "winPct": 37.5,
-          "streak": 1
-        },
-        {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 1036,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
           "streak": 1
         },
         {
@@ -9001,15 +9001,6 @@
           "streak": -1
         },
         {
-          "name": "ZEUS",
-          "rank": "Ruby",
-          "rating": 994,
-          "wins": 7,
-          "losses": 10,
-          "winPct": 41.2,
-          "streak": 1
-        },
-        {
           "name": "GA Commish",
           "rank": "Amber",
           "rating": 988,
@@ -9017,15 +9008,6 @@
           "losses": 7,
           "winPct": 50,
           "streak": -3
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 987,
-          "wins": 3,
-          "losses": 4,
-          "winPct": 42.9,
-          "streak": -4
         },
         {
           "name": "Reaper",
@@ -9062,6 +9044,33 @@
           "losses": 1,
           "winPct": 0,
           "streak": -1
+        },
+        {
+          "name": "ZEUS",
+          "rank": "Ruby",
+          "rating": 977,
+          "wins": 7,
+          "losses": 11,
+          "winPct": 38.9,
+          "streak": -1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 972,
+          "wins": 4,
+          "losses": 6,
+          "winPct": 40,
+          "streak": 1
+        },
+        {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 972,
+          "wins": 3,
+          "losses": 5,
+          "winPct": 37.5,
+          "streak": -5
         },
         {
           "name": "Esca",
@@ -9109,15 +9118,6 @@
           "streak": -2
         },
         {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 938,
-          "wins": 3,
-          "losses": 6,
-          "winPct": 33.3,
-          "streak": -5
-        },
-        {
           "name": "Pizz",
           "rank": "Ruby",
           "rating": 860,
@@ -9128,6 +9128,71 @@
         }
       ],
       "results": [
+        {
+          "number": 61,
+          "winner": "B",
+          "at": 1797041822769,
+          "byStaff": true,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": -18,
+              "rating": 1193
+            },
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": 2213
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": -15,
+              "rating": 972
+            },
+            {
+              "name": "ZEUS",
+              "delta": -17,
+              "rating": 977
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Christian",
+              "delta": 35,
+              "rating": 1071
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 40,
+              "rating": 1226
+            },
+            {
+              "name": "Senz",
+              "delta": 31,
+              "rating": 1248
+            },
+            {
+              "name": "Kentucky",
+              "delta": 35,
+              "rating": 972
+            }
+          ]
+        },
         {
           "number": 58,
           "winner": "A",
