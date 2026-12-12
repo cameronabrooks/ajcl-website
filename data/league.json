@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797046487364,
+  "generatedAt": 1797047351738,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6601,6 +6601,9 @@
         "name": "Christian",
         "stream": "https://www.twitch.tv/christiandabos1",
         "hash": "025feda6b6afba4a90b0"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "kck",
