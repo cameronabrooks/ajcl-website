@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797042618497,
+  "generatedAt": 1797042953421,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8796,28 +8796,28 @@
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1530,
+          "rating": 1514,
           "wins": 16,
-          "losses": 17,
-          "winPct": 48.5,
+          "losses": 18,
+          "winPct": 47.1,
           "streak": -2
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1431,
-          "wins": 18,
+          "rating": 1447,
+          "wins": 19,
           "losses": 11,
-          "winPct": 62.1,
+          "winPct": 63.3,
           "streak": 2
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1309,
+          "rating": 1293,
           "wins": 14,
-          "losses": 16,
-          "winPct": 46.7,
+          "losses": 17,
+          "winPct": 45.2,
           "streak": -1
         },
         {
@@ -8868,19 +8868,19 @@
         {
           "name": "Inspire",
           "rank": "Amber",
-          "rating": 1135,
-          "wins": 7,
+          "rating": 1151,
+          "wins": 8,
           "losses": 6,
-          "winPct": 53.8,
+          "winPct": 57.1,
           "streak": 1
         },
         {
           "name": "Brimington",
           "rank": "Ruby",
-          "rating": 1118,
-          "wins": 13,
+          "rating": 1134,
+          "wins": 14,
           "losses": 20,
-          "winPct": 39.4,
+          "winPct": 41.2,
           "streak": 3
         },
         {
@@ -9019,6 +9019,15 @@
           "streak": -5
         },
         {
+          "name": "Tuba",
+          "rank": "Amber",
+          "rating": 984,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": 0
+        },
+        {
           "name": "Reaper",
           "rank": "Ruby",
           "rating": 984,
@@ -9026,6 +9035,15 @@
           "losses": 1,
           "winPct": 0,
           "streak": -1
+        },
+        {
+          "name": "JAYDREAMZ",
+          "rank": "Ruby",
+          "rating": 983,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": -2
         },
         {
           "name": "Sac",
@@ -9073,27 +9091,9 @@
           "streak": 0
         },
         {
-          "name": "JAYDREAMZ",
-          "rank": "Ruby",
-          "rating": 967,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": -2
-        },
-        {
           "name": "M3",
           "rank": "Amber",
           "rating": 967,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": -2
-        },
-        {
-          "name": "Wild420",
-          "rank": "Amber",
-          "rating": 966,
           "wins": 0,
           "losses": 2,
           "winPct": 0,
@@ -9106,6 +9106,15 @@
           "wins": 2,
           "losses": 6,
           "winPct": 25,
+          "streak": -2
+        },
+        {
+          "name": "Wild420",
+          "rank": "Amber",
+          "rating": 950,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
           "streak": -2
         },
         {
