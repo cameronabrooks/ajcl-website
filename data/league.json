@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797042953421,
+  "generatedAt": 1797043161753,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -723,17 +723,6 @@
       "datetime": "Sunday 10pm est",
       "accepted": "2Nasty 🏅",
       "acceptedHash": "6a7273a203f444e72a8c"
-    },
-    {
-      "id": "1578600812177924147",
-      "at": 1796438162608,
-      "team": "kck",
-      "teamName": "Kansas City Kings",
-      "rank": "Ruby",
-      "league": "Academy",
-      "datetime": "2-3 weeks",
-      "accepted": "Kain",
-      "acceptedHash": "fefede4356cbf4c60072"
     }
   ],
   "matches": [
