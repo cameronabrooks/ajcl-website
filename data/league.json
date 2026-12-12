@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797043410729,
+  "generatedAt": 1797043543949,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6174,16 +6174,47 @@
         "status": "confirmed",
         "deadline": 1796878799000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
       "caster": {
         "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
-      "pbSides": {
-        "home": "sfs",
-        "away": "car"
+      "picksBans": {
+        "teamA": "sfs",
+        "teamB": "car",
+        "inProgress": true,
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "sfs",
+            "slot": null,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Sentry"
+          }
+        ],
+        "next": {
+          "team": "sfs",
+          "action": "pick",
+          "mode": "hardpoint",
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92"
+          ]
+        }
       },
       "pbKey": "Premier::1103093874668339222-1103093926061166653"
     },
