@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797044810270,
+  "generatedAt": 1797045734928,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6180,6 +6180,9 @@
         "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "sfs",
