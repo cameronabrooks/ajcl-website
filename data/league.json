@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797044741345,
+  "generatedAt": 1797044765408,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8886,15 +8886,6 @@
           "streak": -1
         },
         {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1217,
-          "wins": 7,
-          "losses": 3,
-          "winPct": 70,
-          "streak": 1
-        },
-        {
           "name": "Inspire",
           "rank": "Amber",
           "rating": 1191,
@@ -8904,12 +8895,12 @@
           "streak": 2
         },
         {
-          "name": "AlwaysOnMyDick",
+          "name": "Senz",
           "rank": "Amber",
           "rating": 1186,
-          "wins": 10,
-          "losses": 9,
-          "winPct": 52.6,
+          "wins": 7,
+          "losses": 3,
+          "winPct": 70,
           "streak": 1
         },
         {
@@ -8940,21 +8931,21 @@
           "streak": 4
         },
         {
+          "name": "AlwaysOnMyDick",
+          "rank": "Amber",
+          "rating": 1146,
+          "wins": 10,
+          "losses": 9,
+          "winPct": 52.6,
+          "streak": 1
+        },
+        {
           "name": "BooshDaGoat",
           "rank": "Ruby",
           "rating": 1076,
           "wins": 3,
           "losses": 2,
           "winPct": 60,
-          "streak": 2
-        },
-        {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 1071,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
           "streak": 2
         },
         {
@@ -8983,6 +8974,15 @@
           "losses": 5,
           "winPct": 37.5,
           "streak": 1
+        },
+        {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 1036,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 2
         },
         {
           "name": "Sir Divi",
@@ -9165,15 +9165,6 @@
           "streak": -2
         },
         {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 937,
-          "wins": 3,
-          "losses": 7,
-          "winPct": 30,
-          "streak": 1
-        },
-        {
           "name": "Wild420",
           "rank": "Amber",
           "rating": 930,
@@ -9181,6 +9172,15 @@
           "losses": 4,
           "winPct": 0,
           "streak": -3
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 902,
+          "wins": 3,
+          "losses": 7,
+          "winPct": 30,
+          "streak": 1
         },
         {
           "name": "Pizz",
