@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797043230568,
+  "generatedAt": 1797043410729,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6174,55 +6174,18 @@
         "status": "confirmed",
         "deadline": 1796878799000,
         "proposal": null,
-        "sidesSet": true
+        "sidesSet": false
       },
       "caster": {
         "name": "Nitsua",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
-      "picksBans": {
-        "teamA": "sfs",
-        "teamB": "car",
-        "inProgress": false,
-        "actions": [
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "sfs",
-            "slot": 1,
-            "map": "Reactor U92"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "pick",
-            "team": "car",
-            "slot": 2,
-            "map": "Rooftops"
-          },
-          {
-            "mode": "hijack",
-            "action": "pick",
-            "team": null,
-            "slot": 3,
-            "map": "Lotus"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "car",
-            "slot": 4,
-            "map": "Rooftops"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "pick",
-            "team": "sfs",
-            "slot": 5,
-            "map": "Lotus"
-          }
-        ]
-      }
+      "pbSides": {
+        "home": "sfs",
+        "away": "car"
+      },
+      "pbKey": "Premier::1103093874668339222-1103093926061166653"
     },
     {
       "week": 2,
