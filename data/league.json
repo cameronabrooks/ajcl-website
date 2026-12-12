@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797035390804,
+  "generatedAt": 1797036966547,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -273,21 +273,25 @@
         "coaches": [],
         "players": [
           "BrooksySZN",
+          "MrOptics",
           "Washed",
           "Zylixz"
         ],
         "nonPlaying": [],
         "kd": {
           "Zylixz": "1.36",
+          "MrOptics": "0.91",
           "BrooksySZN": "0.94"
         },
         "ranks": {
           "Zylixz": "Kyanite",
+          "MrOptics": "Amethyst",
           "BrooksySZN": "Amethyst",
           "Washed": "Amethyst"
         },
         "links": {
           "Zylixz": "zylixz",
+          "MrOptics": "mroptics",
           "BrooksySZN": "brooksyszn",
           "Washed": "washed"
         }
@@ -15793,6 +15797,13 @@
         "gm"
       ]
     },
+    "f71b8567ab2693ecac6f": {
+      "team": "tor",
+      "name": "MrOptics",
+      "roles": [
+        "player"
+      ]
+    },
     "8973811321d65bf3b673": {
       "team": "tor",
       "name": "BrooksySZN",
@@ -17342,6 +17353,42 @@
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "mroptics",
+      "name": "MrOptics",
+      "discordId": "829903200688668682",
+      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "MrOptics",
+      "gamertagSource": "name",
+      "kd": "0.91",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.91",
+            "kpm": "19.0",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CCC / TOR",
+              "kd": "0.91",
+              "kpm": "19.0",
+              "maps": 7
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -20110,39 +20157,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Kyanite"
-    },
-    {
-      "slug": "mroptics",
-      "name": "MrOptics",
-      "discordId": "829903200688668682",
-      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "MrOptics",
-      "gamertagSource": "name",
-      "kd": "0.91",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.91",
-            "kpm": "19.0",
-            "maps": 7
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CCC / TOR",
-              "kd": "0.91",
-              "kpm": "19.0",
-              "maps": 7
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "kripticshotz",
