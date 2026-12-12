@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797044536486,
+  "generatedAt": 1797044741345,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8843,10 +8843,10 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2228,
-          "wins": 25,
-          "losses": 10,
-          "winPct": 71.4,
+          "rating": 2243,
+          "wins": 27,
+          "losses": 8,
+          "winPct": 77.1,
           "streak": -1
         },
         {
@@ -8877,6 +8877,15 @@
           "streak": -2
         },
         {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1229,
+          "wins": 12,
+          "losses": 7,
+          "winPct": 63.2,
+          "streak": -1
+        },
+        {
           "name": "Senz",
           "rank": "Amber",
           "rating": 1217,
@@ -8884,15 +8893,6 @@
           "losses": 3,
           "winPct": 70,
           "streak": 1
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1211,
-          "wins": 10,
-          "losses": 9,
-          "winPct": 52.6,
-          "streak": -1
         },
         {
           "name": "Inspire",
@@ -9048,6 +9048,15 @@
           "streak": -1
         },
         {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 1002,
+          "wins": 4,
+          "losses": 4,
+          "winPct": 50,
+          "streak": -5
+        },
+        {
           "name": "Twizz",
           "rank": "Amber",
           "rating": 1002,
@@ -9073,15 +9082,6 @@
           "losses": 7,
           "winPct": 50,
           "streak": -3
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 987,
-          "wins": 2,
-          "losses": 6,
-          "winPct": 25,
-          "streak": -5
         },
         {
           "name": "Reaper",
