@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797051433291,
+  "generatedAt": 1797061632753,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8305,7 +8305,7 @@
           "discordId": "1478045570206666925",
           "rank": "Kyanite",
           "hash": "2157bbb040dac182dbb8",
-          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_5feb94a0a7a3143ef794d59f0186b4e0.gif?size=64"
         },
         {
           "name": "Sir Divi",
@@ -16930,7 +16930,7 @@
       "slug": "nitsua",
       "name": "Nitsua",
       "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_ca69b8c803dab0e0594341812097bfa1.gif?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_5feb94a0a7a3143ef794d59f0186b4e0.gif?size=128",
       "team": "syr",
       "roles": [
         "player"
