@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797042524198,
+  "generatedAt": 1797042618497,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6195,61 +6195,45 @@
       "picksBans": {
         "teamA": "sfs",
         "teamB": "car",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "sfs",
-            "slot": null,
-            "map": "Rooftops"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "car",
-            "slot": null,
-            "map": "Lotus"
-          },
           {
             "mode": "hardpoint",
             "action": "pick",
             "team": "sfs",
             "slot": 1,
-            "map": "Sentry"
+            "map": "Reactor U92"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "car",
+            "slot": 2,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lotus"
           },
           {
             "mode": "hardpoint",
             "action": "pick",
             "team": "car",
             "slot": 4,
-            "map": "Reactor U92"
+            "map": "Rooftops"
           },
           {
             "mode": "search_and_destroy",
-            "action": "ban",
-            "team": "car",
-            "slot": null,
+            "action": "pick",
+            "team": "sfs",
+            "slot": 5,
             "map": "Lotus"
           }
-        ],
-        "next": {
-          "team": "sfs",
-          "action": "ban",
-          "mode": "search_and_destroy",
-          "desc": "Team A bans one S&D map",
-          "step": 6,
-          "steps": 10,
-          "available": [
-            "Coal",
-            "Munition",
-            "Reactor U92",
-            "Rooftops",
-            "Silkworm"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093874668339222-1103093926061166653"
+        ]
+      }
     },
     {
       "week": 2,
@@ -8803,10 +8787,10 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2213,
-          "wins": 26,
-          "losses": 9,
-          "winPct": 74.3,
+          "rating": 2228,
+          "wins": 25,
+          "losses": 10,
+          "winPct": 71.4,
           "streak": -1
         },
         {
@@ -8839,29 +8823,29 @@
         {
           "name": "Senz",
           "rank": "Amber",
-          "rating": 1248,
-          "wins": 8,
-          "losses": 2,
-          "winPct": 80,
-          "streak": 1
-        },
-        {
-          "name": "AlwaysOnMyDick",
-          "rank": "Amber",
-          "rating": 1226,
-          "wins": 11,
-          "losses": 8,
-          "winPct": 57.9,
+          "rating": 1217,
+          "wins": 7,
+          "losses": 3,
+          "winPct": 70,
           "streak": 1
         },
         {
           "name": "Cam",
           "rank": "Amber",
-          "rating": 1193,
-          "wins": 11,
-          "losses": 8,
-          "winPct": 57.9,
+          "rating": 1211,
+          "wins": 10,
+          "losses": 9,
+          "winPct": 52.6,
           "streak": -1
+        },
+        {
+          "name": "AlwaysOnMyDick",
+          "rank": "Amber",
+          "rating": 1186,
+          "wins": 10,
+          "losses": 9,
+          "winPct": 52.6,
+          "streak": 1
         },
         {
           "name": "Tac Reaper",
@@ -9026,6 +9010,15 @@
           "streak": -3
         },
         {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 987,
+          "wins": 2,
+          "losses": 6,
+          "winPct": 25,
+          "streak": -5
+        },
+        {
           "name": "Reaper",
           "rank": "Ruby",
           "rating": 984,
@@ -9071,24 +9064,6 @@
           "streak": -1
         },
         {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 972,
-          "wins": 4,
-          "losses": 6,
-          "winPct": 40,
-          "streak": 1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 972,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": -5
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 969,
@@ -9132,6 +9107,15 @@
           "losses": 6,
           "winPct": 25,
           "streak": -2
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 937,
+          "wins": 3,
+          "losses": 7,
+          "winPct": 30,
+          "streak": 1
         },
         {
           "name": "Pizz",
