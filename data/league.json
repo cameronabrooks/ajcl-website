@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797038369606,
+  "generatedAt": 1797038532391,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -8762,38 +8762,47 @@
         {
           "name": "Kain",
           "rank": "Ruby",
-          "rating": 1548,
+          "rating": 1530,
           "wins": 16,
-          "losses": 16,
-          "winPct": 50,
-          "streak": -1
+          "losses": 17,
+          "winPct": 48.5,
+          "streak": -2
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1384,
-          "wins": 17,
+          "rating": 1431,
+          "wins": 18,
           "losses": 11,
-          "winPct": 60.7,
-          "streak": 1
+          "winPct": 62.1,
+          "streak": 2
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1326,
+          "rating": 1309,
           "wins": 14,
-          "losses": 15,
-          "winPct": 48.3,
-          "streak": 1
+          "losses": 16,
+          "winPct": 46.7,
+          "streak": -1
         },
         {
           "name": "Senz",
           "rank": "Amber",
-          "rating": 1234,
+          "rating": 1217,
           "wins": 7,
-          "losses": 1,
-          "winPct": 87.5,
-          "streak": 4
+          "losses": 2,
+          "winPct": 77.8,
+          "streak": -1
+        },
+        {
+          "name": "Cam",
+          "rank": "Amber",
+          "rating": 1211,
+          "wins": 11,
+          "losses": 7,
+          "winPct": 61.1,
+          "streak": 1
         },
         {
           "name": "AlwaysOnMyDick",
@@ -8803,15 +8812,6 @@
           "losses": 8,
           "winPct": 55.6,
           "streak": -3
-        },
-        {
-          "name": "Cam",
-          "rank": "Amber",
-          "rating": 1181,
-          "wins": 10,
-          "losses": 7,
-          "winPct": 58.8,
-          "streak": -2
         },
         {
           "name": "Tac Reaper",
@@ -8841,21 +8841,21 @@
           "streak": 1
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1118,
+          "wins": 13,
+          "losses": 20,
+          "winPct": 39.4,
+          "streak": 3
+        },
+        {
           "name": "BooshDaGoat",
           "rank": "Ruby",
           "rating": 1076,
           "wins": 3,
           "losses": 2,
           "winPct": 60,
-          "streak": 2
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1076,
-          "wins": 12,
-          "losses": 20,
-          "winPct": 37.5,
           "streak": 2
         },
         {
@@ -8883,6 +8883,15 @@
           "wins": 3,
           "losses": 5,
           "winPct": 37.5,
+          "streak": 1
+        },
+        {
+          "name": "Christian",
+          "rank": "Amber",
+          "rating": 1036,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
           "streak": 1
         },
         {
@@ -8949,15 +8958,6 @@
           "streak": 2
         },
         {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 999,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": -1
-        },
-        {
           "name": "shooter",
           "rank": "Ruby",
           "rating": 998,
@@ -8992,15 +8992,6 @@
           "losses": 4,
           "winPct": 42.9,
           "streak": -4
-        },
-        {
-          "name": "Wild420",
-          "rank": "Amber",
-          "rating": 985,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
         },
         {
           "name": "Reaper",
@@ -9066,6 +9057,15 @@
           "streak": -2
         },
         {
+          "name": "Wild420",
+          "rank": "Amber",
+          "rating": 966,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": -2
+        },
+        {
           "name": "Former member",
           "rank": null,
           "rating": 962,
@@ -9094,6 +9094,71 @@
         }
       ],
       "results": [
+        {
+          "number": 58,
+          "winner": "A",
+          "at": 1797038521801,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": 30,
+              "rating": 1211
+            },
+            {
+              "name": "Christian",
+              "delta": 37,
+              "rating": 1036
+            },
+            {
+              "name": "Brimington",
+              "delta": 42,
+              "rating": 1118
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 46,
+              "rating": 1431
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kain",
+              "delta": -18,
+              "rating": 1530
+            },
+            {
+              "name": "Senz",
+              "delta": -17,
+              "rating": 1217
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1309
+            },
+            {
+              "name": "Wild420",
+              "delta": -19,
+              "rating": 966
+            }
+          ]
+        },
         {
           "number": 56,
           "winner": "A",
