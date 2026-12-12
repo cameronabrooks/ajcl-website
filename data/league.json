@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797086512149,
+  "generatedAt": 1797087872090,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6751,19 +6751,29 @@
             "team": "mrd",
             "slot": 1,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "mis",
+            "slot": 4,
+            "map": "Lithium"
           }
         ],
         "next": {
           "team": "mis",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "action": "ban",
+          "mode": "search_and_destroy",
+          "desc": "Team B bans one S&D map",
+          "step": 5,
           "steps": 10,
           "available": [
-            "Lithium",
+            "Coal",
+            "Lotus",
             "Munition",
-            "Sentry"
+            "Reactor U92",
+            "Rooftops",
+            "Silkworm"
           ]
         }
       },
