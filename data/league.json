@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797181525393,
+  "generatedAt": 1797189863096,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -350,27 +350,27 @@
         ],
         "players": [
           "⛧ Ƒëﾑr ツ",
+          "ArmadildoPlu",
           "BooshDaGoat",
-          "Inspire",
-          "PluWitDaFlu"
+          "Inspire"
         ],
         "nonPlaying": [],
         "kd": {
           "⛧ Ƒëﾑr ツ": "0.81",
-          "PluWitDaFlu": "1.23",
+          "ArmadildoPlu": "1.23",
           "Inspire": "1.54",
           "BooshDaGoat": "0.62"
         },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
           "ZaaZaa": "Amethyst",
-          "PluWitDaFlu": "Amber",
+          "ArmadildoPlu": "Amber",
           "Inspire": "Amber",
           "BooshDaGoat": "Ruby"
         },
         "links": {
           "⛧ Ƒëﾑr ツ": "e-r",
-          "PluWitDaFlu": "pluwitdaflu",
+          "ArmadildoPlu": "armadildoplu",
           "Inspire": "inspire",
           "BooshDaGoat": "booshdagoat",
           "ZaaZaa": "zaazaa"
@@ -9899,7 +9899,7 @@
           "streak": -1
         },
         {
-          "name": "PluWitDaFlu",
+          "name": "ArmadildoPlu",
           "rank": "Amber",
           "rating": 980,
           "wins": 0,
@@ -11326,7 +11326,7 @@
               "rating": 1124
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": -20,
               "rating": 980
             },
@@ -12807,7 +12807,7 @@
           "streak": 2
         },
         {
-          "name": "PluWitDaFlu",
+          "name": "ArmadildoPlu",
           "rank": "Amber",
           "rating": 1055,
           "wins": 2,
@@ -12911,7 +12911,7 @@
               "rating": 1114
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": 39,
               "rating": 1055
             },
@@ -12976,7 +12976,7 @@
               "rating": 1069
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": 36,
               "rating": 1016
             },
@@ -13041,7 +13041,7 @@
               "rating": 980
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": -20,
               "rating": 980
             },
@@ -14355,7 +14355,7 @@
               "rating": 1001
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": -16,
               "rating": 983
             }
@@ -14705,7 +14705,7 @@
               "rating": 965
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": -17,
               "rating": 999
             },
@@ -14831,7 +14831,7 @@
               "rating": null
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": -16,
               "rating": null
             },
@@ -14883,7 +14883,7 @@
               "rating": null
             },
             {
-              "name": "PluWitDaFlu",
+              "name": "ArmadildoPlu",
               "delta": 15,
               "rating": null
             },
@@ -16971,7 +16971,7 @@
     },
     "6eba674a89096a099f7d": {
       "team": "ros",
-      "name": "PluWitDaFlu",
+      "name": "ArmadildoPlu",
       "roles": [
         "player"
       ]
@@ -18831,8 +18831,8 @@
       "dropStaff": true
     },
     {
-      "slug": "pluwitdaflu",
-      "name": "PluWitDaFlu",
+      "slug": "armadildoplu",
+      "name": "ArmadildoPlu",
       "discordId": "676085028131831821",
       "avatar": "https://cdn.discordapp.com/avatars/676085028131831821/8f1487c0f20513d043b8587ef9677f75.png?size=128",
       "team": "ros",
@@ -18840,8 +18840,8 @@
         "player"
       ],
       "rank": "Amber",
-      "gamertag": "DinnerTime",
-      "gamertagSource": "linked",
+      "gamertag": "ArmadildoPlu",
+      "gamertagSource": "name",
       "kd": "1.23",
       "games": [
         {
@@ -18858,24 +18858,6 @@
               "team": "ROS",
               "kd": "1.23",
               "kpm": "21.7",
-              "maps": 3
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.46",
-            "kpm": "22.3",
-            "maps": 3
-          },
-          "seasons": [
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "SYR",
-              "kd": "1.46",
-              "kpm": "22.3",
               "maps": 3
             }
           ]
@@ -21999,6 +21981,38 @@
               "kd": "1.04",
               "kpm": "21.6",
               "maps": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dinnertime",
+      "name": "DinnerTime",
+      "team": null,
+      "former": true,
+      "lastTeam": "SYR",
+      "roles": [],
+      "gamertag": "DinnerTime",
+      "aliases": [
+        "DinnerTime"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.46",
+            "kpm": "22.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "SYR",
+              "kd": "1.46",
+              "kpm": "22.3",
+              "maps": 3
             }
           ]
         }
