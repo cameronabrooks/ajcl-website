@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797201160673,
+  "generatedAt": 1797201209475,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6096,6 +6096,11 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "Cam",
+        "stream": "https://www.twitch.tv/averagejoescodleague",
+        "hash": "05602de9aea222d1753e"
       },
       "picksBans": {
         "teamA": "atl",
