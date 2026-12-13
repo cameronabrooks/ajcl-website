@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797201026321,
+  "generatedAt": 1797201160673,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -667,8 +667,8 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "Sunday 8pm est",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "253",
+      "acceptedHash": "3c3ec40be53825ee4597"
     },
     {
       "id": "1581532520951062531",
@@ -12791,15 +12791,6 @@
       "legacy": false,
       "players": [
         {
-          "name": "ArmadildoPlu",
-          "rank": "Amber",
-          "rating": 1108,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 3
-        },
-        {
           "name": "Inspire",
           "rank": "Amber",
           "rating": 1096,
@@ -12827,24 +12818,6 @@
           "streak": 2
         },
         {
-          "name": "Bruce",
-          "rank": "Amber",
-          "rating": 1031,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Freaky",
-          "rank": "Amethyst",
-          "rating": 1031,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
           "name": "Fly Tendencies",
           "rank": "Amber",
           "rating": 1014,
@@ -12852,6 +12825,15 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
+        },
+        {
+          "name": "ArmadildoPlu",
+          "rank": "Amber",
+          "rating": 1008,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 3
         },
         {
           "name": "Xerxes",
@@ -12881,15 +12863,6 @@
           "streak": -1
         },
         {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 979,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 1
-        },
-        {
           "name": "BrooksySZN",
           "rank": "Amethyst",
           "rating": 944,
@@ -12897,6 +12870,33 @@
           "losses": 3,
           "winPct": 0,
           "streak": -3
+        },
+        {
+          "name": "Bruce",
+          "rank": "Amber",
+          "rating": 931,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Freaky",
+          "rank": "Amethyst",
+          "rating": 931,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 879,
+          "wins": 1,
+          "losses": 3,
+          "winPct": 25,
+          "streak": 1
         }
       ],
       "results": [
