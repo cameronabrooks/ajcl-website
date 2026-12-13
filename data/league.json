@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797201209475,
+  "generatedAt": 1797203070165,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12823,6 +12823,42 @@
           "streak": 2
         },
         {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1040,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "2Nasty 🏅",
+          "rank": "Amethyst",
+          "rating": 1035,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1023,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1020,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": 1
+        },
+        {
           "name": "Fly Tendencies",
           "rank": "Amber",
           "rating": 1014,
@@ -12834,37 +12870,10 @@
         {
           "name": "ArmadildoPlu",
           "rank": "Amber",
-          "rating": 1008,
+          "rating": 993,
           "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 3
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1003,
-          "wins": 1,
           "losses": 2,
-          "winPct": 33.3,
-          "streak": -2
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 990,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": -3
-        },
-        {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 983,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
+          "winPct": 60,
           "streak": -1
         },
         {
@@ -12879,32 +12888,97 @@
         {
           "name": "Bruce",
           "rank": "Amber",
-          "rating": 931,
+          "rating": 913,
           "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Freaky",
           "rank": "Amethyst",
-          "rating": 931,
+          "rating": 912,
           "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Brimington",
           "rank": "Ruby",
-          "rating": 879,
+          "rating": 863,
           "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 1
+          "losses": 4,
+          "winPct": 20,
+          "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 6,
+          "winner": "A",
+          "at": 1797203059515,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": 40,
+              "rating": 1023
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": 35,
+              "rating": 1035
+            },
+            {
+              "name": "Xerxes",
+              "delta": 37,
+              "rating": 1040
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 30,
+              "rating": 1020
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Freaky",
+              "delta": -19,
+              "rating": 912
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": -15,
+              "rating": 993
+            },
+            {
+              "name": "Bruce",
+              "delta": -18,
+              "rating": 913
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": 863
+            }
+          ]
+        },
         {
           "number": 5,
           "winner": "A",
