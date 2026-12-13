@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797200977630,
+  "generatedAt": 1797201026321,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12791,13 +12791,22 @@
       "legacy": false,
       "players": [
         {
+          "name": "ArmadildoPlu",
+          "rank": "Amber",
+          "rating": 1108,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 3
+        },
+        {
           "name": "Inspire",
           "rank": "Amber",
-          "rating": 1114,
+          "rating": 1096,
           "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 3
+          "losses": 1,
+          "winPct": 75,
+          "streak": -1
         },
         {
           "name": "Jantehhhhh",
@@ -12818,22 +12827,22 @@
           "streak": 2
         },
         {
-          "name": "ArmadildoPlu",
+          "name": "Bruce",
           "rank": "Amber",
-          "rating": 1055,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
+          "rating": 1031,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
         },
         {
-          "name": "Xerxes",
+          "name": "Freaky",
           "rank": "Amethyst",
-          "rating": 1020,
+          "rating": 1031,
           "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
         },
         {
           "name": "Fly Tendencies",
@@ -12845,22 +12854,40 @@
           "streak": -1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1008,
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1003,
           "wins": 1,
           "losses": 2,
           "winPct": 33.3,
           "streak": -2
         },
         {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 990,
+          "wins": 1,
+          "losses": 3,
+          "winPct": 25,
+          "streak": -3
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 983,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
           "name": "Brimington",
           "rank": "Ruby",
-          "rating": 949,
-          "wins": 0,
+          "rating": 979,
+          "wins": 1,
           "losses": 3,
-          "winPct": 0,
-          "streak": -3
+          "winPct": 25,
+          "streak": 1
         },
         {
           "name": "BrooksySZN",
@@ -12873,6 +12900,71 @@
         }
       ],
       "results": [
+        {
+          "number": 5,
+          "winner": "A",
+          "at": 1797201015596,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Freaky",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "Brimington",
+              "delta": 30,
+              "rating": 979
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 53,
+              "rating": 1108
+            },
+            {
+              "name": "Bruce",
+              "delta": 31,
+              "rating": 1031
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "Inspire",
+              "delta": -18,
+              "rating": 1096
+            },
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1003
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 990
+            }
+          ]
+        },
         {
           "number": 4,
           "winner": "B",
