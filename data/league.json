@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797278896038,
+  "generatedAt": 1797287511865,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -20646,6 +20646,14 @@
   ],
   "announcements": [
     {
+      "id": "1582163181164298415",
+      "title": null,
+      "text": "Hey all! We are wanting to announce some new players being ranked for the season!\n\nPremier:\nNovaSZN is <:Kyanite:1309732860814561352> (SUB ONLY)\nFen is <:Kyanite:1309732860814561352> \nKuz is <:Kyanite:1309732860814561352> \nDylann is <:Kyanite:1309732860814561352> \nStokely is <:Amethyst:1309733632205651969> \nLowtalker is <:Amethyst:1309733632205651969> \nBudda (Dauntaviaus) is <:Amethyst:1309733632205651969>\n\nAcademy:\nNightmareCOD is <:Amber:1309734021219094629> \nTrav is <:Amber:1309734021219094629> \nNightmare2Turnt is <:Amber:1309734021219094629> \n Doug is <:Amber:1309734021219094629> \n\n@everyone",
+      "images": [],
+      "postedAt": 1797287497560,
+      "editedAt": null
+    },
+    {
       "id": "1579356408636252322",
       "title": "🏆 Academy Power Rankings — Final",
       "text": "@everyone\n\n🥇 Roswell Aliens — **73 pts**\n🥈 Lexington Majestic — **64 pts**\n🥉 Montreal Red Dragons — **56 pts**\n4️⃣ Michigan Samurai — **43 pts**\n5️⃣ Kansas City Kings — **34 pts**\n6️⃣ Pittsburgh Nocturnal — **34 pts**\n7️⃣ New Orleans Reapers — **32 pts**\n8️⃣ Omaha Bandits — **24 pts**",
@@ -20835,14 +20843,6 @@
       "text": "@everyone\nNew Reranks\n\nDelusions moved to Amethyst\nZech moved to Amethyst\nNy (amorae) moved to Amethyst\nBgolden moved to Amber\nKib moved to Ruby\nFreaky moved to Kyanite\n\nIncoming Ranks\nInspire is Amber (Substitute Only)",
       "images": [],
       "postedAt": 1787005610461,
-      "editedAt": null
-    },
-    {
-      "id": "1534255514672697415",
-      "title": null,
-      "text": "@everyone\nExposure is now out of the map pool for overload. https://x.com/CODLeague/status/2084682271252963554?s=20\n\nExposure has been removed from the Map Pool for \\#EWC26 🗺️❌",
-      "images": [],
-      "postedAt": 1785865419787,
       "editedAt": null
     }
   ],
