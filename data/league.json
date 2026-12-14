@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288799180,
+  "generatedAt": 1797289096067,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17028,7 +17028,7 @@
         },
         {
           "name": "DougSZN",
-          "rank": "Amber",
+          "rank": "Amethyst",
           "rating": 1139,
           "wins": 6,
           "losses": 5,
@@ -26344,7 +26344,7 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amber"
+      "rank": "Amethyst"
     },
     {
       "slug": "253",
