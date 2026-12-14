@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797212827007,
+  "generatedAt": 1797213284085,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6558,7 +6558,8 @@
       },
       "mapResults": {
         "1": "away",
-        "2": "home"
+        "2": "home",
+        "3": "away"
       },
       "picksBans": {
         "teamA": "nor",
@@ -20904,7 +20905,7 @@
       "slug": "kyle",
       "name": "Kyle",
       "discordId": "1373181920225263626",
-      "avatar": "https://cdn.discordapp.com/avatars/1373181920225263626/c74d370bccdb0ae131d7ce17fde7e427.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1373181920225263626/6144d4b517bb6f878ee01740a3fae56d.png?size=128",
       "team": "omh",
       "roles": [
         "coach"
