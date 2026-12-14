@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797213819568,
+  "generatedAt": 1797214153117,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6096,14 +6096,20 @@
       "division": "Premier",
       "home": "syr",
       "away": "atl",
-      "status": "scheduled",
-      "time": 1797210000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "atl",
+        "homeMaps": 1,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1797214140630
+      },
       "deadline": 1796878799000,
       "key": "Premier::1185792938761007216-1274921891169308783",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
@@ -6116,7 +6122,8 @@
       "mapResults": {
         "1": "home",
         "2": "away",
-        "3": "away"
+        "3": "away",
+        "4": "away"
       },
       "picksBans": {
         "teamA": "atl",
