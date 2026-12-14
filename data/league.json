@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797217895710,
+  "generatedAt": 1797218209404,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -7515,14 +7515,20 @@
       "division": "Academy",
       "home": "mis",
       "away": "mrd",
-      "status": "scheduled",
-      "time": 1797213600000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "mis",
+        "homeMaps": 3,
+        "awayMaps": 1,
+        "forfeit": false,
+        "reportedAt": 1797218197219
+      },
       "deadline": 1796878799000,
       "key": "Academy::1072357094411485186-1103092820690092112",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
@@ -7535,7 +7541,8 @@
       "mapResults": {
         "1": "home",
         "2": "away",
-        "3": "home"
+        "3": "home",
+        "4": "home"
       },
       "picksBans": {
         "teamA": "mrd",
