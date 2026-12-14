@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797289096067,
+  "generatedAt": 1797291511768,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -161,25 +161,21 @@
         "players": [
           "KJ",
           "Lux",
-          "Primo",
           "Spyder"
         ],
         "nonPlaying": [],
         "kd": {
           "Lux": "1.30",
-          "Primo": "0.78",
           "Spyder": "1.10",
           "KJ": "0.89"
         },
         "ranks": {
           "Lux": "Kyanite",
-          "Primo": "Amethyst",
           "Spyder": "Amethyst",
           "KJ": "Amethyst"
         },
         "links": {
           "Lux": "lux",
-          "Primo": "primo",
           "Spyder": "spyder",
           "KJ": "kj",
           "K1lla": "k1lla"
@@ -20955,13 +20951,6 @@
         "player"
       ]
     },
-    "16245870b83997b1d170": {
-      "team": "sln",
-      "name": "Primo",
-      "roles": [
-        "player"
-      ]
-    },
     "c1d4bdcefc4ffa3e9d78": {
       "team": "sln",
       "name": "Spyder",
@@ -22117,71 +22106,6 @@
               "team": "SLN",
               "kd": "1.30",
               "kpm": "23.8",
-              "maps": 4,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "primo",
-      "name": "Primo",
-      "discordId": "686745453911343110",
-      "avatar": "https://cdn.discordapp.com/avatars/686745453911343110/6327d928ef02c2784052c71ef0c52e3c.png?size=128",
-      "team": "sln",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Primo",
-      "gamertagSource": "linked",
-      "kd": "0.78",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.78",
-            "kpm": "17.2",
-            "maps": 7
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SLN",
-              "kd": "0.78",
-              "kpm": "17.2",
-              "maps": 7,
-              "modes": {}
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.32",
-            "kpm": "25.2",
-            "maps": 43
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "MAN",
-              "kd": "1.34",
-              "kpm": "25.4",
-              "maps": 39,
-              "modes": {}
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "MAN",
-              "kd": "1.15",
-              "kpm": "22.8",
               "maps": 4,
               "modes": {}
             }
@@ -25924,6 +25848,68 @@
               "kd": "0.66",
               "kpm": "12.9",
               "maps": 30,
+              "modes": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "primo",
+      "name": "Primo",
+      "discordId": "686745453911343110",
+      "avatar": "https://cdn.discordapp.com/avatars/686745453911343110/6327d928ef02c2784052c71ef0c52e3c.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "Primo",
+      "gamertagSource": "linked",
+      "kd": "0.78",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.78",
+            "kpm": "17.2",
+            "maps": 7
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SLN",
+              "kd": "0.78",
+              "kpm": "17.2",
+              "maps": 7,
+              "modes": {}
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.32",
+            "kpm": "25.2",
+            "maps": 43
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "MAN",
+              "kd": "1.34",
+              "kpm": "25.4",
+              "maps": 39,
+              "modes": {}
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "MAN",
+              "kd": "1.15",
+              "kpm": "22.8",
+              "maps": 4,
               "modes": {}
             }
           ]
