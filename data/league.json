@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288141412,
+  "generatedAt": 1797288178823,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17018,7 +17018,7 @@
           "streak": 3
         },
         {
-          "name": "kuzowrld",
+          "name": "Kuz",
           "rank": "Kyanite",
           "rating": 1168,
           "wins": 4,
@@ -17055,7 +17055,7 @@
         },
         {
           "name": "StrokelySellsSR",
-          "rank": null,
+          "rank": "Amethyst",
           "rating": 1088,
           "wins": 4,
           "losses": 4,
@@ -17432,7 +17432,7 @@
           "streak": 0
         },
         {
-          "name": "dylann216",
+          "name": "Dylann",
           "rank": "Kyanite",
           "rating": 1000,
           "wins": 1,
@@ -18203,7 +18203,7 @@
               "rating": 1072
             },
             {
-              "name": "kuzowrld",
+              "name": "Kuz",
               "delta": 54,
               "rating": 1168
             }
@@ -18220,7 +18220,7 @@
               "rating": 982
             },
             {
-              "name": "dylann216",
+              "name": "Dylann",
               "delta": -16,
               "rating": 1000
             },
@@ -18253,7 +18253,7 @@
           ],
           "teamA": [
             {
-              "name": "kuzowrld",
+              "name": "Kuz",
               "delta": 48,
               "rating": 1114
             },
@@ -18285,7 +18285,7 @@
               "rating": 965
             },
             {
-              "name": "dylann216",
+              "name": "Dylann",
               "delta": -16,
               "rating": 1016
             },
@@ -18340,12 +18340,12 @@
           ],
           "teamB": [
             {
-              "name": "kuzowrld",
+              "name": "Kuz",
               "delta": 35,
               "rating": 1066
             },
             {
-              "name": "dylann216",
+              "name": "Dylann",
               "delta": 32,
               "rating": 1032
             },
@@ -18388,7 +18388,7 @@
               "rating": 1036
             },
             {
-              "name": "kuzowrld",
+              "name": "Kuz",
               "delta": 31,
               "rating": 1031
             },
@@ -20461,7 +20461,7 @@
     "Ksick",
     "Kugo",
     "Kuuuji",
-    "kuzowrld",
+    "Kuz",
     "Kyanite Kosm",
     "Kyle",
     "KYRO",
@@ -25692,8 +25692,8 @@
       "rank": "Amber"
     },
     {
-      "slug": "dylann216",
-      "name": "dylann216",
+      "slug": "dylann",
+      "name": "Dylann",
       "discordId": "905607684215160883",
       "avatar": "https://cdn.discordapp.com/avatars/905607684215160883/514d991007d78bfe7156d8618f166bba.png?size=128",
       "team": null,
@@ -25827,8 +25827,8 @@
       "rank": "Kyanite"
     },
     {
-      "slug": "kuzowrld",
-      "name": "kuzowrld",
+      "slug": "kuz",
+      "name": "Kuz",
       "discordId": "1111481298729578537",
       "avatar": "https://cdn.discordapp.com/avatars/1111481298729578537/a_a277df8f039c755420de45f7269492d4.gif?size=128",
       "team": null,
@@ -26406,6 +26406,16 @@
       ]
     },
     {
+      "slug": "strokelysellssr",
+      "name": "StrokelySellsSR",
+      "discordId": "853531624720957480",
+      "avatar": "https://cdn.discordapp.com/avatars/853531624720957480/97dcdeaf488f0fcfb92f81fcf582877c.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
+    },
+    {
       "slug": "spoochfps",
       "name": "spoochfps",
       "discordId": "666378651662811147",
@@ -26608,6 +26618,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "lowtweaker",
+      "name": "Lowtweaker",
+      "discordId": "269169388010078208",
+      "avatar": "https://cdn.discordapp.com/avatars/269169388010078208/3e9688d9b6404c1c3219c096d8302a51.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "actionix",
