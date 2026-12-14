@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288196217,
+  "generatedAt": 1797288281273,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17388,7 +17388,7 @@
         },
         {
           "name": "NovaSZN",
-          "rank": null,
+          "rank": "Kyanite",
           "rating": 1016,
           "wins": 1,
           "losses": 0,
@@ -17933,7 +17933,7 @@
               "rating": 981
             },
             {
-              "name": "travverse",
+              "name": "Trav",
               "delta": 35,
               "rating": 961
             },
@@ -18095,7 +18095,7 @@
               "rating": 962
             },
             {
-              "name": "travverse",
+              "name": "Trav",
               "delta": -20,
               "rating": 926
             }
@@ -18160,7 +18160,7 @@
               "rating": 980
             },
             {
-              "name": "travverse",
+              "name": "Trav",
               "delta": -15,
               "rating": 946
             }
@@ -18648,7 +18648,7 @@
               "rating": 981
             },
             {
-              "name": "travverse",
+              "name": "Trav",
               "delta": -19,
               "rating": 961
             },
@@ -18840,7 +18840,7 @@
               "rating": 999
             },
             {
-              "name": "travverse",
+              "name": "Trav",
               "delta": -20,
               "rating": 980
             }
@@ -20596,7 +20596,7 @@
     "Thuggy Cheeks",
     "Thumpa",
     "Tmanyyy",
-    "travverse",
+    "Trav",
     "TruNova",
     "Tuba",
     "Twisted_Tummyz",
@@ -25682,8 +25682,8 @@
       "rank": "Amber"
     },
     {
-      "slug": "travverse",
-      "name": "travverse",
+      "slug": "trav",
+      "name": "Trav",
       "discordId": "204442147263479808",
       "avatar": "https://cdn.discordapp.com/avatars/204442147263479808/5ad5c500c8e6995ddb60b6dd23a48b37.png?size=128",
       "team": null,
@@ -26085,6 +26085,48 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
+    },
+    {
+      "slug": "novaszn",
+      "name": "NovaSZN",
+      "discordId": "240373253242224641",
+      "avatar": "https://cdn.discordapp.com/avatars/240373253242224641/38fa9817bd16b65e90016089ff4f20da.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Kyanite",
+      "gamertag": "NovaSZN",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.06",
+            "kpm": "20.8",
+            "maps": 30
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS / MRD",
+              "kd": "1.06",
+              "kpm": "20.6",
+              "maps": 27,
+              "modes": {}
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "1.03",
+              "kpm": "22.3",
+              "maps": 3,
+              "modes": {}
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "revert",
@@ -28066,47 +28108,6 @@
               "kd": "0.38",
               "kpm": "8.3",
               "maps": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "nova",
-      "name": "NoVa",
-      "team": null,
-      "former": true,
-      "lastTeam": "MRD",
-      "roles": [],
-      "gamertag": "NoVa",
-      "aliases": [
-        "NoVa",
-        "NovaSZN"
-      ],
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.06",
-            "kpm": "20.8",
-            "maps": 30
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "STS / MRD",
-              "kd": "1.06",
-              "kpm": "20.6",
-              "maps": 27
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SPS",
-              "kd": "1.03",
-              "kpm": "22.3",
-              "maps": 3
             }
           ]
         }
