@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797215926867,
+  "generatedAt": 1797216649186,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6334,14 +6334,20 @@
       "division": "Premier",
       "home": "tor",
       "away": "ccc",
-      "status": "scheduled",
-      "time": 1797213600000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "ccc",
+        "homeMaps": 0,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1797216636548
+      },
       "deadline": 1796878799000,
       "key": "Premier::1069798029290389645-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
@@ -6353,7 +6359,8 @@
       },
       "mapResults": {
         "1": "away",
-        "2": "away"
+        "2": "away",
+        "3": "away"
       },
       "picksBans": {
         "teamA": "ccc",
