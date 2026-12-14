@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797287511865,
+  "generatedAt": 1797287785790,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17028,7 +17028,7 @@
         },
         {
           "name": "DougSZN",
-          "rank": null,
+          "rank": "Amber",
           "rating": 1139,
           "wins": 6,
           "losses": 5,
@@ -26232,6 +26232,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "dougszn",
+      "name": "DougSZN",
+      "discordId": "1511329461386350756",
+      "avatar": "https://cdn.discordapp.com/avatars/1511329461386350756/98d6e5d52edf925da337f34248a2d029.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber"
     },
     {
       "slug": "253",
