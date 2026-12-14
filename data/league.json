@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797211053951,
+  "generatedAt": 1797211234823,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13298,6 +13298,24 @@
           "streak": 4
         },
         {
+          "name": "Fen",
+          "rank": null,
+          "rating": 1135,
+          "wins": 4,
+          "losses": 1,
+          "winPct": 80,
+          "streak": 3
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1105,
+          "wins": 7,
+          "losses": 3,
+          "winPct": 70,
+          "streak": 3
+        },
+        {
           "name": "DougSZN",
           "rank": null,
           "rating": 1095,
@@ -13332,15 +13350,6 @@
           "losses": 2,
           "winPct": 66.7,
           "streak": -1
-        },
-        {
-          "name": "Fen",
-          "rank": null,
-          "rating": 1083,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 2
         },
         {
           "name": "Iamenemyy",
@@ -13406,15 +13415,6 @@
           "streak": 1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1052,
-          "wins": 6,
-          "losses": 3,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
           "name": "Brimington",
           "rank": "Ruby",
           "rating": 1048,
@@ -13451,15 +13451,6 @@
           "streak": 1
         },
         {
-          "name": "Ksick",
-          "rank": "Obsidian",
-          "rating": 1036,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
           "name": "Dr Juice",
           "rank": null,
           "rating": 1036,
@@ -13480,6 +13471,15 @@
         {
           "name": "JAYDREAMZ",
           "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Ðåµñ†åvïðµ§",
+          "rank": null,
           "rating": 1032,
           "wins": 1,
           "losses": 0,
@@ -13539,6 +13539,24 @@
           "losses": 1,
           "winPct": 50,
           "streak": 0
+        },
+        {
+          "name": "Ksick",
+          "rank": "Obsidian",
+          "rating": 1017,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "butchiehof",
+          "rank": "Amethyst",
+          "rating": 1017,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Palsy",
@@ -13685,15 +13703,6 @@
           "streak": -2
         },
         {
-          "name": "Christian",
-          "rank": "Amber",
-          "rating": 999,
-          "wins": 4,
-          "losses": 1,
-          "winPct": 80,
-          "streak": -1
-        },
-        {
           "name": "vis",
           "rank": "Amethyst",
           "rating": 996,
@@ -13710,18 +13719,74 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "Evade",
-          "rank": null,
-          "rating": 984,
-          "wins": 0,
-          "losses": 2,
-          "winPct": 0,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 56,
+          "winner": "A",
+          "at": 1797211224229,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "butchiehof",
+              "delta": 36,
+              "rating": 1017
+            },
+            {
+              "name": "Ðåµñ†åvïðµ§",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 53,
+              "rating": 1105
+            },
+            {
+              "name": "Fen",
+              "delta": 51,
+              "rating": 1135
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Venom",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Ksick",
+              "delta": -19,
+              "rating": 1017
+            },
+            {
+              "name": "Christian",
+              "delta": -19,
+              "rating": 980
+            },
+            {
+              "name": "Kentucky",
+              "delta": -20,
+              "rating": 928
+            }
+          ]
+        },
         {
           "number": 54,
           "winner": "B",
