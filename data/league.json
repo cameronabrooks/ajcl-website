@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797211620511,
+  "generatedAt": 1797211871719,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6112,6 +6112,9 @@
         "name": "Delusions",
         "stream": "Twitch.tv/DaddyDarkle",
         "hash": "cb9bd71b4a3db6ac4413"
+      },
+      "mapResults": {
+        "1": "home"
       },
       "picksBans": {
         "teamA": "atl",
