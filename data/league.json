@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797209375932,
+  "generatedAt": 1797209695709,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6107,6 +6107,11 @@
         "deadline": 1796878799000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "Delusions",
+        "stream": "Twitch.tv/DaddyDarkle",
+        "hash": "cb9bd71b4a3db6ac4413"
       },
       "picksBans": {
         "teamA": "atl",
