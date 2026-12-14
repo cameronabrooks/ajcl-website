@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288178823,
+  "generatedAt": 1797288196217,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17933,7 +17933,7 @@
               "rating": 981
             },
             {
-              "name": "Washed Trav",
+              "name": "travverse",
               "delta": 35,
               "rating": 961
             },
@@ -18095,7 +18095,7 @@
               "rating": 962
             },
             {
-              "name": "Washed Trav",
+              "name": "travverse",
               "delta": -20,
               "rating": 926
             }
@@ -18160,7 +18160,7 @@
               "rating": 980
             },
             {
-              "name": "Washed Trav",
+              "name": "travverse",
               "delta": -15,
               "rating": 946
             }
@@ -18648,7 +18648,7 @@
               "rating": 981
             },
             {
-              "name": "Washed Trav",
+              "name": "travverse",
               "delta": -19,
               "rating": 961
             },
@@ -18840,7 +18840,7 @@
               "rating": 999
             },
             {
-              "name": "Washed Trav",
+              "name": "travverse",
               "delta": -20,
               "rating": 980
             }
@@ -20596,6 +20596,7 @@
     "Thuggy Cheeks",
     "Thumpa",
     "Tmanyyy",
+    "travverse",
     "TruNova",
     "Tuba",
     "Twisted_Tummyz",
@@ -20614,7 +20615,6 @@
     "Voltain",
     "Wade",
     "WantUppies",
-    "Washed Trav",
     "Wet Willy Fingers",
     "Wild420",
     "Windend 👾Bald Cheeks",
@@ -25676,6 +25676,16 @@
       "name": "Grimothe",
       "discordId": "1265408898219905086",
       "avatar": "https://cdn.discordapp.com/avatars/1265408898219905086/04254f9f5a94b1ab89380ea2cace20be.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber"
+    },
+    {
+      "slug": "travverse",
+      "name": "travverse",
+      "discordId": "204442147263479808",
+      "avatar": "https://cdn.discordapp.com/avatars/204442147263479808/5ad5c500c8e6995ddb60b6dd23a48b37.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
