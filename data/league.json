@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797208225506,
+  "generatedAt": 1797208442848,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -659,6 +659,17 @@
   ],
   "rosterMoves": [],
   "esubs": [
+    {
+      "id": "1581831519134294087",
+      "at": 1797208423170,
+      "team": "hal",
+      "teamName": "Halifax Ospreys",
+      "rank": "Kyanite",
+      "league": "Premier",
+      "datetime": "8pm",
+      "accepted": "spoochfps",
+      "acceptedHash": "96c20a75ba8e01be9dc9"
+    },
     {
       "id": "1581820011721527298",
       "at": 1797205679589,
