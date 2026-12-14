@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288281273,
+  "generatedAt": 1797288326479,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17045,8 +17045,8 @@
           "streak": 1
         },
         {
-          "name": "Fen",
-          "rank": null,
+          "name": "fensins",
+          "rank": "Kyanite",
           "rating": 1135,
           "wins": 4,
           "losses": 1,
@@ -17553,7 +17553,7 @@
               "rating": 1105
             },
             {
-              "name": "Fen",
+              "name": "fensins",
               "delta": 51,
               "rating": 1135
             }
@@ -18540,7 +18540,7 @@
               "rating": 1039
             },
             {
-              "name": "Fen",
+              "name": "fensins",
               "delta": 39,
               "rating": 1083
             },
@@ -18713,7 +18713,7 @@
               "rating": 1110
             },
             {
-              "name": "Fen",
+              "name": "fensins",
               "delta": 31,
               "rating": 1044
             },
@@ -18773,7 +18773,7 @@
           ],
           "teamA": [
             {
-              "name": "Fen",
+              "name": "fensins",
               "delta": -17,
               "rating": 1013
             },
@@ -18847,7 +18847,7 @@
           ],
           "teamB": [
             {
-              "name": "Fen",
+              "name": "fensins",
               "delta": 30,
               "rating": 1030
             },
@@ -20376,7 +20376,7 @@
     "Exelsss",
     "Exquisite",
     "Felix Palencia",
-    "Fen",
+    "fensins",
     "Fern",
     "fettii",
     "Flick",
@@ -25825,6 +25825,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
+    },
+    {
+      "slug": "fensins",
+      "name": "fensins",
+      "discordId": "967383953092796479",
+      "avatar": "https://cdn.discordapp.com/avatars/967383953092796479/f893b01ed8378f45836e3eca8afbc44b.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Kyanite"
     },
     {
       "slug": "inferno",
