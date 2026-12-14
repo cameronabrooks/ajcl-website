@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797287873546,
+  "generatedAt": 1797288119694,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17928,7 +17928,7 @@
           ],
           "teamA": [
             {
-              "name": "'Nightmare2tuRnt",
+              "name": "nightmare2turnt",
               "delta": 38,
               "rating": 981
             },
@@ -18030,7 +18030,7 @@
               "rating": 985
             },
             {
-              "name": "'Nightmare2tuRnt",
+              "name": "nightmare2turnt",
               "delta": -19,
               "rating": 943
             }
@@ -18090,7 +18090,7 @@
               "rating": 964
             },
             {
-              "name": "'Nightmare2tuRnt",
+              "name": "nightmare2turnt",
               "delta": -19,
               "rating": 962
             },
@@ -18150,7 +18150,7 @@
               "rating": 982
             },
             {
-              "name": "'Nightmare2tuRnt",
+              "name": "nightmare2turnt",
               "delta": -19,
               "rating": 981
             },
@@ -18405,7 +18405,7 @@
           ],
           "teamB": [
             {
-              "name": "Nightmare",
+              "name": "nightmarecod",
               "delta": -18,
               "rating": 983
             },
@@ -18480,7 +18480,7 @@
               "rating": 996
             },
             {
-              "name": "Nightmare",
+              "name": "nightmarecod",
               "delta": -19,
               "rating": 1001
             },
@@ -18518,7 +18518,7 @@
               "rating": 1075
             },
             {
-              "name": "Nightmare",
+              "name": "nightmarecod",
               "delta": -18,
               "rating": 1020
             },
@@ -18583,7 +18583,7 @@
               "rating": 1090
             },
             {
-              "name": "Nightmare",
+              "name": "nightmarecod",
               "delta": 38,
               "rating": 1038
             },
@@ -20276,7 +20276,6 @@
     }
   ],
   "eightsMembers": [
-    "'Nightmare2tuRnt",
     "@exotic",
     "*",
     "⛧ Ƒëﾑr ツ",
@@ -20497,7 +20496,8 @@
     "NavyYeti",
     "Nemo",
     "Nicko",
-    "Nightmare",
+    "nightmare2turnt",
+    "nightmarecod",
     "Noah",
     "Nolzii",
     "Noted",
@@ -25890,6 +25890,16 @@
       ]
     },
     {
+      "slug": "nightmare2turnt",
+      "name": "nightmare2turnt",
+      "discordId": "183827794961104896",
+      "avatar": "https://cdn.discordapp.com/avatars/183827794961104896/4a6793b83524a0c5119c0a4acbfdaa67.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber"
+    },
+    {
       "slug": "tuba",
       "name": "Tuba",
       "discordId": "1521649661889478872",
@@ -26424,6 +26434,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "nightmarecod",
+      "name": "nightmarecod",
+      "discordId": "1509242936964022313",
+      "avatar": "https://cdn.discordapp.com/avatars/1509242936964022313/b1fd0ecbe456662c868b0b94dfc4a1d4.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber"
     },
     {
       "slug": "kripticshotz",
