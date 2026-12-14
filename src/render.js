@@ -1329,6 +1329,55 @@ const ROSTER_TOOLS_SCRIPT = `<script>
       sel.focus();
     });
   }
+  // Announcement emoji picker: puts :name: where the cursor is (message or title);
+  // the bot turns it into the server's emoji when it posts.
+  var emojiTarget = null;
+  document.addEventListener('focusin', function (e) {
+    if (e.target.closest && e.target.closest('.an-form') && (e.target.name === 'message' || e.target.name === 'title')) emojiTarget = e.target;
+  });
+  function drawEmojis(box) {
+    var list = JSON.parse(box.dataset.emojis), grid = box.querySelector('[data-emoji-grid]');
+    var q = box.querySelector('[data-emoji-search]').value.trim().toLowerCase();
+    var seen = {}; list.forEach(function (x) { var k = x[0].toLowerCase(); seen[k] = (seen[k] || 0) + 1; });
+    grid.textContent = '';
+    list.filter(function (x) { return x[0].toLowerCase().indexOf(q) >= 0; }).forEach(function (x) {
+      var b = document.createElement('button'), img = document.createElement('img');
+      b.type = 'button'; b.title = ':' + x[0] + ':';
+      // Two emojis with the same name: use the exact one.
+      b.dataset.emoji = seen[x[0].toLowerCase()] > 1 ? '<' + (x[2] ? 'a' : '') + ':' + x[0] + ':' + x[1] + '>' : b.title;
+      img.loading = 'lazy'; img.alt = b.title;
+      img.src = 'https://cdn.discordapp.com/emojis/' + x[1] + (x[2] ? '.gif' : '.webp') + '?size=48';
+      b.appendChild(img); grid.appendChild(b);
+    });
+    if (!grid.firstChild) grid.textContent = 'No emoji matches.';
+  }
+  document.addEventListener('input', function (e) {
+    if (e.target.matches && e.target.matches('[data-emoji-search]')) drawEmojis(e.target.closest('.an-emoji'));
+  });
+  document.addEventListener('keydown', function (e) {
+    // Enter in the search box must not post the announcement.
+    if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-emoji-search]')) e.preventDefault();
+  });
+  document.addEventListener('click', function (e) {
+    var box = e.target.closest && e.target.closest('.an-emoji');
+    if (!box) return;
+    var toggle = e.target.closest('[data-emoji-toggle]'), pick = e.target.closest('[data-emoji]');
+    if (toggle) {
+      var panel = box.querySelector('.an-emoji-panel');
+      panel.hidden = !panel.hidden;
+      toggle.setAttribute('aria-expanded', String(!panel.hidden));
+      if (!panel.hidden) drawEmojis(box);
+    } else if (pick) {
+      var form = box.closest('form');
+      var field = emojiTarget && form.contains(emojiTarget) ? emojiTarget : form.querySelector('[name="message"]');
+      var at = field.selectionStart, before = field.value.slice(0, at), after = field.value.slice(field.selectionEnd);
+      var add = (before && before.trimEnd() === before ? ' ' : '') + pick.dataset.emoji + ' ';
+      if (field.maxLength > 0 && before.length + add.length + after.length > field.maxLength) return;
+      field.value = before + add + after;
+      field.focus();
+      field.setSelectionRange(at + add.length, at + add.length);
+    }
+  });
   // Trade form: their team -> their roster.
   document.addEventListener('change', function (e) {
     var pick = e.target.closest && e.target.closest('[data-rt-team-pick]');
@@ -1843,8 +1892,14 @@ function draftPage(league, c) {
 // ---- League announcements (the bot's posts in #league-announcements) ----
 // Safe mini-markdown: escape first, then **bold**, *italic*/_italic_, __underline__,
 // ~~strike~~, [text](url), bare links, "# heading" lines, "- " bullets, line breaks.
+// Discord custom emojis (<:name:id>) as pictures. Runs on already-escaped text.
+const emojiUrl = (id, animated) => `https://cdn.discordapp.com/emojis/${id}.${animated ? 'gif' : 'webp'}?size=48`;
+const emojiImages = html => html.replace(/&lt;(a?):(\w+):(\d+)&gt;/g, (m, a, name, id) => `<img class="d-emoji" src="${emojiUrl(id, a)}" alt=":${name}:" title=":${name}:" loading="lazy">`);
+
 function discordMarkdown(text) {
-  let s = esc(text || '');
+  // Emojis are set aside first, so the _ in their names isn't read as formatting.
+  const emojis = [];
+  let s = esc(text || '').replace(/&lt;a?:\w+:\d+&gt;/g, m => `\u0001${emojis.push(m) - 1}\u0002`);
   s = s.replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   s = s.replace(/(^|[\s(])(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
   s = s.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
@@ -1857,14 +1912,14 @@ function discordMarkdown(text) {
     if (h) return `<strong class="ann-h">${h[1]}</strong>`;
     if (/^[-•*] /.test(line)) return `<span class="ann-li">• ${line.slice(2)}</span>`;
     return line;
-  }).join('<br>');
+  }).join('<br>').replace(/\u0001(\d+)\u0002/g, (m, i) => emojiImages(emojis[i] || ''));
 }
 
 function announcementCard(a, { clamp = false } = {}) {
   const when = `<time datetime="${new Date(a.postedAt).toISOString()}">${esc(fmtDate(a.postedAt, { month: 'short', day: 'numeric', year: 'numeric' }))}</time>`;
   return `<article class="panel announce${clamp ? ' is-clamped' : ''}">
     <p class="announce-date muted">${when}</p>
-    ${a.title ? `<h3>${esc(a.title)}</h3>` : ''}
+    ${a.title ? `<h3>${emojiImages(esc(a.title))}</h3>` : ''}
     ${a.text ? `<div class="announce-text">${discordMarkdown(a.text)}</div>` : ''}
     ${(a.images || []).length ? `<div class="announce-images">${a.images.map(src => `<img src="${esc(src)}" alt="" loading="lazy">`).join('')}</div>` : ''}
     ${clamp ? `<a class="announce-more" href="${u('/announcements/')}#${esc(a.id)}">Read more →</a>` : ''}
@@ -1879,13 +1934,22 @@ function announceComposer(league) {
   const teamRoles = (league.teams || []).filter(t => t.roleId).sort((a, b) => a.name.localeCompare(b.name));
   // Team GM first, then the rest in Discord's order.
   const roles = (league.pingRoles || []).slice().sort((a, b) => (b.name.toLowerCase() === 'team gm') - (a.name.toLowerCase() === 'team gm'));
-  return `<section class="wrap section rt-section" data-rt-staffonly hidden>
+  const emojis = league.emojis || [];
+  // data-live-keep: a live update must not wipe an announcement being typed.
+  return `<section class="wrap section rt-section" id="announce-composer" data-live-keep data-rt-staffonly hidden>
   <form class="panel rt-panel rt-staff rt-form an-form" data-cmd="announce" data-confirm="Post this announcement in Discord?">
     <p class="eyebrow">Make an announcement · staff</p>
     <div class="an-grid">
       <label>Channel<select name="channel" required>${CHANNELS.map(([id, n]) => `<option value="${id}">#${n}</option>`).join('')}</select></label>
       <label>Title <span class="muted">(optional — posts as an embed)</span><input name="title" maxlength="256" placeholder="Title"></label>
       <label class="an-wide">Message<textarea name="message" rows="6" maxlength="4000" required placeholder="What do you want to announce?"></textarea></label>
+      ${emojis.length ? `<div class="an-wide an-emoji" data-emojis="${esc(JSON.stringify(emojis))}">
+        <button type="button" class="btn btn-sm" data-emoji-toggle aria-expanded="false">Add server emoji</button>
+        <div class="an-emoji-panel" hidden>
+          <input type="search" data-emoji-search placeholder="Search emojis…" aria-label="Search emojis" autocomplete="off">
+          <div class="an-emoji-grid" data-emoji-grid></div>
+        </div>
+      </div>` : ''}
       <label>Ping<select name="ping"><option value="none">No ping</option><option value="everyone">@everyone</option><option value="here">@here</option></select></label>
       <label>Ping a role <span class="muted">(optional)</span><select name="rolemention"><option value="">None</option>${roles.length ? `<optgroup label="Roles">${roles.map(r => `<option value="${esc(r.id)}">@${esc(r.name)}</option>`).join('')}</optgroup>` : ''}<optgroup label="Teams">${teamRoles.map(t => `<option value="${esc(t.roleId)}">${esc(t.name)}</option>`).join('')}</optgroup></select></label>
       <label>Ping a user <span class="muted">(Discord user ID)</span><input name="user_ping" maxlength="25" placeholder="e.g. 123456789012345678"></label>
