@@ -334,6 +334,19 @@ html:not(.js) .stats .season-tabs { display: none; }
 .player-layout .season-tabs { margin: 12px 0 4px; }
 .player-layout .pseason-panel h3.sub { margin: 14px 0 12px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
 .player-layout .stat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mode-head { margin: 18px 0 10px; font: 600 13px/1 var(--heading); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.mode-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.mode-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.mode-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.mode-card-head strong { font: 600 16px/1.2 var(--heading); letter-spacing: .03em; }
+.mode-card-head span { font-size: 12px; white-space: nowrap; }
+.mode-kd { display: flex; align-items: baseline; gap: 8px; }
+.mode-kd strong { font: 600 34px/1 var(--heading); color: var(--gold); }
+.mode-kd span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.mode-lines { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-top: 10px; }
+.mode-lines div { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; }
+.mode-lines span { color: var(--muted); }
+@media (max-width: 760px) { .mode-grid { grid-template-columns: 1fr; } }
 .stat-tile strong { overflow-wrap: anywhere; }
 @media (max-width: 1100px) { .player-layout .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 html:not(.js) .player-layout .season-tabs, html:not(.js) .player-layout .game-tabs { display: none; }

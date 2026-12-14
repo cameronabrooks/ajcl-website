@@ -2508,7 +2508,8 @@ const COD_STATS_LEAGUE = 'https://cod-stats.com/amateur-leagues/average-joes-cod
 
 // Player profile: team, role, this season's K/D, stats per game with a season
 // filter (from the cod-stats season embeds), and the team's schedule.
-// player.games = [{ game, total: { kd, kpm, maps }, seasons: [{ name, current, team, kd, kpm, maps }] }]
+// player.games = [{ game, total: { kd, kpm, maps, modes }, seasons: [{ name, current, team, kd, kpm, maps, modes }] }]
+// modes (from the match scorecards) = { HP: { kd, kpm, maps, wins, winPct, dmg, obj: [{ label, value }] }, SnD, Hijack }
 function playerPage(league, player, c) {
   const team = player.teamObj;
   const roles = player.roles.map(r => ROLE_LABELS[r] || r).join(' · ');
@@ -2528,9 +2529,28 @@ function playerPage(league, player, c) {
       ${tile('Maps played', s && s.maps)}
       ${extra}
     </div>`;
+  // One card per game mode (HP, SnD, Hijack), from the match scorecards.
+  const MODE_NAMES = { HP: 'Hardpoint', SnD: 'Search & Destroy', Hijack: 'Hijack', Control: 'Control', Overload: 'Overload' };
+  const modeCards = s => {
+    // (Only the scorecard format, which has win %: older bot data copied the overall stats.)
+    const modes = Object.entries((s && s.modes) || {}).filter(([, m]) => m && m.winPct != null);
+    if (!modes.length) return '';
+    const line = (label, value) => `<div><span>${esc(label)}</span><b>${value == null || value === '' ? '–' : esc(value)}</b></div>`;
+    return `<h4 class="mode-head">By mode</h4>
+      <div class="mode-grid">${modes.map(([k, m]) => `<div class="mode-card">
+        <div class="mode-card-head"><strong>${esc(MODE_NAMES[k] || k)}</strong><span class="muted">${esc(m.maps)} map${m.maps === 1 ? '' : 's'}</span></div>
+        <div class="mode-kd"><strong>${esc(m.kd)}</strong><span>K/D</span></div>
+        <div class="mode-lines">
+          ${line('Kills / map', m.kpm)}
+          ${line('Damage / map', m.dmg != null ? Number(m.dmg).toLocaleString('en-US') : null)}
+          ${line('Map win %', m.winPct)}
+          ${(m.obj || []).map(o => line(o.label, o.value)).join('')}
+        </div>
+      </div>`).join('')}</div>`;
+  };
 
   const matchNote = player.gamertagSource === 'name'
-    ? ' Matched by Discord name. Wrong player? Link the right gamertag in Discord with <strong>/linkgamertag</strong>.' : '';
+    ? ' Matched by Discord name. Wrong player? Ask staff to link the right gamertag.' : '';
 
   let stats;
   if (statGames.length) {
@@ -2548,10 +2568,12 @@ function playerPage(league, player, c) {
       <div class="pseason-panel" data-pseason="${gk}/all">
         <h3 class="sub">${esc(g.game)} · All seasons</h3>
         ${grid(g.total, tile('Seasons played', g.seasons.length))}
+        ${modeCards(g.total)}
       </div>
       ${g.seasons.map(s => `<div class="pseason-panel" data-pseason="${gk}/${keyOf(s.name)}">
         <h3 class="sub">${esc(g.game)} · ${esc(s.name)}${s.current ? ' <span class="pill pill-live">Current</span>' : ''}</h3>
         ${grid(s, tile('Team', s.team))}
+        ${modeCards(s)}
       </div>`).join('')}
     </div>`;
     }).join('');
@@ -2559,11 +2581,11 @@ function playerPage(league, player, c) {
     <div class="section-head"><h2 class="panel-title">Stats</h2>${profileUrl ? `<a href="${esc(profileUrl)}" target="_blank" rel="noopener">View on cod-stats ↗</a>` : ''}</div>
     <div class="tabs game-tabs">${gameTabs}</div>
     ${panels}
-    <p class="muted stats-note">Stats for <strong>${esc(player.gamertag)}</strong> from each season's cod-stats.com player table.${matchNote}</p>`;
+    <p class="muted stats-note">Stats for <strong>${esc(player.gamertag)}</strong> from each season's cod-stats.com player table; stats by mode are from the match scorecards.${matchNote}</p>`;
   } else {
     stats = `
     <h2 class="panel-title">Stats</h2>
-    <div class="panel"><p class="muted" style="margin:0">No AJCL stats found for ${esc(player.name)} on cod-stats.com yet. If they've played before under a different name, they can link their gamertag in the AJCL Discord with <strong>/linkgamertag</strong>.</p></div>`;
+    <div class="panel"><p class="muted" style="margin:0">No AJCL stats found for ${esc(player.name)} on cod-stats.com yet. If they've played under a different name, staff can link their gamertag.</p></div>`;
   }
 
   // Game tabs + season filter. Hash keeps it linkable (#bo7/season-9-premier);
