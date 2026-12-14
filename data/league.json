@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797265726330,
+  "generatedAt": 1797266309978,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13722,8 +13722,8 @@
           "streak": -1
         },
         {
-          "name": "Mvp -",
-          "rank": null,
+          "name": "gaa1auh",
+          "rank": "Ruby",
           "rating": 962,
           "wins": 2,
           "losses": 6,
@@ -13998,7 +13998,7 @@
           ],
           "teamB": [
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -15,
               "rating": 962
             },
@@ -14078,7 +14078,7 @@
               "rating": 1294
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -18,
               "rating": 977
             }
@@ -14208,7 +14208,7 @@
               "rating": 2108
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": 38,
               "rating": 995
             }
@@ -14403,7 +14403,7 @@
               "rating": 1988
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -20,
               "rating": 957
             }
@@ -14520,7 +14520,7 @@
               "rating": 1493
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -17,
               "rating": 977
             }
@@ -15510,7 +15510,7 @@
           "maps": null,
           "teamA": [
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -19,
               "rating": 994
             },
@@ -15612,7 +15612,7 @@
               "rating": 959
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": -17,
               "rating": 1013
             }
@@ -17324,8 +17324,8 @@
           "streak": 0
         },
         {
-          "name": "Mvp -",
-          "rank": null,
+          "name": "gaa1auh",
+          "rank": "Ruby",
           "rating": 1016,
           "wins": 1,
           "losses": 0,
@@ -20058,7 +20058,7 @@
               "rating": null
             },
             {
-              "name": "Mvp -",
+              "name": "gaa1auh",
               "delta": 16,
               "rating": null
             }
@@ -20391,6 +20391,7 @@
     "Future_dT",
     "g-ter",
     "GA Commish",
+    "gaa1auh",
     "Galant",
     "Gee",
     "GhxstVI",
@@ -24973,6 +24974,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "gaa1auh",
+      "name": "gaa1auh",
+      "discordId": "1069726280645353523",
+      "avatar": "https://cdn.discordapp.com/avatars/1069726280645353523/b7eca6895e63eac2e933d3a7bcdbd11d.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "zay",
