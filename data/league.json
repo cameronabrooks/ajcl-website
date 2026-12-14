@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797288326479,
+  "generatedAt": 1797288496189,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17045,7 +17045,7 @@
           "streak": 1
         },
         {
-          "name": "fensins",
+          "name": "Fen",
           "rank": "Kyanite",
           "rating": 1135,
           "wins": 4,
@@ -17553,7 +17553,7 @@
               "rating": 1105
             },
             {
-              "name": "fensins",
+              "name": "Fen",
               "delta": 51,
               "rating": 1135
             }
@@ -18540,7 +18540,7 @@
               "rating": 1039
             },
             {
-              "name": "fensins",
+              "name": "Fen",
               "delta": 39,
               "rating": 1083
             },
@@ -18713,7 +18713,7 @@
               "rating": 1110
             },
             {
-              "name": "fensins",
+              "name": "Fen",
               "delta": 31,
               "rating": 1044
             },
@@ -18773,7 +18773,7 @@
           ],
           "teamA": [
             {
-              "name": "fensins",
+              "name": "Fen",
               "delta": -17,
               "rating": 1013
             },
@@ -18847,7 +18847,7 @@
           ],
           "teamB": [
             {
-              "name": "fensins",
+              "name": "Fen",
               "delta": 30,
               "rating": 1030
             },
@@ -20376,7 +20376,7 @@
     "Exelsss",
     "Exquisite",
     "Felix Palencia",
-    "fensins",
+    "Fen",
     "Fern",
     "fettii",
     "Flick",
@@ -20430,6 +20430,7 @@
     "Jerby",
     "Jerome",
     "Jestrose",
+    "JMakaveli",
     "John Wick",
     "Joltcy",
     "jonathan",
@@ -25827,8 +25828,8 @@
       "rank": "Amber"
     },
     {
-      "slug": "fensins",
-      "name": "fensins",
+      "slug": "fen",
+      "name": "Fen",
       "discordId": "967383953092796479",
       "avatar": "https://cdn.discordapp.com/avatars/967383953092796479/f893b01ed8378f45836e3eca8afbc44b.png?size=128",
       "team": null,
