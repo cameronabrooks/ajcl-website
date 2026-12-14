@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797287785790,
+  "generatedAt": 1797287819413,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17216,8 +17216,8 @@
           "streak": 1
         },
         {
-          "name": "Ðåµñ†åvïðµ§",
-          "rank": null,
+          "name": "buddah._1",
+          "rank": "Amethyst",
           "rating": 1032,
           "wins": 1,
           "losses": 0,
@@ -17543,7 +17543,7 @@
               "rating": 1017
             },
             {
-              "name": "Ðåµñ†åvïðµ§",
+              "name": "buddah._1",
               "delta": 32,
               "rating": 1032
             },
@@ -25765,6 +25765,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "buddah-1",
+      "name": "buddah._1",
+      "discordId": "189380380191752193",
+      "avatar": "https://cdn.discordapp.com/avatars/189380380191752193/7002c92dc4be3f0bf04b379c7dd320d8.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "esca",
