@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797214989233,
+  "generatedAt": 1797215016052,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6350,6 +6350,9 @@
         "name": "Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "ccc",
