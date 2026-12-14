@@ -302,6 +302,14 @@ function scorecard(m) {
 </section>`;
 }
 
+// Full stream overlay links for a caster, to paste into OBS / Streamlabs. They need
+// the whole address, website name included.
+const overlayUrl = (caster, extra = '') => `${SITE_URL}${u('/overlay/')}?caster=${encodeURIComponent(caster)}${extra}`;
+const obsLink = (label, url) => `<div class="mp-obs-row">
+          <div class="mp-obs-head"><span>${esc(label)}</span><button type="button" class="btn btn-sm" data-copy-link aria-label="Copy the ${esc(label)} link">Copy</button></div>
+          <code class="mp-obs-link">${esc(url)}</code>
+        </div>`;
+
 function matchPage(league, m, c) {
   const r = m.result;
   const bySlug = Object.fromEntries(league.teams.map(t => [t.slug, t]));
@@ -324,15 +332,14 @@ function matchPage(league, m, c) {
       <h3>${esc(m.caster.name)}</h3>
       ${m.caster.stream ? `<a class="btn btn-gold btn-sm" href="${esc(m.caster.stream)}" target="_blank" rel="noopener">Watch the stream ↗</a>` : '<p class="muted">Stream link coming soon.</p>'}
       <p style="margin:12px 0 0"><a href="${u(`/matches/${matchId(m)}/mapset/`)}" target="_blank" rel="noopener">Mapset screen (for the stream) ↗</a></p>
-      <details class="mp-obs"><summary>Add it to OBS / Streamlabs automatically</summary>
-        <p>Add a <strong>Browser Source</strong> (width 1920, height 1080) with this link. It switches to your next casted match on its own, and updates live during picks &amp; bans:</p>
-        <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}`)}" onclick="this.select()">
-        <p style="margin:10px 0 4px"><strong>Scoreboard header</strong> (team logos, colors and the live series score across the top; same size):</p>
-        <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}&screen=scoreboard`)}" onclick="this.select()">
-        <p style="margin:10px 0 4px">Scoreboard with the teams swapped:</p>
-        <input class="mp-obs-link" readonly value="${esc(`${SITE_URL || ''}${u('/overlay/')}?caster=${encodeURIComponent(m.caster.name)}&screen=scoreboard&swap`)}" onclick="this.select()">
-        <p style="margin:10px 0 0"><a href="${u(`/matches/${matchId(m)}/scoreboard/`)}" target="_blank" rel="noopener">Scoreboard ↗</a> · <a href="${u(`/matches/${matchId(m)}/scoreboard-swap/`)}" target="_blank" rel="noopener">Swapped ↗</a></p>
-      </details>
+      <div class="mp-obs">
+        <h4>OBS / Streamlabs links</h4>
+        <p>Add a <strong>Browser Source</strong>, paste a link as the URL, and set the size to <strong>1920 × 1080</strong>. The links stay the same every week: they switch to your next casted match on their own and update live.</p>
+        ${obsLink('Mapset', overlayUrl(m.caster.name))}
+        ${obsLink('Scoreboard header', overlayUrl(m.caster.name, '&screen=scoreboard'))}
+        ${obsLink('Scoreboard header, teams swapped', overlayUrl(m.caster.name, '&screen=scoreboard&swap'))}
+        <p>Preview: <a href="${u(`/matches/${matchId(m)}/scoreboard/`)}" target="_blank" rel="noopener">Scoreboard ↗</a> · <a href="${u(`/matches/${matchId(m)}/scoreboard-swap/`)}" target="_blank" rel="noopener">Swapped ↗</a></p>
+      </div>
       ${mapsetVideoReady(m)
         ? `<p style="margin:6px 0 0"><a href="${u(`/matches/${matchId(m)}/mapset.mp4`)}" download="${esc(`${m.home.abbr}-vs-${m.away.abbr}-mapset.mp4`.toLowerCase())}">Download mapset video (MP4) ↓</a></p>
       <p style="margin:6px 0 0"><a href="${u(`/matches/${matchId(m)}/mapset.png`)}" download="${esc(`${m.home.abbr}-vs-${m.away.abbr}-mapset.png`.toLowerCase())}">Download mapset picture (PNG) ↓</a></p>`
@@ -463,6 +470,16 @@ function matchPage(league, m, c) {
 </section>${scorecard(m)}`;
   const script = `<script>
 (function () {
+  // Copy buttons next to the OBS / Streamlabs links.
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-copy-link]');
+    if (!b) return;
+    var code = b.closest('.mp-obs-row').querySelector('.mp-obs-link');
+    var say = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
+    var select = function () { getSelection().selectAllChildren(code); say('Press Ctrl+C'); };
+    if (!navigator.clipboard) return select();
+    navigator.clipboard.writeText(code.textContent.trim()).then(function () { say('Copied!'); }, select);
+  });
   // Match stats tabs (overall / each map).
   document.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('[data-sc-tab]');

@@ -12,7 +12,7 @@
 
   var version = Number(meta('ajcl-data-version')) || 0;
   var logoSet = new Set(AJCL.logos);
-  AJCL.render.configure({ base: meta('ajcl-base'), discordClientId: meta('ajcl-discord-client'), liveUrl: LIVE, dataVersion: version });
+  AJCL.render.configure({ base: meta('ajcl-base'), discordClientId: meta('ajcl-discord-client'), siteUrl: meta('ajcl-site-url'), liveUrl: LIVE, dataVersion: version });
 
   // Pages that need live-only data (8s queues aren't in the static build) take
   // the first live snapshot even if it's slightly older than the page.

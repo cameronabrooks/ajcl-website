@@ -822,9 +822,12 @@ button.btn { font: inherit; cursor: pointer; }
 
 /* Caster box: OBS / Streamlabs overlay link */
 .mp-obs { margin-top: 10px; font-size: 14px; }
-.mp-obs summary { cursor: pointer; color: var(--gold-2); }
+.mp-obs h4 { margin: 14px 0 4px; }
+.mp-obs-row { margin: 10px 0; }
+.mp-obs-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; font-weight: 600; }
+.mp-obs-head button { font: inherit; font-size: 13px; color: var(--text); background: var(--panel-2); cursor: pointer; }
 .mp-obs p { margin: 8px 0; }
-.mp-obs-link { width: 100%; box-sizing: border-box; font: 13px/1.4 ui-monospace, monospace; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-2); color: var(--text); }
+.mp-obs-link { display: block; box-sizing: border-box; font: 13px/1.4 ui-monospace, monospace; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-2); color: var(--text); overflow-wrap: anywhere; user-select: all; }
 
 /* Rank role icon (from Discord) inside the rank tag */
 .tier { display: inline-flex; align-items: center; gap: 5px; }
