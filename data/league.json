@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797209906741,
+  "generatedAt": 1797211053951,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -6547,6 +6547,9 @@
         "name": "SlayFS",
         "stream": "https://twitch.tv/xSelltics",
         "hash": "dd16af1b1141a43c70d7"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "nor",
