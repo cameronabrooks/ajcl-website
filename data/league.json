@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797291511768,
+  "generatedAt": 1797291796041,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -654,7 +654,15 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [],
+  "rosterMoves": [
+    {
+      "id": "mxnwzkgg80hg",
+      "type": "offer",
+      "team": "sln",
+      "player": "Lowtweaker",
+      "playerHash": "4efdfbc50c05e8add829"
+    }
+  ],
   "esubs": [
     {
       "id": "1581831519134294087",
