@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797215016052,
+  "generatedAt": 1797215136852,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13307,10 +13307,10 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1540,
+          "rating": 1524,
           "wins": 12,
-          "losses": 3,
-          "winPct": 80,
+          "losses": 4,
+          "winPct": 75,
           "streak": 8
         },
         {
@@ -13341,13 +13341,13 @@
           "streak": 3
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
+          "name": "Inspire",
+          "rank": "Amber",
           "rating": 1105,
-          "wins": 7,
-          "losses": 3,
-          "winPct": 70,
-          "streak": 3
+          "wins": 18,
+          "losses": 12,
+          "winPct": 60,
+          "streak": -2
         },
         {
           "name": "DougSZN",
@@ -13359,13 +13359,13 @@
           "streak": 2
         },
         {
-          "name": "Inspire",
-          "rank": "Amber",
+          "name": "MaRsH313",
+          "rank": "Ruby",
           "rating": 1089,
-          "wins": 17,
-          "losses": 12,
-          "winPct": 58.6,
-          "streak": -2
+          "wins": 7,
+          "losses": 4,
+          "winPct": 63.6,
+          "streak": 3
         },
         {
           "name": "StrokelySellsSR",
@@ -13548,15 +13548,6 @@
           "streak": -1
         },
         {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1019,
-          "wins": 4,
-          "losses": 9,
-          "winPct": 30.8,
-          "streak": 1
-        },
-        {
           "name": "Death_Curry",
           "rank": null,
           "rating": 1018,
@@ -13728,6 +13719,24 @@
           "streak": 0
         },
         {
+          "name": "vis",
+          "rank": "Amethyst",
+          "rating": 1012,
+          "wins": 5,
+          "losses": 4,
+          "winPct": 55.6,
+          "streak": -1
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1003,
+          "wins": 4,
+          "losses": 10,
+          "winPct": 28.6,
+          "streak": 1
+        },
+        {
           "name": "Dylann",
           "rank": null,
           "rating": 1000,
@@ -13737,22 +13746,13 @@
           "streak": -2
         },
         {
-          "name": "vis",
-          "rank": "Amethyst",
-          "rating": 996,
-          "wins": 4,
-          "losses": 4,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Skittles",
+          "name": "ArmadildoPlu",
           "rank": "Amber",
-          "rating": 996,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
+          "rating": 999,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -2
         }
       ],
       "results": [
