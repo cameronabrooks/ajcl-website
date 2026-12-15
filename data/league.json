@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797307323777,
+  "generatedAt": 1797307335973,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12494,7 +12494,7 @@
         1
       ],
       "voters": 0,
-      "postedAt": 1797307294924,
+      "postedAt": 1797307325158,
       "teams": [
         {
           "team": "ros",
@@ -12674,7 +12674,7 @@
             1
           ],
           "voters": 0,
-          "postedAt": 1797307294924,
+          "postedAt": 1797307325158,
           "teams": [
             {
               "team": "ros",
@@ -20842,6 +20842,14 @@
   ],
   "announcements": [
     {
+      "id": "1582246334029889677",
+      "title": "🏆 Academy Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1797307322748,
+      "editedAt": null
+    },
+    {
       "id": "1582246284700688478",
       "title": "🏆 Premier Power Rankings",
       "text": "@everyone\n\nNo votes yet.",
@@ -21032,14 +21040,6 @@
       "images": [],
       "postedAt": 1792979515872,
       "editedAt": 1793012363960
-    },
-    {
-      "id": "1564002214593437827",
-      "title": null,
-      "text": "@everyone #applications-and-szn-registration\nHey all! Season X registration is now OPEN! The link to the channel is above.\n\nOnce you get to the channel click on the dropdown and select \"Season Registration\". After you click on that you will receive a dm from the bot and just answer the questions. Once all the questions are answered you will will get one last dm from the bot saying you were registered and you will receive the registered role in the server. \n\nWe cannot wait to see what MW4 has in store for us!\n\nThanks\n-AJCL Staff",
-      "images": [],
-      "postedAt": 1792957585715,
-      "editedAt": null
     }
   ],
   "members": {
