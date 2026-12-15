@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797299367476,
+  "generatedAt": 1797299547131,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -20315,7 +20315,7 @@
     "Bizz",
     "BizZo",
     "Blackout",
-    "blades",
+    "blades9",
     "Blank",
     "Blessed_Aim",
     "Bloodz",
@@ -31622,6 +31622,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
+    },
+    {
+      "slug": "blades9",
+      "name": "blades9",
+      "discordId": "341620367875637248",
+      "avatar": "https://cdn.discordapp.com/avatars/341620367875637248/cd65d0360f319004fe39b70738925178.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Kyanite"
     },
     {
       "slug": "primo",
