@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797340923273,
+  "generatedAt": 1797343608944,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12251,47 +12251,47 @@
         2,
         1
       ],
-      "voters": 4,
+      "voters": 5,
       "postedAt": 1797307312555,
       "teams": [
         {
           "team": "hal",
-          "points": 23,
+          "points": 30,
+          "firsts": 0
+        },
+        {
+          "team": "atl",
+          "points": 27,
+          "firsts": 3
+        },
+        {
+          "team": "ccc",
+          "points": 25,
           "firsts": 0
         },
         {
           "team": "sln",
-          "points": 20,
+          "points": 24,
           "firsts": 1
         },
         {
-          "team": "atl",
-          "points": 19,
-          "firsts": 2
-        },
-        {
-          "team": "ccc",
-          "points": 19,
-          "firsts": 0
-        },
-        {
           "team": "car",
-          "points": 18,
-          "firsts": 0
-        },
-        {
-          "team": "syr",
-          "points": 16,
+          "points": 23,
           "firsts": 0
         },
         {
           "team": "sfs",
-          "points": 16,
+          "points": 19,
+          "firsts": 0
+        },
+        {
+          "team": "syr",
+          "points": 18,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 13,
+          "points": 14,
           "firsts": 1
         }
       ],
@@ -12431,47 +12431,47 @@
             2,
             1
           ],
-          "voters": 4,
+          "voters": 5,
           "postedAt": 1797307312555,
           "teams": [
             {
               "team": "hal",
-              "points": 23,
+              "points": 30,
+              "firsts": 0
+            },
+            {
+              "team": "atl",
+              "points": 27,
+              "firsts": 3
+            },
+            {
+              "team": "ccc",
+              "points": 25,
               "firsts": 0
             },
             {
               "team": "sln",
-              "points": 20,
+              "points": 24,
               "firsts": 1
             },
             {
-              "team": "atl",
-              "points": 19,
-              "firsts": 2
-            },
-            {
-              "team": "ccc",
-              "points": 19,
-              "firsts": 0
-            },
-            {
               "team": "car",
-              "points": 18,
-              "firsts": 0
-            },
-            {
-              "team": "syr",
-              "points": 16,
+              "points": 23,
               "firsts": 0
             },
             {
               "team": "sfs",
-              "points": 16,
+              "points": 19,
+              "firsts": 0
+            },
+            {
+              "team": "syr",
+              "points": 18,
               "firsts": 0
             },
             {
               "team": "tor",
-              "points": 13,
+              "points": 14,
               "firsts": 1
             }
           ]
@@ -20890,10 +20890,10 @@
     {
       "id": "1582246284700688478",
       "title": "🏆 Premier Power Rankings",
-      "text": "@everyone\n\n🥇 Halifax Ospreys — **23 pts**\n🥈 St. Louis Night Stalkers — **20 pts**\n🥉 Calgary Cobra Chickens — **19 pts**\n4️⃣ Atlanta Firebirds — **19 pts**\n5️⃣ Carolina Carnage — **18 pts**\n6️⃣ Syracuse Armadillos — **16 pts**\n7️⃣ Santa Fe Scorpions — **16 pts**\n8️⃣ Toronto Blue Dragons — **13 pts**",
+      "text": "@everyone\n\n🥇 Halifax Ospreys — **30 pts**\n🥈 Atlanta Firebirds — **27 pts**\n🥉 Calgary Cobra Chickens — **25 pts**\n4️⃣ St. Louis Night Stalkers — **24 pts**\n5️⃣ Carolina Carnage — **23 pts**\n6️⃣ Santa Fe Scorpions — **19 pts**\n7️⃣ Syracuse Armadillos — **18 pts**\n8️⃣ Toronto Blue Dragons — **14 pts**",
       "images": [],
       "postedAt": 1797307310987,
-      "editedAt": 1797340870921
+      "editedAt": 1797343595783
     },
     {
       "id": "1582218239034007753",
