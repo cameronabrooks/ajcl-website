@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797298237216,
+  "generatedAt": 1797299220621,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11870,9 +11870,12 @@
       "key": "Academy::1072357094411485186-1141495563888627722",
       "sideA": "home",
       "sched": {
-        "status": "awaiting_schedule",
+        "status": "proposed",
         "deadline": 1797483599000,
-        "proposal": null,
+        "proposal": {
+          "at": 1797388200000,
+          "by": "away"
+        },
         "sidesSet": false
       }
     },
