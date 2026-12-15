@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797300636960,
+  "generatedAt": 1797300835845,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -100,7 +100,7 @@
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
           "Zuko": "Amethyst",
-          "007 Quay": "Amethyst"
+          "007 Quay": "Amber"
         },
         "links": {
           "Lil'Ceezars": "lil-ceezars",
@@ -135,8 +135,8 @@
           "Loyal": "0.94"
         },
         "ranks": {
-          "butchiehof": "Amethyst",
-          "Nitsua": "Kyanite",
+          "butchiehof": "Amber",
+          "Nitsua": "Amethyst",
           "Loyal": "Amethyst"
         },
         "links": {
@@ -209,7 +209,7 @@
           "ilikefeet": "0.81"
         },
         "ranks": {
-          "MoonerTheAlcoholic": "Kyanite",
+          "MoonerTheAlcoholic": "Amethyst",
           "vis": "Amethyst",
           "ilikefeet": "Amethyst",
           "Lakas": "Amethyst"
@@ -12676,7 +12676,7 @@
           "name": "Nitsua",
           "slug": "nitsua",
           "discordId": "1478045570206666925",
-          "rank": "Kyanite",
+          "rank": "Amethyst",
           "hash": "2157bbb040dac182dbb8",
           "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_a85070df2cdb4b3a81bd0ac0607e1416.gif?size=64"
         },
@@ -17090,7 +17090,7 @@
         },
         {
           "name": "Nitsua",
-          "rank": "Kyanite",
+          "rank": "Amethyst",
           "rating": 1075,
           "wins": 5,
           "losses": 2,
@@ -17288,7 +17288,7 @@
         },
         {
           "name": "butchiehof",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "rating": 1017,
           "wins": 1,
           "losses": 1,
@@ -17315,7 +17315,7 @@
         },
         {
           "name": "007 Quay",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "rating": 1017,
           "wins": 1,
           "losses": 0,
@@ -22324,7 +22324,7 @@
       "roles": [
         "player"
       ],
-      "rank": "Amethyst",
+      "rank": "Amber",
       "gamertag": "Quaza",
       "gamertagSource": "linked",
       "kd": "0.88",
@@ -22464,7 +22464,7 @@
       "roles": [
         "player"
       ],
-      "rank": "Kyanite",
+      "rank": "Amethyst",
       "gamertag": "Nitsua",
       "gamertagSource": "linked",
       "kd": "0.94",
@@ -22634,7 +22634,7 @@
         "player",
         "gm"
       ],
-      "rank": "Amethyst",
+      "rank": "Amber",
       "gamertag": "butchiehof",
       "gamertagSource": "name",
       "kd": "0.72",
@@ -23445,7 +23445,7 @@
         "player",
         "gm"
       ],
-      "rank": "Kyanite",
+      "rank": "Amethyst",
       "gamertag": "MoonerTheAlcoholic",
       "gamertagSource": "name",
       "kd": "0.68",
@@ -32437,7 +32437,7 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amethyst",
+      "rank": "Amber",
       "gamertag": "253",
       "gamertagSource": "name",
       "kd": "0.70",
