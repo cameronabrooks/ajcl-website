@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797339657116,
+  "generatedAt": 1797340883601,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12251,48 +12251,48 @@
         2,
         1
       ],
-      "voters": 3,
+      "voters": 4,
       "postedAt": 1797307312555,
       "teams": [
         {
-          "team": "atl",
-          "points": 18,
-          "firsts": 2
-        },
-        {
-          "team": "car",
-          "points": 16,
-          "firsts": 0
-        },
-        {
           "team": "hal",
-          "points": 16,
+          "points": 23,
           "firsts": 0
         },
         {
           "team": "sln",
-          "points": 15,
+          "points": 20,
           "firsts": 1
         },
         {
-          "team": "syr",
-          "points": 13,
-          "firsts": 0
+          "team": "atl",
+          "points": 19,
+          "firsts": 2
         },
         {
           "team": "ccc",
-          "points": 13,
+          "points": 19,
+          "firsts": 0
+        },
+        {
+          "team": "car",
+          "points": 18,
+          "firsts": 0
+        },
+        {
+          "team": "syr",
+          "points": 16,
           "firsts": 0
         },
         {
           "team": "sfs",
-          "points": 12,
+          "points": 16,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 5,
-          "firsts": 0
+          "points": 13,
+          "firsts": 1
         }
       ],
       "rounds": [
@@ -12431,48 +12431,48 @@
             2,
             1
           ],
-          "voters": 3,
+          "voters": 4,
           "postedAt": 1797307312555,
           "teams": [
             {
-              "team": "atl",
-              "points": 18,
-              "firsts": 2
-            },
-            {
-              "team": "car",
-              "points": 16,
-              "firsts": 0
-            },
-            {
               "team": "hal",
-              "points": 16,
+              "points": 23,
               "firsts": 0
             },
             {
               "team": "sln",
-              "points": 15,
+              "points": 20,
               "firsts": 1
             },
             {
-              "team": "syr",
-              "points": 13,
-              "firsts": 0
+              "team": "atl",
+              "points": 19,
+              "firsts": 2
             },
             {
               "team": "ccc",
-              "points": 13,
+              "points": 19,
+              "firsts": 0
+            },
+            {
+              "team": "car",
+              "points": 18,
+              "firsts": 0
+            },
+            {
+              "team": "syr",
+              "points": 16,
               "firsts": 0
             },
             {
               "team": "sfs",
-              "points": 12,
+              "points": 16,
               "firsts": 0
             },
             {
               "team": "tor",
-              "points": 5,
-              "firsts": 0
+              "points": 13,
+              "firsts": 1
             }
           ]
         }
@@ -20890,10 +20890,10 @@
     {
       "id": "1582246284700688478",
       "title": "🏆 Premier Power Rankings",
-      "text": "@everyone\n\n🥇 Atlanta Firebirds — **18 pts**\n🥈 Halifax Ospreys — **16 pts**\n🥉 Carolina Carnage — **16 pts**\n4️⃣ St. Louis Night Stalkers — **15 pts**\n5️⃣ Calgary Cobra Chickens — **13 pts**\n6️⃣ Syracuse Armadillos — **13 pts**\n7️⃣ Santa Fe Scorpions — **12 pts**\n8️⃣ Toronto Blue Dragons — **5 pts**",
+      "text": "@everyone\n\n🥇 Halifax Ospreys — **23 pts**\n🥈 St. Louis Night Stalkers — **20 pts**\n🥉 Calgary Cobra Chickens — **19 pts**\n4️⃣ Atlanta Firebirds — **19 pts**\n5️⃣ Carolina Carnage — **18 pts**\n6️⃣ Syracuse Armadillos — **16 pts**\n7️⃣ Santa Fe Scorpions — **16 pts**\n8️⃣ Toronto Blue Dragons — **13 pts**",
       "images": [],
       "postedAt": 1797307310987,
-      "editedAt": 1797339241936
+      "editedAt": 1797340870921
     },
     {
       "id": "1582218239034007753",
