@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797307404266,
+  "generatedAt": 1797307637931,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12493,47 +12493,47 @@
         2,
         1
       ],
-      "voters": 1,
+      "voters": 2,
       "postedAt": 1797307325158,
       "teams": [
         {
           "team": "ros",
-          "points": 8,
-          "firsts": 1
+          "points": 16,
+          "firsts": 2
         },
         {
           "team": "mis",
-          "points": 7,
+          "points": 13,
           "firsts": 0
         },
         {
           "team": "lex",
-          "points": 6,
-          "firsts": 0
-        },
-        {
-          "team": "mrd",
-          "points": 5,
-          "firsts": 0
-        },
-        {
-          "team": "pit",
-          "points": 4,
-          "firsts": 0
-        },
-        {
-          "team": "kck",
-          "points": 3,
+          "points": 11,
           "firsts": 0
         },
         {
           "team": "nor",
-          "points": 2,
+          "points": 9,
+          "firsts": 0
+        },
+        {
+          "team": "pit",
+          "points": 8,
+          "firsts": 0
+        },
+        {
+          "team": "mrd",
+          "points": 6,
+          "firsts": 0
+        },
+        {
+          "team": "kck",
+          "points": 6,
           "firsts": 0
         },
         {
           "team": "omh",
-          "points": 1,
+          "points": 3,
           "firsts": 0
         }
       ],
@@ -12673,47 +12673,47 @@
             2,
             1
           ],
-          "voters": 1,
+          "voters": 2,
           "postedAt": 1797307325158,
           "teams": [
             {
               "team": "ros",
-              "points": 8,
-              "firsts": 1
+              "points": 16,
+              "firsts": 2
             },
             {
               "team": "mis",
-              "points": 7,
+              "points": 13,
               "firsts": 0
             },
             {
               "team": "lex",
-              "points": 6,
-              "firsts": 0
-            },
-            {
-              "team": "mrd",
-              "points": 5,
-              "firsts": 0
-            },
-            {
-              "team": "pit",
-              "points": 4,
-              "firsts": 0
-            },
-            {
-              "team": "kck",
-              "points": 3,
+              "points": 11,
               "firsts": 0
             },
             {
               "team": "nor",
-              "points": 2,
+              "points": 9,
+              "firsts": 0
+            },
+            {
+              "team": "pit",
+              "points": 8,
+              "firsts": 0
+            },
+            {
+              "team": "mrd",
+              "points": 6,
+              "firsts": 0
+            },
+            {
+              "team": "kck",
+              "points": 6,
               "firsts": 0
             },
             {
               "team": "omh",
-              "points": 1,
+              "points": 3,
               "firsts": 0
             }
           ]
@@ -20844,10 +20844,10 @@
     {
       "id": "1582246334029889677",
       "title": "🏆 Academy Power Rankings",
-      "text": "@everyone\n\n🥇 Roswell Aliens — **8 pts**\n🥈 Michigan Samurai — **7 pts**\n🥉 Lexington Majestic — **6 pts**\n4️⃣ Montreal Red Dragons — **5 pts**\n5️⃣ Pittsburgh Nocturnal — **4 pts**\n6️⃣ Kansas City Kings — **3 pts**\n7️⃣ New Orleans Reapers — **2 pts**\n8️⃣ Omaha Bandits — **1 pts**",
+      "text": "@everyone\n\n🥇 Roswell Aliens — **16 pts**\n🥈 Michigan Samurai — **13 pts**\n🥉 Lexington Majestic — **11 pts**\n4️⃣ New Orleans Reapers — **9 pts**\n5️⃣ Pittsburgh Nocturnal — **8 pts**\n6️⃣ Montreal Red Dragons — **6 pts**\n7️⃣ Kansas City Kings — **6 pts**\n8️⃣ Omaha Bandits — **3 pts**",
       "images": [],
       "postedAt": 1797307322748,
-      "editedAt": 1797307391543
+      "editedAt": 1797307626571
     },
     {
       "id": "1582246284700688478",
