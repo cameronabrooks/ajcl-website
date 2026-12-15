@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797300992127,
+  "generatedAt": 1797302036317,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17013,6 +17013,15 @@
           "streak": 3
         },
         {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1170,
+          "wins": 20,
+          "losses": 12,
+          "winPct": 62.5,
+          "streak": 2
+        },
+        {
           "name": "Kuz",
           "rank": "Kyanite",
           "rating": 1168,
@@ -17029,15 +17038,6 @@
           "losses": 5,
           "winPct": 54.5,
           "streak": 3
-        },
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1135,
-          "wins": 19,
-          "losses": 12,
-          "winPct": 61.3,
-          "streak": 1
         },
         {
           "name": "Fen",
@@ -17085,6 +17085,24 @@
           "streak": 1
         },
         {
+          "name": "Dauntavious",
+          "rank": "Amethyst",
+          "rating": 1076,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "ArmadildoPlu",
+          "rank": "Amber",
+          "rating": 1076,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 2
+        },
+        {
           "name": "Nitsua",
           "rank": "Amethyst",
           "rating": 1075,
@@ -17112,15 +17130,6 @@
           "streak": 2
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1071,
-          "wins": 7,
-          "losses": 5,
-          "winPct": 58.3,
-          "streak": -1
-        },
-        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -17128,6 +17137,15 @@
           "losses": 2,
           "winPct": 50,
           "streak": 2
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1054,
+          "wins": 7,
+          "losses": 6,
+          "winPct": 53.8,
+          "streak": -2
         },
         {
           "name": "OGLee",
@@ -17211,15 +17229,6 @@
           "streak": 1
         },
         {
-          "name": "Dauntavious",
-          "rank": "Amethyst",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
           "name": "Matt",
           "rank": null,
           "rating": 1031,
@@ -17229,21 +17238,21 @@
           "streak": 1
         },
         {
-          "name": "ArmadildoPlu",
-          "rank": "Amber",
-          "rating": 1031,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Kyle",
           "rank": "Amber",
           "rating": 1024,
           "wins": 2,
           "losses": 3,
           "winPct": 40,
+          "streak": 1
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1022,
+          "wins": 9,
+          "losses": 7,
+          "winPct": 56.3,
           "streak": 1
         },
         {
@@ -17325,15 +17334,6 @@
           "wins": 1,
           "losses": 0,
           "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "AlwaysOnMyDick",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
           "streak": 0
         },
         {
@@ -17436,16 +17436,81 @@
           "streak": -2
         },
         {
-          "name": "Skittles",
+          "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 996,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
+          "rating": 998,
+          "wins": 3,
+          "losses": 6,
+          "winPct": 33.3,
           "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 58,
+          "winner": "A",
+          "at": 1797302033278,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 35,
+              "rating": 1170
+            },
+            {
+              "name": "Xerxes",
+              "delta": 40,
+              "rating": 1022
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 45,
+              "rating": 1076
+            },
+            {
+              "name": "Dauntavious",
+              "delta": 43,
+              "rating": 1076
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1054
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -18,
+              "rating": 998
+            },
+            {
+              "name": "Blades",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "Kosmos",
+              "delta": -17,
+              "rating": 983
+            }
+          ]
+        },
         {
           "number": 56,
           "winner": "A",
