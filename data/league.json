@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797296918197,
+  "generatedAt": 1797297048931,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -235,6 +235,7 @@
         "coaches": [],
         "players": [
           "BamBam",
+          "Dauntavious",
           "Freaky",
           "Venom"
         ],
@@ -247,10 +248,12 @@
         "ranks": {
           "Venom": "Amethyst",
           "BamBam": "Kyanite",
+          "Dauntavious": "Amethyst",
           "Freaky": "Amethyst"
         },
         "links": {
           "BamBam": "bambam",
+          "Dauntavious": "dauntavious",
           "Venom": "venom",
           "Freaky": "freaky"
         }
@@ -21014,6 +21017,13 @@
         "player"
       ]
     },
+    "9172fa4bdf7b4e22c7ed": {
+      "team": "ccc",
+      "name": "Dauntavious",
+      "roles": [
+        "player"
+      ]
+    },
     "ffd5ab606f8755b6e355": {
       "team": "ccc",
       "name": "Freaky",
@@ -24124,6 +24134,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "dauntavious",
+      "name": "Dauntavious",
+      "discordId": "189380380191752193",
+      "avatar": "https://cdn.discordapp.com/avatars/189380380191752193/7002c92dc4be3f0bf04b379c7dd320d8.png?size=128",
+      "team": "ccc",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
       "dropGm": true,
       "dropStaff": true
     },
@@ -31350,16 +31373,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "dauntavious",
-      "name": "Dauntavious",
-      "discordId": "189380380191752193",
-      "avatar": "https://cdn.discordapp.com/avatars/189380380191752193/7002c92dc4be3f0bf04b379c7dd320d8.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "kyle",
