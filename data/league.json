@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797304947715,
+  "generatedAt": 1797307305746,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12237,10 +12237,10 @@
   ],
   "powerRankings": {
     "Premier": {
-      "key": "week-2",
-      "label": "Week 2",
-      "week": 2,
-      "status": "closed",
+      "key": "week-3",
+      "label": "Week 3",
+      "week": 3,
+      "status": "open",
       "points": [
         8,
         7,
@@ -12251,47 +12251,47 @@
         2,
         1
       ],
-      "voters": 2,
-      "postedAt": 1796618301065,
+      "voters": 0,
+      "postedAt": 1797307289669,
       "teams": [
         {
           "team": "atl",
-          "points": 16,
-          "firsts": 2
-        },
-        {
-          "team": "hal",
-          "points": 14,
-          "firsts": 0
-        },
-        {
-          "team": "ccc",
-          "points": 12,
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "car",
-          "points": 10,
-          "firsts": 0
-        },
-        {
-          "team": "sfs",
-          "points": 7,
-          "firsts": 0
-        },
-        {
-          "team": "sln",
-          "points": 6,
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "syr",
-          "points": 4,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "sln",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "sfs",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "ccc",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 3,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "hal",
+          "points": 0,
           "firsts": 0
         }
       ],
@@ -12415,14 +12415,74 @@
               "firsts": 0
             }
           ]
+        },
+        {
+          "key": "week-3",
+          "label": "Week 3",
+          "week": 3,
+          "status": "open",
+          "points": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "voters": 0,
+          "postedAt": 1797307289669,
+          "teams": [
+            {
+              "team": "atl",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "car",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "syr",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "sln",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "sfs",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "ccc",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "tor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "hal",
+              "points": 0,
+              "firsts": 0
+            }
+          ]
         }
       ]
     },
     "Academy": {
-      "key": "week-2",
-      "label": "Week 2",
-      "week": 2,
-      "status": "closed",
+      "key": "week-3",
+      "label": "Week 3",
+      "week": 3,
+      "status": "open",
       "points": [
         8,
         7,
@@ -12433,47 +12493,47 @@
         2,
         1
       ],
-      "voters": 10,
-      "postedAt": 1796618314642,
+      "voters": 0,
+      "postedAt": 1797307294924,
       "teams": [
         {
           "team": "ros",
-          "points": 73,
-          "firsts": 4
-        },
-        {
-          "team": "lex",
-          "points": 64,
-          "firsts": 2
-        },
-        {
-          "team": "mrd",
-          "points": 56,
-          "firsts": 2
-        },
-        {
-          "team": "mis",
-          "points": 43,
+          "points": 0,
           "firsts": 0
         },
         {
-          "team": "kck",
-          "points": 34,
-          "firsts": 2
+          "team": "mrd",
+          "points": 0,
+          "firsts": 0
         },
         {
-          "team": "pit",
-          "points": 34,
+          "team": "lex",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "nor",
-          "points": 32,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "kck",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "pit",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "mis",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "omh",
-          "points": 24,
+          "points": 0,
           "firsts": 0
         }
       ],
@@ -12594,6 +12654,66 @@
             {
               "team": "omh",
               "points": 24,
+              "firsts": 0
+            }
+          ]
+        },
+        {
+          "key": "week-3",
+          "label": "Week 3",
+          "week": 3,
+          "status": "open",
+          "points": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "voters": 0,
+          "postedAt": 1797307294924,
+          "teams": [
+            {
+              "team": "ros",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "mrd",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "lex",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "nor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "kck",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "pit",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "mis",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "omh",
+              "points": 0,
               "firsts": 0
             }
           ]
