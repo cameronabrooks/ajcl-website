@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797351679984,
+  "generatedAt": 1797351804165,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -114,14 +114,14 @@
       "division": "Premier",
       "roster": {
         "gms": [],
-        "coaches": [
-          "Delusions"
-        ],
+        "coaches": [],
         "players": [
           "Loyal",
           "Nitsua"
         ],
-        "nonPlaying": [],
+        "nonPlaying": [
+          "Delusions"
+        ],
         "kd": {
           "Nitsua": "0.94",
           "Loyal": "0.94"
@@ -21130,6 +21130,14 @@
         "player"
       ]
     },
+    "cb9bd71b4a3db6ac4413": {
+      "team": "syr",
+      "name": "Delusions",
+      "roles": [
+        "pickban",
+        "nonPlaying"
+      ]
+    },
     "2157bbb040dac182dbb8": {
       "team": "syr",
       "name": "Nitsua",
@@ -21142,13 +21150,6 @@
       "name": "Loyal",
       "roles": [
         "player"
-      ]
-    },
-    "cb9bd71b4a3db6ac4413": {
-      "team": "syr",
-      "name": "Delusions",
-      "roles": [
-        "coach"
       ]
     },
     "fd50f20e29e80d8c3ee7": {
@@ -22864,7 +22865,7 @@
       "avatar": "https://cdn.discordapp.com/avatars/334912435729465346/bd373190d47602c243317fa86976b135.png?size=128",
       "team": "syr",
       "roles": [
-        "coach"
+        "nonPlaying"
       ],
       "gamertag": "Delusions",
       "gamertagSource": "name",
