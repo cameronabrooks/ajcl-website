@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797300835845,
+  "generatedAt": 1797300992127,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -85,7 +85,6 @@
         ],
         "coaches": [],
         "players": [
-          "007 Quay",
           "Lil'Ceezars",
           "Ny",
           "Zuko"
@@ -93,20 +92,17 @@
         "nonPlaying": [],
         "kd": {
           "Lil'Ceezars": "1.48",
-          "Ny": "0.86",
-          "007 Quay": "0.88"
+          "Ny": "0.86"
         },
         "ranks": {
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
-          "Zuko": "Amethyst",
-          "007 Quay": "Amber"
+          "Zuko": "Amethyst"
         },
         "links": {
           "Lil'Ceezars": "lil-ceezars",
           "Ny": "ny",
-          "Zuko": "zuko",
-          "007 Quay": "007-quay"
+          "Zuko": "zuko"
         }
       },
       "roleId": "1103093926061166653"
@@ -13704,7 +13700,7 @@
         },
         {
           "name": "M3",
-          "rank": "Amber",
+          "rank": "Ruby",
           "rating": 967,
           "wins": 0,
           "losses": 2,
@@ -20901,13 +20897,6 @@
         "player"
       ]
     },
-    "62d8fb2a2a45e5404fe2": {
-      "team": "car",
-      "name": "007 Quay",
-      "roles": [
-        "player"
-      ]
-    },
     "56c8e1ef5dfbfd83acb8": {
       "team": "syr",
       "name": "butchiehof",
@@ -22312,146 +22301,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "007-quay",
-      "name": "007 Quay",
-      "discordId": "370917192738537472",
-      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
-      "team": "car",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Quaza",
-      "gamertagSource": "linked",
-      "kd": "0.88",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.88",
-            "kpm": "15.8",
-            "maps": 8,
-            "modes": {
-              "HP": {
-                "kd": "0.76",
-                "kpm": "15.8",
-                "maps": 4,
-                "wins": 2,
-                "winPct": "50%",
-                "dmg": 2040,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "56s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.60",
-                "kpm": "3.0",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 543,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.5"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 1
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.12",
-                "kpm": "28.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 3206,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 30
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CAR",
-              "kd": "0.88",
-              "kpm": "15.8",
-              "maps": 8,
-              "modes": {
-                "HP": {
-                  "kd": "0.76",
-                  "kpm": "15.8",
-                  "maps": 4,
-                  "wins": 2,
-                  "winPct": "50%",
-                  "dmg": 2040,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "56s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.60",
-                  "kpm": "3.0",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 543,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.5"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 1
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.12",
-                  "kpm": "28.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 3206,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 30
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -32340,7 +32189,7 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amber",
+      "rank": "Ruby",
       "gamertag": "M3",
       "gamertagSource": "name",
       "games": [
@@ -32796,6 +32645,143 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
+    },
+    {
+      "slug": "007-quay",
+      "name": "007 Quay",
+      "discordId": "370917192738537472",
+      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber",
+      "gamertag": "Quaza",
+      "gamertagSource": "linked",
+      "kd": "0.88",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.88",
+            "kpm": "15.8",
+            "maps": 8,
+            "modes": {
+              "HP": {
+                "kd": "0.76",
+                "kpm": "15.8",
+                "maps": 4,
+                "wins": 2,
+                "winPct": "50%",
+                "dmg": 2040,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "56s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.60",
+                "kpm": "3.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 543,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.5"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 1
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.12",
+                "kpm": "28.5",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 3206,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 30
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR",
+              "kd": "0.88",
+              "kpm": "15.8",
+              "maps": 8,
+              "modes": {
+                "HP": {
+                  "kd": "0.76",
+                  "kpm": "15.8",
+                  "maps": 4,
+                  "wins": 2,
+                  "winPct": "50%",
+                  "dmg": 2040,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "56s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.60",
+                  "kpm": "3.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 543,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.5"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 1
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.12",
+                  "kpm": "28.5",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 3206,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 30
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "kripticshotz",
