@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797359303196,
+  "generatedAt": 1797359326057,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -640,7 +640,15 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [],
+  "rosterMoves": [
+    {
+      "id": "mxp1boja57lb",
+      "type": "offer",
+      "team": "omh",
+      "player": "butchiehof",
+      "playerHash": "56c8e1ef5dfbfd83acb8"
+    }
+  ],
   "esubs": [
     {
       "id": "1581831519134294087",
