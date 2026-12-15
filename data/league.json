@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797302036317,
+  "generatedAt": 1797302540907,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -194,7 +194,6 @@
         "coaches": [],
         "players": [
           "ilikefeet",
-          "Lakas",
           "MoonerTheAlcoholic",
           "vis"
         ],
@@ -207,14 +206,12 @@
         "ranks": {
           "MoonerTheAlcoholic": "Amethyst",
           "vis": "Amethyst",
-          "ilikefeet": "Amethyst",
-          "Lakas": "Amethyst"
+          "ilikefeet": "Amethyst"
         },
         "links": {
           "MoonerTheAlcoholic": "moonerthealcoholic",
           "vis": "vis",
-          "ilikefeet": "ilikefeet",
-          "Lakas": "lakas"
+          "ilikefeet": "ilikefeet"
         }
       },
       "roleId": "1103093874668339222"
@@ -21051,13 +21048,6 @@
         "player"
       ]
     },
-    "b185e31c44d952e14490": {
-      "team": "sfs",
-      "name": "Lakas",
-      "roles": [
-        "player"
-      ]
-    },
     "94f75c6749a0e0519d21": {
       "team": "ccc",
       "name": "Venom",
@@ -23840,43 +23830,6 @@
               "kd": "0.92",
               "kpm": "19.6",
               "maps": 10,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "lakas",
-      "name": "Lakas",
-      "discordId": "496946191758786561",
-      "avatar": "https://cdn.discordapp.com/avatars/496946191758786561/82413f3c48ff268d047d5f63fbef7a5f.png?size=128",
-      "team": "sfs",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Lakas",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.14",
-            "kpm": "20.1",
-            "maps": 33,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "STS",
-              "kd": "1.14",
-              "kpm": "20.1",
-              "maps": 33,
               "modes": {}
             }
           ]
@@ -32696,6 +32649,40 @@
                   ]
                 }
               }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lakas",
+      "name": "Lakas",
+      "discordId": "496946191758786561",
+      "avatar": "https://cdn.discordapp.com/avatars/496946191758786561/82413f3c48ff268d047d5f63fbef7a5f.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "Lakas",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.14",
+            "kpm": "20.1",
+            "maps": 33,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "STS",
+              "kd": "1.14",
+              "kpm": "20.1",
+              "maps": 33,
+              "modes": {}
             }
           ]
         }
