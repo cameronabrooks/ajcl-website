@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797364190919,
+  "generatedAt": 1797372127503,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17400,8 +17400,8 @@
           "streak": -1
         },
         {
-          "name": "Death_Curry",
-          "rank": null,
+          "name": "kumar2147",
+          "rank": "Ruby",
           "rating": 1019,
           "wins": 2,
           "losses": 3,
@@ -17687,7 +17687,7 @@
               "rating": 1036
             },
             {
-              "name": "Death_Curry",
+              "name": "kumar2147",
               "delta": 36,
               "rating": 1019
             }
@@ -17752,7 +17752,7 @@
               "rating": 985
             },
             {
-              "name": "Death_Curry",
+              "name": "kumar2147",
               "delta": -16,
               "rating": 983
             }
@@ -17812,7 +17812,7 @@
               "rating": 1487
             },
             {
-              "name": "Death_Curry",
+              "name": "kumar2147",
               "delta": -19,
               "rating": 999
             },
@@ -18137,7 +18137,7 @@
               "rating": 1089
             },
             {
-              "name": "Death_Curry",
+              "name": "kumar2147",
               "delta": -20,
               "rating": 1018
             },
@@ -18445,7 +18445,7 @@
               "rating": 1035
             },
             {
-              "name": "Death_Curry",
+              "name": "kumar2147",
               "delta": 38,
               "rating": 1038
             }
@@ -20584,7 +20584,6 @@
     "Crazed",
     "Crouse",
     "Daddy Dash",
-    "Death_Curry",
     "Dexter",
     "Dirt",
     "dirtygoose_",
@@ -20689,6 +20688,7 @@
     "Krypto",
     "Ksick",
     "Kugo",
+    "kumar2147",
     "Kuuuji",
     "Kuz",
     "Kyanite Kosm",
@@ -31907,6 +31907,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Kyanite"
+    },
+    {
+      "slug": "kumar2147",
+      "name": "kumar2147",
+      "discordId": "872679998794899518",
+      "avatar": "https://cdn.discordapp.com/avatars/872679998794899518/799ddb3062c312217a586219dfe3354f.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "revert",
