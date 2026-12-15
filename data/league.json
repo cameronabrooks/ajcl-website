@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797295663331,
+  "generatedAt": 1797295820052,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -621,9 +621,7 @@
         "gms": [
           "SlayFS"
         ],
-        "coaches": [
-          "Kyle"
-        ],
+        "coaches": [],
         "players": [
           "Reaper",
           "Skittles",
@@ -647,8 +645,7 @@
           "Skittles": "skittles",
           "Tac Reaper": "tac-reaper",
           "Reaper": "reaper",
-          "SlayFS": "slayfs",
-          "Kyle": "kyle"
+          "SlayFS": "slayfs"
         }
       },
       "roleId": "1103094404593491988"
@@ -17240,7 +17237,7 @@
         },
         {
           "name": "Kyle",
-          "rank": null,
+          "rank": "Amber",
           "rating": 1024,
           "wins": 2,
           "losses": 3,
@@ -21337,13 +21334,6 @@
       "name": "Reaper",
       "roles": [
         "player"
-      ]
-    },
-    "c75b4f238733d43d8380": {
-      "team": "omh",
-      "name": "Kyle",
-      "roles": [
-        "coach"
       ]
     }
   },
@@ -30843,18 +30833,6 @@
       "dropStaff": true
     },
     {
-      "slug": "kyle",
-      "name": "Kyle",
-      "discordId": "1373181920225263626",
-      "avatar": "https://cdn.discordapp.com/avatars/1373181920225263626/b83c65162be9807dff57d2e747ed31d5.png?size=128",
-      "team": "omh",
-      "roles": [
-        "coach"
-      ],
-      "dropGm": false,
-      "dropStaff": false
-    },
-    {
       "slug": "esca",
       "name": "Esca",
       "discordId": "536403923557285898",
@@ -31406,6 +31384,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
+    },
+    {
+      "slug": "kyle",
+      "name": "Kyle",
+      "discordId": "1373181920225263626",
+      "avatar": "https://cdn.discordapp.com/avatars/1373181920225263626/b83c65162be9807dff57d2e747ed31d5.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber"
     },
     {
       "slug": "noah",
