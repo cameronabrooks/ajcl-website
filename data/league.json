@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797326606178,
+  "generatedAt": 1797339255203,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12251,47 +12251,47 @@
         2,
         1
       ],
-      "voters": 2,
+      "voters": 3,
       "postedAt": 1797307312555,
       "teams": [
         {
-          "team": "sfs",
-          "points": 11,
+          "team": "atl",
+          "points": 18,
+          "firsts": 2
+        },
+        {
+          "team": "car",
+          "points": 16,
+          "firsts": 0
+        },
+        {
+          "team": "hal",
+          "points": 16,
+          "firsts": 0
+        },
+        {
+          "team": "sln",
+          "points": 15,
+          "firsts": 1
+        },
+        {
+          "team": "syr",
+          "points": 13,
           "firsts": 0
         },
         {
           "team": "ccc",
-          "points": 11,
+          "points": 13,
           "firsts": 0
         },
         {
-          "team": "atl",
-          "points": 10,
-          "firsts": 1
-        },
-        {
-          "team": "sln",
-          "points": 10,
-          "firsts": 1
-        },
-        {
-          "team": "hal",
-          "points": 10,
-          "firsts": 0
-        },
-        {
-          "team": "car",
-          "points": 9,
-          "firsts": 0
-        },
-        {
-          "team": "syr",
-          "points": 9,
+          "team": "sfs",
+          "points": 12,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 2,
+          "points": 5,
           "firsts": 0
         }
       ],
@@ -12431,47 +12431,47 @@
             2,
             1
           ],
-          "voters": 2,
+          "voters": 3,
           "postedAt": 1797307312555,
           "teams": [
             {
-              "team": "sfs",
-              "points": 11,
+              "team": "atl",
+              "points": 18,
+              "firsts": 2
+            },
+            {
+              "team": "car",
+              "points": 16,
+              "firsts": 0
+            },
+            {
+              "team": "hal",
+              "points": 16,
+              "firsts": 0
+            },
+            {
+              "team": "sln",
+              "points": 15,
+              "firsts": 1
+            },
+            {
+              "team": "syr",
+              "points": 13,
               "firsts": 0
             },
             {
               "team": "ccc",
-              "points": 11,
+              "points": 13,
               "firsts": 0
             },
             {
-              "team": "atl",
-              "points": 10,
-              "firsts": 1
-            },
-            {
-              "team": "sln",
-              "points": 10,
-              "firsts": 1
-            },
-            {
-              "team": "hal",
-              "points": 10,
-              "firsts": 0
-            },
-            {
-              "team": "car",
-              "points": 9,
-              "firsts": 0
-            },
-            {
-              "team": "syr",
-              "points": 9,
+              "team": "sfs",
+              "points": 12,
               "firsts": 0
             },
             {
               "team": "tor",
-              "points": 2,
+              "points": 5,
               "firsts": 0
             }
           ]
@@ -20890,10 +20890,10 @@
     {
       "id": "1582246284700688478",
       "title": "🏆 Premier Power Rankings",
-      "text": "@everyone\n\n🥇 Calgary Cobra Chickens — **11 pts**\n🥈 Santa Fe Scorpions — **11 pts**\n🥉 St. Louis Night Stalkers — **10 pts**\n4️⃣ Halifax Ospreys — **10 pts**\n5️⃣ Atlanta Firebirds — **10 pts**\n6️⃣ Syracuse Armadillos — **9 pts**\n7️⃣ Carolina Carnage — **9 pts**\n8️⃣ Toronto Blue Dragons — **2 pts**",
+      "text": "@everyone\n\n🥇 Atlanta Firebirds — **18 pts**\n🥈 Halifax Ospreys — **16 pts**\n🥉 Carolina Carnage — **16 pts**\n4️⃣ St. Louis Night Stalkers — **15 pts**\n5️⃣ Calgary Cobra Chickens — **13 pts**\n6️⃣ Syracuse Armadillos — **13 pts**\n7️⃣ Santa Fe Scorpions — **12 pts**\n8️⃣ Toronto Blue Dragons — **5 pts**",
       "images": [],
       "postedAt": 1797307310987,
-      "editedAt": 1797307646591
+      "editedAt": 1797339241936
     },
     {
       "id": "1582218239034007753",
