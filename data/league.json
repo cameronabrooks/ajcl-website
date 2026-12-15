@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797296668123,
+  "generatedAt": 1797296918197,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -235,7 +235,6 @@
         "coaches": [],
         "players": [
           "BamBam",
-          "Crazed",
           "Freaky",
           "Venom"
         ],
@@ -248,13 +247,11 @@
         "ranks": {
           "Venom": "Amethyst",
           "BamBam": "Kyanite",
-          "Crazed": "Amethyst",
           "Freaky": "Amethyst"
         },
         "links": {
           "BamBam": "bambam",
           "Venom": "venom",
-          "Crazed": "crazed",
           "Freaky": "freaky"
         }
       },
@@ -21017,13 +21014,6 @@
         "player"
       ]
     },
-    "54bf4a99ce7b4e726eb6": {
-      "team": "ccc",
-      "name": "Crazed",
-      "roles": [
-        "player"
-      ]
-    },
     "ffd5ab606f8755b6e355": {
       "team": "ccc",
       "name": "Freaky",
@@ -24296,43 +24286,6 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "crazed",
-      "name": "Crazed",
-      "discordId": "348199709879304193",
-      "avatar": "https://cdn.discordapp.com/avatars/348199709879304193/a2f15fd7eb22d585b94480907272bdae.png?size=128",
-      "team": "ccc",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Crazed",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.02",
-            "kpm": "20.6",
-            "maps": 20,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "KNX",
-              "kd": "1.02",
-              "kpm": "20.6",
-              "maps": 20,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -33478,6 +33431,38 @@
               "team": "ATL",
               "kd": "0.88",
               "kpm": "17.2",
+              "maps": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "crazed",
+      "name": "Crazed",
+      "team": null,
+      "former": true,
+      "lastTeam": "KNX",
+      "roles": [],
+      "gamertag": "Crazed",
+      "aliases": [
+        "Crazed"
+      ],
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.02",
+            "kpm": "20.6",
+            "maps": 20
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "1.02",
+              "kpm": "20.6",
               "maps": 20
             }
           ]
