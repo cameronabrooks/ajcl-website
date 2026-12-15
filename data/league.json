@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797295820052,
+  "generatedAt": 1797296012772,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -160,6 +160,7 @@
         "coaches": [],
         "players": [
           "KJ",
+          "Lowtweaker",
           "Lux",
           "Spyder"
         ],
@@ -172,12 +173,14 @@
         "ranks": {
           "Lux": "Kyanite",
           "Spyder": "Amethyst",
-          "KJ": "Amethyst"
+          "KJ": "Amethyst",
+          "Lowtweaker": "Amethyst"
         },
         "links": {
           "Lux": "lux",
           "Spyder": "spyder",
           "KJ": "kj",
+          "Lowtweaker": "lowtweaker",
           "K1lla": "k1lla"
         }
       },
@@ -20961,6 +20964,13 @@
         "player"
       ]
     },
+    "4efdfbc50c05e8add829": {
+      "team": "sln",
+      "name": "Lowtweaker",
+      "roles": [
+        "player"
+      ]
+    },
     "e0a63810ce200ce74ee6": {
       "team": "sfs",
       "name": "MoonerTheAlcoholic",
@@ -23394,6 +23404,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "lowtweaker",
+      "name": "Lowtweaker",
+      "discordId": "269169388010078208",
+      "avatar": "https://cdn.discordapp.com/avatars/269169388010078208/3e9688d9b6404c1c3219c096d8302a51.png?size=128",
+      "team": "sln",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
       "dropGm": true,
       "dropStaff": true
     },
@@ -32930,16 +32953,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "lowtweaker",
-      "name": "Lowtweaker",
-      "discordId": "269169388010078208",
-      "avatar": "https://cdn.discordapp.com/avatars/269169388010078208/3e9688d9b6404c1c3219c096d8302a51.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "actionix",
