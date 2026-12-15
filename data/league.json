@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797304754314,
+  "generatedAt": 1797304947715,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -193,6 +193,7 @@
         ],
         "coaches": [],
         "players": [
+          "Fen",
           "ilikefeet",
           "MoonerTheAlcoholic",
           "vis"
@@ -205,11 +206,13 @@
         },
         "ranks": {
           "MoonerTheAlcoholic": "Amethyst",
+          "Fen": "Kyanite",
           "vis": "Amethyst",
           "ilikefeet": "Amethyst"
         },
         "links": {
           "MoonerTheAlcoholic": "moonerthealcoholic",
+          "Fen": "fen",
           "vis": "vis",
           "ilikefeet": "ilikefeet"
         }
@@ -647,15 +650,7 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [
-    {
-      "id": "mxo4u14msmjo",
-      "type": "offer",
-      "team": "sfs",
-      "player": "Fen",
-      "playerHash": "8ccb12b45a7c32fc142c"
-    }
-  ],
+  "rosterMoves": [],
   "esubs": [
     {
       "id": "1581831519134294087",
@@ -21058,6 +21053,13 @@
         "gm"
       ]
     },
+    "8ccb12b45a7c32fc142c": {
+      "team": "sfs",
+      "name": "Fen",
+      "roles": [
+        "player"
+      ]
+    },
     "3b09accb39af5a511f14": {
       "team": "sfs",
       "name": "vis",
@@ -23531,6 +23533,19 @@
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "fen",
+      "name": "Fen",
+      "discordId": "967383953092796479",
+      "avatar": "https://cdn.discordapp.com/avatars/967383953092796479/f893b01ed8378f45836e3eca8afbc44b.png?size=128",
+      "team": "sfs",
+      "roles": [
+        "player"
+      ],
+      "rank": "Kyanite",
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -31463,16 +31478,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
-    },
-    {
-      "slug": "fen",
-      "name": "Fen",
-      "discordId": "967383953092796479",
-      "avatar": "https://cdn.discordapp.com/avatars/967383953092796479/f893b01ed8378f45836e3eca8afbc44b.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Kyanite"
     },
     {
       "slug": "inferno",
