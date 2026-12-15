@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797296504578,
+  "generatedAt": 1797296668123,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -32039,6 +32039,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "dexter",
+      "name": "Dexter",
+      "discordId": "593519004459728896",
+      "avatar": "https://cdn.discordapp.com/avatars/593519004459728896/37902c90d76f1c72783551b503369c20.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Kyanite"
     },
     {
       "slug": "revert",
