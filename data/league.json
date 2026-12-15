@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797372127503,
+  "generatedAt": 1797372226251,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17400,7 +17400,7 @@
           "streak": -1
         },
         {
-          "name": "kumar2147",
+          "name": "Death Curry",
           "rank": "Ruby",
           "rating": 1019,
           "wins": 2,
@@ -17687,7 +17687,7 @@
               "rating": 1036
             },
             {
-              "name": "kumar2147",
+              "name": "Death Curry",
               "delta": 36,
               "rating": 1019
             }
@@ -17752,7 +17752,7 @@
               "rating": 985
             },
             {
-              "name": "kumar2147",
+              "name": "Death Curry",
               "delta": -16,
               "rating": 983
             }
@@ -17812,7 +17812,7 @@
               "rating": 1487
             },
             {
-              "name": "kumar2147",
+              "name": "Death Curry",
               "delta": -19,
               "rating": 999
             },
@@ -18137,7 +18137,7 @@
               "rating": 1089
             },
             {
-              "name": "kumar2147",
+              "name": "Death Curry",
               "delta": -20,
               "rating": 1018
             },
@@ -18445,7 +18445,7 @@
               "rating": 1035
             },
             {
-              "name": "kumar2147",
+              "name": "Death Curry",
               "delta": 38,
               "rating": 1038
             }
@@ -20584,6 +20584,7 @@
     "Crazed",
     "Crouse",
     "Daddy Dash",
+    "Death Curry",
     "Dexter",
     "Dirt",
     "dirtygoose_",
@@ -20688,7 +20689,6 @@
     "Krypto",
     "Ksick",
     "Kugo",
-    "kumar2147",
     "Kuuuji",
     "Kuz",
     "Kyanite Kosm",
@@ -31909,8 +31909,8 @@
       "rank": "Kyanite"
     },
     {
-      "slug": "kumar2147",
-      "name": "kumar2147",
+      "slug": "death-curry",
+      "name": "Death Curry",
       "discordId": "872679998794899518",
       "avatar": "https://cdn.discordapp.com/avatars/872679998794899518/799ddb3062c312217a586219dfe3354f.png?size=128",
       "team": null,
