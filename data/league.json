@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797307305746,
+  "generatedAt": 1797307323777,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12252,7 +12252,7 @@
         1
       ],
       "voters": 0,
-      "postedAt": 1797307289669,
+      "postedAt": 1797307312555,
       "teams": [
         {
           "team": "atl",
@@ -12432,7 +12432,7 @@
             1
           ],
           "voters": 0,
-          "postedAt": 1797307289669,
+          "postedAt": 1797307312555,
           "teams": [
             {
               "team": "atl",
@@ -20842,6 +20842,14 @@
   ],
   "announcements": [
     {
+      "id": "1582246284700688478",
+      "title": "🏆 Premier Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1797307310987,
+      "editedAt": null
+    },
+    {
       "id": "1582218239034007753",
       "title": null,
       "text": "A lot of you have been waiting eagerly to see the re-ranks, so here are the re-ranks we decided.\n\n253 down to <:Amber:1309734021219094629> \nQuaza down to <:Amber:1309734021219094629> \nMercy down to <:Season3AJCLTeamNames34:1162993467291615315> \nMooner down to <:Amethyst:1309733632205651969> \nButchie down to <:Amber:1309734021219094629> \nNistua down to <:Amethyst:1309733632205651969> \n\n@everyone",
@@ -21031,14 +21039,6 @@
       "text": "@everyone #applications-and-szn-registration\nHey all! Season X registration is now OPEN! The link to the channel is above.\n\nOnce you get to the channel click on the dropdown and select \"Season Registration\". After you click on that you will receive a dm from the bot and just answer the questions. Once all the questions are answered you will will get one last dm from the bot saying you were registered and you will receive the registered role in the server. \n\nWe cannot wait to see what MW4 has in store for us!\n\nThanks\n-AJCL Staff",
       "images": [],
       "postedAt": 1792957585715,
-      "editedAt": null
-    },
-    {
-      "id": "1544105014887186593",
-      "title": null,
-      "text": "@everyone\nThe playoffs for the mini szn will be Sept. 3-6\nWR1 starts Thursday 8est\nWR2 and LR1 starts Friday 8est\nWF and LR2 up to LF starts Saturday 7est\nGF starts 8est Sunday and will be a BO7\nWR1 match ups will be posted shortly",
-      "images": [],
-      "postedAt": 1788213723633,
       "editedAt": null
     }
   ],
