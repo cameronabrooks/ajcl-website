@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797307986006,
+  "generatedAt": 1797308704465,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17129,11 +17129,11 @@
         {
           "name": "ZaaZaa",
           "rank": "Amethyst",
-          "rating": 1241,
+          "rating": 1222,
           "wins": 17,
-          "losses": 11,
-          "winPct": 60.7,
-          "streak": 3
+          "losses": 12,
+          "winPct": 58.6,
+          "streak": -1
         },
         {
           "name": "Inspire",
@@ -17172,6 +17172,15 @@
           "streak": 3
         },
         {
+          "name": "Nitsua",
+          "rank": "Amethyst",
+          "rating": 1105,
+          "wins": 6,
+          "losses": 2,
+          "winPct": 75,
+          "streak": 1
+        },
+        {
           "name": "StrokelySellsSR",
           "rank": "Amethyst",
           "rating": 1088,
@@ -17188,6 +17197,15 @@
           "losses": 2,
           "winPct": 66.7,
           "streak": -1
+        },
+        {
+          "name": "Sac",
+          "rank": "Ruby",
+          "rating": 1084,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
         },
         {
           "name": "Iamenemyy",
@@ -17215,15 +17233,6 @@
           "losses": 3,
           "winPct": 57.1,
           "streak": 2
-        },
-        {
-          "name": "Nitsua",
-          "rank": "Amethyst",
-          "rating": 1075,
-          "wins": 5,
-          "losses": 2,
-          "winPct": 71.4,
-          "streak": -1
         },
         {
           "name": "Avecti",
@@ -17307,15 +17316,6 @@
           "streak": 1
         },
         {
-          "name": "Sac",
-          "rank": "Ruby",
-          "rating": 1040,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
           "name": "Kib",
           "rank": "Amber",
           "rating": 1038,
@@ -17394,6 +17394,24 @@
           "wins": 5,
           "losses": 6,
           "winPct": 45.5,
+          "streak": 1
+        },
+        {
+          "name": "Blades",
+          "rank": "Kyanite",
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "TRASHPANDA",
+          "rank": null,
+          "rating": 1020,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
           "streak": 1
         },
         {
@@ -17548,27 +17566,74 @@
           "losses": 2,
           "winPct": 50,
           "streak": 0
-        },
-        {
-          "name": "Former member",
-          "rank": null,
-          "rating": 1016,
-          "wins": 4,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Trav",
-          "rank": "Amber",
-          "rating": 1003,
-          "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": 2
         }
       ],
       "results": [
+        {
+          "number": 60,
+          "winner": "A",
+          "at": 1797308693612,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Blades",
+              "delta": 37,
+              "rating": 1020
+            },
+            {
+              "name": "Nitsua",
+              "delta": 30,
+              "rating": 1105
+            },
+            {
+              "name": "Sac",
+              "delta": 45,
+              "rating": 1084
+            },
+            {
+              "name": "TRASHPANDA",
+              "delta": 36,
+              "rating": 1020
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -19,
+              "rating": 1222
+            },
+            {
+              "name": "GA Commish",
+              "delta": -19,
+              "rating": 959
+            },
+            {
+              "name": "Trav",
+              "delta": -18,
+              "rating": 985
+            },
+            {
+              "name": "Death_Curry",
+              "delta": -16,
+              "rating": 983
+            }
+          ]
+        },
         {
           "number": 59,
           "winner": "A",
@@ -20412,58 +20477,6 @@
             {
               "name": "Pizz",
               "delta": -14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "A",
-          "at": 1793056971854,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Former member",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Sir Divi",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Former member",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Kyle",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Pizz",
-              "delta": -16,
               "rating": null
             }
           ]
