@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797395754440,
+  "generatedAt": 1797396235874,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11897,19 +11897,26 @@
         "teamA": "pit",
         "teamB": "kck",
         "inProgress": true,
-        "actions": [],
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "pit",
+            "slot": null,
+            "map": "Reactor U92"
+          }
+        ],
         "next": {
-          "team": "pit",
+          "team": "kck",
           "action": "ban",
           "mode": "hardpoint",
-          "desc": "Team A bans one Hardpoint map",
-          "step": 1,
+          "desc": "Team B bans one Hardpoint map",
+          "step": 2,
           "steps": 10,
           "available": [
             "Lotus",
             "Lithium",
             "Munition",
-            "Reactor U92",
             "Rooftops",
             "Sentry"
           ]
