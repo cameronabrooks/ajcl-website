@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797461440922,
+  "generatedAt": 1797461721921,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -648,15 +648,7 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [
-    {
-      "id": "mxqojxfvm36r",
-      "type": "offer",
-      "team": "syr",
-      "player": "StrokelySellsSR",
-      "playerHash": "0717a300f6a9d92dfc0a"
-    }
-  ],
+  "rosterMoves": [],
   "esubs": [
     {
       "id": "1581831519134294087",
