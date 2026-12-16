@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797433702939,
+  "generatedAt": 1797435714739,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11852,11 +11852,29 @@
         "status": "confirmed",
         "deadline": 1797483599000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
-      "pbSides": {
-        "home": "ros",
-        "away": "omh"
+      "picksBans": {
+        "teamA": "ros",
+        "teamB": "omh",
+        "inProgress": true,
+        "actions": [],
+        "next": {
+          "team": "ros",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Academy::1103093877633712198-1103094404593491988"
     },
