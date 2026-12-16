@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797390018541,
+  "generatedAt": 1797392954266,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -579,7 +579,6 @@
         "coaches": [],
         "players": [
           "Death Curry",
-          "GA Commish",
           "ImAkaii",
           "Kentucky"
         ],
@@ -587,20 +586,17 @@
         "kd": {
           "shooter": "0.44",
           "Kentucky": "0.98",
-          "ImAkaii": "1.58",
-          "GA Commish": "0.99"
+          "ImAkaii": "1.58"
         },
         "ranks": {
           "Death Curry": "Ruby",
           "Kentucky": "Ruby",
-          "ImAkaii": "Amber",
-          "GA Commish": "Amber"
+          "ImAkaii": "Amber"
         },
         "links": {
           "Death Curry": "death-curry",
           "Kentucky": "kentucky",
           "ImAkaii": "imakaii",
-          "GA Commish": "ga-commish",
           "shooter": "shooter"
         }
       },
@@ -21710,13 +21706,6 @@
         "player"
       ]
     },
-    "b1bdf118360ab3670cd5": {
-      "team": "mis",
-      "name": "GA Commish",
-      "roles": [
-        "player"
-      ]
-    },
     "dd16af1b1141a43c70d7": {
       "team": "omh",
       "name": "SlayFS",
@@ -29943,166 +29932,6 @@
       "dropStaff": true
     },
     {
-      "slug": "ga-commish",
-      "name": "GA Commish",
-      "discordId": "396870132460290068",
-      "avatar": "https://cdn.discordapp.com/avatars/396870132460290068/1163b9677f47ab2f5d1bfbd6567172be.png?size=128",
-      "team": "mis",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "GA Commish",
-      "gamertagSource": "name",
-      "kd": "0.99",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.99",
-            "kpm": "21.0",
-            "maps": 7,
-            "modes": {
-              "HP": {
-                "kd": "1.11",
-                "kpm": "27.7",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 3040,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "89s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.38",
-                "kpm": "3.0",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 670,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.5"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.02",
-                "kpm": "29.0",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 3271,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 96
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "MIS",
-              "kd": "0.99",
-              "kpm": "21.0",
-              "maps": 7,
-              "modes": {
-                "HP": {
-                  "kd": "1.11",
-                  "kpm": "27.7",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 3040,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "89s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.38",
-                  "kpm": "3.0",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 670,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.5"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.02",
-                  "kpm": "29.0",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 3271,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 96
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.80",
-            "kpm": "12.3",
-            "maps": 3,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "KNX",
-              "kd": "0.80",
-              "kpm": "12.3",
-              "maps": 3,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "shooter",
       "name": "shooter",
       "discordId": "902157908580634645",
@@ -33271,6 +33100,163 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
+    },
+    {
+      "slug": "ga-commish",
+      "name": "GA Commish",
+      "discordId": "396870132460290068",
+      "avatar": "https://cdn.discordapp.com/avatars/396870132460290068/1163b9677f47ab2f5d1bfbd6567172be.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber",
+      "gamertag": "GA Commish",
+      "gamertagSource": "name",
+      "kd": "0.99",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.99",
+            "kpm": "21.0",
+            "maps": 7,
+            "modes": {
+              "HP": {
+                "kd": "1.11",
+                "kpm": "27.7",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 3040,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "89s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.38",
+                "kpm": "3.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 670,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.5"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.02",
+                "kpm": "29.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 3271,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 96
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "MIS",
+              "kd": "0.99",
+              "kpm": "21.0",
+              "maps": 7,
+              "modes": {
+                "HP": {
+                  "kd": "1.11",
+                  "kpm": "27.7",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 3040,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "89s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.38",
+                  "kpm": "3.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 670,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.5"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.02",
+                  "kpm": "29.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 3271,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 96
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.80",
+            "kpm": "12.3",
+            "maps": 3,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "KNX",
+              "kd": "0.80",
+              "kpm": "12.3",
+              "maps": 3,
+              "modes": {}
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "gmanbtw",
