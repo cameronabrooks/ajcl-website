@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797383465718,
+  "generatedAt": 1797383727339,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -580,8 +580,7 @@
         "players": [
           "GA Commish",
           "ImAkaii",
-          "Kentucky",
-          "shooter"
+          "Kentucky"
         ],
         "nonPlaying": [],
         "kd": {
@@ -591,7 +590,6 @@
           "GA Commish": "0.99"
         },
         "ranks": {
-          "shooter": "Ruby",
           "Kentucky": "Ruby",
           "ImAkaii": "Amber",
           "GA Commish": "Amber"
@@ -13748,7 +13746,7 @@
         },
         {
           "name": "shooter",
-          "rank": "Ruby",
+          "rank": null,
           "rating": 998,
           "wins": 2,
           "losses": 1,
@@ -21519,20 +21517,11 @@
         "player"
       ]
     },
-    "b1bdf118360ab3670cd5": {
-      "team": "mis",
-      "name": "GA Commish",
-      "roles": [
-        "pickban",
-        "player"
-      ]
-    },
     "42aa69d5aa2d0882d849": {
       "team": "mis",
       "name": "shooter",
       "roles": [
         "pickban",
-        "player",
         "gm"
       ]
     },
@@ -21546,6 +21535,13 @@
     "d917fafee7d5e1d39edf": {
       "team": "mis",
       "name": "ImAkaii",
+      "roles": [
+        "player"
+      ]
+    },
+    "b1bdf118360ab3670cd5": {
+      "team": "mis",
+      "name": "GA Commish",
       "roles": [
         "player"
       ]
@@ -29919,7 +29915,7 @@
           ]
         }
       ],
-      "dropGm": false,
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -29929,10 +29925,8 @@
       "avatar": "https://cdn.discordapp.com/avatars/902157908580634645/1069e86e71bf65085b75b6d5a4ae2387.png?size=128",
       "team": "mis",
       "roles": [
-        "player",
         "gm"
       ],
-      "rank": "Ruby",
       "gamertag": "shooter",
       "gamertagSource": "name",
       "kd": "0.44",
@@ -30061,7 +30055,7 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
+      "dropStaff": false
     },
     {
       "slug": "slayfs",
