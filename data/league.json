@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797463576195,
+  "generatedAt": 1797463596975,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17714,7 +17714,7 @@
         },
         {
           "name": "007 Quay",
-          "rank": null,
+          "rank": "Amethyst",
           "rating": 1017,
           "wins": 1,
           "losses": 0,
@@ -32861,6 +32861,7 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
+      "rank": "Amethyst",
       "gamertag": "Quaza",
       "gamertagSource": "linked",
       "kd": "0.88",
