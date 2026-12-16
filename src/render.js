@@ -2029,9 +2029,7 @@ function eightsStaffTools(league) {
 function eightsPage(league, c) {
   const queues = league.queues; // undefined in the static build until the live feed loads
   const queueCard = q => {
-    const m = q.match;
     const pct = Math.min(100, Math.round((q.count / (q.size || 8)) * 100));
-    const team = (label, list) => `<div class="q-team"><h5>${label}</h5><ul>${list.map(n => `<li>${esc(n)}</li>`).join('') || '<li class="muted">Picking…</li>'}</ul></div>`;
     return `<article class="panel queue-card">
       <div class="q-head">
         <h3>${esc(q.name)}${/\b8s\b/i.test(q.name) ? '' : ' 8s'}</h3>
@@ -2039,19 +2037,30 @@ function eightsPage(league, c) {
       </div>
       <div class="q-bar"><span style="width:${pct}%"></span></div>
       <div class="q-players">${q.players.map(n => `<span class="map-chip">${esc(n)}</span>`).join('') || '<span class="muted">Queue is empty — join in the AJCL Discord.</span>'}</div>
+      ${q.match ? `<a class="q-lb-link" href="#match-${esc(keyOf(q.name))}">Match ${q.match.number ? '#' + esc(q.match.number) + ' ' : ''}in progress ↓</a>` : ''}
       ${(league.eightsLeaderboards || []).some(b => b.key === keyOf(q.name)) ? `<a class="q-lb-link" href="#lb-${esc(keyOf(q.name))}">View ${esc(q.name)} leaderboard →</a>` : ''}
-      ${m ? `<div class="q-match">
-        <div class="q-match-head"><strong>Match ${m.number ? `#${esc(m.number)}` : ''}</strong><span class="pill pill-live">${esc(m.phase)}</span>${m.format ? `<span class="muted">${esc(m.format)}</span>` : ''}</div>
-        ${m.maps ? `<div class="q-maps">${m.maps.map((x, i) => `<div class="q-map" style="--map-img:url('${mapImage(x.map)}')"><span>Map ${i + 1}</span><strong>${esc(x.map)}</strong><em>${esc(MODE_LABELS[x.mode] || x.mode || '')}</em></div>`).join('')}</div>` : ''}
-        ${(m.teamA.length || m.teamB.length) ? `<div class="q-teams">${team('🔵 Team 1', m.teamA)}${team('🔴 Team 2', m.teamB)}</div>` : (m.players.length ? `<div class="q-players">${m.players.map(n => `<span class="map-chip">${esc(n)}</span>`).join('')}</div>` : '')}
-        ${m.number && m.phase === 'Match in progress' && m.teamA.length && m.teamB.length ? `<div class="q-staff staff-only" data-queue="${esc(q.name)}" data-match="${esc(m.number)}">
-          <span class="q-staff-label">Staff override</span>
-          <button type="button" class="btn btn-sm" data-winner="A">🔵 Team 1 won</button>
-          <button type="button" class="btn btn-sm" data-winner="B">🔴 Team 2 won</button>
-        </div>` : ''}
+    </article>`;
+  };
+  // An active match (one per queue at most), in its own section under the queues.
+  const matchCard = q => {
+    const m = q.match;
+    const team = (label, list) => `<div class="q-team"><h5>${label}</h5><ul>${list.map(n => `<li>${esc(n)}</li>`).join('') || '<li class="muted">Picking…</li>'}</ul></div>`;
+    return `<article class="panel queue-card match-card" id="match-${esc(keyOf(q.name))}">
+      <div class="q-head">
+        <h3>${esc(q.name)}${/\b8s\b/i.test(q.name) ? '' : ' 8s'} · Match ${m.number ? '#' + esc(m.number) : ''}</h3>
+        <span class="pill pill-live"><span class="live-dot"></span>${esc(m.phase)}</span>
+      </div>
+      ${m.format ? `<p class="muted q-format">${esc(m.format)}</p>` : ''}
+      ${m.maps ? `<div class="q-maps">${m.maps.map((x, i) => `<div class="q-map" style="--map-img:url('${mapImage(x.map)}')"><span>Map ${i + 1}</span><strong>${esc(x.map)}</strong><em>${esc(MODE_LABELS[x.mode] || x.mode || '')}</em></div>`).join('')}</div>` : ''}
+      ${(m.teamA.length || m.teamB.length) ? `<div class="q-teams">${team('🔵 Team 1', m.teamA)}${team('🔴 Team 2', m.teamB)}</div>` : (m.players.length ? `<div class="q-players">${m.players.map(n => `<span class="map-chip">${esc(n)}</span>`).join('')}</div>` : '')}
+      ${m.number && m.phase === 'Match in progress' && m.teamA.length && m.teamB.length ? `<div class="q-staff staff-only" data-queue="${esc(q.name)}" data-match="${esc(m.number)}">
+        <span class="q-staff-label">Staff override</span>
+        <button type="button" class="btn btn-sm" data-winner="A">🔵 Team 1 won</button>
+        <button type="button" class="btn btn-sm" data-winner="B">🔴 Team 2 won</button>
       </div>` : ''}
     </article>`;
   };
+  const active = (queues || []).filter(q => q.match);
 
   // One leaderboard per queue (the bot rates each queue separately), shown as tabs.
   const boards = league.eightsLeaderboards || (league.eightsLeaderboard ? [{ key: '8s', name: '8s', players: league.eightsLeaderboard }] : []);
@@ -2142,6 +2151,11 @@ function eightsPage(league, c) {
     : queues.length ? `<div class="queue-grid">${queues.map(queueCard).join('')}</div>`
     : '<div class="panel"><p class="muted" style="margin:0">No 8s queues are running right now.</p></div>'}
 </section>
+${queues === undefined ? '' : `<section class="wrap section" id="active-matches">
+  <div class="section-head"><h2>Active matches</h2>${active.length ? `<span class="muted">${active.length} live</span>` : ''}</div>
+  ${active.length ? `<div class="queue-grid">${active.map(matchCard).join('')}</div>`
+    : '<div class="panel"><p class="muted" style="margin:0">No 8s matches being played right now.</p></div>'}
+</section>`}
 ${eightsStaffTools(league)}
 <section class="wrap section" id="results">
   <div class="section-head"><h2>Queue results</h2><span class="muted">${boards.length > 1 ? 'Pick a queue' : ''}</span></div>
