@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797454806385,
+  "generatedAt": 1797455665250,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11831,9 +11831,12 @@
       "key": "Premier::1362952070021251102-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "awaiting_schedule",
+        "status": "proposed",
         "deadline": 1797483599000,
-        "proposal": null,
+        "proposal": {
+          "at": 1797818400000,
+          "by": "away"
+        },
         "sidesSet": false
       }
     },
