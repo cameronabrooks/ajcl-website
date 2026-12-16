@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797435926958,
+  "generatedAt": 1797436102891,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -641,7 +641,15 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [],
+  "rosterMoves": [
+    {
+      "id": "mxqay76es0dp",
+      "type": "offer",
+      "team": "lex",
+      "player": "Kain",
+      "playerHash": "fefede4356cbf4c60072"
+    }
+  ],
   "esubs": [
     {
       "id": "1581831519134294087",
