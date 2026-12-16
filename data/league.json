@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797435714739,
+  "generatedAt": 1797435836466,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -422,25 +422,21 @@
         "players": [
           "Bandit",
           "Cam",
-          "Kib",
-          "Palsy"
+          "Kib"
         ],
         "nonPlaying": [],
         "kd": {
           "Kib": "1.00",
           "Cam": "1.23",
-          "Palsy": "1.01",
           "Bandit": "0.72"
         },
         "ranks": {
           "Kib": "Amber",
           "Cam": "Amber",
-          "Palsy": "Ruby",
           "Bandit": "Ruby"
         },
         "links": {
           "Cam": "cam",
-          "Palsy": "palsy",
           "Kib": "kib",
           "Bandit": "bandit"
         }
@@ -21635,13 +21631,6 @@
         "player"
       ]
     },
-    "74d3c710b3f08eb50078": {
-      "team": "lex",
-      "name": "Palsy",
-      "roles": [
-        "player"
-      ]
-    },
     "f4294a759be3d312000b": {
       "team": "lex",
       "name": "Bandit",
@@ -27348,146 +27337,6 @@
       "dropStaff": true
     },
     {
-      "slug": "palsy",
-      "name": "Palsy",
-      "discordId": "280814471797014538",
-      "avatar": "https://cdn.discordapp.com/avatars/280814471797014538/3332e11b0cce08be31a857820742cfa9.png?size=128",
-      "team": "lex",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Palsy",
-      "gamertagSource": "name",
-      "kd": "1.01",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.01",
-            "kpm": "15.5",
-            "maps": 8,
-            "modes": {
-              "HP": {
-                "kd": "1.12",
-                "kpm": "21.3",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 2683,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "55s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.56",
-                "kpm": "4.7",
-                "maps": 3,
-                "wins": 1,
-                "winPct": "33%",
-                "dmg": 708,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.7"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.12",
-                "kpm": "23.0",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 2425,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 45
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "LEX",
-              "kd": "1.01",
-              "kpm": "15.5",
-              "maps": 8,
-              "modes": {
-                "HP": {
-                  "kd": "1.12",
-                  "kpm": "21.3",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 2683,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "55s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.56",
-                  "kpm": "4.7",
-                  "maps": 3,
-                  "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 708,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.7"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.12",
-                  "kpm": "23.0",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 2425,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 45
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "kib",
       "name": "Kib",
       "discordId": "1089762624176140299",
@@ -32940,6 +32789,143 @@
                     {
                       "label": "Data / map",
                       "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palsy",
+      "name": "Palsy",
+      "discordId": "280814471797014538",
+      "avatar": "https://cdn.discordapp.com/avatars/280814471797014538/3332e11b0cce08be31a857820742cfa9.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Palsy",
+      "gamertagSource": "name",
+      "kd": "1.01",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.01",
+            "kpm": "15.5",
+            "maps": 8,
+            "modes": {
+              "HP": {
+                "kd": "1.12",
+                "kpm": "21.3",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 2683,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "55s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.56",
+                "kpm": "4.7",
+                "maps": 3,
+                "wins": 1,
+                "winPct": "33%",
+                "dmg": 708,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.7"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.12",
+                "kpm": "23.0",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 2425,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 45
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "LEX",
+              "kd": "1.01",
+              "kpm": "15.5",
+              "maps": 8,
+              "modes": {
+                "HP": {
+                  "kd": "1.12",
+                  "kpm": "21.3",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 2683,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "55s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.56",
+                  "kpm": "4.7",
+                  "maps": 3,
+                  "wins": 1,
+                  "winPct": "33%",
+                  "dmg": 708,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.7"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.12",
+                  "kpm": "23.0",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 2425,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 45
                     }
                   ]
                 }
