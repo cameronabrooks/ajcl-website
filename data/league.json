@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797463596975,
+  "generatedAt": 1797464122052,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -644,7 +644,15 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [],
+  "rosterMoves": [
+    {
+      "id": "mxqrmk2yk28a",
+      "type": "offer",
+      "team": "mis",
+      "player": "GA Commish",
+      "playerHash": "b1bdf118360ab3670cd5"
+    }
+  ],
   "esubs": [
     {
       "id": "1581831519134294087",
