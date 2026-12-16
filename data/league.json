@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797442102977,
+  "generatedAt": 1797444536543,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -614,7 +614,6 @@
         "coaches": [],
         "players": [
           "butchiehof",
-          "Reaper",
           "SlayFS",
           "Tac Reaper"
         ],
@@ -622,19 +621,16 @@
         "kd": {
           "SlayFS": "1.02",
           "butchiehof": "0.72",
-          "Tac Reaper": "0.66",
-          "Reaper": "0.66"
+          "Tac Reaper": "0.66"
         },
         "ranks": {
           "SlayFS": "Amber",
           "butchiehof": "Amber",
-          "Tac Reaper": "Ruby",
-          "Reaper": "Ruby"
+          "Tac Reaper": "Ruby"
         },
         "links": {
           "butchiehof": "butchiehof",
           "Tac Reaper": "tac-reaper",
-          "Reaper": "reaper",
           "SlayFS": "slayfs"
         }
       },
@@ -21801,13 +21797,6 @@
       "roles": [
         "player"
       ]
-    },
-    "eaf9768a4ff840a488dd": {
-      "team": "omh",
-      "name": "Reaper",
-      "roles": [
-        "player"
-      ]
     }
   },
   "players": [
@@ -30473,175 +30462,6 @@
       "dropStaff": true
     },
     {
-      "slug": "reaper",
-      "name": "Reaper",
-      "discordId": "692365838141095966",
-      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
-      "team": "omh",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Reaper",
-      "gamertagSource": "name",
-      "kd": "0.66",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.66",
-            "kpm": "16.4",
-            "maps": 8,
-            "modes": {
-              "HP": {
-                "kd": "0.76",
-                "kpm": "19.8",
-                "maps": 4,
-                "wins": 2,
-                "winPct": "50%",
-                "dmg": 2436,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "71s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.82",
-                "kpm": "7.0",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 945,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "2.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 3
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.48",
-                "kpm": "19.0",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2492,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 23
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "OMH",
-              "kd": "0.66",
-              "kpm": "16.4",
-              "maps": 8,
-              "modes": {
-                "HP": {
-                  "kd": "0.76",
-                  "kpm": "19.8",
-                  "maps": 4,
-                  "wins": 2,
-                  "winPct": "50%",
-                  "dmg": 2436,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "71s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.82",
-                  "kpm": "7.0",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 945,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "2.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 3
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.48",
-                  "kpm": "19.0",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2492,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 23
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.98",
-            "kpm": "18.9",
-            "maps": 35,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "OMH",
-              "kd": "1.01",
-              "kpm": "19.3",
-              "maps": 27,
-              "modes": {}
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "PIT / KCK",
-              "kd": "0.88",
-              "kpm": "17.6",
-              "maps": 8,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "slayfs",
       "name": "SlayFS",
       "discordId": "579424593094115340",
@@ -33153,6 +32973,172 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Ruby"
+    },
+    {
+      "slug": "reaper",
+      "name": "Reaper",
+      "discordId": "692365838141095966",
+      "avatar": "https://cdn.discordapp.com/avatars/692365838141095966/1b4133de6744600fad79814fae0b6f78.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Reaper",
+      "gamertagSource": "name",
+      "kd": "0.66",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.66",
+            "kpm": "16.4",
+            "maps": 8,
+            "modes": {
+              "HP": {
+                "kd": "0.76",
+                "kpm": "19.8",
+                "maps": 4,
+                "wins": 2,
+                "winPct": "50%",
+                "dmg": 2436,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "71s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.82",
+                "kpm": "7.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 945,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "2.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 3
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.48",
+                "kpm": "19.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2492,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 23
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "OMH",
+              "kd": "0.66",
+              "kpm": "16.4",
+              "maps": 8,
+              "modes": {
+                "HP": {
+                  "kd": "0.76",
+                  "kpm": "19.8",
+                  "maps": 4,
+                  "wins": 2,
+                  "winPct": "50%",
+                  "dmg": 2436,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "71s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.82",
+                  "kpm": "7.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 945,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "2.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 3
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.48",
+                  "kpm": "19.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2492,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 23
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.98",
+            "kpm": "18.9",
+            "maps": 35,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "OMH",
+              "kd": "1.01",
+              "kpm": "19.3",
+              "maps": 27,
+              "modes": {}
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT / KCK",
+              "kd": "0.88",
+              "kpm": "17.6",
+              "maps": 8,
+              "modes": {}
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "connor",
