@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797385377646,
+  "generatedAt": 1797385397898,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -578,6 +578,7 @@
         ],
         "coaches": [],
         "players": [
+          "Death Curry",
           "GA Commish",
           "ImAkaii",
           "Kentucky"
@@ -591,11 +592,13 @@
         },
         "ranks": {
           "Kentucky": "Ruby",
+          "Death Curry": "Ruby",
           "ImAkaii": "Amber",
           "GA Commish": "Amber"
         },
         "links": {
           "Kentucky": "kentucky",
+          "Death Curry": "death-curry",
           "ImAkaii": "imakaii",
           "GA Commish": "ga-commish",
           "shooter": "shooter"
@@ -642,15 +645,7 @@
       "roleId": "1103094404593491988"
     }
   ],
-  "rosterMoves": [
-    {
-      "id": "mxpgu9h415zb",
-      "type": "offer",
-      "team": "mis",
-      "player": "Death Curry",
-      "playerHash": "13e980c2adf002299e5b"
-    }
-  ],
+  "rosterMoves": [],
   "esubs": [
     {
       "id": "1581831519134294087",
@@ -21614,6 +21609,13 @@
         "player"
       ]
     },
+    "13e980c2adf002299e5b": {
+      "team": "mis",
+      "name": "Death Curry",
+      "roles": [
+        "player"
+      ]
+    },
     "d917fafee7d5e1d39edf": {
       "team": "mis",
       "name": "ImAkaii",
@@ -29701,6 +29703,19 @@
       "dropStaff": true
     },
     {
+      "slug": "death-curry",
+      "name": "Death Curry",
+      "discordId": "872679998794899518",
+      "avatar": "https://cdn.discordapp.com/avatars/872679998794899518/799ddb3062c312217a586219dfe3354f.png?size=128",
+      "team": "mis",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "imakaii",
       "name": "ImAkaii",
       "discordId": "337302609910038539",
@@ -32229,16 +32244,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Kyanite"
-    },
-    {
-      "slug": "death-curry",
-      "name": "Death Curry",
-      "discordId": "872679998794899518",
-      "avatar": "https://cdn.discordapp.com/avatars/872679998794899518/799ddb3062c312217a586219dfe3354f.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "revert",
