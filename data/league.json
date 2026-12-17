@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797543741676,
+  "generatedAt": 1797545242825,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17712,11 +17712,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1468,
-          "wins": 12,
+          "rating": 1498,
+          "wins": 13,
           "losses": 7,
-          "winPct": 63.2,
-          "streak": -3
+          "winPct": 65,
+          "streak": 1
         },
         {
           "name": "Fen",
@@ -17782,6 +17782,15 @@
           "streak": 1
         },
         {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1089,
+          "wins": 9,
+          "losses": 8,
+          "winPct": 52.9,
+          "streak": 1
+        },
+        {
           "name": "StrokelySellsSR",
           "rank": "Amethyst",
           "rating": 1088,
@@ -17798,15 +17807,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 2
-        },
-        {
-          "name": "Dauntavious",
-          "rank": "Amethyst",
-          "rating": 1081,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -1
         },
         {
           "name": "Iamenemyy",
@@ -17872,6 +17872,15 @@
           "streak": -2
         },
         {
+          "name": "Dauntavious",
+          "rank": "Amethyst",
+          "rating": 1066,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": -2
+        },
+        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -17890,6 +17899,15 @@
           "streak": -1
         },
         {
+          "name": "Death Curry",
+          "rank": "Ruby",
+          "rating": 1056,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": 2
+        },
+        {
           "name": "OGLee",
           "rank": "Amber",
           "rating": 1053,
@@ -17906,15 +17924,6 @@
           "losses": 4,
           "winPct": 55.6,
           "streak": 1
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1049,
-          "wins": 8,
-          "losses": 8,
-          "winPct": 50,
-          "streak": -2
         },
         {
           "name": "Brimington",
@@ -17959,15 +17968,6 @@
           "wins": 2,
           "losses": 2,
           "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "illusion",
-          "rank": "Amber",
-          "rating": 1037,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
           "streak": 1
         },
         {
@@ -18052,13 +18052,13 @@
           "streak": -1
         },
         {
-          "name": "Death Curry",
-          "rank": "Ruby",
+          "name": "illusion",
+          "rank": "Amber",
           "rating": 1019,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": 1
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "Speiddyy",
@@ -18115,15 +18115,6 @@
           "streak": 0
         },
         {
-          "name": "Mvp (Bottzy)",
-          "rank": "Ruby",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
           "name": "Crazed",
           "rank": "Amethyst",
           "rating": 1016,
@@ -18158,9 +18149,83 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": 0
+        },
+        {
+          "name": "Former member",
+          "rank": null,
+          "rating": 1016,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 77,
+          "winner": "A",
+          "at": 1797545232104,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "MaRsH313",
+              "delta": 40,
+              "rating": 1089
+            },
+            {
+              "name": "SlayFS",
+              "delta": 30,
+              "rating": 1498
+            },
+            {
+              "name": "Christian",
+              "delta": 32,
+              "rating": 1012
+            },
+            {
+              "name": "Death Curry",
+              "delta": 36,
+              "rating": 1056
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Dauntavious",
+              "delta": -15,
+              "rating": 1066
+            },
+            {
+              "name": "illusion",
+              "delta": -18,
+              "rating": 1019
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 969
+            },
+            {
+              "name": "Mvp (Bottzy)",
+              "delta": -19,
+              "rating": 997
+            }
+          ]
+        },
         {
           "number": 76,
           "winner": "B",
@@ -21081,58 +21146,6 @@
             },
             {
               "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "A",
-          "at": 1793759796899,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Twizz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Washed",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Outlaw",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "BlackRose_Akuma",
               "delta": -16,
               "rating": null
             }
