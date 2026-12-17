@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797465917577,
+  "generatedAt": 1797465933211,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -115,6 +115,7 @@
         "coaches": [],
         "players": [
           "Esca",
+          "Hunna",
           "Krypto",
           "Loyal"
         ],
@@ -125,11 +126,13 @@
         "ranks": {
           "Krypto": "Kyanite",
           "Esca": "Amethyst",
+          "Hunna": "Amethyst",
           "Loyal": "Amethyst"
         },
         "links": {
           "Krypto": "krypto",
           "Esca": "esca",
+          "Hunna": "hunna",
           "Loyal": "loyal",
           "Delusions": "delusions"
         }
@@ -646,13 +649,6 @@
       "team": "mis",
       "player": "GA Commish",
       "playerHash": "b1bdf118360ab3670cd5"
-    },
-    {
-      "id": "mxqsse0f13ew",
-      "type": "offer",
-      "team": "syr",
-      "player": "Hunna",
-      "playerHash": "3aad8d4d163311f30e8e"
     }
   ],
   "esubs": [
@@ -21425,6 +21421,13 @@
         "player"
       ]
     },
+    "3aad8d4d163311f30e8e": {
+      "team": "syr",
+      "name": "Hunna",
+      "roles": [
+        "player"
+      ]
+    },
     "498e3024effcd57afd25": {
       "team": "syr",
       "name": "Loyal",
@@ -22685,6 +22688,19 @@
       "name": "Esca",
       "discordId": "536403923557285898",
       "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=128",
+      "team": "syr",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "hunna",
+      "name": "Hunna",
+      "discordId": "711011072382861362",
+      "avatar": "https://cdn.discordapp.com/avatars/711011072382861362/5eb7a877cdcec144f8c38ae792c2b36d.png?size=128",
       "team": "syr",
       "roles": [
         "player"
@@ -31947,16 +31963,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "hunna",
-      "name": "Hunna",
-      "discordId": "711011072382861362",
-      "avatar": "https://cdn.discordapp.com/avatars/711011072382861362/5eb7a877cdcec144f8c38ae792c2b36d.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "pollo",
