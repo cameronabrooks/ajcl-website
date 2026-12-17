@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797465933211,
+  "generatedAt": 1797466215702,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -649,6 +649,13 @@
       "team": "mis",
       "player": "GA Commish",
       "playerHash": "b1bdf118360ab3670cd5"
+    },
+    {
+      "id": "mxqst2rxcc9e",
+      "type": "offer",
+      "team": "atl",
+      "player": "Nitsua",
+      "playerHash": "2157bbb040dac182dbb8"
     }
   ],
   "esubs": [
@@ -13990,6 +13997,16 @@
         }
       ],
       "results": [
+        {
+          "number": 67,
+          "winner": "B",
+          "at": 1797466204728,
+          "byStaff": true,
+          "format": null,
+          "maps": null,
+          "teamA": [],
+          "teamB": []
+        },
         {
           "number": 66,
           "winner": "A",
