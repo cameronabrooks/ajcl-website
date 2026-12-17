@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797545242825,
+  "generatedAt": 1797545670645,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13019,7 +13019,7 @@
           "discordId": "1478045570206666925",
           "rank": "Amethyst",
           "hash": "2157bbb040dac182dbb8",
-          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_a02cd6a6b84fa36c9f7ca1fa4dfce393.gif?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/ce05e11393e199717e908075092d65e7.png?size=64"
         },
         {
           "name": "Sir Divi",
@@ -33535,7 +33535,7 @@
       "slug": "nitsua",
       "name": "Nitsua",
       "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_a02cd6a6b84fa36c9f7ca1fa4dfce393.gif?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/ce05e11393e199717e908075092d65e7.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
