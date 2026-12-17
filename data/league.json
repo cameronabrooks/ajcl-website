@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797465453279,
+  "generatedAt": 1797465875741,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -119,23 +119,19 @@
         "coaches": [],
         "players": [
           "Krypto",
-          "Loyal",
-          "Nitsua"
+          "Loyal"
         ],
         "nonPlaying": [],
         "kd": {
-          "Loyal": "0.94",
-          "Nitsua": "0.94"
+          "Loyal": "0.94"
         },
         "ranks": {
           "Krypto": "Kyanite",
-          "Loyal": "Amethyst",
-          "Nitsua": "Amethyst"
+          "Loyal": "Amethyst"
         },
         "links": {
           "Krypto": "krypto",
           "Loyal": "loyal",
-          "Nitsua": "nitsua",
           "Delusions": "delusions"
         }
       },
@@ -21430,13 +21426,6 @@
         "player"
       ]
     },
-    "2157bbb040dac182dbb8": {
-      "team": "syr",
-      "name": "Nitsua",
-      "roles": [
-        "player"
-      ]
-    },
     "fd50f20e29e80d8c3ee7": {
       "team": "sln",
       "name": "K1lla",
@@ -22977,175 +22966,6 @@
               "kd": "1.25",
               "kpm": "23.4",
               "maps": 28,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "nitsua",
-      "name": "Nitsua",
-      "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_a02cd6a6b84fa36c9f7ca1fa4dfce393.gif?size=128",
-      "team": "syr",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Nitsua",
-      "gamertagSource": "linked",
-      "kd": "0.94",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.94",
-            "kpm": "18.9",
-            "maps": 7,
-            "modes": {
-              "HP": {
-                "kd": "0.78",
-                "kpm": "19.0",
-                "maps": 3,
-                "wins": 1,
-                "winPct": "33%",
-                "dmg": 2632,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "61s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.64",
-                "kpm": "4.5",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 664,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 3
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.25",
-                "kpm": "33.0",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 4172,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SYR",
-              "kd": "0.94",
-              "kpm": "18.9",
-              "maps": 7,
-              "modes": {
-                "HP": {
-                  "kd": "0.78",
-                  "kpm": "19.0",
-                  "maps": 3,
-                  "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 2632,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "61s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.64",
-                  "kpm": "4.5",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 664,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 3
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.25",
-                  "kpm": "33.0",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 4172,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.27",
-            "kpm": "23.7",
-            "maps": 38,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.31",
-              "kpm": "23.6",
-              "maps": 29,
-              "modes": {}
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.16",
-              "kpm": "24.0",
-              "maps": 9,
               "modes": {}
             }
           ]
@@ -33013,6 +32833,172 @@
                   ]
                 }
               }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nitsua",
+      "name": "Nitsua",
+      "discordId": "1478045570206666925",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_a02cd6a6b84fa36c9f7ca1fa4dfce393.gif?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "Nitsua",
+      "gamertagSource": "linked",
+      "kd": "0.94",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.94",
+            "kpm": "18.9",
+            "maps": 7,
+            "modes": {
+              "HP": {
+                "kd": "0.78",
+                "kpm": "19.0",
+                "maps": 3,
+                "wins": 1,
+                "winPct": "33%",
+                "dmg": 2632,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "61s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.64",
+                "kpm": "4.5",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 664,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 3
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.25",
+                "kpm": "33.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 4172,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.94",
+              "kpm": "18.9",
+              "maps": 7,
+              "modes": {
+                "HP": {
+                  "kd": "0.78",
+                  "kpm": "19.0",
+                  "maps": 3,
+                  "wins": 1,
+                  "winPct": "33%",
+                  "dmg": 2632,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "61s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.64",
+                  "kpm": "4.5",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 664,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 3
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.25",
+                  "kpm": "33.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 4172,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.27",
+            "kpm": "23.7",
+            "maps": 38,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.31",
+              "kpm": "23.6",
+              "maps": 29,
+              "modes": {}
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.16",
+              "kpm": "24.0",
+              "maps": 9,
+              "modes": {}
             }
           ]
         }
