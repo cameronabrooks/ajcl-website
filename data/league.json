@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797509801284,
+  "generatedAt": 1797521970684,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -668,6 +668,13 @@
       "team": "car",
       "player": "Nitsua",
       "playerHash": "2157bbb040dac182dbb8"
+    },
+    {
+      "id": "mxrq44sp96ht",
+      "type": "offer",
+      "team": "car",
+      "player": "StrokelySellsSR",
+      "playerHash": "0717a300f6a9d92dfc0a"
     }
   ],
   "esubs": [
