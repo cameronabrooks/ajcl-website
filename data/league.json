@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797484184248,
+  "generatedAt": 1797484973472,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17113,9 +17113,45 @@
           "streak": 1
         },
         {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "2Nasty 🏅",
           "rank": "Amethyst",
           "rating": 1035,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Trav",
+          "rank": "Amber",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 1032,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -17131,15 +17167,6 @@
           "streak": 1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1020,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": 1
-        },
-        {
           "name": "Fly Tendencies",
           "rank": "Amber",
           "rating": 1014,
@@ -17149,12 +17176,48 @@
           "streak": -1
         },
         {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1005,
+          "wins": 2,
+          "losses": 4,
+          "winPct": 33.3,
+          "streak": -1
+        },
+        {
           "name": "ArmadildoPlu",
           "rank": "Amber",
           "rating": 993,
           "wins": 3,
           "losses": 2,
           "winPct": 60,
+          "streak": -1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 983,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Tuba",
+          "rank": "Amber",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Death Curry",
+          "rank": "Ruby",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
           "streak": -1
         },
         {
@@ -17195,6 +17258,71 @@
         }
       ],
       "results": [
+        {
+          "number": 75,
+          "winner": "A",
+          "at": 1797484962692,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "Trav",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Kentucky",
+              "delta": 32,
+              "rating": 1032
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Tuba",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1005
+            },
+            {
+              "name": "Maddix",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "Death Curry",
+              "delta": -18,
+              "rating": 982
+            }
+          ]
+        },
         {
           "number": 6,
           "winner": "A",
