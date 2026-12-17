@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797548190380,
+  "generatedAt": 1797550721353,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17712,11 +17712,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1541,
+          "rating": 1521,
           "wins": 14,
-          "losses": 7,
-          "winPct": 66.7,
-          "streak": 2
+          "losses": 8,
+          "winPct": 63.6,
+          "streak": -1
         },
         {
           "name": "Fen",
@@ -17764,6 +17764,15 @@
           "streak": 1
         },
         {
+          "name": "Dauntavious",
+          "rank": "Amethyst",
+          "rating": 1147,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 2
+        },
+        {
           "name": "Tac Reaper",
           "rank": "Ruby",
           "rating": 1116,
@@ -17782,15 +17791,6 @@
           "streak": 1
         },
         {
-          "name": "Dauntavious",
-          "rank": "Amethyst",
-          "rating": 1103,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": 1
-        },
-        {
           "name": "StrokelySellsSR",
           "rank": "Amethyst",
           "rating": 1088,
@@ -17798,6 +17798,15 @@
           "losses": 4,
           "winPct": 50,
           "streak": 1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 1086,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
         },
         {
           "name": "Sac",
@@ -17881,15 +17890,6 @@
           "streak": -2
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1070,
-          "wins": 9,
-          "losses": 9,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
           "name": "Ny",
           "rank": "Amethyst",
           "rating": 1059,
@@ -17935,6 +17935,15 @@
           "streak": 1
         },
         {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1050,
+          "wins": 9,
+          "losses": 10,
+          "winPct": 47.4,
+          "streak": -2
+        },
+        {
           "name": "Brimington",
           "rank": "Ruby",
           "rating": 1048,
@@ -17953,12 +17962,12 @@
           "streak": -1
         },
         {
-          "name": "Maddix",
-          "rank": "Ruby",
-          "rating": 1040,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
+          "name": "vis",
+          "rank": "Amethyst",
+          "rating": 1044,
+          "wins": 7,
+          "losses": 6,
+          "winPct": 53.8,
           "streak": 1
         },
         {
@@ -18061,6 +18070,15 @@
           "streak": -1
         },
         {
+          "name": "Mvp (Bottzy)",
+          "rank": "Ruby",
+          "rating": 1018,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Speiddyy",
           "rank": "Amethyst",
           "rating": 1017,
@@ -18140,27 +18158,74 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "Esca",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 0
-        },
-        {
-          "name": "Former member",
-          "rank": null,
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 79,
+          "winner": "B",
+          "at": 1797550710581,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": -20,
+              "rating": 1521
+            },
+            {
+              "name": "ilikefeet",
+              "delta": -16,
+              "rating": 967
+            },
+            {
+              "name": "Wild420",
+              "delta": -15,
+              "rating": 931
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -20,
+              "rating": 1050
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Mvp (Bottzy)",
+              "delta": 37,
+              "rating": 1018
+            },
+            {
+              "name": "Dauntavious",
+              "delta": 43,
+              "rating": 1147
+            },
+            {
+              "name": "vis",
+              "delta": 32,
+              "rating": 1044
+            },
+            {
+              "name": "Maddix",
+              "delta": 46,
+              "rating": 1086
+            }
+          ]
+        },
         {
           "number": 78,
           "winner": "B",
@@ -21108,58 +21173,6 @@
             {
               "name": "cbass",
               "delta": -14,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1794020872199,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Christian",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ScorpZ III",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "cbass",
-              "delta": -16,
               "rating": null
             }
           ]
