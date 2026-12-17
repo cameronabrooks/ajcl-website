@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797484170466,
+  "generatedAt": 1797484184248,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11821,18 +11821,23 @@
       "division": "Premier",
       "home": "syr",
       "away": "tor",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1797813000000,
       "result": null,
       "deadline": 1797483599000,
       "key": "Premier::1069798029290389645-1185792938761007216",
       "sideA": "home",
       "sched": {
-        "status": "awaiting_schedule",
+        "status": "auto_scheduled",
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "syr",
+        "away": "tor"
+      },
+      "pbKey": "Premier::1069798029290389645-1185792938761007216"
     },
     {
       "week": 3,
