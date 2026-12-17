@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797466758170,
+  "generatedAt": 1797467509622,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -651,6 +651,13 @@
       "id": "mxqst2rxcc9e",
       "type": "offer",
       "team": "atl",
+      "player": "Nitsua",
+      "playerHash": "2157bbb040dac182dbb8"
+    },
+    {
+      "id": "mxqtkv3aaqza",
+      "type": "offer",
+      "team": "car",
       "player": "Nitsua",
       "playerHash": "2157bbb040dac182dbb8"
     }
