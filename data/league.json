@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797617351113,
+  "generatedAt": 1797619420893,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11920,19 +11920,25 @@
             "team": "sln",
             "slot": 5,
             "map": "Rooftops"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "sln",
+            "slot": null,
+            "map": "Munition"
           }
         ],
         "next": {
-          "team": "sln",
+          "team": "sfs",
           "action": "ban",
           "mode": "hijack",
-          "desc": "Team A bans one Hijack map",
-          "step": 9,
+          "desc": "Team B bans one Hijack map",
+          "step": 10,
           "steps": 10,
           "available": [
             "Lotus",
-            "Lithium",
-            "Munition"
+            "Lithium"
           ]
         }
       },
