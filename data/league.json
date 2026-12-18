@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797562604740,
+  "generatedAt": 1797564436017,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12052,14 +12052,20 @@
       "division": "Academy",
       "home": "mrd",
       "away": "lex",
-      "status": "scheduled",
-      "time": 1797561000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "lex",
+        "homeMaps": 0,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1797564423375
+      },
       "deadline": 1797483599000,
       "key": "Academy::1072357094411485186-1141495563888627722",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
@@ -12068,6 +12074,11 @@
         "name": "ZaaZaa",
         "stream": "https://www.twitch.tv/zaazaaszn",
         "hash": "e5bff57d28cd2185c135"
+      },
+      "mapResults": {
+        "1": "away",
+        "2": "away",
+        "3": "away"
       },
       "picksBans": {
         "teamA": "lex",
