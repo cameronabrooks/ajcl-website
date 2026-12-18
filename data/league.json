@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797573531134,
+  "generatedAt": 1797600921062,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -678,6 +678,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1583477596547453132",
+      "at": 1797600878608,
+      "team": "sfs",
+      "teamName": "Santa Fe Scorpions",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "Friday 8:30 est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1583303794832449559",
       "at": 1797559441050,
@@ -11871,17 +11882,23 @@
             "team": "sln",
             "slot": null,
             "map": "Munition"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "sfs",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "sfs",
-          "action": "ban",
+          "team": "sln",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
           "steps": 10,
           "available": [
-            "Lotus",
             "Lithium",
             "Reactor U92",
             "Rooftops",
