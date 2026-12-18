@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797626754387,
+  "generatedAt": 1797631073558,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -384,32 +384,32 @@
       "division": "Academy",
       "roster": {
         "gms": [
-          "Christian"
+          "alucard"
         ],
         "coaches": [
           "Chrollo"
         ],
         "players": [
+          "alucard",
           "Bruce",
-          "Christian",
           "JAYDREAMZ",
           "ZEUS"
         ],
         "nonPlaying": [],
         "kd": {
-          "Christian": "1.10",
+          "alucard": "1.10",
           "Bruce": "1.09",
           "JAYDREAMZ": "1.03",
           "ZEUS": "0.95"
         },
         "ranks": {
-          "Christian": "Amber",
+          "alucard": "Amber",
           "Bruce": "Amber",
           "JAYDREAMZ": "Ruby",
           "ZEUS": "Ruby"
         },
         "links": {
-          "Christian": "christian",
+          "alucard": "alucard",
           "Bruce": "bruce",
           "JAYDREAMZ": "jaydreamz",
           "ZEUS": "zeus",
@@ -9568,7 +9568,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Christian",
+        "name": "alucard",
         "stream": "https://www.twitch.tv/christiandabos1",
         "hash": "025feda6b6afba4a90b0"
       },
@@ -13718,8 +13718,8 @@
           "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=64"
         },
         {
-          "name": "Christian",
-          "slug": "christian",
+          "name": "alucard",
+          "slug": "alucard",
           "discordId": "266558189107937280",
           "rank": "Amber",
           "hash": "025feda6b6afba4a90b0",
@@ -14665,7 +14665,7 @@
           "streak": 1
         },
         {
-          "name": "Christian",
+          "name": "alucard",
           "rank": "Amber",
           "rating": 1021,
           "wins": 4,
@@ -15137,7 +15137,7 @@
           ],
           "teamA": [
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": -15,
               "rating": 1021
             },
@@ -15634,7 +15634,7 @@
           ],
           "teamB": [
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 35,
               "rating": 1071
             },
@@ -15682,7 +15682,7 @@
               "rating": 1211
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 37,
               "rating": 1036
             },
@@ -16779,7 +16779,7 @@
               "rating": 1587
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": -16,
               "rating": 999
             },
@@ -17858,7 +17858,7 @@
               "rating": 1029
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 29,
               "rating": 1015
             },
@@ -19073,7 +19073,7 @@
               "rating": 1011
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": -16,
               "rating": 996
             },
@@ -19143,7 +19143,7 @@
               "rating": 1498
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 32,
               "rating": 1012
             },
@@ -19815,7 +19815,7 @@
               "rating": 1017
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": -19,
               "rating": 980
             },
@@ -19848,7 +19848,7 @@
           ],
           "teamA": [
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": -17,
               "rating": 999
             },
@@ -21315,7 +21315,7 @@
               "rating": null
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 14,
               "rating": null
             }
@@ -21345,7 +21345,7 @@
               "rating": null
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 16,
               "rating": null
             }
@@ -21964,7 +21964,7 @@
               "rating": null
             },
             {
-              "name": "Christian",
+              "name": "alucard",
               "delta": 14,
               "rating": null
             },
@@ -22013,6 +22013,7 @@
     "AJ",
     "Alex",
     "Alive",
+    "alucard",
     "AlwaysOnMyDick",
     "Amiri",
     "Ant",
@@ -22071,7 +22072,6 @@
     "Cglok",
     "Cheetah",
     "ChiliMxc",
-    "Christian",
     "Cliz 🏅",
     "ClutCh",
     "cmoore",
@@ -22859,7 +22859,7 @@
     },
     "025feda6b6afba4a90b0": {
       "team": "mrd",
-      "name": "Christian",
+      "name": "alucard",
       "roles": [
         "pickban",
         "player",
@@ -27771,8 +27771,8 @@
       "dropStaff": true
     },
     {
-      "slug": "christian",
-      "name": "Christian",
+      "slug": "alucard",
+      "name": "alucard",
       "discordId": "266558189107937280",
       "avatar": "https://cdn.discordapp.com/guilds/1069723212025450548/users/266558189107937280/avatars/d19a8f515e34c66bbe5a8dbb44d0e0c6.png?size=128",
       "team": "mrd",
@@ -27781,8 +27781,8 @@
         "gm"
       ],
       "rank": "Amber",
-      "gamertag": "ChristianDaBos",
-      "gamertagSource": "linked",
+      "gamertag": "alucard",
+      "gamertagSource": "name",
       "kd": "1.10",
       "games": [
         {
