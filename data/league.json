@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797556808201,
+  "generatedAt": 1797557970781,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -754,17 +754,6 @@
       "datetime": "TODAY 10pm",
       "accepted": "253",
       "acceptedHash": "3c3ec40be53825ee4597"
-    },
-    {
-      "id": "1580760868029734913",
-      "at": 1796953160055,
-      "team": "lex",
-      "teamName": "Lexington Majestic (Academy)",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "10:30est (tentative)",
-      "accepted": null,
-      "acceptedHash": null
     }
   ],
   "matches": [
