@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797613253167,
+  "generatedAt": 1797613368410,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -697,8 +697,8 @@
       "rank": "Ruby",
       "league": "Academy",
       "datetime": "9:30 est",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "Reaper",
+      "acceptedHash": "eaf9768a4ff840a488dd"
     },
     {
       "id": "1581831519134294087",
