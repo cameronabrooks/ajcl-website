@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797564494045,
+  "generatedAt": 1797565190933,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -397,10 +397,10 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Christian": "1.19",
-          "Bruce": "1.17",
+          "Christian": "1.10",
+          "Bruce": "1.09",
           "JAYDREAMZ": "1.03",
-          "ZEUS": "1.02"
+          "ZEUS": "0.95"
         },
         "ranks": {
           "Christian": "Amber",
@@ -436,9 +436,9 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Kib": "1.00",
-          "Cam": "1.23",
-          "Kain": "0.84",
+          "Kib": "1.01",
+          "Cam": "1.19",
+          "Kain": "0.98",
           "Bandit": "0.72"
         },
         "ranks": {
@@ -27173,14 +27173,14 @@
       "rank": "Amber",
       "gamertag": "Bruce",
       "gamertagSource": "name",
-      "kd": "1.17",
+      "kd": "1.09",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.17",
-            "kpm": "21.0",
-            "maps": 7,
+            "kd": "1.09",
+            "kpm": "20.4",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "1.04",
@@ -27239,9 +27239,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "MRD",
-              "kd": "1.17",
-              "kpm": "21.0",
-              "maps": 7,
+              "kd": "1.09",
+              "kpm": "20.4",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "1.04",
@@ -27343,14 +27343,14 @@
       "rank": "Amber",
       "gamertag": "ChristianDaBos",
       "gamertagSource": "linked",
-      "kd": "1.19",
+      "kd": "1.10",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.19",
-            "kpm": "22.1",
-            "maps": 7,
+            "kd": "1.10",
+            "kpm": "20.6",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "1.23",
@@ -27409,9 +27409,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "MRD",
-              "kd": "1.19",
-              "kpm": "22.1",
-              "maps": 7,
+              "kd": "1.10",
+              "kpm": "20.6",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "1.23",
@@ -27527,8 +27527,8 @@
           "game": "MW4",
           "total": {
             "kd": "1.03",
-            "kpm": "17.3",
-            "maps": 7,
+            "kpm": "17.6",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "0.94",
@@ -27588,8 +27588,8 @@
               "current": true,
               "team": "MRD",
               "kd": "1.03",
-              "kpm": "17.3",
-              "maps": 7,
+              "kpm": "17.6",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "0.94",
@@ -27690,14 +27690,14 @@
       "rank": "Ruby",
       "gamertag": "ZEUS",
       "gamertagSource": "name",
-      "kd": "1.02",
+      "kd": "0.95",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.02",
-            "kpm": "16.9",
-            "maps": 7,
+            "kd": "0.95",
+            "kpm": "16.3",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "1.12",
@@ -27756,9 +27756,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "MRD",
-              "kd": "1.02",
-              "kpm": "16.9",
-              "maps": 7,
+              "kd": "0.95",
+              "kpm": "16.3",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "1.12",
@@ -27872,14 +27872,14 @@
       "rank": "Amber",
       "gamertag": "Kib",
       "gamertagSource": "name",
-      "kd": "1.00",
+      "kd": "1.01",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.00",
-            "kpm": "17.4",
-            "maps": 8,
+            "kd": "1.01",
+            "kpm": "17.8",
+            "maps": 11,
             "modes": {
               "HP": {
                 "kd": "1.15",
@@ -27938,9 +27938,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "LEX",
-              "kd": "1.00",
-              "kpm": "17.4",
-              "maps": 8,
+              "kd": "1.01",
+              "kpm": "17.8",
+              "maps": 11,
               "modes": {
                 "HP": {
                   "kd": "1.15",
@@ -28041,14 +28041,14 @@
       "rank": "Amber",
       "gamertag": "Cam",
       "gamertagSource": "linked",
-      "kd": "1.23",
+      "kd": "1.19",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.23",
-            "kpm": "19.4",
-            "maps": 8,
+            "kd": "1.19",
+            "kpm": "19.6",
+            "maps": 11,
             "modes": {
               "HP": {
                 "kd": "1.30",
@@ -28107,9 +28107,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "LEX",
-              "kd": "1.23",
-              "kpm": "19.4",
-              "maps": 8,
+              "kd": "1.19",
+              "kpm": "19.6",
+              "maps": 11,
               "modes": {
                 "HP": {
                   "kd": "1.30",
@@ -28219,14 +28219,14 @@
       "rank": "Ruby",
       "gamertag": "Kain",
       "gamertagSource": "name",
-      "kd": "0.84",
+      "kd": "0.98",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.84",
-            "kpm": "14.6",
-            "maps": 5,
+            "kd": "0.98",
+            "kpm": "16.7",
+            "maps": 8,
             "modes": {
               "HP": {
                 "kd": "0.83",
@@ -28284,10 +28284,10 @@
             {
               "name": "SZN X Academy",
               "current": true,
-              "team": "KCK",
-              "kd": "0.84",
-              "kpm": "14.6",
-              "maps": 5,
+              "team": "LEX / KCK",
+              "kd": "0.98",
+              "kpm": "16.7",
+              "maps": 8,
               "modes": {
                 "HP": {
                   "kd": "0.83",
