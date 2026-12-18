@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797601282938,
+  "generatedAt": 1797601418247,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12725,17 +12725,23 @@
             "team": "kck",
             "slot": null,
             "map": "Coal"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "pit",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "pit",
-          "action": "ban",
+          "team": "kck",
+          "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team A bans one S&D map",
-          "step": 6,
+          "desc": "Team B picks Map 2 — Game 2 S&D",
+          "step": 7,
           "steps": 10,
           "available": [
-            "Lotus",
             "Munition",
             "Reactor U92",
             "Rooftops",
