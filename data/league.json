@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797554702285,
+  "generatedAt": 1797554768521,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12020,7 +12020,7 @@
         "status": "confirmed",
         "deadline": 1797483599000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
       "picksBans": {
         "teamA": "lex",
@@ -12104,8 +12104,23 @@
             "slot": 3,
             "map": "Munition"
           }
-        ]
-      }
+        ],
+        "next": {
+          "team": "mrd",
+          "action": "pick",
+          "mode": "search_and_destroy",
+          "desc": "Team B picks Map 2 — Game 2 S&D",
+          "step": 7,
+          "steps": 10,
+          "available": [
+            "Coal",
+            "Munition",
+            "Reactor U92",
+            "Silkworm"
+          ]
+        }
+      },
+      "pbKey": "Academy::1072357094411485186-1141495563888627722"
     },
     {
       "week": 3,
