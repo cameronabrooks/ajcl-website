@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797553187721,
+  "generatedAt": 1797553328125,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11980,18 +11980,24 @@
             "team": "omh",
             "slot": null,
             "map": "Sentry"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "ros",
+            "slot": 1,
+            "map": "Munition"
           }
         ],
         "next": {
-          "team": "ros",
+          "team": "omh",
           "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
-          "step": 3,
+          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
+          "step": 4,
           "steps": 10,
           "available": [
             "Lotus",
-            "Munition",
             "Reactor U92",
             "Rooftops"
           ]
