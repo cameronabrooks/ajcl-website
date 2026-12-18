@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797558680029,
+  "generatedAt": 1797559470465,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -678,6 +678,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1583303794832449559",
+      "at": 1797559441050,
+      "team": "mrd",
+      "teamName": "Montreal Red Dragons",
+      "rank": "Ruby",
+      "league": "Academy",
+      "datetime": "9:30 est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1581831519134294087",
       "at": 1797208423170,
