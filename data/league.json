@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797601418247,
+  "generatedAt": 1797601462530,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -686,8 +686,8 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "Friday 8:30 est",
-      "accepted": "Nitsua",
-      "acceptedHash": "2157bbb040dac182dbb8"
+      "accepted": null,
+      "acceptedHash": null
     },
     {
       "id": "1583303794832449559",
