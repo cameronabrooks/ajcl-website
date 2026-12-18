@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797559470465,
+  "generatedAt": 1797560721509,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -13870,11 +13870,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 2392,
-          "wins": 31,
+          "rating": 2437,
+          "wins": 32,
           "losses": 9,
-          "winPct": 77.5,
-          "streak": 3
+          "winPct": 78,
+          "streak": 4
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -13897,29 +13897,29 @@
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1325,
-          "wins": 16,
+          "rating": 1370,
+          "wins": 17,
           "losses": 19,
-          "winPct": 45.7,
-          "streak": 1
+          "winPct": 47.2,
+          "streak": 2
         },
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1252,
+          "rating": 1235,
           "wins": 13,
-          "losses": 10,
-          "winPct": 56.5,
-          "streak": 1
+          "losses": 11,
+          "winPct": 54.2,
+          "streak": -1
         },
         {
           "name": "Cam",
           "rank": "Amber",
-          "rating": 1229,
+          "rating": 1212,
           "wins": 12,
-          "losses": 7,
-          "winPct": 63.2,
-          "streak": -1
+          "losses": 8,
+          "winPct": 60,
+          "streak": -2
         },
         {
           "name": "Inspire",
@@ -13969,11 +13969,11 @@
         {
           "name": "BooshDaGoat",
           "rank": "Ruby",
-          "rating": 1098,
+          "rating": 1083,
           "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": -1
+          "losses": 4,
+          "winPct": 50,
+          "streak": -2
         },
         {
           "name": "ImAkaii",
@@ -14030,6 +14030,15 @@
           "streak": 1
         },
         {
+          "name": "Tuba",
+          "rank": "Amber",
+          "rating": 1037,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 2
+        },
+        {
           "name": "Kyle",
           "rank": "Amber",
           "rating": 1035,
@@ -14084,6 +14093,15 @@
           "streak": 1
         },
         {
+          "name": "Sir Divi",
+          "rank": "Ruby",
+          "rating": 1017,
+          "wins": 4,
+          "losses": 7,
+          "winPct": 36.4,
+          "streak": 1
+        },
+        {
           "name": "Sac",
           "rank": "Ruby",
           "rating": 1014,
@@ -14120,15 +14138,6 @@
           "streak": -1
         },
         {
-          "name": "Tuba",
-          "rank": "Amber",
-          "rating": 994,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 1
-        },
-        {
           "name": "GA Commish",
           "rank": "Amber",
           "rating": 988,
@@ -14145,15 +14154,6 @@
           "losses": 7,
           "winPct": 41.7,
           "streak": 3
-        },
-        {
-          "name": "Sir Divi",
-          "rank": "Ruby",
-          "rating": 986,
-          "wins": 3,
-          "losses": 7,
-          "winPct": 30,
-          "streak": -3
         },
         {
           "name": "Reaper",
@@ -14239,14 +14239,79 @@
         {
           "name": "Pizz",
           "rank": "Ruby",
-          "rating": 793,
+          "rating": 776,
           "wins": 1,
-          "losses": 13,
-          "winPct": 7.1,
-          "streak": -11
+          "losses": 14,
+          "winPct": 6.7,
+          "streak": -12
         }
       ],
       "results": [
+        {
+          "number": 82,
+          "winner": "B",
+          "at": 1797560710654,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Cam",
+              "delta": -17,
+              "rating": 1212
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -17,
+              "rating": 1235
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": -15,
+              "rating": 1083
+            },
+            {
+              "name": "Pizz",
+              "delta": -17,
+              "rating": 776
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 45,
+              "rating": 2437
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 45,
+              "rating": 1370
+            },
+            {
+              "name": "Sir Divi",
+              "delta": 31,
+              "rating": 1017
+            },
+            {
+              "name": "Tuba",
+              "delta": 43,
+              "rating": 1037
+            }
+          ]
+        },
         {
           "number": 81,
           "winner": "B",
@@ -17227,58 +17292,6 @@
             {
               "name": "ImAkaii",
               "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 7,
-          "winner": "B",
-          "at": 1795405843533,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "cbass",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "ZEUS",
-              "delta": -15,
-              "rating": null
-            },
-            {
-              "name": "Kain",
-              "delta": -15,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "shooter",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "GA Commish",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "Kentucky",
-              "delta": 15,
-              "rating": null
-            },
-            {
-              "name": "ImAkaii",
-              "delta": 15,
               "rating": null
             }
           ]
