@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797552933964,
+  "generatedAt": 1797552954538,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12048,18 +12048,24 @@
             "team": "mrd",
             "slot": 4,
             "map": "Sentry"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "mrd",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "mrd",
+          "team": "lex",
           "action": "ban",
           "mode": "search_and_destroy",
-          "desc": "Team B bans one S&D map",
-          "step": 5,
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
             "Coal",
-            "Lotus",
             "Munition",
             "Reactor U92",
             "Rooftops",
