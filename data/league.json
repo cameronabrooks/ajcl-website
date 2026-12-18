@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797564436017,
+  "generatedAt": 1797564494045,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12599,7 +12599,7 @@
       "key": "week-3",
       "label": "Week 3",
       "week": 3,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -12779,7 +12779,7 @@
           "key": "week-3",
           "label": "Week 3",
           "week": 3,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -12841,7 +12841,7 @@
       "key": "week-3",
       "label": "Week 3",
       "week": 3,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -13021,7 +13021,7 @@
           "key": "week-3",
           "label": "Week 3",
           "week": 3,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -21763,19 +21763,19 @@
   "announcements": [
     {
       "id": "1582246334029889677",
-      "title": "🏆 Academy Power Rankings",
+      "title": "🏆 Academy Power Rankings — Final",
       "text": "@everyone\n\n🥇 Roswell Aliens — **75 pts**\n🥈 Michigan Samurai — **68 pts**\n🥉 Lexington Majestic — **60 pts**\n4️⃣ Montreal Red Dragons — **56 pts**\n5️⃣ New Orleans Reapers — **51 pts**\n6️⃣ Kansas City Kings — **49 pts**\n7️⃣ Pittsburgh Nocturnal — **46 pts**\n8️⃣ Omaha Bandits — **27 pts**",
       "images": [],
       "postedAt": 1797307322748,
-      "editedAt": 1797456271311
+      "editedAt": 1797564475569
     },
     {
       "id": "1582246284700688478",
-      "title": "🏆 Premier Power Rankings",
+      "title": "🏆 Premier Power Rankings — Final",
       "text": "@everyone\n\n🥇 Halifax Ospreys — **38 pts**\n🥈 Atlanta Firebirds — **37 pts**\n🥉 St. Louis Night Stalkers — **33 pts**\n4️⃣ Calgary Cobra Chickens — **33 pts**\n5️⃣ Carolina Carnage — **33 pts**\n6️⃣ Santa Fe Scorpions — **28 pts**\n7️⃣ Syracuse Armadillos — **27 pts**\n8️⃣ Toronto Blue Dragons — **23 pts**",
       "images": [],
       "postedAt": 1797307310987,
-      "editedAt": 1797456349194
+      "editedAt": 1797564480872
     },
     {
       "id": "1582218239034007753",
