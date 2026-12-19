@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797650020892,
+  "generatedAt": 1797652063171,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -387,9 +387,7 @@
         "gms": [
           "alucard"
         ],
-        "coaches": [
-          "Chrollo"
-        ],
+        "coaches": [],
         "players": [
           "alucard",
           "Bruce",
@@ -413,8 +411,7 @@
           "alucard": "alucard",
           "Bruce": "bruce",
           "JAYDREAMZ": "jaydreamz",
-          "ZEUS": "zeus",
-          "Chrollo": "chrollo"
+          "ZEUS": "zeus"
         }
       },
       "roleId": "1072357094411485186"
@@ -22937,13 +22934,6 @@
         "player"
       ]
     },
-    "bcbccee7f2319dbe79c8": {
-      "team": "mrd",
-      "name": "Chrollo",
-      "roles": [
-        "coach"
-      ]
-    },
     "019f75e43ef6125bb0b1": {
       "team": "lex",
       "name": "Kib",
@@ -28530,18 +28520,6 @@
       ],
       "dropGm": true,
       "dropStaff": true
-    },
-    {
-      "slug": "chrollo",
-      "name": "Chrollo",
-      "discordId": "186994375799209985",
-      "avatar": "https://cdn.discordapp.com/avatars/186994375799209985/a_3beecfe8cf9900b00440167e14cadcd5.gif?size=128",
-      "team": "mrd",
-      "roles": [
-        "coach"
-      ],
-      "dropGm": false,
-      "dropStaff": false
     },
     {
       "slug": "kain",
