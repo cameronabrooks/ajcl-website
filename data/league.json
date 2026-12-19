@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797643247839,
+  "generatedAt": 1797643848434,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -686,7 +686,7 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "friday 8:30 pm est",
-      "accepted": "Unfiltered",
+      "accepted": "Thinks",
       "acceptedHash": "74cdd3b727fdc8d4e0e4"
     },
     {
@@ -22324,6 +22324,7 @@
     "Teo",
     "Theftz",
     "theylovederek",
+    "Thinks",
     "Thug pepe",
     "Thuggy Cheeks",
     "Thumpa",
@@ -22333,7 +22334,6 @@
     "Tuba",
     "Twisted_Tummyz",
     "Twizz",
-    "Unfiltered",
     "Vaypur",
     "vBorndi",
     "Venom",
@@ -33855,8 +33855,8 @@
       "rank": "Kyanite"
     },
     {
-      "slug": "unfiltered",
-      "name": "Unfiltered",
+      "slug": "thinks",
+      "name": "Thinks",
       "discordId": "1485763633127493705",
       "avatar": "https://cdn.discordapp.com/avatars/1485763633127493705/ac172fd74459e95c644c692f664ef826.png?size=128",
       "team": null,
