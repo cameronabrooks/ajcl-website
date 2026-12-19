@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797645754176,
+  "generatedAt": 1797649738869,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -165,7 +165,7 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Lux": "1.24",
+          "Lux": "1.17",
           "Spyder": "1.10",
           "KJ": "0.89"
         },
@@ -204,8 +204,9 @@
         "nonPlaying": [],
         "kd": {
           "MoonerTheAlcoholic": "0.68",
+          "Fen": "1.35",
           "vis": "0.76",
-          "ilikefeet": "0.81"
+          "ilikefeet": "0.88"
         },
         "ranks": {
           "MoonerTheAlcoholic": "Amethyst",
@@ -24512,14 +24513,14 @@
       "rank": "Kyanite",
       "gamertag": "Luxury",
       "gamertagSource": "linked",
-      "kd": "1.24",
+      "kd": "1.17",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.24",
-            "kpm": "22.6",
-            "maps": 11,
+            "kd": "1.17",
+            "kpm": "22.8",
+            "maps": 15,
             "modes": {
               "HP": {
                 "kd": "1.32",
@@ -24578,9 +24579,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "SLN",
-              "kd": "1.24",
-              "kpm": "22.6",
-              "maps": 11,
+              "kd": "1.17",
+              "kpm": "22.8",
+              "maps": 15,
               "modes": {
                 "HP": {
                   "kd": "1.32",
@@ -25125,6 +25126,31 @@
         "player"
       ],
       "rank": "Kyanite",
+      "gamertag": "Fen",
+      "gamertagSource": "name",
+      "kd": "1.35",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.35",
+            "kpm": "26.0",
+            "maps": 4,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SFS",
+              "kd": "1.35",
+              "kpm": "26.0",
+              "maps": 4,
+              "modes": {}
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -25309,14 +25335,14 @@
       "rank": "Amethyst",
       "gamertag": "ilikefeet",
       "gamertagSource": "name",
-      "kd": "0.81",
+      "kd": "0.88",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.81",
-            "kpm": "16.6",
-            "maps": 8,
+            "kd": "0.88",
+            "kpm": "17.5",
+            "maps": 12,
             "modes": {
               "HP": {
                 "kd": "0.73",
@@ -25375,9 +25401,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "SFS",
-              "kd": "0.81",
-              "kpm": "16.6",
-              "maps": 8,
+              "kd": "0.88",
+              "kpm": "17.5",
+              "maps": 12,
               "modes": {
                 "HP": {
                   "kd": "0.73",
@@ -33806,7 +33832,7 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "SYR / SLN / SFS",
+              "team": "SLN / SFS / SYR",
               "kd": "0.70",
               "kpm": "14.6",
               "maps": 10,
@@ -36117,13 +36143,31 @@
       "name": "Lowtalker",
       "team": null,
       "former": true,
-      "lastTeam": "VAN",
+      "lastTeam": "SLN",
       "roles": [],
       "gamertag": "Lowtalker",
       "aliases": [
         "Lowtalker"
       ],
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.08",
+            "kpm": "23.3",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SLN",
+              "kd": "1.08",
+              "kpm": "23.3",
+              "maps": 4
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
