@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797640120760,
+  "generatedAt": 1797642788152,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11848,6 +11848,11 @@
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "Inspire",
+        "stream": "https://www.twitch.tv/itz_inspire",
+        "hash": "487171bde66caaf9a017"
       },
       "picksBans": {
         "teamA": "sln",
