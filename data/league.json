@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797645002023,
+  "generatedAt": 1797645256625,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -754,17 +754,6 @@
       "datetime": "Sunday 8pm ET",
       "accepted": "Tuba",
       "acceptedHash": "de27baa6aa1cc5592ea8"
-    },
-    {
-      "id": "1581126874631901265",
-      "at": 1797040422829,
-      "team": "car",
-      "teamName": "Carolina Carnage",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "tonight 10pm est",
-      "accepted": "2Nasty 🏅",
-      "acceptedHash": "6a7273a203f444e72a8c"
     }
   ],
   "matches": [
@@ -12855,19 +12844,29 @@
             "team": "nor",
             "slot": 1,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "mis",
+            "slot": 4,
+            "map": "Lithium"
           }
         ],
         "next": {
           "team": "mis",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "action": "ban",
+          "mode": "search_and_destroy",
+          "desc": "Team B bans one S&D map",
+          "step": 5,
           "steps": 10,
           "available": [
-            "Lithium",
+            "Coal",
+            "Lotus",
             "Munition",
-            "Rooftops"
+            "Reactor U92",
+            "Rooftops",
+            "Silkworm"
           ]
         }
       },
