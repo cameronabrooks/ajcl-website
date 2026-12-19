@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797638931139,
+  "generatedAt": 1797640120760,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -754,17 +754,6 @@
       "datetime": "tonight 10pm est",
       "accepted": "2Nasty 🏅",
       "acceptedHash": "6a7273a203f444e72a8c"
-    },
-    {
-      "id": "1581104218880741459",
-      "at": 1797035021277,
-      "team": "kck",
-      "teamName": "Kansas City Kings",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "1030 est",
-      "accepted": "Tuba",
-      "acceptedHash": "de27baa6aa1cc5592ea8"
     }
   ],
   "matches": [
@@ -22185,6 +22174,7 @@
     "kripticshotz",
     "Krypto",
     "Ksick",
+    "KSIxCHOJIxTX",
     "Kugo",
     "Kuuuji",
     "Kuz",
