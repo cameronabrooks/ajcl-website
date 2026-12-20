@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797810442162,
+  "generatedAt": 1797810592528,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -769,17 +769,6 @@
       "datetime": "8pm",
       "accepted": "spoochfps",
       "acceptedHash": "96c20a75ba8e01be9dc9"
-    },
-    {
-      "id": "1581820011721527298",
-      "at": 1797205679589,
-      "team": "ccc",
-      "teamName": "Calgary Cobra Chickens",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "sunday 9pm est",
-      "accepted": "Deadpool",
-      "acceptedHash": "bad0d7f82e008f505fe9"
     }
   ],
   "matches": [
@@ -11829,19 +11818,25 @@
             "team": "atl",
             "slot": null,
             "map": "Rooftops"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "car",
+            "slot": 1,
+            "map": "Reactor U92"
           }
         ],
         "next": {
-          "team": "car",
+          "team": "atl",
           "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
-          "step": 3,
+          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
+          "step": 4,
           "steps": 10,
           "available": [
             "Lotus",
             "Munition",
-            "Reactor U92",
             "Sentry"
           ]
         }
@@ -30287,7 +30282,7 @@
       "slug": "marsh313",
       "name": "MaRsH313",
       "discordId": "756741750130999347",
-      "avatar": "https://cdn.discordapp.com/avatars/756741750130999347/df338521673c26935911fd42a0f010b4.png?size=128",
+      "avatar": "https://cdn.discordapp.com/guilds/1069723212025450548/users/756741750130999347/avatars/df338521673c26935911fd42a0f010b4.png?size=128",
       "team": "kck",
       "roles": [
         "player"
