@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797810592528,
+  "generatedAt": 1797811181566,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11825,19 +11825,35 @@
             "team": "car",
             "slot": 1,
             "map": "Reactor U92"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "atl",
+            "slot": 4,
+            "map": "Sentry"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "atl",
+            "slot": null,
+            "map": "Coal"
           }
         ],
         "next": {
-          "team": "atl",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
+          "team": "car",
+          "action": "ban",
+          "mode": "search_and_destroy",
+          "desc": "Team A bans one S&D map",
+          "step": 6,
           "steps": 10,
           "available": [
             "Lotus",
             "Munition",
-            "Sentry"
+            "Reactor U92",
+            "Rooftops",
+            "Silkworm"
           ]
         }
       },
