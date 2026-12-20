@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797809522440,
+  "generatedAt": 1797809850428,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -682,6 +682,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1584353100133699696",
+      "at": 1797809614929,
+      "team": "omh",
+      "teamName": "Omaha Bandits",
+      "rank": "Ruby",
+      "league": "Academy",
+      "datetime": "today 8 est",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1584342259162423431",
       "at": 1797807030240,
@@ -11876,19 +11887,25 @@
             "team": "tor",
             "slot": null,
             "map": "Coal"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "syr",
+            "slot": 2,
+            "map": "Reactor U92"
           }
         ],
         "next": {
-          "team": "syr",
+          "team": "tor",
           "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team B picks Map 2 — Game 2 S&D",
-          "step": 7,
+          "desc": "Team A picks Map 5 — Game 5 S&D",
+          "step": 8,
           "steps": 10,
           "available": [
             "Lotus",
             "Munition",
-            "Reactor U92",
             "Rooftops"
           ]
         }
