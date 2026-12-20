@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797786207173,
+  "generatedAt": 1797786229212,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -670,6 +670,13 @@
       "id": "mxw3g4jvkjv1",
       "type": "offer",
       "team": null,
+      "player": "nightmare2turnt",
+      "playerHash": "68da7e7472f0fd1ad72f"
+    },
+    {
+      "id": "mxw3hsb6eq88",
+      "type": "offer",
+      "team": "nor",
       "player": "nightmare2turnt",
       "playerHash": "68da7e7472f0fd1ad72f"
     }
