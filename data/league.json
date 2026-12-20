@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797805974777,
+  "generatedAt": 1797807049053,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -682,6 +682,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1584342259162423431",
+      "at": 1797807030240,
+      "team": "syr",
+      "teamName": "Syracuse Armadillos",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "7:30",
+      "accepted": "DougSZN",
+      "acceptedHash": "2524b7358b37121fc302"
+    },
     {
       "id": "1584247954514903051",
       "at": 1797784546260,
