@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797810415300,
+  "generatedAt": 1797810442162,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11822,20 +11822,26 @@
             "team": "car",
             "slot": null,
             "map": "Lithium"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "atl",
+            "slot": null,
+            "map": "Rooftops"
           }
         ],
         "next": {
-          "team": "atl",
-          "action": "ban",
+          "team": "car",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
           "steps": 10,
           "available": [
             "Lotus",
             "Munition",
             "Reactor U92",
-            "Rooftops",
             "Sentry"
           ]
         }
@@ -11862,7 +11868,7 @@
       "picksBans": {
         "teamA": "tor",
         "teamB": "syr",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -11926,22 +11932,23 @@
             "team": "tor",
             "slot": null,
             "map": "Lotus"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "syr",
+            "slot": null,
+            "map": "Munition"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lithium"
           }
-        ],
-        "next": {
-          "team": "syr",
-          "action": "ban",
-          "mode": "hijack",
-          "desc": "Team B bans one Hijack map",
-          "step": 10,
-          "steps": 10,
-          "available": [
-            "Lithium",
-            "Munition"
-          ]
-        }
-      },
-      "pbKey": "Premier::1069798029290389645-1185792938761007216"
+        ]
+      }
     },
     {
       "week": 3,
