@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797787705541,
+  "generatedAt": 1797792423185,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -469,6 +469,7 @@
         "players": [
           "Fly Tendencies",
           "Leisure",
+          "nightmare2turnt",
           "Sir Divi"
         ],
         "nonPlaying": [],
@@ -481,11 +482,13 @@
           "Leisure": "Ruby",
           "Lil'Ceezars": "Kyanite",
           "Sir Divi": "Ruby",
-          "Fly Tendencies": "Amber"
+          "Fly Tendencies": "Amber",
+          "nightmare2turnt": "Amber"
         },
         "links": {
           "Sir Divi": "sir-divi",
           "Fly Tendencies": "fly-tendencies",
+          "nightmare2turnt": "nightmare2turnt",
           "Leisure": "leisure",
           "Lil'Ceezars": "lil-ceezars"
         }
@@ -674,13 +677,6 @@
       "id": "mxw3g4jvkjv1",
       "type": "offer",
       "team": null,
-      "player": "nightmare2turnt",
-      "playerHash": "68da7e7472f0fd1ad72f"
-    },
-    {
-      "id": "mxw3hsb6eq88",
-      "type": "offer",
-      "team": "nor",
       "player": "nightmare2turnt",
       "playerHash": "68da7e7472f0fd1ad72f"
     }
@@ -23094,6 +23090,13 @@
         "player"
       ]
     },
+    "68da7e7472f0fd1ad72f": {
+      "team": "nor",
+      "name": "nightmare2turnt",
+      "roles": [
+        "player"
+      ]
+    },
     "c434afac690b53b89c3f": {
       "team": "kck",
       "name": "Sac",
@@ -29637,6 +29640,19 @@
       "dropStaff": true
     },
     {
+      "slug": "nightmare2turnt",
+      "name": "nightmare2turnt",
+      "discordId": "183827794961104896",
+      "avatar": "https://cdn.discordapp.com/avatars/183827794961104896/4a6793b83524a0c5119c0a4acbfdaa67.png?size=128",
+      "team": "nor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "leisure",
       "name": "Leisure",
       "discordId": "1442719148345004112",
@@ -33064,16 +33080,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "nightmare2turnt",
-      "name": "nightmare2turnt",
-      "discordId": "183827794961104896",
-      "avatar": "https://cdn.discordapp.com/avatars/183827794961104896/4a6793b83524a0c5119c0a4acbfdaa67.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amber"
     },
     {
       "slug": "deadpool",
