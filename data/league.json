@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797782278151,
+  "generatedAt": 1797784656919,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -672,6 +672,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1584247954514903051",
+      "at": 1797784546260,
+      "team": "pit",
+      "teamName": "Pittsburgh Nocturnal",
+      "rank": "Amber",
+      "league": "Academy",
+      "datetime": "Monday 9:30est",
+      "accepted": "253",
+      "acceptedHash": "3c3ec40be53825ee4597"
+    },
     {
       "id": "1583654436641841163",
       "at": 1797643040572,
