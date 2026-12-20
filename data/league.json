@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797734322335,
+  "generatedAt": 1797742124037,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -737,17 +737,6 @@
       "datetime": "Sunday 8pm est",
       "accepted": "253",
       "acceptedHash": "3c3ec40be53825ee4597"
-    },
-    {
-      "id": "1581532520951062531",
-      "at": 1797137136448,
-      "team": "nor",
-      "teamName": "New Orleans Reapers",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "Sunday 8pm ET",
-      "accepted": "Tuba",
-      "acceptedHash": "de27baa6aa1cc5592ea8"
     }
   ],
   "matches": [
