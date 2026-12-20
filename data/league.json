@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797784656919,
+  "generatedAt": 1797786207173,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -463,9 +463,7 @@
         "gms": [
           "Leisure"
         ],
-        "coaches": [
-          "Lil'Ceezars"
-        ],
+        "coaches": [],
         "players": [
           "Fly Tendencies",
           "Leisure",
@@ -479,15 +477,13 @@
         },
         "ranks": {
           "Leisure": "Ruby",
-          "Lil'Ceezars": "Kyanite",
           "Sir Divi": "Ruby",
           "Fly Tendencies": "Amber"
         },
         "links": {
           "Sir Divi": "sir-divi",
           "Fly Tendencies": "fly-tendencies",
-          "Leisure": "leisure",
-          "Lil'Ceezars": "lil-ceezars"
+          "Leisure": "leisure"
         }
       },
       "roleId": "1309752190578982932"
@@ -669,6 +665,13 @@
       "team": "car",
       "player": "StrokelySellsSR",
       "playerHash": "0717a300f6a9d92dfc0a"
+    },
+    {
+      "id": "mxw3g4jvkjv1",
+      "type": "offer",
+      "team": null,
+      "player": "nightmare2turnt",
+      "playerHash": "68da7e7472f0fd1ad72f"
     }
   ],
   "esubs": [
@@ -22749,8 +22752,7 @@
       "roles": [
         "pickban",
         "player",
-        "gm",
-        "coach"
+        "gm"
       ]
     },
     "4569722f38e61fb3b813": {
@@ -23836,8 +23838,7 @@
       "team": "car",
       "roles": [
         "player",
-        "gm",
-        "coach"
+        "gm"
       ],
       "rank": "Kyanite",
       "gamertag": "ceez",
