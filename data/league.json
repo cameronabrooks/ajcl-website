@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797821995440,
+  "generatedAt": 1797822306391,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -127,6 +127,9 @@
         ],
         "nonPlaying": [],
         "kd": {
+          "Krypto": "1.07",
+          "Esca": "0.82",
+          "Hunna": "0.90",
           "Loyal": "0.94"
         },
         "ranks": {
@@ -280,8 +283,9 @@
         "nonPlaying": [],
         "kd": {
           "Zylixz": "1.25",
-          "BrooksySZN": "0.85",
-          "MrOptics": "0.90"
+          "DougSZN": "1.13",
+          "BrooksySZN": "0.88",
+          "MrOptics": "0.98"
         },
         "ranks": {
           "Zylixz": "Kyanite",
@@ -12005,6 +12009,723 @@
             "team": null,
             "slot": 3,
             "map": "Lithium"
+          }
+        ]
+      },
+      "codStats": {
+        "matchId": "23dfcbf9-3e83-49ad-bc45-71ae0a01a587",
+        "url": "https://cod-stats.com/amateur-leagues/average-joes-cod-league?tab=results&match=23dfcbf9-3e83-49ad-bc45-71ae0a01a587",
+        "date": "Dec 20 7:30 PM",
+        "homeMaps": 2,
+        "awayMaps": 3,
+        "mvp": {
+          "name": "Washed",
+          "team": "TOR",
+          "kills": "30",
+          "deaths": "24",
+          "kd": "1.25"
+        },
+        "overall": [
+          {
+            "team": "SYR",
+            "kd": "0.90",
+            "headers": [
+              "K",
+              "D",
+              "KD",
+              "DMG",
+              "FB",
+              "HILL",
+              "PLANTS",
+              "DEFUSES",
+              "DATA"
+            ],
+            "rows": [
+              [
+                "Krypto",
+                "103",
+                "96",
+                "1.07",
+                "12,733",
+                "2",
+                "95",
+                "-",
+                "-",
+                "53"
+              ],
+              [
+                "Hunna",
+                "83",
+                "92",
+                "0.90",
+                "9,998",
+                "2",
+                "153",
+                "2",
+                "1",
+                "41"
+              ],
+              [
+                "Quaza",
+                "80",
+                "97",
+                "0.82",
+                "10,301",
+                "1",
+                "160",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Esca -_-",
+                "87",
+                "106",
+                "0.82",
+                "10,239",
+                "4",
+                "131",
+                "3",
+                "1",
+                "-"
+              ]
+            ],
+            "total": [
+              "353",
+              "391",
+              "0.90",
+              "43,271",
+              "9",
+              "539",
+              "5",
+              "2",
+              "94"
+            ]
+          },
+          {
+            "team": "TOR",
+            "kd": "1.09",
+            "headers": [
+              "K",
+              "D",
+              "KD",
+              "DMG",
+              "FB",
+              "HILL",
+              "PLANTS",
+              "DEFUSES",
+              "DATA"
+            ],
+            "rows": [
+              [
+                "Washed",
+                "30",
+                "24",
+                "1.25",
+                "3,371",
+                "-",
+                "57",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "MrOptics",
+                "101",
+                "88",
+                "1.15",
+                "11,533",
+                "2",
+                "195",
+                "2",
+                "-",
+                "-"
+              ],
+              [
+                "Zylixz",
+                "95",
+                "84",
+                "1.13",
+                "12,235",
+                "1",
+                "160",
+                "1",
+                "1",
+                "-"
+              ],
+              [
+                "doug_",
+                "70",
+                "62",
+                "1.13",
+                "8,490",
+                "2",
+                "29",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "BrooksySzn",
+                "91",
+                "97",
+                "0.94",
+                "11,060",
+                "5",
+                "134",
+                "3",
+                "1",
+                "59"
+              ]
+            ],
+            "total": [
+              "387",
+              "355",
+              "1.09",
+              "46,689",
+              "10",
+              "575",
+              "6",
+              "2",
+              "59"
+            ]
+          }
+        ],
+        "maps": [
+          {
+            "num": 1,
+            "map": "Rooftops",
+            "mode": "HARDPOINT",
+            "home": 250,
+            "away": 206,
+            "teams": [
+              {
+                "team": "SYR",
+                "kd": "0.92",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "Hunna",
+                    "28",
+                    "23",
+                    "1.22",
+                    "2,954",
+                    "86s"
+                  ],
+                  [
+                    "Krypto",
+                    "30",
+                    "27",
+                    "1.11",
+                    "3,286",
+                    "47s"
+                  ],
+                  [
+                    "Quaza",
+                    "21",
+                    "28",
+                    "0.75",
+                    "2,864",
+                    "82s"
+                  ],
+                  [
+                    "Esca -_-",
+                    "22",
+                    "32",
+                    "0.69",
+                    "2,388",
+                    "87s"
+                  ]
+                ]
+              },
+              {
+                "team": "TOR",
+                "kd": "1.06",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "Washed",
+                    "30",
+                    "24",
+                    "1.25",
+                    "3,371",
+                    "57s"
+                  ],
+                  [
+                    "Zylixz",
+                    "26",
+                    "21",
+                    "1.24",
+                    "3,289",
+                    "59s"
+                  ],
+                  [
+                    "BrooksySzn",
+                    "29",
+                    "29",
+                    "1.00",
+                    "3,026",
+                    "66s"
+                  ],
+                  [
+                    "MrOptics",
+                    "22",
+                    "27",
+                    "0.81",
+                    "2,692",
+                    "86s"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 2,
+            "map": "Reactor U92",
+            "mode": "SEARCH AND DESTROY",
+            "home": 5,
+            "away": 6,
+            "teams": [
+              {
+                "team": "SYR",
+                "kd": "1.00",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "Krypto",
+                    "12",
+                    "9",
+                    "1.33",
+                    "1,763",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "Hunna",
+                    "10",
+                    "8",
+                    "1.25",
+                    "1,084",
+                    "2",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "Esca -_-",
+                    "9",
+                    "8",
+                    "1.13",
+                    "1,108",
+                    "1",
+                    "2",
+                    "1"
+                  ],
+                  [
+                    "Quaza",
+                    "3",
+                    "9",
+                    "0.33",
+                    "823",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              },
+              {
+                "team": "TOR",
+                "kd": "1.00",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "MrOptics",
+                    "12",
+                    "7",
+                    "1.71",
+                    "1,606",
+                    "1",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "doug_",
+                    "11",
+                    "10",
+                    "1.10",
+                    "1,237",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "BrooksySzn",
+                    "7",
+                    "9",
+                    "0.78",
+                    "1,175",
+                    "3",
+                    "3",
+                    "0"
+                  ],
+                  [
+                    "Zylixz",
+                    "4",
+                    "8",
+                    "0.50",
+                    "924",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 3,
+            "map": "Lithium",
+            "mode": "HIJACK",
+            "home": 94,
+            "away": 59,
+            "teams": [
+              {
+                "team": "SYR",
+                "kd": "1.04",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "DATA"
+                ],
+                "rows": [
+                  [
+                    "Quaza",
+                    "27",
+                    "22",
+                    "1.23",
+                    "3,184",
+                    "0"
+                  ],
+                  [
+                    "Krypto",
+                    "30",
+                    "25",
+                    "1.20",
+                    "3,492",
+                    "53"
+                  ],
+                  [
+                    "Esca -_-",
+                    "26",
+                    "28",
+                    "0.93",
+                    "2,993",
+                    "0"
+                  ],
+                  [
+                    "Hunna",
+                    "18",
+                    "22",
+                    "0.82",
+                    "2,218",
+                    "41"
+                  ]
+                ]
+              },
+              {
+                "team": "TOR",
+                "kd": "0.94",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "DATA"
+                ],
+                "rows": [
+                  [
+                    "MrOptics",
+                    "31",
+                    "24",
+                    "1.29",
+                    "3,323",
+                    "0"
+                  ],
+                  [
+                    "doug_",
+                    "25",
+                    "20",
+                    "1.25",
+                    "2,934",
+                    "0"
+                  ],
+                  [
+                    "BrooksySzn",
+                    "21",
+                    "30",
+                    "0.70",
+                    "2,710",
+                    "59"
+                  ],
+                  [
+                    "Zylixz",
+                    "20",
+                    "29",
+                    "0.69",
+                    "2,890",
+                    "0"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 4,
+            "map": "Lotus",
+            "mode": "HARDPOINT",
+            "home": 196,
+            "away": 250,
+            "teams": [
+              {
+                "team": "SYR",
+                "kd": "0.77",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "Krypto",
+                    "28",
+                    "27",
+                    "1.04",
+                    "3,524",
+                    "48s"
+                  ],
+                  [
+                    "Esca -_-",
+                    "24",
+                    "31",
+                    "0.77",
+                    "2,917",
+                    "44s"
+                  ],
+                  [
+                    "Quaza",
+                    "23",
+                    "31",
+                    "0.74",
+                    "2,688",
+                    "78s"
+                  ],
+                  [
+                    "Hunna",
+                    "19",
+                    "33",
+                    "0.58",
+                    "2,846",
+                    "67s"
+                  ]
+                ]
+              },
+              {
+                "team": "TOR",
+                "kd": "1.29",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "HILL"
+                ],
+                "rows": [
+                  [
+                    "Zylixz",
+                    "34",
+                    "21",
+                    "1.62",
+                    "3,796",
+                    "101s"
+                  ],
+                  [
+                    "BrooksySzn",
+                    "28",
+                    "23",
+                    "1.22",
+                    "3,536",
+                    "68s"
+                  ],
+                  [
+                    "MrOptics",
+                    "30",
+                    "25",
+                    "1.20",
+                    "2,986",
+                    "109s"
+                  ],
+                  [
+                    "doug_",
+                    "29",
+                    "25",
+                    "1.16",
+                    "3,570",
+                    "29s"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "num": 5,
+            "map": "Rooftops",
+            "mode": "SEARCH AND DESTROY",
+            "home": 2,
+            "away": 6,
+            "teams": [
+              {
+                "team": "SYR",
+                "kd": "0.82",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "Hunna",
+                    "8",
+                    "6",
+                    "1.33",
+                    "896",
+                    "0",
+                    "1",
+                    "1"
+                  ],
+                  [
+                    "Esca -_-",
+                    "6",
+                    "7",
+                    "0.86",
+                    "833",
+                    "3",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "Quaza",
+                    "6",
+                    "7",
+                    "0.86",
+                    "742",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "Krypto",
+                    "3",
+                    "8",
+                    "0.38",
+                    "668",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              },
+              {
+                "team": "TOR",
+                "kd": "1.22",
+                "headers": [
+                  "K",
+                  "D",
+                  "K/D",
+                  "DMG",
+                  "FB",
+                  "PLANTS",
+                  "DEFUSES"
+                ],
+                "rows": [
+                  [
+                    "Zylixz",
+                    "11",
+                    "5",
+                    "2.20",
+                    "1,336",
+                    "1",
+                    "1",
+                    "1"
+                  ],
+                  [
+                    "MrOptics",
+                    "6",
+                    "5",
+                    "1.20",
+                    "926",
+                    "1",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "BrooksySzn",
+                    "6",
+                    "6",
+                    "1.00",
+                    "613",
+                    "2",
+                    "0",
+                    "1"
+                  ],
+                  [
+                    "doug_",
+                    "5",
+                    "7",
+                    "0.71",
+                    "749",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              }
+            ]
           }
         ]
       }
@@ -25581,6 +26302,133 @@
         "player"
       ],
       "rank": "Kyanite",
+      "gamertag": "Krypto",
+      "gamertagSource": "name",
+      "kd": "1.07",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.07",
+            "kpm": "20.6",
+            "maps": 5,
+            "modes": {
+              "HP": {
+                "kd": "1.07",
+                "kpm": "29.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 3405,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "48s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.88",
+                "kpm": "7.5",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 1216,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.20",
+                "kpm": "30.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 3492,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 53
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "1.07",
+              "kpm": "20.6",
+              "maps": 5,
+              "modes": {
+                "HP": {
+                  "kd": "1.07",
+                  "kpm": "29.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 3405,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "48s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.88",
+                  "kpm": "7.5",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 1216,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.20",
+                  "kpm": "30.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 3492,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 53
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -25594,6 +26442,133 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "Esca",
+      "gamertagSource": "name",
+      "kd": "0.82",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.82",
+            "kpm": "17.4",
+            "maps": 5,
+            "modes": {
+              "HP": {
+                "kd": "0.73",
+                "kpm": "23.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 2653,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "66s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.00",
+                "kpm": "7.5",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 971,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "2.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 3
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.93",
+                "kpm": "26.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 2993,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.82",
+              "kpm": "17.4",
+              "maps": 5,
+              "modes": {
+                "HP": {
+                  "kd": "0.73",
+                  "kpm": "23.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 2653,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "66s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.00",
+                  "kpm": "7.5",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 971,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "2.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 3
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.93",
+                  "kpm": "26.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 2993,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -25607,6 +26582,133 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "Hunna",
+      "gamertagSource": "name",
+      "kd": "0.90",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.90",
+            "kpm": "16.6",
+            "maps": 5,
+            "modes": {
+              "HP": {
+                "kd": "0.84",
+                "kpm": "23.5",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 2900,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "77s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.29",
+                "kpm": "9.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 990,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 2
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.82",
+                "kpm": "18.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 2218,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 41
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.90",
+              "kpm": "16.6",
+              "maps": 5,
+              "modes": {
+                "HP": {
+                  "kd": "0.84",
+                  "kpm": "23.5",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 2900,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "77s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.29",
+                  "kpm": "9.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 990,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 2
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.82",
+                  "kpm": "18.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 2218,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 41
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -27769,6 +28871,133 @@
         "player"
       ],
       "rank": "Amethyst",
+      "gamertag": "DougSZN",
+      "gamertagSource": "name",
+      "kd": "1.13",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.13",
+            "kpm": "17.5",
+            "maps": 4,
+            "modes": {
+              "HP": {
+                "kd": "1.16",
+                "kpm": "29.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 3570,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "29s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.94",
+                "kpm": "8.0",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 993,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.25",
+                "kpm": "25.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2934,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "1.13",
+              "kpm": "17.5",
+              "maps": 4,
+              "modes": {
+                "HP": {
+                  "kd": "1.16",
+                  "kpm": "29.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 3570,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "29s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.94",
+                  "kpm": "8.0",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 993,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.25",
+                  "kpm": "25.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2934,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -27795,52 +29024,52 @@
             "maps": 7,
             "modes": {
               "HP": {
-                "kd": "1.30",
-                "kpm": "27.3",
-                "maps": 3,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 3160,
+                "kd": "1.35",
+                "kpm": "28.4",
+                "maps": 5,
+                "wins": 1,
+                "winPct": "20%",
+                "dmg": 3313,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "37s"
+                    "value": "54s"
                   }
                 ]
               },
               "SnD": {
-                "kd": "0.92",
-                "kpm": "6.0",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 946,
+                "kd": "1.04",
+                "kpm": "6.8",
+                "maps": 4,
+                "wins": 3,
+                "winPct": "75%",
+                "dmg": 1038,
                 "obj": [
                   {
                     "label": "First bloods / map",
-                    "value": "2.0"
+                    "value": "1.3"
                   },
                   {
                     "label": "Plants",
-                    "value": 0
+                    "value": 1
                   },
                   {
                     "label": "Defuses",
-                    "value": 1
+                    "value": 2
                   }
                 ]
               },
               "Hijack": {
-                "kd": "1.27",
-                "kpm": "35.0",
-                "maps": 2,
+                "kd": "1.07",
+                "kpm": "30.0",
+                "maps": 3,
                 "wins": 0,
                 "winPct": "0%",
-                "dmg": 3986,
+                "dmg": 3621,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 13
+                    "value": 8
                   }
                 ]
               }
@@ -27856,52 +29085,52 @@
               "maps": 7,
               "modes": {
                 "HP": {
-                  "kd": "1.30",
-                  "kpm": "27.3",
-                  "maps": 3,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 3160,
+                  "kd": "1.35",
+                  "kpm": "28.4",
+                  "maps": 5,
+                  "wins": 1,
+                  "winPct": "20%",
+                  "dmg": 3313,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "37s"
+                      "value": "54s"
                     }
                   ]
                 },
                 "SnD": {
-                  "kd": "0.92",
-                  "kpm": "6.0",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 946,
+                  "kd": "1.04",
+                  "kpm": "6.8",
+                  "maps": 4,
+                  "wins": 3,
+                  "winPct": "75%",
+                  "dmg": 1038,
                   "obj": [
                     {
                       "label": "First bloods / map",
-                      "value": "2.0"
+                      "value": "1.3"
                     },
                     {
                       "label": "Plants",
-                      "value": 0
+                      "value": 1
                     },
                     {
                       "label": "Defuses",
-                      "value": 1
+                      "value": 2
                     }
                   ]
                 },
                 "Hijack": {
-                  "kd": "1.27",
-                  "kpm": "35.0",
-                  "maps": 2,
+                  "kd": "1.07",
+                  "kpm": "30.0",
+                  "maps": 3,
                   "wins": 0,
                   "winPct": "0%",
-                  "dmg": 3986,
+                  "dmg": 3621,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 13
+                      "value": 8
                     }
                   ]
                 }
@@ -27945,62 +29174,62 @@
       "rank": "Amethyst",
       "gamertag": "BrooksySZN",
       "gamertagSource": "name",
-      "kd": "0.85",
+      "kd": "0.88",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.85",
-            "kpm": "18.0",
-            "maps": 7,
+            "kd": "0.88",
+            "kpm": "18.1",
+            "maps": 12,
             "modes": {
               "HP": {
-                "kd": "0.85",
-                "kpm": "20.3",
-                "maps": 3,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2416,
+                "kd": "0.95",
+                "kpm": "23.6",
+                "maps": 5,
+                "wins": 1,
+                "winPct": "20%",
+                "dmg": 2762,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "55s"
+                    "value": "60s"
                   }
                 ]
               },
               "SnD": {
-                "kd": "0.85",
-                "kpm": "5.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 661,
+                "kd": "0.86",
+                "kpm": "6.0",
+                "maps": 4,
+                "wins": 3,
+                "winPct": "75%",
+                "dmg": 778,
                 "obj": [
                   {
                     "label": "First bloods / map",
-                    "value": "0.5"
+                    "value": "1.5"
                   },
                   {
                     "label": "Plants",
-                    "value": 1
+                    "value": 4
                   },
                   {
                     "label": "Defuses",
-                    "value": 0
+                    "value": 1
                   }
                 ]
               },
               "Hijack": {
-                "kd": "0.84",
-                "kpm": "27.0",
-                "maps": 2,
+                "kd": "0.80",
+                "kpm": "25.0",
+                "maps": 3,
                 "wins": 0,
                 "winPct": "0%",
-                "dmg": 3068,
+                "dmg": 2949,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 30
+                    "value": 40
                   }
                 ]
               }
@@ -28011,57 +29240,57 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "TOR",
-              "kd": "0.85",
-              "kpm": "18.0",
-              "maps": 7,
+              "kd": "0.88",
+              "kpm": "18.1",
+              "maps": 12,
               "modes": {
                 "HP": {
-                  "kd": "0.85",
-                  "kpm": "20.3",
-                  "maps": 3,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2416,
+                  "kd": "0.95",
+                  "kpm": "23.6",
+                  "maps": 5,
+                  "wins": 1,
+                  "winPct": "20%",
+                  "dmg": 2762,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "55s"
+                      "value": "60s"
                     }
                   ]
                 },
                 "SnD": {
-                  "kd": "0.85",
-                  "kpm": "5.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 661,
+                  "kd": "0.86",
+                  "kpm": "6.0",
+                  "maps": 4,
+                  "wins": 3,
+                  "winPct": "75%",
+                  "dmg": 778,
                   "obj": [
                     {
                       "label": "First bloods / map",
-                      "value": "0.5"
+                      "value": "1.5"
                     },
                     {
                       "label": "Plants",
-                      "value": 1
+                      "value": 4
                     },
                     {
                       "label": "Defuses",
-                      "value": 0
+                      "value": 1
                     }
                   ]
                 },
                 "Hijack": {
-                  "kd": "0.84",
-                  "kpm": "27.0",
-                  "maps": 2,
+                  "kd": "0.80",
+                  "kpm": "25.0",
+                  "maps": 3,
                   "wins": 0,
                   "winPct": "0%",
-                  "dmg": 3068,
+                  "dmg": 2949,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 30
+                      "value": 40
                     }
                   ]
                 }
@@ -28114,36 +29343,36 @@
       "rank": "Amethyst",
       "gamertag": "MrOptics",
       "gamertagSource": "name",
-      "kd": "0.90",
+      "kd": "0.98",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.90",
-            "kpm": "18.5",
-            "maps": 10,
+            "kd": "0.98",
+            "kpm": "19.1",
+            "maps": 15,
             "modes": {
               "HP": {
-                "kd": "0.93",
-                "kpm": "22.0",
-                "maps": 4,
-                "wins": 1,
-                "winPct": "25%",
-                "dmg": 2462,
+                "kd": "0.95",
+                "kpm": "23.3",
+                "maps": 6,
+                "wins": 2,
+                "winPct": "33%",
+                "dmg": 2588,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "78s"
+                    "value": "84s"
                   }
                 ]
               },
               "SnD": {
-                "kd": "1.43",
-                "kpm": "6.7",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 765,
+                "kd": "1.46",
+                "kpm": "7.6",
+                "maps": 5,
+                "wins": 4,
+                "winPct": "80%",
+                "dmg": 965,
                 "obj": [
                   {
                     "label": "First bloods / map",
@@ -28151,7 +29380,7 @@
                   },
                   {
                     "label": "Plants",
-                    "value": 0
+                    "value": 2
                   },
                   {
                     "label": "Defuses",
@@ -28160,16 +29389,16 @@
                 ]
               },
               "Hijack": {
-                "kd": "0.79",
-                "kpm": "25.7",
-                "maps": 3,
+                "kd": "0.89",
+                "kpm": "27.0",
+                "maps": 4,
                 "wins": 1,
-                "winPct": "33%",
-                "dmg": 3487,
+                "winPct": "25%",
+                "dmg": 3446,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 53
+                    "value": 40
                   }
                 ]
               }
@@ -28180,31 +29409,31 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "CCC / TOR",
-              "kd": "0.90",
-              "kpm": "18.5",
-              "maps": 10,
+              "kd": "0.98",
+              "kpm": "19.1",
+              "maps": 15,
               "modes": {
                 "HP": {
-                  "kd": "0.93",
-                  "kpm": "22.0",
-                  "maps": 4,
-                  "wins": 1,
-                  "winPct": "25%",
-                  "dmg": 2462,
+                  "kd": "0.95",
+                  "kpm": "23.3",
+                  "maps": 6,
+                  "wins": 2,
+                  "winPct": "33%",
+                  "dmg": 2588,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "78s"
+                      "value": "84s"
                     }
                   ]
                 },
                 "SnD": {
-                  "kd": "1.43",
-                  "kpm": "6.7",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 765,
+                  "kd": "1.46",
+                  "kpm": "7.6",
+                  "maps": 5,
+                  "wins": 4,
+                  "winPct": "80%",
+                  "dmg": 965,
                   "obj": [
                     {
                       "label": "First bloods / map",
@@ -28212,7 +29441,7 @@
                     },
                     {
                       "label": "Plants",
-                      "value": 0
+                      "value": 2
                     },
                     {
                       "label": "Defuses",
@@ -28221,16 +29450,16 @@
                   ]
                 },
                 "Hijack": {
-                  "kd": "0.79",
-                  "kpm": "25.7",
-                  "maps": 3,
+                  "kd": "0.89",
+                  "kpm": "27.0",
+                  "maps": 4,
                   "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 3487,
+                  "winPct": "25%",
+                  "dmg": 3446,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 53
+                      "value": 40
                     }
                   ]
                 }
@@ -36234,36 +37463,36 @@
       "rank": "Amethyst",
       "gamertag": "Quaza",
       "gamertagSource": "linked",
-      "kd": "0.88",
+      "kd": "0.86",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.88",
-            "kpm": "15.8",
-            "maps": 8,
+            "kd": "0.86",
+            "kpm": "15.9",
+            "maps": 13,
             "modes": {
               "HP": {
-                "kd": "0.76",
-                "kpm": "15.8",
-                "maps": 4,
-                "wins": 2,
+                "kd": "0.75",
+                "kpm": "17.8",
+                "maps": 6,
+                "wins": 3,
                 "winPct": "50%",
-                "dmg": 2040,
+                "dmg": 2285,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "56s"
+                    "value": "64s"
                   }
                 ]
               },
               "SnD": {
-                "kd": "0.60",
-                "kpm": "3.0",
-                "maps": 2,
+                "kd": "0.58",
+                "kpm": "3.8",
+                "maps": 4,
                 "wins": 1,
-                "winPct": "50%",
-                "dmg": 543,
+                "winPct": "25%",
+                "dmg": 663,
                 "obj": [
                   {
                     "label": "First bloods / map",
@@ -36280,16 +37509,16 @@
                 ]
               },
               "Hijack": {
-                "kd": "1.12",
-                "kpm": "28.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 3206,
+                "kd": "1.15",
+                "kpm": "28.0",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 3199,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 30
+                    "value": 20
                   }
                 ]
               }
@@ -36299,32 +37528,32 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "CAR",
-              "kd": "0.88",
-              "kpm": "15.8",
-              "maps": 8,
+              "team": "SYR / CAR",
+              "kd": "0.86",
+              "kpm": "15.9",
+              "maps": 13,
               "modes": {
                 "HP": {
-                  "kd": "0.76",
-                  "kpm": "15.8",
-                  "maps": 4,
-                  "wins": 2,
+                  "kd": "0.75",
+                  "kpm": "17.8",
+                  "maps": 6,
+                  "wins": 3,
                   "winPct": "50%",
-                  "dmg": 2040,
+                  "dmg": 2285,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "56s"
+                      "value": "64s"
                     }
                   ]
                 },
                 "SnD": {
-                  "kd": "0.60",
-                  "kpm": "3.0",
-                  "maps": 2,
+                  "kd": "0.58",
+                  "kpm": "3.8",
+                  "maps": 4,
                   "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 543,
+                  "winPct": "25%",
+                  "dmg": 663,
                   "obj": [
                     {
                       "label": "First bloods / map",
@@ -36341,16 +37570,16 @@
                   ]
                 },
                 "Hijack": {
-                  "kd": "1.12",
-                  "kpm": "28.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 3206,
+                  "kd": "1.15",
+                  "kpm": "28.0",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 3199,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 30
+                      "value": 20
                     }
                   ]
                 }
@@ -38994,18 +40223,18 @@
         {
           "game": "MW4",
           "total": {
-            "kd": "0.80",
-            "kpm": "16.3",
-            "maps": 3
+            "kd": "0.93",
+            "kpm": "19.8",
+            "maps": 4
           },
           "seasons": [
             {
               "name": "SZN X Premier",
               "current": true,
               "team": "TOR",
-              "kd": "0.80",
-              "kpm": "16.3",
-              "maps": 3
+              "kd": "0.93",
+              "kpm": "19.8",
+              "maps": 4
             }
           ]
         }
