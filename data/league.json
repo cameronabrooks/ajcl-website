@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797814635308,
+  "generatedAt": 1797814739985,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11902,6 +11902,9 @@
         "name": "ZaaZaa",
         "stream": "https://www.twitch.tv/zaazaaszn",
         "hash": "e5bff57d28cd2185c135"
+      },
+      "mapResults": {
+        "1": "home"
       },
       "picksBans": {
         "teamA": "tor",
