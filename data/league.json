@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797817566617,
+  "generatedAt": 1797818424739,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11886,14 +11886,20 @@
       "division": "Premier",
       "home": "syr",
       "away": "tor",
-      "status": "scheduled",
-      "time": 1797813000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "tor",
+        "homeMaps": 2,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1797818411955
+      },
       "deadline": 1797483599000,
       "key": "Premier::1069798029290389645-1185792938761007216",
       "sideA": "home",
       "sched": {
-        "status": "auto_scheduled",
+        "status": "completed",
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
@@ -11907,7 +11913,8 @@
         "1": "home",
         "2": "away",
         "3": "home",
-        "4": "away"
+        "4": "away",
+        "5": "away"
       },
       "picksBans": {
         "teamA": "tor",
