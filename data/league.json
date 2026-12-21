@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797818522203,
+  "generatedAt": 1797818723313,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -272,6 +272,7 @@
         "coaches": [],
         "players": [
           "BrooksySZN",
+          "DougSZN",
           "MrOptics",
           "Zylixz"
         ],
@@ -283,11 +284,13 @@
         },
         "ranks": {
           "Zylixz": "Kyanite",
+          "DougSZN": "Amethyst",
           "MrOptics": "Amethyst",
           "BrooksySZN": "Amethyst"
         },
         "links": {
           "Zylixz": "zylixz",
+          "DougSZN": "dougszn",
           "MrOptics": "mroptics",
           "BrooksySZN": "brooksyszn"
         }
@@ -23096,6 +23099,13 @@
         "gm"
       ]
     },
+    "2524b7358b37121fc302": {
+      "team": "tor",
+      "name": "DougSZN",
+      "roles": [
+        "player"
+      ]
+    },
     "f71b8567ab2693ecac6f": {
       "team": "tor",
       "name": "MrOptics",
@@ -26512,6 +26522,19 @@
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "dougszn",
+      "name": "DougSZN",
+      "discordId": "1511329461386350756",
+      "avatar": "https://cdn.discordapp.com/avatars/1511329461386350756/98d6e5d52edf925da337f34248a2d029.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -33951,16 +33974,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "dougszn",
-      "name": "DougSZN",
-      "discordId": "1511329461386350756",
-      "avatar": "https://cdn.discordapp.com/avatars/1511329461386350756/98d6e5d52edf925da337f34248a2d029.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "253",
