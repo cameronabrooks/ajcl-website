@@ -672,6 +672,7 @@ function mapsetPage(league, m, c) {
     <video class="ms-video" id="ms-video" data-live-keep src="${u('/mapset/overlay.mp4')}?v=${CSS_VERSION}" muted autoplay playsinline preload="auto"></video>
     <img class="ms-patches" src="${u('/mapset/patches.png')}?v=${CSS_VERSION}" alt="">
     <div class="ms-cod"><span class="cod">COD</span><span class="league">LEAGUE</span></div>
+    <div class="ms-partner"><img src="${u('/cod-stats-logo.png')}?v=${CSS_VERSION}" alt=""><span>Official Partner of<strong>COD-Stats</strong></span></div>
     <div class="ms-neon" data-ms-neon><img class="ms-neon-glow" src="${neon}" alt=""><img class="ms-neon-base" src="${neon}" alt=""></div>
     ${slots.map(panel).join('')}
     ${(() => {
@@ -723,6 +724,11 @@ function mapsetPage(league, m, c) {
   .ms-cod .cod { font-size: 76px; margin-top: 3px; letter-spacing: .02em; }
   .ms-cod .league { font-size: 47px; letter-spacing: .13em; margin-right: -.13em; margin-top: -5px; }
   /* Map pictures inside the video's panel frames (same slant and size), faded in with them. */
+  /* Official Partner of COD-Stats, in the open space between the map panels and the banner. */
+  .ms-partner { position: absolute; left: 1032px; top: 44px; display: flex; align-items: center; gap: 14px; padding: 8px 26px 8px 8px; border-radius: 999px; background: rgba(0,0,0,.6); border: 2px solid rgba(255,255,255,.14); pointer-events: none; }
+  .ms-partner img { width: 76px; height: 76px; border-radius: 50%; display: block; }
+  .ms-partner span { display: grid; line-height: .95; font-size: 28px; color: #d6d6d6; letter-spacing: .04em; text-shadow: 0 2px 6px rgba(0,0,0,.8); }
+  .ms-partner strong { font-size: 50px; color: #ffcf5a; letter-spacing: .03em; }
   .ms-panel { position: absolute; opacity: 0; will-change: opacity; }
   .ms-pic { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.85)), var(--map-img) center / cover no-repeat, #1b1c20; }
   .ms-pic.is-empty { background: linear-gradient(160deg, #2a2b30, #141518); }
