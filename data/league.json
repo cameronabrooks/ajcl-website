@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797812179879,
+  "generatedAt": 1797812190298,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11803,7 +11803,7 @@
       "picksBans": {
         "teamA": "car",
         "teamB": "atl",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -11867,22 +11867,23 @@
             "team": "car",
             "slot": null,
             "map": "Lotus"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "atl",
+            "slot": null,
+            "map": "Munition"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lithium"
           }
-        ],
-        "next": {
-          "team": "atl",
-          "action": "ban",
-          "mode": "hijack",
-          "desc": "Team B bans one Hijack map",
-          "step": 10,
-          "steps": 10,
-          "available": [
-            "Lithium",
-            "Munition"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093926061166653-1274921891169308783"
+        ]
+      }
     },
     {
       "week": 3,
