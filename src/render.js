@@ -149,9 +149,10 @@ ${TRANSITION_SCRIPT}
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="${u('/')}"><img src="${u('/ajcl-logo.png')}?v=${CSS_VERSION}" alt=""><span><strong>AJCL</strong><small>Average Joe's CoD League</small></span></a>
-    <nav class="nav">${nav}</nav>
+    <nav class="nav" id="site-nav">${nav}${c.discordInvite ? `<a class="nav-discord" href="${esc(c.discordInvite)}" target="_blank" rel="noopener">Join the Discord</a>` : ''}</nav>
     ${discord}
     <div class="account" data-account></div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
   </div>
 </header>
 <main>${body}<span id="page-end"></span></main>
@@ -163,6 +164,28 @@ ${TRANSITION_SCRIPT}
 </footer>
 ${script}
 <script src="${u('/account.js')}?v=${CSS_VERSION}" defer></script>
+<script>
+(function () {
+  var bar = document.querySelector('.topbar');
+  function set(open) {
+    if (!bar) return;
+    bar.classList.toggle('is-open', open);
+    document.documentElement.classList.toggle('nav-open', open);
+    var b = bar.querySelector('.nav-toggle');
+    if (b) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('.nav-toggle');
+    if (t) { set(!bar.classList.contains('is-open')); return; }
+    if (!bar || !bar.classList.contains('is-open')) return;
+    // Choosing a link, or tapping outside the menu, closes it.
+    if ((e.target.closest && e.target.closest('.nav a')) || !(e.target.closest && e.target.closest('.topbar'))) set(false);
+  });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  addEventListener('resize', function () { if (innerWidth > 1100) set(false); });
+  addEventListener('pageshow', function () { set(false); });
+})();
+</script>
 <script>
 // LIVE NOW: a scheduled match (no result yet) is live from its start time for up to 4h.
 (function () {
