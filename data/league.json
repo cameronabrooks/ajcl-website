@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797858379880,
+  "generatedAt": 1797865586593,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -168,7 +168,7 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Lux": "1.17",
+          "Lux": "1.13",
           "Spyder": "1.10",
           "KJ": "0.85"
         },
@@ -28203,14 +28203,14 @@
       "rank": "Kyanite",
       "gamertag": "Luxury",
       "gamertagSource": "linked",
-      "kd": "1.17",
+      "kd": "1.13",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.17",
-            "kpm": "22.8",
-            "maps": 15,
+            "kd": "1.13",
+            "kpm": "22.6",
+            "maps": 11,
             "modes": {
               "HP": {
                 "kd": "1.11",
@@ -28269,9 +28269,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "SLN",
-              "kd": "1.17",
-              "kpm": "22.8",
-              "maps": 15,
+              "kd": "1.13",
+              "kpm": "22.6",
+              "maps": 11,
               "modes": {
                 "HP": {
                   "kd": "1.11",
@@ -30461,7 +30461,7 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "CCC / TOR",
+              "team": "TOR / CCC",
               "kd": "0.98",
               "kpm": "19.1",
               "maps": 15,
