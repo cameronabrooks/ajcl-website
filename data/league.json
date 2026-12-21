@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797879648548,
+  "generatedAt": 1797886363264,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -87,6 +87,7 @@
         "players": [
           "Lil'Ceezars",
           "Ny",
+          "StrokelySellsSR",
           "Zuko"
         ],
         "nonPlaying": [],
@@ -97,12 +98,14 @@
         "ranks": {
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
-          "Zuko": "Amethyst"
+          "Zuko": "Amethyst",
+          "StrokelySellsSR": "Amethyst"
         },
         "links": {
           "Lil'Ceezars": "lil-ceezars",
           "Ny": "ny",
-          "Zuko": "zuko"
+          "Zuko": "zuko",
+          "StrokelySellsSR": "strokelysellssr"
         }
       },
       "roleId": "1103093926061166653"
@@ -669,13 +672,6 @@
       "team": "car",
       "player": "Nitsua",
       "playerHash": "2157bbb040dac182dbb8"
-    },
-    {
-      "id": "mxrq44sp96ht",
-      "type": "offer",
-      "team": "car",
-      "player": "StrokelySellsSR",
-      "playerHash": "0717a300f6a9d92dfc0a"
     },
     {
       "id": "mxw3g4jvkjv1",
@@ -25933,6 +25929,13 @@
         "player"
       ]
     },
+    "0717a300f6a9d92dfc0a": {
+      "team": "car",
+      "name": "StrokelySellsSR",
+      "roles": [
+        "player"
+      ]
+    },
     "cb9bd71b4a3db6ac4413": {
       "team": "syr",
       "name": "Delusions",
@@ -27337,6 +27340,19 @@
       "name": "Zuko",
       "discordId": "1328219896609243253",
       "avatar": "https://cdn.discordapp.com/avatars/1328219896609243253/b759a9c4fb324edbe54a811866e6dc37.png?size=128",
+      "team": "car",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "strokelysellssr",
+      "name": "StrokelySellsSR",
+      "discordId": "853531624720957480",
+      "avatar": "https://cdn.discordapp.com/avatars/853531624720957480/97dcdeaf488f0fcfb92f81fcf582877c.png?size=128",
       "team": "car",
       "roles": [
         "player"
@@ -38156,16 +38172,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "strokelysellssr",
-      "name": "StrokelySellsSR",
-      "discordId": "853531624720957480",
-      "avatar": "https://cdn.discordapp.com/avatars/853531624720957480/97dcdeaf488f0fcfb92f81fcf582877c.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "spoochfps",
