@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797820224819,
+  "generatedAt": 1797820494559,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -12838,6 +12838,9 @@
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "ros",
