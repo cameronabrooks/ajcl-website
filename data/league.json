@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797896130255,
+  "generatedAt": 1797897209323,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -56,20 +56,20 @@
         "kd": {
           "ZaaZaa": "1.04",
           "Xerxes": "1.08",
-          "Speiddyy": "0.95",
-          "Reddaza": "1.61"
+          "Reddaza": "1.61",
+          "Speiddyy": "0.95"
         },
         "ranks": {
           "ZaaZaa": "Amethyst",
           "Xerxes": "Amethyst",
-          "Speiddyy": "Amethyst",
-          "Reddaza": "Kyanite"
+          "Reddaza": "Kyanite",
+          "Speiddyy": "Amethyst"
         },
         "links": {
           "Xerxes": "xerxes",
-          "Speiddyy": "speiddyy",
           "ZaaZaa": "zaazaa",
-          "Reddaza": "reddaza"
+          "Reddaza": "reddaza",
+          "Speiddyy": "speiddyy"
         }
       },
       "roleId": "1274921891169308783"
@@ -248,21 +248,21 @@
         "nonPlaying": [],
         "kd": {
           "Venom": "1.13",
-          "Freaky": "0.89",
           "BamBam": "1.18",
-          "Dauntavious": "0.84"
+          "Dauntavious": "0.84",
+          "Freaky": "0.89"
         },
         "ranks": {
           "Venom": "Amethyst",
-          "Freaky": "Amethyst",
           "BamBam": "Kyanite",
-          "Dauntavious": "Amethyst"
+          "Dauntavious": "Amethyst",
+          "Freaky": "Amethyst"
         },
         "links": {
-          "Venom": "venom",
-          "Freaky": "freaky",
           "BamBam": "bambam",
-          "Dauntavious": "dauntavious"
+          "Dauntavious": "dauntavious",
+          "Venom": "venom",
+          "Freaky": "freaky"
         }
       },
       "roleId": "1573849123738615848"
@@ -287,20 +287,20 @@
         "kd": {
           "Zylixz": "1.20",
           "DougSZN": "1.13",
-          "BrooksySZN": "0.88",
-          "MrOptics": "0.98"
+          "MrOptics": "0.98",
+          "BrooksySZN": "0.88"
         },
         "ranks": {
           "Zylixz": "Kyanite",
           "DougSZN": "Amethyst",
-          "BrooksySZN": "Amethyst",
-          "MrOptics": "Amethyst"
+          "MrOptics": "Amethyst",
+          "BrooksySZN": "Amethyst"
         },
         "links": {
-          "DougSZN": "dougszn",
           "Zylixz": "zylixz",
-          "BrooksySZN": "brooksyszn",
-          "MrOptics": "mroptics"
+          "DougSZN": "dougszn",
+          "MrOptics": "mroptics",
+          "BrooksySZN": "brooksyszn"
         }
       },
       "roleId": "1069798029290389645"
@@ -336,8 +336,8 @@
         },
         "links": {
           "Bis": "bis",
-          "RynoRH": "rynorh",
           "g-ter": "g-ter",
+          "RynoRH": "rynorh",
           "MoistQuackers": "moistquackers"
         }
       },
@@ -489,14 +489,14 @@
           "Leisure": "Ruby",
           "Lil'Ceezars": "Kyanite",
           "Sir Divi": "Ruby",
-          "Fly Tendencies": "Amber",
-          "nightmare2turnt": "Amber"
+          "nightmare2turnt": "Amber",
+          "Fly Tendencies": "Amber"
         },
         "links": {
-          "Sir Divi": "sir-divi",
-          "Fly Tendencies": "fly-tendencies",
-          "nightmare2turnt": "nightmare2turnt",
           "Leisure": "leisure",
+          "Sir Divi": "sir-divi",
+          "nightmare2turnt": "nightmare2turnt",
+          "Fly Tendencies": "fly-tendencies",
           "Lil'Ceezars": "lil-ceezars"
         }
       },
@@ -522,21 +522,21 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "MaRsH313": "0.80",
           "Tuba": "1.04",
-          "Senz": "1.35"
+          "Senz": "1.35",
+          "MaRsH313": "0.80"
         },
         "ranks": {
           "Sac": "Ruby",
-          "MaRsH313": "Ruby",
           "Tuba": "Amber",
-          "Senz": "Amber"
+          "Senz": "Amber",
+          "MaRsH313": "Ruby"
         },
         "links": {
-          "MaRsH313": "marsh313",
-          "Sac": "sac",
           "Tuba": "tuba",
+          "Sac": "sac",
           "Senz": "senz",
+          "MaRsH313": "marsh313",
           "Bgolden": "bgolden"
         }
       },
@@ -561,20 +561,20 @@
         "nonPlaying": [],
         "kd": {
           "Twizz": "1.02",
-          "Brimington": "0.90",
           "Maddix": "0.96",
-          "AlwaysOnMyDick": "1.53"
+          "AlwaysOnMyDick": "1.53",
+          "Brimington": "0.90"
         },
         "ranks": {
           "Twizz": "Amber",
-          "Brimington": "Ruby",
           "Maddix": "Ruby",
-          "AlwaysOnMyDick": "Amber"
+          "AlwaysOnMyDick": "Amber",
+          "Brimington": "Ruby"
         },
         "links": {
-          "Brimington": "brimington",
           "Maddix": "maddix",
           "AlwaysOnMyDick": "alwaysonmydick",
+          "Brimington": "brimington",
           "Twizz": "twizz"
         }
       },
@@ -17834,8 +17834,8 @@
   ],
   "eightsLeaderboards": [
     {
-      "key": "academy-8s-queue",
-      "name": "Academy 8s Queue",
+      "key": "8s-queue",
+      "name": "8s queue",
       "legacy": false,
       "players": [
         {
@@ -21353,587 +21353,8 @@
       ]
     },
     {
-      "key": "league-8s-queue",
-      "name": "League 8s Queue",
-      "legacy": false,
-      "players": [
-        {
-          "name": "Inspire",
-          "rank": "Amber",
-          "rating": 1096,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": -1
-        },
-        {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1068,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Kain",
-          "rank": "Ruby",
-          "rating": 1058,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1040,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1038,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "2Nasty 🏅",
-          "rank": "Amethyst",
-          "rating": 1035,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Trav",
-          "rank": "Amber",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 1032,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 1023,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 1014,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1005,
-          "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": -1
-        },
-        {
-          "name": "ArmadildoPlu",
-          "rank": "Amber",
-          "rating": 993,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -1
-        },
-        {
-          "name": "Maddix",
-          "rank": "Ruby",
-          "rating": 983,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Tuba",
-          "rank": "Amber",
-          "rating": 982,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "Death Curry",
-          "rank": "Ruby",
-          "rating": 982,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
-          "name": "BrooksySZN",
-          "rank": "Amethyst",
-          "rating": 944,
-          "wins": 0,
-          "losses": 3,
-          "winPct": 0,
-          "streak": -3
-        },
-        {
-          "name": "Bruce",
-          "rank": "Amber",
-          "rating": 913,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Freaky",
-          "rank": "Amethyst",
-          "rating": 912,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 863,
-          "wins": 1,
-          "losses": 4,
-          "winPct": 20,
-          "streak": -1
-        }
-      ],
-      "results": [
-        {
-          "number": 75,
-          "winner": "A",
-          "at": 1797484962692,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 38,
-              "rating": 1038
-            },
-            {
-              "name": "Trav",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "Tac Reaper",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "Kentucky",
-              "delta": 32,
-              "rating": 1032
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Tuba",
-              "delta": -18,
-              "rating": 982
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1005
-            },
-            {
-              "name": "Maddix",
-              "delta": -17,
-              "rating": 983
-            },
-            {
-              "name": "Death Curry",
-              "delta": -18,
-              "rating": 982
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1797203059515,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": 40,
-              "rating": 1023
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": 35,
-              "rating": 1035
-            },
-            {
-              "name": "Xerxes",
-              "delta": 37,
-              "rating": 1040
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 30,
-              "rating": 1020
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Freaky",
-              "delta": -19,
-              "rating": 912
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": -15,
-              "rating": 993
-            },
-            {
-              "name": "Bruce",
-              "delta": -18,
-              "rating": 913
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": 863
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "winner": "A",
-          "at": 1797201015596,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Freaky",
-              "delta": 31,
-              "rating": 1031
-            },
-            {
-              "name": "Brimington",
-              "delta": 30,
-              "rating": 979
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": 53,
-              "rating": 1108
-            },
-            {
-              "name": "Bruce",
-              "delta": 31,
-              "rating": 1031
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": 983
-            },
-            {
-              "name": "Inspire",
-              "delta": -18,
-              "rating": 1096
-            },
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": 1003
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -18,
-              "rating": 990
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "B",
-          "at": 1795750605237,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Fly Tendencies",
-              "delta": -20,
-              "rating": 1014
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 944
-            },
-            {
-              "name": "Brimington",
-              "delta": -17,
-              "rating": 949
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1008
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 45,
-              "rating": 1114
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": 39,
-              "rating": 1055
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 38,
-              "rating": 1068
-            },
-            {
-              "name": "Kain",
-              "delta": 43,
-              "rating": 1058
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "B",
-          "at": 1795749127784,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": 1020
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": -16,
-              "rating": 964
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": 1023
-            },
-            {
-              "name": "Brimington",
-              "delta": -15,
-              "rating": 966
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Inspire",
-              "delta": 36,
-              "rating": 1069
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": 36,
-              "rating": 1016
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 34,
-              "rating": 1034
-            },
-            {
-              "name": "Kain",
-              "delta": 31,
-              "rating": 1014
-            }
-          ]
-        },
-        {
-          "number": 1,
-          "winner": "A",
-          "at": 1795746061892,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Coal",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 32,
-              "rating": 1032
-            },
-            {
-              "name": "Xerxes",
-              "delta": 37,
-              "rating": 1037
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 40,
-              "rating": 1040
-            }
-          ],
-          "teamB": [
-            {
-              "name": "BrooksySZN",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": -20,
-              "rating": 980
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Kain",
-              "delta": -17,
-              "rating": 983
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "open-8s-queue",
-      "name": "Open 8s Queue",
+      "key": "in-queue",
+      "name": "in-queue",
       "legacy": false,
       "players": [
         {
@@ -25418,6 +24839,585 @@
           ]
         }
       ]
+    },
+    {
+      "key": "in-queue-2",
+      "name": "in-queue",
+      "legacy": false,
+      "players": [
+        {
+          "name": "Inspire",
+          "rank": "Amber",
+          "rating": 1096,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": -1
+        },
+        {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1068,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "Kain",
+          "rank": "Ruby",
+          "rating": 1058,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 2
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1040,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "2Nasty 🏅",
+          "rank": "Amethyst",
+          "rating": 1035,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Trav",
+          "rank": "Amber",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1023,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 1014,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1005,
+          "wins": 2,
+          "losses": 4,
+          "winPct": 33.3,
+          "streak": -1
+        },
+        {
+          "name": "ArmadildoPlu",
+          "rank": "Amber",
+          "rating": 993,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": -1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 983,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Tuba",
+          "rank": "Amber",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Death Curry",
+          "rank": "Ruby",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "BrooksySZN",
+          "rank": "Amethyst",
+          "rating": 944,
+          "wins": 0,
+          "losses": 3,
+          "winPct": 0,
+          "streak": -3
+        },
+        {
+          "name": "Bruce",
+          "rank": "Amber",
+          "rating": 913,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Freaky",
+          "rank": "Amethyst",
+          "rating": 912,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 863,
+          "wins": 1,
+          "losses": 4,
+          "winPct": 20,
+          "streak": -1
+        }
+      ],
+      "results": [
+        {
+          "number": 75,
+          "winner": "A",
+          "at": 1797484962692,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "Trav",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Kentucky",
+              "delta": 32,
+              "rating": 1032
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Tuba",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1005
+            },
+            {
+              "name": "Maddix",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "Death Curry",
+              "delta": -18,
+              "rating": 982
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "winner": "A",
+          "at": 1797203059515,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": 40,
+              "rating": 1023
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": 35,
+              "rating": 1035
+            },
+            {
+              "name": "Xerxes",
+              "delta": 37,
+              "rating": 1040
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 30,
+              "rating": 1020
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Freaky",
+              "delta": -19,
+              "rating": 912
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": -15,
+              "rating": 993
+            },
+            {
+              "name": "Bruce",
+              "delta": -18,
+              "rating": 913
+            },
+            {
+              "name": "Brimington",
+              "delta": -16,
+              "rating": 863
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "winner": "A",
+          "at": 1797201015596,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Freaky",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "Brimington",
+              "delta": 30,
+              "rating": 979
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 53,
+              "rating": 1108
+            },
+            {
+              "name": "Bruce",
+              "delta": 31,
+              "rating": 1031
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "Inspire",
+              "delta": -18,
+              "rating": 1096
+            },
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1003
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 990
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "winner": "B",
+          "at": 1795750605237,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Fly Tendencies",
+              "delta": -20,
+              "rating": 1014
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 944
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": 949
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 1008
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 45,
+              "rating": 1114
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 39,
+              "rating": 1055
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 38,
+              "rating": 1068
+            },
+            {
+              "name": "Kain",
+              "delta": 43,
+              "rating": 1058
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "winner": "B",
+          "at": 1795749127784,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1020
+            },
+            {
+              "name": "BrooksySZN",
+              "delta": -16,
+              "rating": 964
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1023
+            },
+            {
+              "name": "Brimington",
+              "delta": -15,
+              "rating": 966
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Inspire",
+              "delta": 36,
+              "rating": 1069
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 36,
+              "rating": 1016
+            },
+            {
+              "name": "Fly Tendencies",
+              "delta": 34,
+              "rating": 1034
+            },
+            {
+              "name": "Kain",
+              "delta": 31,
+              "rating": 1014
+            }
+          ]
+        },
+        {
+          "number": 1,
+          "winner": "A",
+          "at": 1795746061892,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Inspire",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "Xerxes",
+              "delta": 37,
+              "rating": 1037
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 40,
+              "rating": 1040
+            }
+          ],
+          "teamB": [
+            {
+              "name": "BrooksySZN",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "Brimington",
+              "delta": -19,
+              "rating": 981
+            },
+            {
+              "name": "Kain",
+              "delta": -17,
+              "rating": 983
+            }
+          ]
+        }
+      ]
     }
   ],
   "eightsMembers": [
@@ -25438,6 +25438,7 @@
     "Amiri",
     "Ant",
     "ArcanExZ",
+    "Arezon",
     "Aspect",
     "Assaults",
     "athral",
@@ -26011,16 +26012,16 @@
         "player"
       ]
     },
-    "663def3148f4cbbb5268": {
+    "c1fd90bf17d65a2f054c": {
       "team": "atl",
-      "name": "Speiddyy",
+      "name": "Reddaza",
       "roles": [
         "player"
       ]
     },
-    "c1fd90bf17d65a2f054c": {
+    "663def3148f4cbbb5268": {
       "team": "atl",
-      "name": "Reddaza",
+      "name": "Speiddyy",
       "roles": [
         "player"
       ]
@@ -26175,13 +26176,6 @@
         "gm"
       ]
     },
-    "ffd5ab606f8755b6e355": {
-      "team": "ccc",
-      "name": "Freaky",
-      "roles": [
-        "player"
-      ]
-    },
     "3d0ef410f719125d2a0f": {
       "team": "ccc",
       "name": "BamBam",
@@ -26192,6 +26186,13 @@
     "9172fa4bdf7b4e22c7ed": {
       "team": "ccc",
       "name": "Dauntavious",
+      "roles": [
+        "player"
+      ]
+    },
+    "ffd5ab606f8755b6e355": {
+      "team": "ccc",
+      "name": "Freaky",
       "roles": [
         "player"
       ]
@@ -26212,16 +26213,16 @@
         "player"
       ]
     },
-    "8973811321d65bf3b673": {
+    "f71b8567ab2693ecac6f": {
       "team": "tor",
-      "name": "BrooksySZN",
+      "name": "MrOptics",
       "roles": [
         "player"
       ]
     },
-    "f71b8567ab2693ecac6f": {
+    "8973811321d65bf3b673": {
       "team": "tor",
-      "name": "MrOptics",
+      "name": "BrooksySZN",
       "roles": [
         "player"
       ]
@@ -26362,16 +26363,16 @@
         "player"
       ]
     },
-    "c3d683d275a73cb633f0": {
+    "68da7e7472f0fd1ad72f": {
       "team": "nor",
-      "name": "Fly Tendencies",
+      "name": "nightmare2turnt",
       "roles": [
         "player"
       ]
     },
-    "68da7e7472f0fd1ad72f": {
+    "c3d683d275a73cb633f0": {
       "team": "nor",
-      "name": "nightmare2turnt",
+      "name": "Fly Tendencies",
       "roles": [
         "player"
       ]
@@ -26385,13 +26386,6 @@
         "gm"
       ]
     },
-    "a2a68018498db6357f09": {
-      "team": "kck",
-      "name": "MaRsH313",
-      "roles": [
-        "player"
-      ]
-    },
     "de27baa6aa1cc5592ea8": {
       "team": "kck",
       "name": "Tuba",
@@ -26402,6 +26396,13 @@
     "130a45caeccd90e189b1": {
       "team": "kck",
       "name": "Senz",
+      "roles": [
+        "player"
+      ]
+    },
+    "a2a68018498db6357f09": {
+      "team": "kck",
+      "name": "MaRsH313",
       "roles": [
         "player"
       ]
@@ -26422,13 +26423,6 @@
         "gm"
       ]
     },
-    "484f010b69343c22efe4": {
-      "team": "pit",
-      "name": "Brimington",
-      "roles": [
-        "player"
-      ]
-    },
     "953d6a521a3aac6e22c7": {
       "team": "pit",
       "name": "Maddix",
@@ -26439,6 +26433,13 @@
     "f792d0a1a59ee39e8741": {
       "team": "pit",
       "name": "AlwaysOnMyDick",
+      "roles": [
+        "player"
+      ]
+    },
+    "484f010b69343c22efe4": {
+      "team": "pit",
+      "name": "Brimington",
       "roles": [
         "player"
       ]
@@ -26666,146 +26667,6 @@
               "kpm": "18.2",
               "maps": 13,
               "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "speiddyy",
-      "name": "Speiddyy",
-      "discordId": "642876247072047117",
-      "avatar": "https://cdn.discordapp.com/avatars/642876247072047117/1f68ef9e11808e67298e9edb3c4dda21.png?size=128",
-      "team": "atl",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Speiddyy",
-      "gamertagSource": "name",
-      "kd": "0.95",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.95",
-            "kpm": "17.8",
-            "maps": 11,
-            "modes": {
-              "HP": {
-                "kd": "0.91",
-                "kpm": "19.6",
-                "maps": 5,
-                "wins": 3,
-                "winPct": "60%",
-                "dmg": 2434,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "72s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.80",
-                "kpm": "9.0",
-                "maps": 3,
-                "wins": 3,
-                "winPct": "100%",
-                "dmg": 1064,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.7"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 1
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.86",
-                "kpm": "23.7",
-                "maps": 3,
-                "wins": 3,
-                "winPct": "100%",
-                "dmg": 2749,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 47
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "ATL",
-              "kd": "0.95",
-              "kpm": "17.8",
-              "maps": 11,
-              "modes": {
-                "HP": {
-                  "kd": "0.91",
-                  "kpm": "19.6",
-                  "maps": 5,
-                  "wins": 3,
-                  "winPct": "60%",
-                  "dmg": 2434,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "72s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.80",
-                  "kpm": "9.0",
-                  "maps": 3,
-                  "wins": 3,
-                  "winPct": "100%",
-                  "dmg": 1064,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.7"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 1
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.86",
-                  "kpm": "23.7",
-                  "maps": 3,
-                  "wins": 3,
-                  "winPct": "100%",
-                  "dmg": 2749,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 47
-                    }
-                  ]
-                }
-              }
             }
           ]
         }
@@ -27113,6 +26974,146 @@
                     {
                       "label": "Data / map",
                       "value": 59
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "speiddyy",
+      "name": "Speiddyy",
+      "discordId": "642876247072047117",
+      "avatar": "https://cdn.discordapp.com/avatars/642876247072047117/1f68ef9e11808e67298e9edb3c4dda21.png?size=128",
+      "team": "atl",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Speiddyy",
+      "gamertagSource": "name",
+      "kd": "0.95",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.95",
+            "kpm": "17.8",
+            "maps": 11,
+            "modes": {
+              "HP": {
+                "kd": "0.91",
+                "kpm": "19.6",
+                "maps": 5,
+                "wins": 3,
+                "winPct": "60%",
+                "dmg": 2434,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "72s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.80",
+                "kpm": "9.0",
+                "maps": 3,
+                "wins": 3,
+                "winPct": "100%",
+                "dmg": 1064,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.7"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 1
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.86",
+                "kpm": "23.7",
+                "maps": 3,
+                "wins": 3,
+                "winPct": "100%",
+                "dmg": 2749,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 47
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "ATL",
+              "kd": "0.95",
+              "kpm": "17.8",
+              "maps": 11,
+              "modes": {
+                "HP": {
+                  "kd": "0.91",
+                  "kpm": "19.6",
+                  "maps": 5,
+                  "wins": 3,
+                  "winPct": "60%",
+                  "dmg": 2434,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "72s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.80",
+                  "kpm": "9.0",
+                  "maps": 3,
+                  "wins": 3,
+                  "winPct": "100%",
+                  "dmg": 1064,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.7"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 1
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.86",
+                  "kpm": "23.7",
+                  "maps": 3,
+                  "wins": 3,
+                  "winPct": "100%",
+                  "dmg": 2749,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 47
                     }
                   ]
                 }
@@ -29412,6 +29413,315 @@
       "dropStaff": true
     },
     {
+      "slug": "bambam",
+      "name": "BamBam",
+      "discordId": "313830004301496320",
+      "avatar": "https://cdn.discordapp.com/avatars/313830004301496320/a2197d6c1472194a8c89fc772b5b9c8f.png?size=128",
+      "team": "ccc",
+      "roles": [
+        "player"
+      ],
+      "rank": "Kyanite",
+      "gamertag": "BamBam",
+      "gamertagSource": "name",
+      "kd": "1.18",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.18",
+            "kpm": "22.1",
+            "maps": 9,
+            "modes": {
+              "HP": {
+                "kd": "1.16",
+                "kpm": "26.0",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 3352,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "68s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.63",
+                "kpm": "10.3",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 1398,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "3.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 1
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.08",
+                "kpm": "30.0",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 3471,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CCC",
+              "kd": "1.18",
+              "kpm": "22.1",
+              "maps": 9,
+              "modes": {
+                "HP": {
+                  "kd": "1.16",
+                  "kpm": "26.0",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 3352,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "68s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.63",
+                  "kpm": "10.3",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 1398,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "3.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 1
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.08",
+                  "kpm": "30.0",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 3471,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.15",
+            "kpm": "20.7",
+            "maps": 20,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "TOR",
+              "kd": "1.23",
+              "kpm": "21.2",
+              "maps": 17,
+              "modes": {}
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SPS",
+              "kd": "0.78",
+              "kpm": "17.7",
+              "maps": 3,
+              "modes": {}
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "dauntavious",
+      "name": "Dauntavious",
+      "discordId": "189380380191752193",
+      "avatar": "https://cdn.discordapp.com/avatars/189380380191752193/7002c92dc4be3f0bf04b379c7dd320d8.png?size=128",
+      "team": "ccc",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Dauntavious",
+      "gamertagSource": "name",
+      "kd": "0.84",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.84",
+            "kpm": "15.3",
+            "maps": 3,
+            "modes": {
+              "HP": {
+                "kd": "0.91",
+                "kpm": "21.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2163,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "49s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.86",
+                "kpm": "6.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 815,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.76",
+                "kpm": "19.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2418,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CCC",
+              "kd": "0.84",
+              "kpm": "15.3",
+              "maps": 3,
+              "modes": {
+                "HP": {
+                  "kd": "0.91",
+                  "kpm": "21.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2163,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "49s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.86",
+                  "kpm": "6.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 815,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.76",
+                  "kpm": "19.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2418,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "venom",
       "name": "Venom",
       "discordId": "662424696934891520",
@@ -29742,455 +30052,6 @@
       "dropStaff": true
     },
     {
-      "slug": "bambam",
-      "name": "BamBam",
-      "discordId": "313830004301496320",
-      "avatar": "https://cdn.discordapp.com/avatars/313830004301496320/a2197d6c1472194a8c89fc772b5b9c8f.png?size=128",
-      "team": "ccc",
-      "roles": [
-        "player"
-      ],
-      "rank": "Kyanite",
-      "gamertag": "BamBam",
-      "gamertagSource": "name",
-      "kd": "1.18",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.18",
-            "kpm": "22.1",
-            "maps": 9,
-            "modes": {
-              "HP": {
-                "kd": "1.16",
-                "kpm": "26.0",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 3352,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "68s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.63",
-                "kpm": "10.3",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 1398,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "3.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 1
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.08",
-                "kpm": "30.0",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 3471,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CCC",
-              "kd": "1.18",
-              "kpm": "22.1",
-              "maps": 9,
-              "modes": {
-                "HP": {
-                  "kd": "1.16",
-                  "kpm": "26.0",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 3352,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "68s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.63",
-                  "kpm": "10.3",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 1398,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "3.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 1
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.08",
-                  "kpm": "30.0",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 3471,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.15",
-            "kpm": "20.7",
-            "maps": 20,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "TOR",
-              "kd": "1.23",
-              "kpm": "21.2",
-              "maps": 17,
-              "modes": {}
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SPS",
-              "kd": "0.78",
-              "kpm": "17.7",
-              "maps": 3,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "dauntavious",
-      "name": "Dauntavious",
-      "discordId": "189380380191752193",
-      "avatar": "https://cdn.discordapp.com/avatars/189380380191752193/7002c92dc4be3f0bf04b379c7dd320d8.png?size=128",
-      "team": "ccc",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Dauntavious",
-      "gamertagSource": "name",
-      "kd": "0.84",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.84",
-            "kpm": "15.3",
-            "maps": 3,
-            "modes": {
-              "HP": {
-                "kd": "0.91",
-                "kpm": "21.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2163,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "49s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.86",
-                "kpm": "6.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 815,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.76",
-                "kpm": "19.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2418,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CCC",
-              "kd": "0.84",
-              "kpm": "15.3",
-              "maps": 3,
-              "modes": {
-                "HP": {
-                  "kd": "0.91",
-                  "kpm": "21.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2163,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "49s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.86",
-                  "kpm": "6.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 815,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.76",
-                  "kpm": "19.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2418,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "dougszn",
-      "name": "DougSZN",
-      "discordId": "1511329461386350756",
-      "avatar": "https://cdn.discordapp.com/avatars/1511329461386350756/98d6e5d52edf925da337f34248a2d029.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "DougSZN",
-      "gamertagSource": "name",
-      "kd": "1.13",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.13",
-            "kpm": "17.5",
-            "maps": 4,
-            "modes": {
-              "HP": {
-                "kd": "1.16",
-                "kpm": "29.0",
-                "maps": 1,
-                "wins": 1,
-                "winPct": "100%",
-                "dmg": 3570,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "29s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.94",
-                "kpm": "8.0",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 993,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.25",
-                "kpm": "25.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2934,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "1.13",
-              "kpm": "17.5",
-              "maps": 4,
-              "modes": {
-                "HP": {
-                  "kd": "1.16",
-                  "kpm": "29.0",
-                  "maps": 1,
-                  "wins": 1,
-                  "winPct": "100%",
-                  "dmg": 3570,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "29s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.94",
-                  "kpm": "8.0",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 993,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.25",
-                  "kpm": "25.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2934,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "zylixz",
       "name": "Zylixz",
       "discordId": "810269935845638174",
@@ -30349,6 +30210,286 @@
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "dougszn",
+      "name": "DougSZN",
+      "discordId": "1511329461386350756",
+      "avatar": "https://cdn.discordapp.com/avatars/1511329461386350756/98d6e5d52edf925da337f34248a2d029.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "DougSZN",
+      "gamertagSource": "name",
+      "kd": "1.13",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.13",
+            "kpm": "17.5",
+            "maps": 4,
+            "modes": {
+              "HP": {
+                "kd": "1.16",
+                "kpm": "29.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 3570,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "29s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.94",
+                "kpm": "8.0",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 993,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.25",
+                "kpm": "25.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2934,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "1.13",
+              "kpm": "17.5",
+              "maps": 4,
+              "modes": {
+                "HP": {
+                  "kd": "1.16",
+                  "kpm": "29.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 3570,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "29s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.94",
+                  "kpm": "8.0",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 993,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.25",
+                  "kpm": "25.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2934,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "mroptics",
+      "name": "MrOptics",
+      "discordId": "829903200688668682",
+      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "MrOptics",
+      "gamertagSource": "name",
+      "kd": "0.98",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.98",
+            "kpm": "19.1",
+            "maps": 15,
+            "modes": {
+              "HP": {
+                "kd": "0.95",
+                "kpm": "23.3",
+                "maps": 6,
+                "wins": 2,
+                "winPct": "33%",
+                "dmg": 2588,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "84s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.46",
+                "kpm": "7.6",
+                "maps": 5,
+                "wins": 4,
+                "winPct": "80%",
+                "dmg": 965,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 2
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.89",
+                "kpm": "27.0",
+                "maps": 4,
+                "wins": 1,
+                "winPct": "25%",
+                "dmg": 3446,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 40
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CCC / TOR",
+              "kd": "0.98",
+              "kpm": "19.1",
+              "maps": 15,
+              "modes": {
+                "HP": {
+                  "kd": "0.95",
+                  "kpm": "23.3",
+                  "maps": 6,
+                  "wins": 2,
+                  "winPct": "33%",
+                  "dmg": 2588,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "84s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.46",
+                  "kpm": "7.6",
+                  "maps": 5,
+                  "wins": 4,
+                  "winPct": "80%",
+                  "dmg": 965,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 2
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.89",
+                  "kpm": "27.0",
+                  "maps": 4,
+                  "wins": 1,
+                  "winPct": "25%",
+                  "dmg": 3446,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 40
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -30513,146 +30654,6 @@
               "kpm": "20.0",
               "maps": 8,
               "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "mroptics",
-      "name": "MrOptics",
-      "discordId": "829903200688668682",
-      "avatar": "https://cdn.discordapp.com/avatars/829903200688668682/00f580de25849696b59b5ff46b5a5edf.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "MrOptics",
-      "gamertagSource": "name",
-      "kd": "0.98",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.98",
-            "kpm": "19.1",
-            "maps": 15,
-            "modes": {
-              "HP": {
-                "kd": "0.95",
-                "kpm": "23.3",
-                "maps": 6,
-                "wins": 2,
-                "winPct": "33%",
-                "dmg": 2588,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "84s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.46",
-                "kpm": "7.6",
-                "maps": 5,
-                "wins": 4,
-                "winPct": "80%",
-                "dmg": 965,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 2
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.89",
-                "kpm": "27.0",
-                "maps": 4,
-                "wins": 1,
-                "winPct": "25%",
-                "dmg": 3446,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 40
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CCC / TOR",
-              "kd": "0.98",
-              "kpm": "19.1",
-              "maps": 15,
-              "modes": {
-                "HP": {
-                  "kd": "0.95",
-                  "kpm": "23.3",
-                  "maps": 6,
-                  "wins": 2,
-                  "winPct": "33%",
-                  "dmg": 2588,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "84s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.46",
-                  "kpm": "7.6",
-                  "maps": 5,
-                  "wins": 4,
-                  "winPct": "80%",
-                  "dmg": 965,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 2
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.89",
-                  "kpm": "27.0",
-                  "maps": 4,
-                  "wins": 1,
-                  "winPct": "25%",
-                  "dmg": 3446,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 40
-                    }
-                  ]
-                }
-              }
             }
           ]
         }
@@ -30830,6 +30831,146 @@
       "dropStaff": true
     },
     {
+      "slug": "g-ter",
+      "name": "g-ter",
+      "discordId": "599477244595011587",
+      "avatar": "https://cdn.discordapp.com/avatars/599477244595011587/6af65662babc5e27d7696eecc4ded2db.png?size=128",
+      "team": "hal",
+      "roles": [
+        "player"
+      ],
+      "rank": "Kyanite",
+      "gamertag": "g-ter",
+      "gamertagSource": "name",
+      "kd": "1.41",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.41",
+            "kpm": "24.0",
+            "maps": 7,
+            "modes": {
+              "HP": {
+                "kd": "1.47",
+                "kpm": "29.3",
+                "maps": 3,
+                "wins": 3,
+                "winPct": "100%",
+                "dmg": 3023,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "83s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.25",
+                "kpm": "7.5",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 1121,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "2.5"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.38",
+                "kpm": "32.5",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 4088,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 22
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "HAL",
+              "kd": "1.41",
+              "kpm": "24.0",
+              "maps": 7,
+              "modes": {
+                "HP": {
+                  "kd": "1.47",
+                  "kpm": "29.3",
+                  "maps": 3,
+                  "wins": 3,
+                  "winPct": "100%",
+                  "dmg": 3023,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "83s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.25",
+                  "kpm": "7.5",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 1121,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "2.5"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.38",
+                  "kpm": "32.5",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 4088,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 22
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "rynorh",
       "name": "RynoRH",
       "discordId": "863446447386263552",
@@ -30968,146 +31109,6 @@
         }
       ],
       "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "g-ter",
-      "name": "g-ter",
-      "discordId": "599477244595011587",
-      "avatar": "https://cdn.discordapp.com/avatars/599477244595011587/6af65662babc5e27d7696eecc4ded2db.png?size=128",
-      "team": "hal",
-      "roles": [
-        "player"
-      ],
-      "rank": "Kyanite",
-      "gamertag": "g-ter",
-      "gamertagSource": "name",
-      "kd": "1.41",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.41",
-            "kpm": "24.0",
-            "maps": 7,
-            "modes": {
-              "HP": {
-                "kd": "1.47",
-                "kpm": "29.3",
-                "maps": 3,
-                "wins": 3,
-                "winPct": "100%",
-                "dmg": 3023,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "83s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.25",
-                "kpm": "7.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 1121,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "2.5"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.38",
-                "kpm": "32.5",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 4088,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 22
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "HAL",
-              "kd": "1.41",
-              "kpm": "24.0",
-              "maps": 7,
-              "modes": {
-                "HP": {
-                  "kd": "1.47",
-                  "kpm": "29.3",
-                  "maps": 3,
-                  "wins": 3,
-                  "winPct": "100%",
-                  "dmg": 3023,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "83s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.25",
-                  "kpm": "7.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 1121,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "2.5"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.38",
-                  "kpm": "32.5",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 4088,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 22
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -33264,6 +33265,176 @@
       "dropStaff": true
     },
     {
+      "slug": "leisure",
+      "name": "Leisure",
+      "discordId": "1442719148345004112",
+      "avatar": "https://cdn.discordapp.com/avatars/1442719148345004112/0ea7e4d0598e0f44c351ca934d06ee53.png?size=128",
+      "team": "nor",
+      "roles": [
+        "player",
+        "gm"
+      ],
+      "rank": "Ruby",
+      "gamertag": "Leisure",
+      "gamertagSource": "name",
+      "kd": "0.93",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.93",
+            "kpm": "19.0",
+            "maps": 10,
+            "modes": {
+              "HP": {
+                "kd": "0.98",
+                "kpm": "27.3",
+                "maps": 4,
+                "wins": 2,
+                "winPct": "50%",
+                "dmg": 3196,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "84s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.00",
+                "kpm": "7.3",
+                "maps": 4,
+                "wins": 3,
+                "winPct": "75%",
+                "dmg": 998,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.8"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.80",
+                "kpm": "26.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 3352,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 10
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "NOR",
+              "kd": "0.93",
+              "kpm": "19.0",
+              "maps": 10,
+              "modes": {
+                "HP": {
+                  "kd": "0.98",
+                  "kpm": "27.3",
+                  "maps": 4,
+                  "wins": 2,
+                  "winPct": "50%",
+                  "dmg": 3196,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "84s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.00",
+                  "kpm": "7.3",
+                  "maps": 4,
+                  "wins": 3,
+                  "winPct": "75%",
+                  "dmg": 998,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.8"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.80",
+                  "kpm": "26.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 3352,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 10
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.02",
+            "kpm": "20.7",
+            "maps": 26,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "AUS",
+              "kd": "1.10",
+              "kpm": "21.5",
+              "maps": 19,
+              "modes": {}
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "PIT",
+              "kd": "0.84",
+              "kpm": "18.6",
+              "maps": 7,
+              "modes": {}
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
+      "dropStaff": true
+    },
+    {
       "slug": "sir-divi",
       "name": "Sir Divi",
       "discordId": "430541542504267777",
@@ -33429,6 +33600,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "nightmare2turnt",
+      "name": "nightmare2turnt",
+      "discordId": "183827794961104896",
+      "avatar": "https://cdn.discordapp.com/avatars/183827794961104896/4a6793b83524a0c5119c0a4acbfdaa67.png?size=128",
+      "team": "nor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
       "dropGm": true,
       "dropStaff": true
     },
@@ -33602,65 +33786,51 @@
       "dropStaff": true
     },
     {
-      "slug": "nightmare2turnt",
-      "name": "nightmare2turnt",
-      "discordId": "183827794961104896",
-      "avatar": "https://cdn.discordapp.com/avatars/183827794961104896/4a6793b83524a0c5119c0a4acbfdaa67.png?size=128",
-      "team": "nor",
+      "slug": "tuba",
+      "name": "Tuba",
+      "discordId": "1521649661889478872",
+      "avatar": "https://cdn.discordapp.com/embed/avatars/2.png",
+      "team": "kck",
       "roles": [
         "player"
       ],
       "rank": "Amber",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "leisure",
-      "name": "Leisure",
-      "discordId": "1442719148345004112",
-      "avatar": "https://cdn.discordapp.com/avatars/1442719148345004112/0ea7e4d0598e0f44c351ca934d06ee53.png?size=128",
-      "team": "nor",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Leisure",
+      "gamertag": "Tuba",
       "gamertagSource": "name",
-      "kd": "0.93",
+      "kd": "1.04",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.93",
-            "kpm": "19.0",
-            "maps": 10,
+            "kd": "1.04",
+            "kpm": "17.8",
+            "maps": 13,
             "modes": {
               "HP": {
-                "kd": "0.98",
-                "kpm": "27.3",
-                "maps": 4,
+                "kd": "1.07",
+                "kpm": "21.6",
+                "maps": 5,
                 "wins": 2,
-                "winPct": "50%",
-                "dmg": 3196,
+                "winPct": "40%",
+                "dmg": 2549,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "84s"
+                    "value": "72s"
                   }
                 ]
               },
               "SnD": {
                 "kd": "1.00",
-                "kpm": "7.3",
-                "maps": 4,
+                "kpm": "5.8",
+                "maps": 5,
                 "wins": 3,
-                "winPct": "75%",
-                "dmg": 998,
+                "winPct": "60%",
+                "dmg": 902,
                 "obj": [
                   {
                     "label": "First bloods / map",
-                    "value": "1.8"
+                    "value": "0.8"
                   },
                   {
                     "label": "Plants",
@@ -33668,21 +33838,21 @@
                   },
                   {
                     "label": "Defuses",
-                    "value": 0
+                    "value": 2
                   }
                 ]
               },
               "Hijack": {
-                "kd": "0.80",
-                "kpm": "26.0",
-                "maps": 2,
+                "kd": "1.02",
+                "kpm": "31.3",
+                "maps": 3,
                 "wins": 0,
                 "winPct": "0%",
-                "dmg": 3352,
+                "dmg": 3656,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 10
+                    "value": 45
                   }
                 ]
               }
@@ -33692,36 +33862,36 @@
             {
               "name": "SZN X Academy",
               "current": true,
-              "team": "NOR",
-              "kd": "0.93",
-              "kpm": "19.0",
-              "maps": 10,
+              "team": "KCK / NOR",
+              "kd": "1.04",
+              "kpm": "17.8",
+              "maps": 13,
               "modes": {
                 "HP": {
-                  "kd": "0.98",
-                  "kpm": "27.3",
-                  "maps": 4,
+                  "kd": "1.07",
+                  "kpm": "21.6",
+                  "maps": 5,
                   "wins": 2,
-                  "winPct": "50%",
-                  "dmg": 3196,
+                  "winPct": "40%",
+                  "dmg": 2549,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "84s"
+                      "value": "72s"
                     }
                   ]
                 },
                 "SnD": {
                   "kd": "1.00",
-                  "kpm": "7.3",
-                  "maps": 4,
+                  "kpm": "5.8",
+                  "maps": 5,
                   "wins": 3,
-                  "winPct": "75%",
-                  "dmg": 998,
+                  "winPct": "60%",
+                  "dmg": 902,
                   "obj": [
                     {
                       "label": "First bloods / map",
-                      "value": "1.8"
+                      "value": "0.8"
                     },
                     {
                       "label": "Plants",
@@ -33729,21 +33899,21 @@
                     },
                     {
                       "label": "Defuses",
-                      "value": 0
+                      "value": 2
                     }
                   ]
                 },
                 "Hijack": {
-                  "kd": "0.80",
-                  "kpm": "26.0",
-                  "maps": 2,
+                  "kd": "1.02",
+                  "kpm": "31.3",
+                  "maps": 3,
                   "wins": 0,
                   "winPct": "0%",
-                  "dmg": 3352,
+                  "dmg": 3656,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 10
+                      "value": 45
                     }
                   ]
                 }
@@ -33754,34 +33924,212 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.02",
-            "kpm": "20.7",
-            "maps": 26,
+            "kd": "0.96",
+            "kpm": "17.8",
+            "maps": 10,
             "modes": {}
           },
           "seasons": [
             {
               "name": "Season 9 Academy",
               "current": false,
-              "team": "AUS",
-              "kd": "1.10",
-              "kpm": "21.5",
-              "maps": 19,
+              "team": "OMH",
+              "kd": "0.96",
+              "kpm": "17.8",
+              "maps": 10,
+              "modes": {}
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "sac",
+      "name": "Sac",
+      "discordId": "254802810565033985",
+      "avatar": "https://cdn.discordapp.com/avatars/254802810565033985/91c4d1a0504e4ee844614ce269457534.png?size=128",
+      "team": "kck",
+      "roles": [
+        "player",
+        "gm"
+      ],
+      "rank": "Ruby",
+      "gamertag": "Sac",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.99",
+            "kpm": "18.5",
+            "maps": 37,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "KCK",
+              "kd": "0.98",
+              "kpm": "18.8",
+              "maps": 34,
               "modes": {}
             },
             {
               "name": "Academy Mini SZN",
               "current": false,
-              "team": "PIT",
-              "kd": "0.84",
-              "kpm": "18.6",
-              "maps": 7,
+              "team": "KCK",
+              "kd": "1.15",
+              "kpm": "15.7",
+              "maps": 3,
               "modes": {}
             }
           ]
         }
       ],
       "dropGm": false,
+      "dropStaff": true
+    },
+    {
+      "slug": "senz",
+      "name": "Senz",
+      "discordId": "1569194325185794134",
+      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/80701f3ea5a19587afaeaa9a9471a0e7.png?size=128",
+      "team": "kck",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amber",
+      "gamertag": "Senz",
+      "gamertagSource": "name",
+      "kd": "1.35",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.35",
+            "kpm": "20.8",
+            "maps": 5,
+            "modes": {
+              "HP": {
+                "kd": "1.41",
+                "kpm": "27.5",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 3410,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "44s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.64",
+                "kpm": "9.0",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 976,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "2.5"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 1
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.15",
+                "kpm": "31.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 3504,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 38
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "KCK",
+              "kd": "1.35",
+              "kpm": "20.8",
+              "maps": 5,
+              "modes": {
+                "HP": {
+                  "kd": "1.41",
+                  "kpm": "27.5",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 3410,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "44s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.64",
+                  "kpm": "9.0",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 976,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "2.5"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 1
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.15",
+                  "kpm": "31.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 3504,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 38
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
       "dropStaff": true
     },
     {
@@ -33954,353 +34302,6 @@
       "dropStaff": true
     },
     {
-      "slug": "sac",
-      "name": "Sac",
-      "discordId": "254802810565033985",
-      "avatar": "https://cdn.discordapp.com/avatars/254802810565033985/91c4d1a0504e4ee844614ce269457534.png?size=128",
-      "team": "kck",
-      "roles": [
-        "player",
-        "gm"
-      ],
-      "rank": "Ruby",
-      "gamertag": "Sac",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.99",
-            "kpm": "18.5",
-            "maps": 37,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "KCK",
-              "kd": "0.98",
-              "kpm": "18.8",
-              "maps": 34,
-              "modes": {}
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "KCK",
-              "kd": "1.15",
-              "kpm": "15.7",
-              "maps": 3,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
-      "dropStaff": true
-    },
-    {
-      "slug": "tuba",
-      "name": "Tuba",
-      "discordId": "1521649661889478872",
-      "avatar": "https://cdn.discordapp.com/embed/avatars/2.png",
-      "team": "kck",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Tuba",
-      "gamertagSource": "name",
-      "kd": "1.04",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.04",
-            "kpm": "17.8",
-            "maps": 13,
-            "modes": {
-              "HP": {
-                "kd": "1.07",
-                "kpm": "21.6",
-                "maps": 5,
-                "wins": 2,
-                "winPct": "40%",
-                "dmg": 2549,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "72s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.00",
-                "kpm": "5.8",
-                "maps": 5,
-                "wins": 3,
-                "winPct": "60%",
-                "dmg": 902,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.8"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 2
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.02",
-                "kpm": "31.3",
-                "maps": 3,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 3656,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 45
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "KCK / NOR",
-              "kd": "1.04",
-              "kpm": "17.8",
-              "maps": 13,
-              "modes": {
-                "HP": {
-                  "kd": "1.07",
-                  "kpm": "21.6",
-                  "maps": 5,
-                  "wins": 2,
-                  "winPct": "40%",
-                  "dmg": 2549,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "72s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.00",
-                  "kpm": "5.8",
-                  "maps": 5,
-                  "wins": 3,
-                  "winPct": "60%",
-                  "dmg": 902,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.8"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 2
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.02",
-                  "kpm": "31.3",
-                  "maps": 3,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 3656,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 45
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.96",
-            "kpm": "17.8",
-            "maps": 10,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "OMH",
-              "kd": "0.96",
-              "kpm": "17.8",
-              "maps": 10,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "senz",
-      "name": "Senz",
-      "discordId": "1569194325185794134",
-      "avatar": "https://cdn.discordapp.com/avatars/1569194325185794134/80701f3ea5a19587afaeaa9a9471a0e7.png?size=128",
-      "team": "kck",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Senz",
-      "gamertagSource": "name",
-      "kd": "1.35",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.35",
-            "kpm": "20.8",
-            "maps": 5,
-            "modes": {
-              "HP": {
-                "kd": "1.41",
-                "kpm": "27.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 3410,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "44s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.64",
-                "kpm": "9.0",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 976,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "2.5"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 1
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.15",
-                "kpm": "31.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 3504,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 38
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "KCK",
-              "kd": "1.35",
-              "kpm": "20.8",
-              "maps": 5,
-              "modes": {
-                "HP": {
-                  "kd": "1.41",
-                  "kpm": "27.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 3410,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "44s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.64",
-                  "kpm": "9.0",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 976,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "2.5"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 1
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.15",
-                  "kpm": "31.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 3504,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 38
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "bgolden",
       "name": "Bgolden",
       "discordId": "254837112367611905",
@@ -34344,146 +34345,6 @@
       ],
       "dropGm": false,
       "dropStaff": false
-    },
-    {
-      "slug": "brimington",
-      "name": "Brimington",
-      "discordId": "802763022728298496",
-      "avatar": "https://cdn.discordapp.com/avatars/802763022728298496/df446dc58adb053c6437ce823b2bb7f0.png?size=128",
-      "team": "pit",
-      "roles": [
-        "player"
-      ],
-      "rank": "Ruby",
-      "gamertag": "BR1MGOD",
-      "gamertagSource": "linked",
-      "kd": "0.90",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.90",
-            "kpm": "18.4",
-            "maps": 9,
-            "modes": {
-              "HP": {
-                "kd": "0.91",
-                "kpm": "23.5",
-                "maps": 4,
-                "wins": 2,
-                "winPct": "50%",
-                "dmg": 2773,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "65s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.70",
-                "kpm": "4.7",
-                "maps": 3,
-                "wins": 1,
-                "winPct": "33%",
-                "dmg": 641,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.7"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 7
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 2
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.97",
-                "kpm": "28.5",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 2821,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 118
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "PIT",
-              "kd": "0.90",
-              "kpm": "18.4",
-              "maps": 9,
-              "modes": {
-                "HP": {
-                  "kd": "0.91",
-                  "kpm": "23.5",
-                  "maps": 4,
-                  "wins": 2,
-                  "winPct": "50%",
-                  "dmg": 2773,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "65s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.70",
-                  "kpm": "4.7",
-                  "maps": 3,
-                  "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 641,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.7"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 7
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 2
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.97",
-                  "kpm": "28.5",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 2821,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 118
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
     },
     {
       "slug": "maddix",
@@ -34754,6 +34615,146 @@
                     {
                       "label": "Data / map",
                       "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "brimington",
+      "name": "Brimington",
+      "discordId": "802763022728298496",
+      "avatar": "https://cdn.discordapp.com/avatars/802763022728298496/df446dc58adb053c6437ce823b2bb7f0.png?size=128",
+      "team": "pit",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "gamertag": "BR1MGOD",
+      "gamertagSource": "linked",
+      "kd": "0.90",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.90",
+            "kpm": "18.4",
+            "maps": 9,
+            "modes": {
+              "HP": {
+                "kd": "0.91",
+                "kpm": "23.5",
+                "maps": 4,
+                "wins": 2,
+                "winPct": "50%",
+                "dmg": 2773,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "65s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.70",
+                "kpm": "4.7",
+                "maps": 3,
+                "wins": 1,
+                "winPct": "33%",
+                "dmg": 641,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.7"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 7
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 2
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.97",
+                "kpm": "28.5",
+                "maps": 2,
+                "wins": 2,
+                "winPct": "100%",
+                "dmg": 2821,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 118
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "PIT",
+              "kd": "0.90",
+              "kpm": "18.4",
+              "maps": 9,
+              "modes": {
+                "HP": {
+                  "kd": "0.91",
+                  "kpm": "23.5",
+                  "maps": 4,
+                  "wins": 2,
+                  "winPct": "50%",
+                  "dmg": 2773,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "65s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.70",
+                  "kpm": "4.7",
+                  "maps": 3,
+                  "wins": 1,
+                  "winPct": "33%",
+                  "dmg": 641,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.7"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 7
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 2
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.97",
+                  "kpm": "28.5",
+                  "maps": 2,
+                  "wins": 2,
+                  "winPct": "100%",
+                  "dmg": 2821,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 118
                     }
                   ]
                 }
@@ -36096,54 +36097,54 @@
       "dropStaff": true
     },
     {
-      "slug": "nitsua",
-      "name": "Nitsua",
-      "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_0f2cae43fc1aed74366c2b0f4a4f80fd.gif?size=128",
+      "slug": "pizz",
+      "name": "Pizz",
+      "discordId": "462652116666941482",
+      "avatar": "https://cdn.discordapp.com/avatars/462652116666941482/c6a4480021921fbaef3434ca026992e6.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "Nitsua",
+      "rank": "Ruby",
+      "gamertag": "Pizz",
       "gamertagSource": "linked",
-      "kd": "0.98",
+      "kd": "0.74",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.98",
-            "kpm": "19.6",
-            "maps": 10,
+            "kd": "0.74",
+            "kpm": "12.4",
+            "maps": 5,
             "modes": {
               "HP": {
-                "kd": "0.82",
-                "kpm": "20.5",
-                "maps": 4,
+                "kd": "0.72",
+                "kpm": "16.5",
+                "maps": 2,
                 "wins": 1,
-                "winPct": "25%",
-                "dmg": 2761,
+                "winPct": "50%",
+                "dmg": 1971,
                 "obj": [
                   {
                     "label": "Hill time / map",
-                    "value": "61s"
+                    "value": "57s"
                   }
                 ]
               },
               "SnD": {
-                "kd": "0.65",
-                "kpm": "4.3",
-                "maps": 3,
+                "kd": "0.64",
+                "kpm": "4.5",
+                "maps": 2,
                 "wins": 0,
                 "winPct": "0%",
-                "dmg": 679,
+                "dmg": 762,
                 "obj": [
                   {
                     "label": "First bloods / map",
-                    "value": "0.0"
+                    "value": "1.5"
                   },
                   {
                     "label": "Plants",
-                    "value": 4
+                    "value": 0
                   },
                   {
                     "label": "Defuses",
@@ -36152,182 +36153,16 @@
                 ]
               },
               "Hijack": {
-                "kd": "1.26",
-                "kpm": "33.7",
-                "maps": 3,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 4104,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "CAR / SYR",
-              "kd": "0.98",
-              "kpm": "19.6",
-              "maps": 10,
-              "modes": {
-                "HP": {
-                  "kd": "0.82",
-                  "kpm": "20.5",
-                  "maps": 4,
-                  "wins": 1,
-                  "winPct": "25%",
-                  "dmg": 2761,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "61s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.65",
-                  "kpm": "4.3",
-                  "maps": 3,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 679,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 4
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.26",
-                  "kpm": "33.7",
-                  "maps": 3,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 4104,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.27",
-            "kpm": "23.7",
-            "maps": 38,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.31",
-              "kpm": "23.6",
-              "maps": 29,
-              "modes": {}
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "SLN",
-              "kd": "1.16",
-              "kpm": "24.0",
-              "maps": 9,
-              "modes": {}
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "2nasty",
-      "name": "2Nasty 🏅",
-      "discordId": "566531015980351499",
-      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst",
-      "gamertag": "2Nasty 🏅",
-      "gamertagSource": "name",
-      "kd": "0.97",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.97",
-            "kpm": "18.9",
-            "maps": 19,
-            "modes": {
-              "HP": {
-                "kd": "0.98",
-                "kpm": "21.3",
-                "maps": 9,
-                "wins": 4,
-                "winPct": "44%",
-                "dmg": 2584,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "72s"
-                  }
-                ]
-              },
-              "SnD": {
                 "kd": "0.83",
-                "kpm": "5.0",
-                "maps": 5,
+                "kpm": "20.0",
+                "maps": 1,
                 "wins": 1,
-                "winPct": "20%",
-                "dmg": 717,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.4"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 2
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.99",
-                "kpm": "28.4",
-                "maps": 5,
-                "wins": 1,
-                "winPct": "20%",
-                "dmg": 3290,
+                "winPct": "100%",
+                "dmg": 2596,
                 "obj": [
                   {
                     "label": "Data / map",
-                    "value": 25
+                    "value": 0
                   }
                 ]
               }
@@ -36335,60 +36170,60 @@
           },
           "seasons": [
             {
-              "name": "SZN X Premier",
+              "name": "SZN X Academy",
               "current": true,
-              "team": "CAR / SYR / SFS",
-              "kd": "0.97",
-              "kpm": "18.9",
-              "maps": 19,
+              "team": "PIT",
+              "kd": "0.74",
+              "kpm": "12.4",
+              "maps": 5,
               "modes": {
                 "HP": {
-                  "kd": "0.98",
-                  "kpm": "21.3",
-                  "maps": 9,
-                  "wins": 4,
-                  "winPct": "44%",
-                  "dmg": 2584,
+                  "kd": "0.72",
+                  "kpm": "16.5",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 1971,
                   "obj": [
                     {
                       "label": "Hill time / map",
-                      "value": "72s"
+                      "value": "57s"
                     }
                   ]
                 },
                 "SnD": {
-                  "kd": "0.83",
-                  "kpm": "5.0",
-                  "maps": 5,
-                  "wins": 1,
-                  "winPct": "20%",
-                  "dmg": 717,
+                  "kd": "0.64",
+                  "kpm": "4.5",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 762,
                   "obj": [
                     {
                       "label": "First bloods / map",
-                      "value": "0.4"
+                      "value": "1.5"
                     },
                     {
                       "label": "Plants",
-                      "value": 2
+                      "value": 0
                     },
                     {
                       "label": "Defuses",
-                      "value": 1
+                      "value": 0
                     }
                   ]
                 },
                 "Hijack": {
-                  "kd": "0.99",
-                  "kpm": "28.4",
-                  "maps": 5,
+                  "kd": "0.83",
+                  "kpm": "20.0",
+                  "maps": 1,
                   "wins": 1,
-                  "winPct": "20%",
-                  "dmg": 3290,
+                  "winPct": "100%",
+                  "dmg": 2596,
                   "obj": [
                     {
                       "label": "Data / map",
-                      "value": 25
+                      "value": 0
                     }
                   ]
                 }
@@ -36399,28 +36234,19 @@
         {
           "game": "BO7",
           "total": {
-            "kd": "1.09",
-            "kpm": "21.3",
-            "maps": 42,
+            "kd": "0.66",
+            "kpm": "12.9",
+            "maps": 30,
             "modes": {}
           },
           "seasons": [
             {
-              "name": "Season 9 Premier",
+              "name": "Season 9 Academy",
               "current": false,
-              "team": "SFS",
-              "kd": "1.13",
-              "kpm": "21.7",
-              "maps": 35,
-              "modes": {}
-            },
-            {
-              "name": "Premier Mini SZN",
-              "current": false,
-              "team": "CAR / ATL",
-              "kd": "0.91",
-              "kpm": "19.3",
-              "maps": 7,
+              "team": "CHP",
+              "kd": "0.66",
+              "kpm": "12.9",
+              "maps": 30,
               "modes": {}
             }
           ]
@@ -37051,163 +36877,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Kyanite"
-    },
-    {
-      "slug": "pizz",
-      "name": "Pizz",
-      "discordId": "462652116666941482",
-      "avatar": "https://cdn.discordapp.com/avatars/462652116666941482/c6a4480021921fbaef3434ca026992e6.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby",
-      "gamertag": "Pizz",
-      "gamertagSource": "linked",
-      "kd": "0.74",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.74",
-            "kpm": "12.4",
-            "maps": 5,
-            "modes": {
-              "HP": {
-                "kd": "0.72",
-                "kpm": "16.5",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 1971,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "57s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "0.64",
-                "kpm": "4.5",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 762,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.5"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.83",
-                "kpm": "20.0",
-                "maps": 1,
-                "wins": 1,
-                "winPct": "100%",
-                "dmg": 2596,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "PIT",
-              "kd": "0.74",
-              "kpm": "12.4",
-              "maps": 5,
-              "modes": {
-                "HP": {
-                  "kd": "0.72",
-                  "kpm": "16.5",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 1971,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "57s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "0.64",
-                  "kpm": "4.5",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 762,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.5"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.83",
-                  "kpm": "20.0",
-                  "maps": 1,
-                  "wins": 1,
-                  "winPct": "100%",
-                  "dmg": 2596,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.66",
-            "kpm": "12.9",
-            "maps": 30,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "CHP",
-              "kd": "0.66",
-              "kpm": "12.9",
-              "maps": 30,
-              "modes": {}
-            }
-          ]
-        }
-      ]
     },
     {
       "slug": "primo",
@@ -37905,6 +37574,172 @@
               "team": "MRD",
               "kd": "0.82",
               "kpm": "13.3",
+              "maps": 7,
+              "modes": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "2nasty",
+      "name": "2Nasty 🏅",
+      "discordId": "566531015980351499",
+      "avatar": "https://cdn.discordapp.com/avatars/566531015980351499/b65f925c53d5a243f7aab9738df8b8ae.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "2Nasty 🏅",
+      "gamertagSource": "name",
+      "kd": "0.97",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.97",
+            "kpm": "18.9",
+            "maps": 19,
+            "modes": {
+              "HP": {
+                "kd": "0.98",
+                "kpm": "21.3",
+                "maps": 9,
+                "wins": 4,
+                "winPct": "44%",
+                "dmg": 2584,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "72s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.83",
+                "kpm": "5.0",
+                "maps": 5,
+                "wins": 1,
+                "winPct": "20%",
+                "dmg": 717,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.4"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 2
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.99",
+                "kpm": "28.4",
+                "maps": 5,
+                "wins": 1,
+                "winPct": "20%",
+                "dmg": 3290,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 25
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR / SYR / SFS",
+              "kd": "0.97",
+              "kpm": "18.9",
+              "maps": 19,
+              "modes": {
+                "HP": {
+                  "kd": "0.98",
+                  "kpm": "21.3",
+                  "maps": 9,
+                  "wins": 4,
+                  "winPct": "44%",
+                  "dmg": 2584,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "72s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.83",
+                  "kpm": "5.0",
+                  "maps": 5,
+                  "wins": 1,
+                  "winPct": "20%",
+                  "dmg": 717,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.4"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 2
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.99",
+                  "kpm": "28.4",
+                  "maps": 5,
+                  "wins": 1,
+                  "winPct": "20%",
+                  "dmg": 3290,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 25
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "21.3",
+            "maps": 42,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SFS",
+              "kd": "1.13",
+              "kpm": "21.7",
+              "maps": 35,
+              "modes": {}
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "CAR / ATL",
+              "kd": "0.91",
+              "kpm": "19.3",
               "maps": 7,
               "modes": {}
             }
@@ -38763,6 +38598,172 @@
                   ]
                 }
               }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nitsua",
+      "name": "Nitsua",
+      "discordId": "1478045570206666925",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_0f2cae43fc1aed74366c2b0f4a4f80fd.gif?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "Nitsua",
+      "gamertagSource": "linked",
+      "kd": "0.98",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.98",
+            "kpm": "19.6",
+            "maps": 10,
+            "modes": {
+              "HP": {
+                "kd": "0.82",
+                "kpm": "20.5",
+                "maps": 4,
+                "wins": 1,
+                "winPct": "25%",
+                "dmg": 2761,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "61s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "0.65",
+                "kpm": "4.3",
+                "maps": 3,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 679,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 4
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "1.26",
+                "kpm": "33.7",
+                "maps": 3,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 4104,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR / SYR",
+              "kd": "0.98",
+              "kpm": "19.6",
+              "maps": 10,
+              "modes": {
+                "HP": {
+                  "kd": "0.82",
+                  "kpm": "20.5",
+                  "maps": 4,
+                  "wins": 1,
+                  "winPct": "25%",
+                  "dmg": 2761,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "61s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "0.65",
+                  "kpm": "4.3",
+                  "maps": 3,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 679,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 4
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "1.26",
+                  "kpm": "33.7",
+                  "maps": 3,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 4104,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.27",
+            "kpm": "23.7",
+            "maps": 38,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.31",
+              "kpm": "23.6",
+              "maps": 29,
+              "modes": {}
+            },
+            {
+              "name": "Premier Mini SZN",
+              "current": false,
+              "team": "SLN",
+              "kd": "1.16",
+              "kpm": "24.0",
+              "maps": 9,
+              "modes": {}
             }
           ]
         }
