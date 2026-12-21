@@ -912,3 +912,8 @@ button.btn { font: inherit; cursor: pointer; }
 .match-card { align-content: start; justify-content: stretch; }
 .match-card .q-format { margin: 0; font-size: 13px; }
 .match-card .q-maps { margin-top: 0; }
+.partner { display: inline-flex; align-items: center; gap: 14px; margin: 4px 0 18px; padding: 8px 18px 8px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); text-decoration: none; transition: border-color .15s, transform .15s; }
+.partner:hover { border-color: rgba(240,120,47,.6); transform: translateY(-1px); }
+.partner img { width: 56px; height: 56px; border-radius: 50%; flex: none; }
+.partner span { font: 600 clamp(17px, 2.4vw, 22px)/1.2 var(--heading); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.partner strong { color: var(--gold); font-weight: 700; }
