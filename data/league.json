@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797819011863,
+  "generatedAt": 1797820158620,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -11798,6 +11798,9 @@
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
+      },
+      "mapResults": {
+        "1": "home"
       },
       "picksBans": {
         "teamA": "car",
