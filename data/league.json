@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797886363264,
+  "generatedAt": 1797895450583,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -16431,10 +16431,10 @@
   ],
   "powerRankings": {
     "Premier": {
-      "key": "week-3",
-      "label": "Week 3",
-      "week": 3,
-      "status": "closed",
+      "key": "week-4",
+      "label": "Week 4",
+      "week": 4,
+      "status": "open",
       "points": [
         8,
         7,
@@ -16445,48 +16445,48 @@
         2,
         1
       ],
-      "voters": 7,
-      "postedAt": 1797307312555,
+      "voters": 0,
+      "postedAt": 1797895439560,
       "teams": [
         {
-          "team": "hal",
-          "points": 38,
-          "firsts": 0
-        },
-        {
           "team": "atl",
-          "points": 37,
-          "firsts": 4
-        },
-        {
-          "team": "sln",
-          "points": 33,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "car",
-          "points": 33,
-          "firsts": 0
-        },
-        {
-          "team": "ccc",
-          "points": 33,
-          "firsts": 0
-        },
-        {
-          "team": "sfs",
-          "points": 28,
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "syr",
-          "points": 27,
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "sln",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "sfs",
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "ccc",
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "tor",
-          "points": 23,
-          "firsts": 2
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "hal",
+          "points": 0,
+          "firsts": 0
         }
       ],
       "rounds": [
@@ -16667,6 +16667,66 @@
               "team": "tor",
               "points": 23,
               "firsts": 2
+            }
+          ]
+        },
+        {
+          "key": "week-4",
+          "label": "Week 4",
+          "week": 4,
+          "status": "open",
+          "points": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "voters": 0,
+          "postedAt": 1797895439560,
+          "teams": [
+            {
+              "team": "atl",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "car",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "syr",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "sln",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "sfs",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "ccc",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "tor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "hal",
+              "points": 0,
+              "firsts": 0
             }
           ]
         }
