@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797895450583,
+  "generatedAt": 1797895467217,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -16446,7 +16446,7 @@
         1
       ],
       "voters": 0,
-      "postedAt": 1797895439560,
+      "postedAt": 1797895456165,
       "teams": [
         {
           "team": "atl",
@@ -16686,7 +16686,7 @@
             1
           ],
           "voters": 0,
-          "postedAt": 1797895439560,
+          "postedAt": 1797895456165,
           "teams": [
             {
               "team": "atl",
@@ -25733,6 +25733,14 @@
   ],
   "announcements": [
     {
+      "id": "1584713128250446047",
+      "title": "🏆 Premier Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1797895452321,
+      "editedAt": null
+    },
+    {
       "id": "1582246334029889677",
       "title": "🏆 Academy Power Rankings — Final",
       "text": "@everyone\n\n🥇 Roswell Aliens — **75 pts**\n🥈 Michigan Samurai — **68 pts**\n🥉 Lexington Majestic — **60 pts**\n4️⃣ Montreal Red Dragons — **56 pts**\n5️⃣ New Orleans Reapers — **51 pts**\n6️⃣ Kansas City Kings — **49 pts**\n7️⃣ Pittsburgh Nocturnal — **46 pts**\n8️⃣ Omaha Bandits — **27 pts**",
@@ -25923,14 +25931,6 @@
       "images": [],
       "postedAt": 1793138746141,
       "editedAt": 1793138835099
-    },
-    {
-      "id": "1564094196338393100",
-      "title": null,
-      "text": "@everyone\nCombines for the next season will start tomorrow !\n5 combines (25 maps) to get ranked\nMake sure you have your combine role and come get ranked\n#reaction-roles",
-      "images": [],
-      "postedAt": 1792979515872,
-      "editedAt": 1793012363960
     }
   ],
   "members": {
