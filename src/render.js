@@ -725,9 +725,9 @@ function mapsetPage(league, m, c) {
   .ms-cod .league { font-size: 47px; letter-spacing: .13em; margin-right: -.13em; margin-top: -5px; }
   /* Map pictures inside the video's panel frames (same slant and size), faded in with them. */
   /* Official Partner of COD-Stats, in the open space between the map panels and the banner. */
-  .ms-partner { position: absolute; left: 1032px; top: 44px; display: flex; align-items: center; gap: 14px; padding: 8px 26px 8px 8px; border-radius: 999px; background: rgba(0,0,0,.6); border: 2px solid rgba(255,255,255,.14); pointer-events: none; }
+  .ms-partner { position: absolute; left: 990px; top: 44px; display: flex; align-items: center; gap: 14px; padding: 8px 26px 8px 8px; border-radius: 999px; background: rgba(0,0,0,.6); border: 2px solid rgba(255,255,255,.14); pointer-events: none; }
   .ms-partner img { width: 76px; height: 76px; border-radius: 50%; display: block; }
-  .ms-partner span { display: grid; line-height: .95; font-size: 28px; color: #d6d6d6; letter-spacing: .04em; text-shadow: 0 2px 6px rgba(0,0,0,.8); }
+  .ms-partner span { display: grid; justify-items: center; text-align: center; line-height: .95; font-size: 28px; color: #d6d6d6; letter-spacing: .04em; text-shadow: 0 2px 6px rgba(0,0,0,.8); }
   .ms-partner strong { font-size: 50px; color: #ffcf5a; letter-spacing: .03em; }
   .ms-panel { position: absolute; opacity: 0; will-change: opacity; }
   .ms-pic { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.85)), var(--map-img) center / cover no-repeat, #1b1c20; }
