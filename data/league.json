@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797895467217,
+  "generatedAt": 1797895479759,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -16733,10 +16733,10 @@
       ]
     },
     "Academy": {
-      "key": "week-3",
-      "label": "Week 3",
-      "week": 3,
-      "status": "closed",
+      "key": "week-4",
+      "label": "Week 4",
+      "week": 4,
+      "status": "open",
       "points": [
         8,
         7,
@@ -16747,47 +16747,47 @@
         2,
         1
       ],
-      "voters": 12,
-      "postedAt": 1797307325158,
+      "voters": 0,
+      "postedAt": 1797895468808,
       "teams": [
         {
           "team": "ros",
-          "points": 75,
-          "firsts": 7
-        },
-        {
-          "team": "mis",
-          "points": 68,
-          "firsts": 1
-        },
-        {
-          "team": "lex",
-          "points": 60,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "mrd",
-          "points": 56,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "lex",
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "nor",
-          "points": 51,
+          "points": 0,
           "firsts": 0
         },
         {
           "team": "kck",
-          "points": 49,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "pit",
-          "points": 46,
-          "firsts": 1
+          "points": 0,
+          "firsts": 0
+        },
+        {
+          "team": "mis",
+          "points": 0,
+          "firsts": 0
         },
         {
           "team": "omh",
-          "points": 27,
+          "points": 0,
           "firsts": 0
         }
       ],
@@ -16968,6 +16968,66 @@
             {
               "team": "omh",
               "points": 27,
+              "firsts": 0
+            }
+          ]
+        },
+        {
+          "key": "week-4",
+          "label": "Week 4",
+          "week": 4,
+          "status": "open",
+          "points": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "voters": 0,
+          "postedAt": 1797895468808,
+          "teams": [
+            {
+              "team": "ros",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "mrd",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "lex",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "nor",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "kck",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "pit",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "mis",
+              "points": 0,
+              "firsts": 0
+            },
+            {
+              "team": "omh",
+              "points": 0,
               "firsts": 0
             }
           ]
@@ -25733,6 +25793,14 @@
   ],
   "announcements": [
     {
+      "id": "1584713185791967355",
+      "title": "🏆 Academy Power Rankings",
+      "text": "@everyone\n\nNo votes yet.",
+      "images": [],
+      "postedAt": 1797895466040,
+      "editedAt": null
+    },
+    {
       "id": "1584713128250446047",
       "title": "🏆 Premier Power Rankings",
       "text": "@everyone\n\nNo votes yet.",
@@ -25923,14 +25991,6 @@
       "images": [],
       "postedAt": 1793239463132,
       "editedAt": 1793247520207
-    },
-    {
-      "id": "1564762056492851371",
-      "title": null,
-      "text": "@everyone\nReminder to everyone make sure you register for the season and get your combine roles in the reaction role channel to be able to participate in Season X!\n\n#applications-and-szn-registration \n#reaction-roles",
-      "images": [],
-      "postedAt": 1793138746141,
-      "editedAt": 1793138835099
     }
   ],
   "members": {
