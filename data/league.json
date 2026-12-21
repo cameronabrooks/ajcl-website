@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797812309740,
+  "generatedAt": 1797813373614,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -769,17 +769,6 @@
       "datetime": "9:30 est",
       "accepted": null,
       "acceptedHash": null
-    },
-    {
-      "id": "1581831519134294087",
-      "at": 1797208423170,
-      "team": "hal",
-      "teamName": "Halifax Ospreys",
-      "rank": "Kyanite",
-      "league": "Premier",
-      "datetime": "8pm",
-      "accepted": "spoochfps",
-      "acceptedHash": "96c20a75ba8e01be9dc9"
     }
   ],
   "matches": [
@@ -11912,6 +11901,11 @@
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "ZaaZaa",
+        "stream": "https://www.twitch.tv/zaazaaszn",
+        "hash": "e5bff57d28cd2185c135"
       },
       "picksBans": {
         "teamA": "tor",
