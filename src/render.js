@@ -1095,7 +1095,7 @@ function home(league, c) {
     <div class="hero-copy">
       <p class="eyebrow">${esc(c.season || '')} · Premier &amp; Academy</p>
       <h1>Average Joe's<br><span>CoD League</span></h1>
-      <a class="partner" href="https://cod-stats.com" target="_blank" rel="noopener">
+      <a class="partner" href="${COD_STATS_LEAGUE}" target="_blank" rel="noopener">
         <img src="${u('/cod-stats-logo.png')}?v=${CSS_VERSION}" alt="COD-Stats logo" width="56" height="56">
         <span>Official Partner of <strong>COD-Stats</strong></span>
       </a>
