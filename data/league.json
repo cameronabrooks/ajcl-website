@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797814482119,
+  "generatedAt": 1797814635308,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -273,27 +273,23 @@
         "players": [
           "BrooksySZN",
           "MrOptics",
-          "Washed",
           "Zylixz"
         ],
         "nonPlaying": [],
         "kd": {
           "Zylixz": "1.25",
           "MrOptics": "0.90",
-          "BrooksySZN": "0.85",
-          "Washed": "0.80"
+          "BrooksySZN": "0.85"
         },
         "ranks": {
           "Zylixz": "Kyanite",
           "MrOptics": "Amethyst",
-          "BrooksySZN": "Amethyst",
-          "Washed": "Amethyst"
+          "BrooksySZN": "Amethyst"
         },
         "links": {
           "Zylixz": "zylixz",
           "MrOptics": "mroptics",
-          "BrooksySZN": "brooksyszn",
-          "Washed": "washed"
+          "BrooksySZN": "brooksyszn"
         }
       },
       "roleId": "1069798029290389645"
@@ -23101,13 +23097,6 @@
         "player"
       ]
     },
-    "02131dfca254f456b94a": {
-      "team": "tor",
-      "name": "Washed",
-      "roles": [
-        "player"
-      ]
-    },
     "e63655325df0bd70629d": {
       "team": "hal",
       "name": "RynoRH",
@@ -26712,146 +26701,6 @@
               "kpm": "20.0",
               "maps": 8,
               "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "washed",
-      "name": "Washed",
-      "discordId": "415103922697404416",
-      "avatar": "https://cdn.discordapp.com/avatars/415103922697404416/fec248c0d6949ae41a8781da3b7e299a.png?size=128",
-      "team": "tor",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Washed",
-      "gamertagSource": "name",
-      "kd": "0.80",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.80",
-            "kpm": "16.3",
-            "maps": 3,
-            "modes": {
-              "HP": {
-                "kd": "0.77",
-                "kpm": "20.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2608,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "54s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.00",
-                "kpm": "8.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 1118,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.78",
-                "kpm": "21.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 2758,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.80",
-              "kpm": "16.3",
-              "maps": 3,
-              "modes": {
-                "HP": {
-                  "kd": "0.77",
-                  "kpm": "20.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2608,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "54s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.00",
-                  "kpm": "8.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 1118,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.78",
-                  "kpm": "21.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 2758,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
             }
           ]
         }
@@ -37474,6 +37323,38 @@
               "kd": "1.16",
               "kpm": "22.4",
               "maps": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "washed",
+      "name": "Washed",
+      "team": null,
+      "former": true,
+      "lastTeam": "TOR",
+      "roles": [],
+      "gamertag": "Washed",
+      "aliases": [
+        "Washed"
+      ],
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.80",
+            "kpm": "16.3",
+            "maps": 3
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "0.80",
+              "kpm": "16.3",
+              "maps": 3
             }
           ]
         }
