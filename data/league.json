@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797811300836,
+  "generatedAt": 1797812002491,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -701,8 +701,8 @@
       "rank": "Ruby",
       "league": "Academy",
       "datetime": "today 8 est",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "Mvp (Bottzy)",
+      "acceptedHash": "60d8fb634ad007f8f7cf"
     },
     {
       "id": "1584342259162423431",
