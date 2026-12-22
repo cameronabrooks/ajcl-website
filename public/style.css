@@ -938,7 +938,7 @@ button.btn { font: inherit; cursor: pointer; }
   .topbar .nav a[aria-current="page"] { color: var(--gold); border-color: rgba(240,120,47,.6); background: rgba(240,120,47,.1); box-shadow: none; border-radius: 10px; }
   .topbar .nav .nav-discord { display: flex; grid-column: 1 / -1; background: linear-gradient(180deg, #f8923f, #e8641c); border-color: transparent; color: #1a0e05; font-weight: 700; }
   .topbar .topbar-inner > .btn { display: none; }
-  html.nav-open, html.nav-open body { overflow: hidden; }
+  .topbar .nav { overscroll-behavior: contain; }
 }
 @media (min-width: 600px) and (max-width: 1100px) { .topbar .nav { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 380px) { .topbar .account .acct-btn { padding: 2px; } .topbar .brand strong { font-size: 18px; } }
