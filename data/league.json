@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797978614185,
+  "generatedAt": 1797978790012,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -87,8 +87,7 @@
         "players": [
           "Lil'Ceezars",
           "Ny",
-          "StrokelySellsSR",
-          "Zuko"
+          "StrokelySellsSR"
         ],
         "nonPlaying": [],
         "kd": {
@@ -98,13 +97,11 @@
         "ranks": {
           "Lil'Ceezars": "Kyanite",
           "Ny": "Amethyst",
-          "Zuko": "Amethyst",
           "StrokelySellsSR": "Amethyst"
         },
         "links": {
           "Lil'Ceezars": "lil-ceezars",
           "Ny": "ny",
-          "Zuko": "zuko",
           "StrokelySellsSR": "strokelysellssr"
         }
       },
@@ -27167,13 +27164,6 @@
         "player"
       ]
     },
-    "5bf7b0bb722756d62fd0": {
-      "team": "car",
-      "name": "Zuko",
-      "roles": [
-        "player"
-      ]
-    },
     "0717a300f6a9d92dfc0a": {
       "team": "car",
       "name": "StrokelySellsSR",
@@ -28535,19 +28525,6 @@
           ]
         }
       ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "zuko",
-      "name": "Zuko",
-      "discordId": "1328219896609243253",
-      "avatar": "https://cdn.discordapp.com/avatars/1328219896609243253/b759a9c4fb324edbe54a811866e6dc37.png?size=128",
-      "team": "car",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
       "dropGm": true,
       "dropStaff": true
     },
@@ -38928,6 +38905,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "zuko",
+      "name": "Zuko",
+      "discordId": "1328219896609243253",
+      "avatar": "https://cdn.discordapp.com/avatars/1328219896609243253/b759a9c4fb324edbe54a811866e6dc37.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "jaydreamz",
