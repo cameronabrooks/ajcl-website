@@ -2036,7 +2036,7 @@ function eightsStaffTools(league) {
       </div>
       <div class="st-group"><h4>Match</h4>
         <label class="st-queue st-group-queue">Which queue <select data-st-queue>${EIGHTS_QUEUES.map(([id, label]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
-        <div class="st-matches" data-st-matches data-queues="${esc(JSON.stringify((league.queues || []).map(q => ({ id: q.id || null, name: q.name, match: q.match }))))}"></div>
+        <div class="st-matches" data-st-matches data-queues="${esc(JSON.stringify((league.queues || []).map(q => ({ id: q.id || null, name: q.name, match: q.match, matches: q.matches }))))}"></div>
         ${form(btn('decide_method', 'Decide captain method') + btn('decide_format', 'Decide format') + btn('end_captain_vote', 'End captain vote') + btn('random_captains', 'Random captains'), 'Votes')}
         ${form('<input type="hidden" name="winner" value="A">' + btn('winner', '🔵 Team 1 won', 'Set Team 1 as the winner in {queue}? This updates ratings and ends the match.'), 'Set winner')}
         ${form('<input type="hidden" name="winner" value="B">' + btn('winner', '🔴 Team 2 won', 'Set Team 2 as the winner in {queue}? This updates ratings and ends the match.'))}
@@ -2061,6 +2061,9 @@ function eightsStaffTools(league) {
 
 function eightsPage(league, c) {
   const queues = league.queues; // undefined in the static build until the live feed loads
+  // The live feed lists every running match; older feeds only had `match`.
+  const matchesOf = q => q.matches || (q.match ? [q.match] : []);
+  const matchAnchor = (q, m) => `match-${keyOf(q.name)}-${m.number || ''}`;
   const queueCard = q => {
     const pct = Math.min(100, Math.round((q.count / (q.size || 8)) * 100));
     return `<article class="panel queue-card">
@@ -2070,15 +2073,14 @@ function eightsPage(league, c) {
       </div>
       <div class="q-bar"><span style="width:${pct}%"></span></div>
       <div class="q-players">${q.players.map(n => `<span class="map-chip">${esc(n)}</span>`).join('') || '<span class="muted">Queue is empty — join in the AJCL Discord.</span>'}</div>
-      ${q.match ? `<a class="q-lb-link" href="#match-${esc(keyOf(q.name))}">Match ${q.match.number ? '#' + esc(q.match.number) + ' ' : ''}in progress ↓</a>` : ''}
+      ${matchesOf(q).map(m => `<a class="q-lb-link" href="#${esc(matchAnchor(q, m))}">Match ${m.number ? '#' + esc(m.number) + ' ' : ''}in progress ↓</a>`).join('')}
       ${(league.eightsLeaderboards || []).some(b => b.key === keyOf(q.name)) ? `<a class="q-lb-link" href="#lb-${esc(keyOf(q.name))}">View ${esc(q.name)} leaderboard →</a>` : ''}
     </article>`;
   };
-  // An active match (one per queue at most), in its own section under the queues.
-  const matchCard = q => {
-    const m = q.match;
+  // Active matches (a queue can have several at once), in their own section under the queues.
+  const matchCard = ({ q, m }) => {
     const team = (label, list) => `<div class="q-team"><h5>${label}</h5><ul>${list.map(n => `<li>${esc(n)}</li>`).join('') || '<li class="muted">Picking…</li>'}</ul></div>`;
-    return `<article class="panel queue-card match-card" id="match-${esc(keyOf(q.name))}">
+    return `<article class="panel queue-card match-card" id="${esc(matchAnchor(q, m))}">
       <div class="q-head">
         <h3>${esc(q.name)}${/\b8s\b/i.test(q.name) ? '' : ' 8s'} · Match ${m.number ? '#' + esc(m.number) : ''}</h3>
         <span class="pill pill-live"><span class="live-dot"></span>${esc(m.phase)}</span>
@@ -2093,7 +2095,7 @@ function eightsPage(league, c) {
       </div>` : ''}
     </article>`;
   };
-  const active = (queues || []).filter(q => q.match);
+  const active = (queues || []).flatMap(q => matchesOf(q).map(m => ({ q, m })));
 
   // One leaderboard per queue (the bot rates each queue separately), shown as tabs.
   const boards = league.eightsLeaderboards || (league.eightsLeaderboard ? [{ key: '8s', name: '8s', players: league.eightsLeaderboard }] : []);
@@ -2317,17 +2319,18 @@ ${eightsStaffTools(league)}
     if (!queues) { try { queues = JSON.parse(box.dataset.queues || '[]'); } catch (e) { queues = []; } }
     var sel = document.querySelector('[data-st-queue]');
     var cur = sel ? sel.value : '';
-    var live = queues.filter(function (q) { return q.match; });
+    var live = [];
+    queues.forEach(function (q) { (q.matches || (q.match ? [q.match] : [])).forEach(function (m) { live.push({ q: q, m: m }); }); });
     if (!live.length) { box.innerHTML = '<p class="muted st-nomatch">No matches going on right now.</p>'; return; }
-    box.innerHTML = '<h5>Active matches</h5>' + live.map(function (q) {
-      var m = q.match, id = idOf(q);
+    box.innerHTML = '<h5>Active matches</h5>' + live.map(function (x) {
+      var q = x.q, m = x.m, id = idOf(q);
       var team = function (label, list) { return '<div><strong>' + label + '</strong><span>' + (list && list.length ? list.map(esc).join(', ') : '<em class="muted">Picking...</em>') + '</span></div>'; };
       return '<button type="button" class="st-match' + (id && id === cur ? ' is-selected' : '') + '" data-st-pick="' + esc(id || '') + '"' + (id ? '' : ' disabled') + '>' +
         '<span class="st-match-head"><strong>' + esc(q.name) + (m.number ? ' · #' + esc(m.number) : '') + '</strong><span class="pill pill-live">' + esc(m.phase || '') + '</span></span>' +
         ((m.teamA && m.teamA.length) || (m.teamB && m.teamB.length)
           ? '<span class="st-match-teams">' + team('🔵 Team 1', m.teamA) + team('🔴 Team 2', m.teamB) + '</span>'
           : (m.players && m.players.length ? '<span class="st-match-teams"><div><strong>Players</strong><span>' + m.players.map(esc).join(', ') + '</span></div></span>' : '')) +
-        (id && id === cur ? '<span class="st-match-note">Selected: the buttons below act on this match</span>' : '<span class="st-match-note">Click to select this match</span>') +
+        (id && id === cur ? '<span class="st-match-note">Selected: the buttons below act on this queue\\\'s newest match</span>' : '<span class="st-match-note">Click to select this match</span>') +
         '</button>';
     }).join('');
   }
