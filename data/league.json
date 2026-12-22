@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797955100386,
+  "generatedAt": 1797963826200,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -504,8 +504,9 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Brisk": "1.04",
-          "Senz": "1.35",
+          "Sac": "1.00",
+          "Brisk": "1.11",
+          "Senz": "1.51",
           "MaRsH313": "0.80"
         },
         "ranks": {
@@ -540,9 +541,9 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Twizz": "1.02",
+          "Twizz": "0.95",
           "Maddix": "0.96",
-          "AlwaysOnMyDick": "1.53"
+          "AlwaysOnMyDick": "1.39"
         },
         "ranks": {
           "Twizz": "Amber",
@@ -33154,14 +33155,14 @@
       "rank": "Amber",
       "gamertag": "Brisk",
       "gamertagSource": "name",
-      "kd": "1.04",
+      "kd": "1.11",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.04",
-            "kpm": "17.8",
-            "maps": 13,
+            "kd": "1.11",
+            "kpm": "18.3",
+            "maps": 25,
             "modes": {
               "HP": {
                 "kd": "1.07",
@@ -33220,9 +33221,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "KCK / NOR",
-              "kd": "1.04",
-              "kpm": "17.8",
-              "maps": 13,
+              "kd": "1.11",
+              "kpm": "18.3",
+              "maps": 25,
               "modes": {
                 "HP": {
                   "kd": "1.07",
@@ -33315,7 +33316,28 @@
       "rank": "Ruby",
       "gamertag": "Sac",
       "gamertagSource": "name",
+      "kd": "1.00",
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.00",
+            "kpm": "18.3",
+            "maps": 4,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "KCK",
+              "kd": "1.00",
+              "kpm": "18.3",
+              "maps": 4,
+              "modes": {}
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
@@ -33361,14 +33383,14 @@
       "rank": "Amber",
       "gamertag": "Senz",
       "gamertagSource": "name",
-      "kd": "1.35",
+      "kd": "1.51",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.35",
-            "kpm": "20.8",
-            "maps": 5,
+            "kd": "1.51",
+            "kpm": "24.1",
+            "maps": 9,
             "modes": {
               "HP": {
                 "kd": "1.41",
@@ -33427,9 +33449,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "KCK",
-              "kd": "1.35",
-              "kpm": "20.8",
-              "maps": 5,
+              "kd": "1.51",
+              "kpm": "24.1",
+              "maps": 9,
               "modes": {
                 "HP": {
                   "kd": "1.41",
@@ -33810,14 +33832,14 @@
       "rank": "Amber",
       "gamertag": "sleezyelite",
       "gamertagSource": "linked",
-      "kd": "1.53",
+      "kd": "1.39",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.53",
-            "kpm": "26.8",
-            "maps": 9,
+            "kd": "1.39",
+            "kpm": "25.5",
+            "maps": 13,
             "modes": {
               "HP": {
                 "kd": "1.53",
@@ -33876,9 +33898,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "PIT",
-              "kd": "1.53",
-              "kpm": "26.8",
-              "maps": 9,
+              "kd": "1.39",
+              "kpm": "25.5",
+              "maps": 13,
               "modes": {
                 "HP": {
                   "kd": "1.53",
@@ -33951,14 +33973,14 @@
       "rank": "Amber",
       "gamertag": "Twizz",
       "gamertagSource": "name",
-      "kd": "1.02",
+      "kd": "0.95",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.02",
-            "kpm": "20.4",
-            "maps": 13,
+            "kd": "0.95",
+            "kpm": "19.5",
+            "maps": 17,
             "modes": {
               "HP": {
                 "kd": "0.99",
@@ -34077,9 +34099,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "PIT",
-              "kd": "1.17",
-              "kpm": "22.7",
-              "maps": 9,
+              "kd": "1.03",
+              "kpm": "20.8",
+              "maps": 13,
               "modes": {
                 "HP": {
                   "kd": "1.07",
