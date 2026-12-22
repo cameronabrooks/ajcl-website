@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797964030044,
+  "generatedAt": 1797965788880,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -641,14 +641,14 @@
       "id": "mxqst2rxcc9e",
       "type": "offer",
       "team": "atl",
-      "player": "Nitsua",
+      "player": "The Tren Titan",
       "playerHash": "2157bbb040dac182dbb8"
     },
     {
       "id": "mxqtkv3aaqza",
       "type": "offer",
       "team": "car",
-      "player": "Nitsua",
+      "player": "The Tren Titan",
       "playerHash": "2157bbb040dac182dbb8"
     },
     {
@@ -697,7 +697,7 @@
       "rank": "Amethyst",
       "league": "Premier",
       "datetime": "tonight 9pm est",
-      "accepted": "Nitsua",
+      "accepted": "The Tren Titan",
       "acceptedHash": "2157bbb040dac182dbb8"
     },
     {
@@ -803,7 +803,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Nitsua",
+        "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -3506,7 +3506,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Nitsua",
+        "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -4106,7 +4106,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Nitsua",
+        "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -6839,7 +6839,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Nitsua",
+        "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
@@ -17727,20 +17727,20 @@
           "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=64"
         },
         {
-          "name": "Nitsua",
-          "slug": "nitsua",
-          "discordId": "1478045570206666925",
-          "rank": "Amethyst",
-          "hash": "2157bbb040dac182dbb8",
-          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_92ed92bb860eb7a06d9986dbd4358fed.gif?size=64"
-        },
-        {
           "name": "Sir Divi",
           "slug": "sir-divi",
           "discordId": "430541542504267777",
           "rank": "Ruby",
           "hash": "53a50678dbe66a4491de",
           "avatar": "https://cdn.discordapp.com/avatars/430541542504267777/8e839b1426c6f1f4cecbcf16dfa934a8.png?size=64"
+        },
+        {
+          "name": "The Tren Titan",
+          "slug": "the-tren-titan",
+          "discordId": "1478045570206666925",
+          "rank": "Amethyst",
+          "hash": "2157bbb040dac182dbb8",
+          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_92ed92bb860eb7a06d9986dbd4358fed.gif?size=64"
         },
         {
           "name": "Xerxes",
@@ -22643,7 +22643,7 @@
           "streak": 3
         },
         {
-          "name": "Nitsua",
+          "name": "The Tren Titan",
           "rank": "Amethyst",
           "rating": 1105,
           "wins": 6,
@@ -23634,7 +23634,7 @@
               "rating": 1020
             },
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": 30,
               "rating": 1105
             },
@@ -24864,7 +24864,7 @@
           ],
           "teamA": [
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": -15,
               "rating": 1075
             },
@@ -24929,7 +24929,7 @@
           ],
           "teamA": [
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": 36,
               "rating": 1090
             },
@@ -25016,7 +25016,7 @@
           ],
           "teamB": [
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": 37,
               "rating": 1053
             },
@@ -25614,7 +25614,7 @@
           ],
           "teamB": [
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": 16,
               "rating": null
             },
@@ -25931,7 +25931,7 @@
               "rating": null
             },
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": 17,
               "rating": null
             },
@@ -25961,7 +25961,7 @@
               "rating": null
             },
             {
-              "name": "Nitsua",
+              "name": "The Tren Titan",
               "delta": -17,
               "rating": null
             },
@@ -26543,7 +26543,7 @@
     {
       "id": "1574220604591186072",
       "title": "✅ Premier Draft Complete",
-      "text": "@everyone\n\n**Syracuse Armadillos (SYR)**\n👑 @butchiehof *(amethyst)* *(GM)*\n@The Vet (kyanite)\n@Crouse (amethyst)\n@Loyal (amethyst)\n\n**Atlanta Firebirds (ATL)**\n👑 @BBLZaaZaa *(amethyst)* *(GM)*\n@Reddaza (kyanite)\n@Speiddyy (amethyst)\n@Xerxes (amethyst)\n\n**Halifax Ospreys (HAL)**\n👑 @RynoRH *(amethyst)* *(GM)*\n@g-ter (kyanite)\n@Bis (amethyst)\n@MoistQuackers (amethyst)\n\n**Carolina Carnage (CAR)**\n👑 @Lil'Ceezars *(kyanite)* *(GM)*\n@Zuko (amethyst)\n@007 Quay (amethyst)\n@Ny (amethyst)\n\n**Santa Fe Scorpions (SFS)**\n👑 @MoonerTheAlcoholic *(kyanite)* *(GM)*\n@Lakas (amethyst)\n@ilikefeet (amethyst)\n@vis (amethyst)\n\n**Calgary Cobra Chickens (CCC)**\n👑 @Venom *(amethyst)* *(GM)*\n@BamBam (kyanite)\n@Freaky (amethyst)\n@Crazed (amethyst)\n\n**Toronto Blue Dragons (TOR)**\n👑 @Zylixz *(kyanite)* *(GM)*\n@BrooksySZN (amethyst)\n@Luke (amethyst)\n@Hunna (amethyst)\n\n**St. Louis Nightstalkers (SLN)**\n👑 @K1lla *(GM)*\n@KJ (amethyst)\n@Lux (kyanite)\n@Primo (amethyst)\n@Spyder (amethyst)",
+      "text": "@everyone\n\n**Syracuse Armadillos (SYR)**\n👑 @butchiehof *(amethyst)* *(GM)*\n@The Tren Titan (kyanite)\n@Crouse (amethyst)\n@Loyal (amethyst)\n\n**Atlanta Firebirds (ATL)**\n👑 @BBLZaaZaa *(amethyst)* *(GM)*\n@Reddaza (kyanite)\n@Speiddyy (amethyst)\n@Xerxes (amethyst)\n\n**Halifax Ospreys (HAL)**\n👑 @RynoRH *(amethyst)* *(GM)*\n@g-ter (kyanite)\n@Bis (amethyst)\n@MoistQuackers (amethyst)\n\n**Carolina Carnage (CAR)**\n👑 @Lil'Ceezars *(kyanite)* *(GM)*\n@Zuko (amethyst)\n@007 Quay (amethyst)\n@Ny (amethyst)\n\n**Santa Fe Scorpions (SFS)**\n👑 @MoonerTheAlcoholic *(kyanite)* *(GM)*\n@Lakas (amethyst)\n@ilikefeet (amethyst)\n@vis (amethyst)\n\n**Calgary Cobra Chickens (CCC)**\n👑 @Venom *(amethyst)* *(GM)*\n@BamBam (kyanite)\n@Freaky (amethyst)\n@Crazed (amethyst)\n\n**Toronto Blue Dragons (TOR)**\n👑 @Zylixz *(kyanite)* *(GM)*\n@BrooksySZN (amethyst)\n@Luke (amethyst)\n@Hunna (amethyst)\n\n**St. Louis Nightstalkers (SLN)**\n👑 @K1lla *(GM)*\n@KJ (amethyst)\n@Lux (kyanite)\n@Primo (amethyst)\n@Spyder (amethyst)",
       "images": [],
       "postedAt": 1795393839739,
       "editedAt": 1795393994517
@@ -39313,16 +39313,16 @@
       ]
     },
     {
-      "slug": "nitsua",
-      "name": "Nitsua",
+      "slug": "the-tren-titan",
+      "name": "The Tren Titan",
       "discordId": "1478045570206666925",
       "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_92ed92bb860eb7a06d9986dbd4358fed.gif?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst",
-      "gamertag": "Nitsua",
-      "gamertagSource": "linked",
+      "gamertag": "The Tren Titan",
+      "gamertagSource": "name",
       "kd": "0.98",
       "games": [
         {
