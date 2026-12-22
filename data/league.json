@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797905829480,
+  "generatedAt": 1797905946164,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -503,9 +503,7 @@
         "gms": [
           "Sac"
         ],
-        "coaches": [
-          "Bgolden"
-        ],
+        "coaches": [],
         "players": [
           "Brisk",
           "MaRsH313",
@@ -528,8 +526,7 @@
           "Brisk": "brisk",
           "Sac": "sac",
           "Senz": "senz",
-          "MaRsH313": "marsh313",
-          "Bgolden": "bgolden"
+          "MaRsH313": "marsh313"
         }
       },
       "roleId": "1103093920570810389"
@@ -26431,13 +26428,6 @@
         "player"
       ]
     },
-    "e4801d6539e91745f8fb": {
-      "team": "kck",
-      "name": "Bgolden",
-      "roles": [
-        "coach"
-      ]
-    },
     "ebf90d2adcdf2e9d4091": {
       "team": "pit",
       "name": "Twizz",
@@ -34026,51 +34016,6 @@
       "dropStaff": true
     },
     {
-      "slug": "bgolden",
-      "name": "Bgolden",
-      "discordId": "254837112367611905",
-      "avatar": "https://cdn.discordapp.com/avatars/254837112367611905/9f0fb5ee08f5c59186fd4b6b6c18fee2.png?size=128",
-      "team": "kck",
-      "roles": [
-        "coach"
-      ],
-      "gamertag": "Bgolden",
-      "gamertagSource": "name",
-      "games": [
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "1.09",
-            "kpm": "18.8",
-            "maps": 32,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "MAN / OMH",
-              "kd": "1.05",
-              "kpm": "19.2",
-              "maps": 25,
-              "modes": {}
-            },
-            {
-              "name": "Academy Mini SZN",
-              "current": false,
-              "team": "KCK / MRD",
-              "kd": "1.28",
-              "kpm": "17.2",
-              "maps": 7,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": false,
-      "dropStaff": false
-    },
-    {
       "slug": "maddix",
       "name": "Maddix",
       "discordId": "218192247475273733",
@@ -37465,6 +37410,49 @@
               "team": "MRD",
               "kd": "0.82",
               "kpm": "13.3",
+              "maps": 7,
+              "modes": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bgolden",
+      "name": "Bgolden",
+      "discordId": "254837112367611905",
+      "avatar": "https://cdn.discordapp.com/avatars/254837112367611905/9f0fb5ee08f5c59186fd4b6b6c18fee2.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby",
+      "gamertag": "Bgolden",
+      "gamertagSource": "name",
+      "games": [
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "1.09",
+            "kpm": "18.8",
+            "maps": 32,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "MAN / OMH",
+              "kd": "1.05",
+              "kpm": "19.2",
+              "maps": 25,
+              "modes": {}
+            },
+            {
+              "name": "Academy Mini SZN",
+              "current": false,
+              "team": "KCK / MRD",
+              "kd": "1.28",
+              "kpm": "17.2",
               "maps": 7,
               "modes": {}
             }
