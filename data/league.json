@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797897230485,
+  "generatedAt": 1797898578346,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -682,6 +682,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1584726169985618062",
+      "at": 1797898561713,
+      "team": "mis",
+      "teamName": "Michigan Samurai",
+      "rank": "Ruby",
+      "league": "Academy",
+      "datetime": "monday 8pm ET",
+      "accepted": "Reaper",
+      "acceptedHash": "eaf9768a4ff840a488dd"
+    },
     {
       "id": "1584364337156460557",
       "at": 1797812294044,
