@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797905266795,
+  "generatedAt": 1797905283235,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -36277,6 +36277,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "bubblemelts",
+      "name": "bubblemelts",
+      "discordId": "715009722603929631",
+      "avatar": "https://cdn.discordapp.com/avatars/715009722603929631/9c6bbe01d7faf27f4f98832a28551730.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "luke",
