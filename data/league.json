@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797909469434,
+  "generatedAt": 1797910264394,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -15854,14 +15854,20 @@
       "division": "Academy",
       "home": "pit",
       "away": "kck",
-      "status": "scheduled",
-      "time": 1797906600000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "kck",
+        "homeMaps": 1,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1797910251694
+      },
       "deadline": 1797483599000,
       "key": "Academy::1103093920570810389-1185796369496162314",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1797483599000,
         "proposal": null,
         "sidesSet": true
@@ -15874,7 +15880,8 @@
       "mapResults": {
         "1": "away",
         "2": "away",
-        "3": "home"
+        "3": "home",
+        "4": "away"
       },
       "picksBans": {
         "teamA": "pit",
