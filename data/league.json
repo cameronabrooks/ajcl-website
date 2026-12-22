@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797904376454,
+  "generatedAt": 1797904813170,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -25832,6 +25832,14 @@
   ],
   "announcements": [
     {
+      "id": "1584752336319029331",
+      "title": null,
+      "text": "Reranks\nInspire is <:Amethyst:1309733632205651969> \nKain is <:Amber:1309734021219094629> \n\nNew Ranks\nBgolden is <:Season3AJCLTeamNames34:1162993467291615315> \nBubblemelts is <:Amethyst:1309733632205651969> \n\n@everyone",
+      "images": [],
+      "postedAt": 1797904800253,
+      "editedAt": null
+    },
+    {
       "id": "1584713185791967355",
       "title": "🏆 Academy Power Rankings",
       "text": "@everyone\n\n🥇 Roswell Aliens — **47 pts**\n🥈 Lexington Majestic — **38 pts**\n🥉 Omaha Bandits — **34 pts**\n4️⃣ New Orleans Reapers — **32 pts**\n5️⃣ Michigan Samurai — **29 pts**\n6️⃣ Kansas City Kings — **28 pts**\n7️⃣ Pittsburgh Nocturnal — **23 pts**\n8️⃣ Montreal Red Dragons — **21 pts**",
@@ -26022,14 +26030,6 @@
       "images": [],
       "postedAt": 1793837718759,
       "editedAt": null
-    },
-    {
-      "id": "1565184494170804274",
-      "title": "COD Stats - Call of Duty Stats Tracker, CDL Standings & Leagues",
-      "text": "@everyone\nHey all, we just wanted to let you know you can now track how many maps you played on the COD-Stats website! This link should take you right to it.\n\nWe also do recommend making an account for easier access, that way you can use the COD-Stats bot to see your stats in season straight from discord without having to go to the website.\n\nIf you do make an account make sure you use one of these referral codes:\nPizz, itz_inspire, MaRsH313, or Cam\n\nhttps://cod-stats.com/amateur-leagues/average-joes-cod-league?season=__combines__&combine=5db987e0-947d-47db-9649-a41da6535dbf\n\nFree Call of Duty stats tracker: CDL player K/D, live standings and results, plus amateur leagues, tournaments and Stat TrackR for competitive CoD.",
-      "images": [],
-      "postedAt": 1793239463132,
-      "editedAt": 1793247520207
     }
   ],
   "members": {
