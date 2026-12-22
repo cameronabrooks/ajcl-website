@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797904994188,
+  "generatedAt": 1797905028081,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17077,7 +17077,7 @@
           "name": "Inspire",
           "slug": "inspire",
           "discordId": "1563229944190861373",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "hash": "487171bde66caaf9a017",
           "avatar": "https://cdn.discordapp.com/avatars/1563229944190861373/f2fde60402ec640479fecb6ede3f7238.png?size=64"
         },
@@ -17964,7 +17964,7 @@
         },
         {
           "name": "Inspire",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "rating": 1191,
           "wins": 9,
           "losses": 6,
@@ -21393,7 +21393,7 @@
       "players": [
         {
           "name": "Inspire",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "rating": 1096,
           "wins": 3,
           "losses": 1,
@@ -21999,7 +21999,7 @@
         },
         {
           "name": "Inspire",
-          "rank": "Amethyst",
+          "rank": "Amber",
           "rating": 1172,
           "wins": 21,
           "losses": 14,
@@ -35972,7 +35972,7 @@
       "team": null,
       "freeAgent": "fa",
       "roles": [],
-      "rank": "Amethyst",
+      "rank": "Amber",
       "gamertag": "Inspire",
       "gamertagSource": "name",
       "kd": "1.62",
