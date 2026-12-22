@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797905946164,
+  "generatedAt": 1797906264215,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -428,25 +428,21 @@
         "players": [
           "Bandit",
           "Cam",
-          "Kain",
           "Kib"
         ],
         "nonPlaying": [],
         "kd": {
           "Kib": "1.01",
           "Cam": "1.19",
-          "Kain": "0.98",
           "Bandit": "0.77"
         },
         "ranks": {
           "Kib": "Amber",
           "Cam": "Amber",
-          "Kain": "Amber",
           "Bandit": "Ruby"
         },
         "links": {
           "Cam": "cam",
-          "Kain": "kain",
           "Kib": "kib",
           "Bandit": "bandit"
         }
@@ -26354,13 +26350,6 @@
         "player"
       ]
     },
-    "fefede4356cbf4c60072": {
-      "team": "lex",
-      "name": "Kain",
-      "roles": [
-        "player"
-      ]
-    },
     "f4294a759be3d312000b": {
       "team": "lex",
       "name": "Bandit",
@@ -32480,166 +32469,6 @@
       "dropStaff": true
     },
     {
-      "slug": "kain",
-      "name": "Kain",
-      "discordId": "450198298888896512",
-      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
-      "team": "lex",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amber",
-      "gamertag": "Kain",
-      "gamertagSource": "name",
-      "kd": "0.98",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.98",
-            "kpm": "16.7",
-            "maps": 8,
-            "modes": {
-              "HP": {
-                "kd": "0.96",
-                "kpm": "21.3",
-                "maps": 3,
-                "wins": 2,
-                "winPct": "67%",
-                "dmg": 2619,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "93s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.38",
-                "kpm": "7.3",
-                "maps": 3,
-                "wins": 3,
-                "winPct": "100%",
-                "dmg": 1042,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "0.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 3
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.91",
-                "kpm": "24.0",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 3139,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Academy",
-              "current": true,
-              "team": "LEX / KCK",
-              "kd": "0.98",
-              "kpm": "16.7",
-              "maps": 8,
-              "modes": {
-                "HP": {
-                  "kd": "0.96",
-                  "kpm": "21.3",
-                  "maps": 3,
-                  "wins": 2,
-                  "winPct": "67%",
-                  "dmg": 2619,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "93s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.38",
-                  "kpm": "7.3",
-                  "maps": 3,
-                  "wins": 3,
-                  "winPct": "100%",
-                  "dmg": 1042,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "0.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 3
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.91",
-                  "kpm": "24.0",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 3139,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.86",
-            "kpm": "20.1",
-            "maps": 20,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Academy",
-              "current": false,
-              "team": "AUS / OMH / KCK",
-              "kd": "0.86",
-              "kpm": "20.1",
-              "maps": 20,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "kib",
       "name": "Kib",
       "discordId": "1089762624176140299",
@@ -36145,6 +35974,163 @@
               "kd": "1.54",
               "kpm": "29.8",
               "maps": 8,
+              "modes": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kain",
+      "name": "Kain",
+      "discordId": "450198298888896512",
+      "avatar": "https://cdn.discordapp.com/avatars/450198298888896512/2db8d58c9b5461166da90790746e1991.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amber",
+      "gamertag": "Kain",
+      "gamertagSource": "name",
+      "kd": "0.98",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.98",
+            "kpm": "16.7",
+            "maps": 8,
+            "modes": {
+              "HP": {
+                "kd": "0.96",
+                "kpm": "21.3",
+                "maps": 3,
+                "wins": 2,
+                "winPct": "67%",
+                "dmg": 2619,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "93s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.38",
+                "kpm": "7.3",
+                "maps": 3,
+                "wins": 3,
+                "winPct": "100%",
+                "dmg": 1042,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "0.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 3
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.91",
+                "kpm": "24.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 3139,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Academy",
+              "current": true,
+              "team": "LEX / KCK",
+              "kd": "0.98",
+              "kpm": "16.7",
+              "maps": 8,
+              "modes": {
+                "HP": {
+                  "kd": "0.96",
+                  "kpm": "21.3",
+                  "maps": 3,
+                  "wins": 2,
+                  "winPct": "67%",
+                  "dmg": 2619,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "93s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.38",
+                  "kpm": "7.3",
+                  "maps": 3,
+                  "wins": 3,
+                  "winPct": "100%",
+                  "dmg": 1042,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "0.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 3
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.91",
+                  "kpm": "24.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 3139,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.86",
+            "kpm": "20.1",
+            "maps": 20,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Academy",
+              "current": false,
+              "team": "AUS / OMH / KCK",
+              "kd": "0.86",
+              "kpm": "20.1",
+              "maps": 20,
               "modes": {}
             }
           ]
