@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797978790012,
+  "generatedAt": 1797979301431,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -577,8 +577,8 @@
           "shooter": "0.44",
           "Kentucky": "0.98",
           "Death Curry": "0.66",
-          "ImAkaii": "1.58",
-          "GA Commish": "0.99"
+          "ImAkaii": "1.44",
+          "GA Commish": "0.94"
         },
         "ranks": {
           "Kentucky": "Ruby",
@@ -35792,14 +35792,14 @@
       "rank": "Amber",
       "gamertag": "ImAkaii",
       "gamertagSource": "name",
-      "kd": "1.58",
+      "kd": "1.44",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.58",
-            "kpm": "28.4",
-            "maps": 7,
+            "kd": "1.44",
+            "kpm": "26.9",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "1.41",
@@ -35858,9 +35858,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "MIS",
-              "kd": "1.58",
-              "kpm": "28.4",
-              "maps": 7,
+              "kd": "1.44",
+              "kpm": "26.9",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "1.41",
@@ -35932,14 +35932,14 @@
       "rank": "Amber",
       "gamertag": "GA Commish",
       "gamertagSource": "name",
-      "kd": "0.99",
+      "kd": "0.94",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.99",
-            "kpm": "21.0",
-            "maps": 7,
+            "kd": "0.94",
+            "kpm": "19.9",
+            "maps": 10,
             "modes": {
               "HP": {
                 "kd": "1.01",
@@ -35998,9 +35998,9 @@
               "name": "SZN X Academy",
               "current": true,
               "team": "MIS",
-              "kd": "0.99",
-              "kpm": "21.0",
-              "maps": 7,
+              "kd": "0.94",
+              "kpm": "19.9",
+              "maps": 10,
               "modes": {
                 "HP": {
                   "kd": "1.01",
