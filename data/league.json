@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797997211469,
+  "generatedAt": 1797999523794,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18771,6 +18771,10 @@
     {
       "id": "1526771861323518003",
       "name": "Muted"
+    },
+    {
+      "id": "1585148970714271815",
+      "name": "8s Reaper"
     }
   ],
   "emojis": [
