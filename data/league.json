@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797984005739,
+  "generatedAt": 1797984615326,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -22478,6 +22478,15 @@
       "legacy": false,
       "players": [
         {
+          "name": "Kain",
+          "rank": "Amber",
+          "rating": 1098,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 3
+        },
+        {
           "name": "Inspire",
           "rank": "Amethyst",
           "rating": 1080,
@@ -22505,27 +22514,18 @@
           "streak": 2
         },
         {
-          "name": "Kain",
-          "rank": "Amber",
-          "rating": 1058,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1040,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 1040,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Krypto",
+          "rank": "Kyanite",
+          "rating": 1036,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -22577,6 +22577,24 @@
           "streak": 1
         },
         {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1031,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "Noah",
+          "rank": "Amethyst",
+          "rating": 1030,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
           "name": "ZaaZaa",
           "rank": "Amethyst",
           "rating": 1023,
@@ -22584,6 +22602,15 @@
           "losses": 1,
           "winPct": 50,
           "streak": 1
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1022,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -1
         },
         {
           "name": "Fly Tendencies",
@@ -22622,16 +22649,16 @@
           "streak": -1
         },
         {
-          "name": "Maddix",
-          "rank": "Ruby",
-          "rating": 983,
+          "name": "Brisk",
+          "rank": "Amber",
+          "rating": 982,
           "wins": 0,
           "losses": 1,
           "winPct": 0,
           "streak": -1
         },
         {
-          "name": "Brisk",
+          "name": "Wild420",
           "rank": "Amber",
           "rating": 982,
           "wins": 0,
@@ -22656,6 +22683,24 @@
           "losses": 1,
           "winPct": 0,
           "streak": -1
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 980,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 968,
+          "wins": 0,
+          "losses": 2,
+          "winPct": 0,
+          "streak": -2
         },
         {
           "name": "BrooksySZN",
@@ -22695,6 +22740,71 @@
         }
       ],
       "results": [
+        {
+          "number": 8,
+          "winner": "B",
+          "at": 1797984604372,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Wild420",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "Maddix",
+              "delta": -15,
+              "rating": 968
+            },
+            {
+              "name": "Xerxes",
+              "delta": -18,
+              "rating": 1022
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -20,
+              "rating": 980
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ImAkaii",
+              "delta": 31,
+              "rating": 1031
+            },
+            {
+              "name": "Krypto",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "Kain",
+              "delta": 40,
+              "rating": 1098
+            },
+            {
+              "name": "Noah",
+              "delta": 30,
+              "rating": 1030
+            }
+          ]
+        },
         {
           "number": 7,
           "winner": "B",
