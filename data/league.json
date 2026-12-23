@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797985273190,
+  "generatedAt": 1797987281809,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23270,11 +23270,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1595,
-          "wins": 16,
+          "rating": 1646,
+          "wins": 17,
           "losses": 8,
-          "winPct": 66.7,
-          "streak": 2
+          "winPct": 68,
+          "streak": 3
         },
         {
           "name": "ZaaZaa",
@@ -23324,20 +23324,11 @@
         {
           "name": "DougSZN",
           "rank": "Amethyst",
-          "rating": 1134,
+          "rating": 1119,
           "wins": 7,
-          "losses": 7,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1116,
-          "wins": 3,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 3
+          "losses": 8,
+          "winPct": 46.7,
+          "streak": -2
         },
         {
           "name": "The Tren Titan",
@@ -23347,6 +23338,15 @@
           "losses": 2,
           "winPct": 75,
           "streak": 1
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1100,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": -1
         },
         {
           "name": "Maddix",
@@ -23448,15 +23448,6 @@
           "streak": -1
         },
         {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1065,
-          "wins": 10,
-          "losses": 7,
-          "winPct": 58.8,
-          "streak": 2
-        },
-        {
           "name": "butchiehof",
           "rank": "Amber",
           "rating": 1063,
@@ -23538,6 +23529,15 @@
           "streak": 2
         },
         {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1047,
+          "wins": 10,
+          "losses": 8,
+          "winPct": 55.6,
+          "streak": -1
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1045,
@@ -23567,6 +23567,15 @@
         {
           "name": "Ant",
           "rank": null,
+          "rating": 1038,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "RynoRH",
+          "rank": "Amethyst",
           "rating": 1038,
           "wins": 1,
           "losses": 0,
@@ -23664,6 +23673,15 @@
           "streak": 0
         },
         {
+          "name": "alucard",
+          "rank": "Amber",
+          "rating": 1017,
+          "wins": 6,
+          "losses": 4,
+          "winPct": 60,
+          "streak": 1
+        },
+        {
           "name": "Ksick",
           "rank": "Obsidian",
           "rating": 1017,
@@ -23698,27 +23716,74 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "Crazed",
-          "rank": "Amethyst",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
-        },
-        {
-          "name": "Outlaw",
-          "rank": null,
-          "rating": 1016,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 82,
+          "winner": "A",
+          "at": 1797987270889,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "RynoRH",
+              "delta": 38,
+              "rating": 1038
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": 37,
+              "rating": 948
+            },
+            {
+              "name": "SlayFS",
+              "delta": 51,
+              "rating": 1646
+            },
+            {
+              "name": "alucard",
+              "delta": 40,
+              "rating": 1017
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": -18,
+              "rating": 1047
+            },
+            {
+              "name": "Noah",
+              "delta": -16,
+              "rating": 984
+            },
+            {
+              "name": "DougSZN",
+              "delta": -15,
+              "rating": 1119
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": -16,
+              "rating": 1100
+            }
+          ]
+        },
         {
           "number": 81,
           "winner": "B",
@@ -26704,58 +26769,6 @@
             },
             {
               "name": "Bandit",
-              "delta": 17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "winner": "B",
-          "at": 1794707727200,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "The Tren Titan",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Former member",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Speiddyy",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "OGLee",
               "delta": 17,
               "rating": null
             }
