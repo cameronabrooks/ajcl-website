@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798005974291,
+  "generatedAt": 1798027064462,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -565,7 +565,9 @@
         "gms": [
           "shooter"
         ],
-        "coaches": [],
+        "coaches": [
+          "theme55iah"
+        ],
         "players": [
           "Death Curry",
           "GA Commish",
@@ -591,6 +593,7 @@
           "Kentucky": "kentucky",
           "Death Curry": "death-curry",
           "GA Commish": "ga-commish",
+          "theme55iah": "theme55iah",
           "shooter": "shooter"
         }
       },
@@ -27806,6 +27809,13 @@
         "player"
       ]
     },
+    "e20c5d86fed92eee333b": {
+      "team": "mis",
+      "name": "theme55iah",
+      "roles": [
+        "coach"
+      ]
+    },
     "dd16af1b1141a43c70d7": {
       "team": "omh",
       "name": "SlayFS",
@@ -36362,6 +36372,18 @@
       ],
       "dropGm": true,
       "dropStaff": true
+    },
+    {
+      "slug": "theme55iah",
+      "name": "theme55iah",
+      "discordId": "715695152764813426",
+      "avatar": "https://cdn.discordapp.com/avatars/715695152764813426/e2bf703fcac637f1281f0f06c20a80a5.png?size=128",
+      "team": "mis",
+      "roles": [
+        "coach"
+      ],
+      "dropGm": false,
+      "dropStaff": false
     },
     {
       "slug": "shooter",
