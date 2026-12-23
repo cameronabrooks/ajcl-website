@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798046858223,
+  "generatedAt": 1798049928288,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -669,6 +669,13 @@
       "team": "tor",
       "player": "Inspire",
       "playerHash": "487171bde66caaf9a017"
+    },
+    {
+      "id": "my0gccxcolj4",
+      "type": "offer",
+      "team": "car",
+      "player": "Crouse",
+      "playerHash": "8e3cfea2d2f5ec7336e3"
     }
   ],
   "esubs": [
