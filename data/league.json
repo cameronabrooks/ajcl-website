@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797987281809,
+  "generatedAt": 1797989454777,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23270,11 +23270,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1646,
-          "wins": 17,
+          "rating": 1700,
+          "wins": 18,
           "losses": 8,
-          "winPct": 68,
-          "streak": 3
+          "winPct": 69.2,
+          "streak": 4
         },
         {
           "name": "ZaaZaa",
@@ -23313,6 +23313,15 @@
           "streak": 4
         },
         {
+          "name": "DougSZN",
+          "rank": "Amethyst",
+          "rating": 1157,
+          "wins": 8,
+          "losses": 8,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Dauntavious",
           "rank": "Amethyst",
           "rating": 1147,
@@ -23320,15 +23329,6 @@
           "losses": 3,
           "winPct": 62.5,
           "streak": 2
-        },
-        {
-          "name": "DougSZN",
-          "rank": "Amethyst",
-          "rating": 1119,
-          "wins": 7,
-          "losses": 8,
-          "winPct": 46.7,
-          "streak": -2
         },
         {
           "name": "The Tren Titan",
@@ -23340,13 +23340,13 @@
           "streak": 1
         },
         {
-          "name": "Tac Reaper",
+          "name": "Death Curry",
           "rank": "Ruby",
-          "rating": 1100,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": -1
+          "rating": 1102,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 3
         },
         {
           "name": "Maddix",
@@ -23365,6 +23365,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 2
+        },
+        {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1084,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": -2
         },
         {
           "name": "Iamenemyy",
@@ -23462,15 +23471,6 @@
           "rating": 1059,
           "wins": 2,
           "losses": 2,
-          "winPct": 50,
-          "streak": 2
-        },
-        {
-          "name": "Death Curry",
-          "rank": "Ruby",
-          "rating": 1056,
-          "wins": 3,
-          "losses": 3,
           "winPct": 50,
           "streak": 2
         },
@@ -23673,15 +23673,6 @@
           "streak": 0
         },
         {
-          "name": "alucard",
-          "rank": "Amber",
-          "rating": 1017,
-          "wins": 6,
-          "losses": 4,
-          "winPct": 60,
-          "streak": 1
-        },
-        {
           "name": "Ksick",
           "rank": "Obsidian",
           "rating": 1017,
@@ -23716,9 +23707,83 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
+        },
+        {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1016,
+          "wins": 1,
+          "losses": 2,
+          "winPct": 33.3,
+          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 83,
+          "winner": "A",
+          "at": 1797989443961,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Death Curry",
+              "delta": 46,
+              "rating": 1102
+            },
+            {
+              "name": "ImAkaii",
+              "delta": 32,
+              "rating": 1016
+            },
+            {
+              "name": "SlayFS",
+              "delta": 54,
+              "rating": 1700
+            },
+            {
+              "name": "DougSZN",
+              "delta": 37,
+              "rating": 1157
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Tac Reaper",
+              "delta": -16,
+              "rating": 1084
+            },
+            {
+              "name": "Venom",
+              "delta": -16,
+              "rating": 965
+            },
+            {
+              "name": "alucard",
+              "delta": -15,
+              "rating": 1002
+            },
+            {
+              "name": "MoonerTheAlcoholic",
+              "delta": -15,
+              "rating": 985
+            }
+          ]
+        },
         {
           "number": 82,
           "winner": "A",
@@ -26718,58 +26783,6 @@
             {
               "name": "Bandit",
               "delta": -16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "winner": "B",
-          "at": 1794710179479,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Xerxes",
-              "delta": -17,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": -17,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "The Tren Titan",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "vis",
-              "delta": 17,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": 17,
               "rating": null
             }
           ]
