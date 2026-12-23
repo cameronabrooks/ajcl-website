@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798049928288,
+  "generatedAt": 1798057280225,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -117,33 +117,32 @@
           "Delusions"
         ],
         "coaches": [
-          "butchiehof"
+          "butchiehof",
+          "Esca"
         ],
         "players": [
-          "Esca",
           "Hunna",
           "Krypto",
           "Loyal"
         ],
         "nonPlaying": [],
         "kd": {
-          "Esca": "0.82",
           "Krypto": "1.07",
           "Hunna": "0.90",
           "Loyal": "0.94"
         },
         "ranks": {
-          "butchiehof": "Amber",
           "Esca": "Amethyst",
+          "butchiehof": "Amber",
           "Krypto": "Kyanite",
           "Hunna": "Amethyst",
           "Loyal": "Amethyst"
         },
         "links": {
-          "Esca": "esca",
           "Krypto": "krypto",
           "Hunna": "hunna",
           "Loyal": "loyal",
+          "Esca": "esca",
           "butchiehof": "butchiehof",
           "Delusions": "delusions"
         }
@@ -614,6 +613,7 @@
         "coaches": [],
         "players": [
           "butchiehof",
+          "Esca",
           "Palsy",
           "SlayFS",
           "Tac Reaper"
@@ -621,18 +621,21 @@
         "nonPlaying": [],
         "kd": {
           "SlayFS": "1.01",
+          "Esca": "0.82",
           "butchiehof": "0.91",
           "Palsy": "1.01",
           "Tac Reaper": "0.67"
         },
         "ranks": {
           "SlayFS": "Amber",
+          "Esca": "Amethyst",
           "butchiehof": "Amber",
           "Palsy": "Ruby",
           "Tac Reaper": "Ruby"
         },
         "links": {
           "SlayFS": "slayfs",
+          "Esca": "esca",
           "butchiehof": "butchiehof",
           "Palsy": "palsy",
           "Tac Reaper": "tac-reaper"
@@ -27446,13 +27449,6 @@
         "gm"
       ]
     },
-    "51254f43a277e251b7f2": {
-      "team": "syr",
-      "name": "Esca",
-      "roles": [
-        "player"
-      ]
-    },
     "361c5dbc69ac12b29793": {
       "team": "syr",
       "name": "Krypto",
@@ -27471,6 +27467,14 @@
       "team": "syr",
       "name": "Loyal",
       "roles": [
+        "player"
+      ]
+    },
+    "51254f43a277e251b7f2": {
+      "team": "syr",
+      "name": "Esca",
+      "roles": [
+        "coach",
         "player"
       ]
     },
@@ -28852,146 +28856,6 @@
       "dropStaff": true
     },
     {
-      "slug": "esca",
-      "name": "Esca",
-      "discordId": "536403923557285898",
-      "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=128",
-      "team": "syr",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Esca",
-      "gamertagSource": "name",
-      "kd": "0.82",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.82",
-            "kpm": "17.4",
-            "maps": 5,
-            "modes": {
-              "HP": {
-                "kd": "0.73",
-                "kpm": "23.0",
-                "maps": 2,
-                "wins": 1,
-                "winPct": "50%",
-                "dmg": 2653,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "66s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.00",
-                "kpm": "7.5",
-                "maps": 2,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 971,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "2.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 3
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.93",
-                "kpm": "26.0",
-                "maps": 1,
-                "wins": 1,
-                "winPct": "100%",
-                "dmg": 2993,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 0
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SYR",
-              "kd": "0.82",
-              "kpm": "17.4",
-              "maps": 5,
-              "modes": {
-                "HP": {
-                  "kd": "0.73",
-                  "kpm": "23.0",
-                  "maps": 2,
-                  "wins": 1,
-                  "winPct": "50%",
-                  "dmg": 2653,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "66s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.00",
-                  "kpm": "7.5",
-                  "maps": 2,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 971,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "2.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 3
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.93",
-                  "kpm": "26.0",
-                  "maps": 1,
-                  "wins": 1,
-                  "winPct": "100%",
-                  "dmg": 2993,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 0
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
       "slug": "krypto",
       "name": "Krypto",
       "discordId": "382974143915753482",
@@ -29430,6 +29294,147 @@
       ],
       "dropGm": true,
       "dropStaff": true
+    },
+    {
+      "slug": "esca",
+      "name": "Esca",
+      "discordId": "536403923557285898",
+      "avatar": "https://cdn.discordapp.com/avatars/536403923557285898/6e131b789a824cf0dec582710dc23bf2.png?size=128",
+      "team": "syr",
+      "roles": [
+        "coach",
+        "player"
+      ],
+      "rank": "Amethyst",
+      "gamertag": "Esca",
+      "gamertagSource": "name",
+      "kd": "0.82",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.82",
+            "kpm": "17.4",
+            "maps": 5,
+            "modes": {
+              "HP": {
+                "kd": "0.73",
+                "kpm": "23.0",
+                "maps": 2,
+                "wins": 1,
+                "winPct": "50%",
+                "dmg": 2653,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "66s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.00",
+                "kpm": "7.5",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 971,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "2.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 3
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.93",
+                "kpm": "26.0",
+                "maps": 1,
+                "wins": 1,
+                "winPct": "100%",
+                "dmg": 2993,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SYR",
+              "kd": "0.82",
+              "kpm": "17.4",
+              "maps": 5,
+              "modes": {
+                "HP": {
+                  "kd": "0.73",
+                  "kpm": "23.0",
+                  "maps": 2,
+                  "wins": 1,
+                  "winPct": "50%",
+                  "dmg": 2653,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "66s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.00",
+                  "kpm": "7.5",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 971,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "2.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 3
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.93",
+                  "kpm": "26.0",
+                  "maps": 1,
+                  "wins": 1,
+                  "winPct": "100%",
+                  "dmg": 2993,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "dropGm": false,
+      "dropStaff": false
     },
     {
       "slug": "butchiehof",
