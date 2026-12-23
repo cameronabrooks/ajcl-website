@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798044526751,
+  "generatedAt": 1798045079157,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -276,6 +276,7 @@
         "coaches": [],
         "players": [
           "BrooksySZN",
+          "bubblemelts",
           "Zylixz"
         ],
         "nonPlaying": [],
@@ -285,9 +286,11 @@
         },
         "ranks": {
           "Zylixz": "Kyanite",
+          "bubblemelts": "Amethyst",
           "BrooksySZN": "Amethyst"
         },
         "links": {
+          "bubblemelts": "bubblemelts",
           "Zylixz": "zylixz",
           "BrooksySZN": "brooksyszn"
         }
@@ -662,13 +665,6 @@
       "team": "tor",
       "player": "Inspire",
       "playerHash": "487171bde66caaf9a017"
-    },
-    {
-      "id": "my0cr82ksobg",
-      "type": "offer",
-      "team": "tor",
-      "player": "bubblemelts",
-      "playerHash": "85b2fa119acf757995b3"
     },
     {
       "id": "my0crqn1j4lk",
@@ -27587,6 +27583,13 @@
         "gm"
       ]
     },
+    "85b2fa119acf757995b3": {
+      "team": "tor",
+      "name": "bubblemelts",
+      "roles": [
+        "player"
+      ]
+    },
     "8973811321d65bf3b673": {
       "team": "tor",
       "name": "BrooksySZN",
@@ -31412,6 +31415,19 @@
           ]
         }
       ],
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
+      "slug": "bubblemelts",
+      "name": "bubblemelts",
+      "discordId": "715009722603929631",
+      "avatar": "https://cdn.discordapp.com/avatars/715009722603929631/9c6bbe01d7faf27f4f98832a28551730.png?size=128",
+      "team": "tor",
+      "roles": [
+        "player"
+      ],
+      "rank": "Amethyst",
       "dropGm": true,
       "dropStaff": true
     },
@@ -37345,16 +37361,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
-    },
-    {
-      "slug": "bubblemelts",
-      "name": "bubblemelts",
-      "discordId": "715009722603929631",
-      "avatar": "https://cdn.discordapp.com/avatars/715009722603929631/9c6bbe01d7faf27f4f98832a28551730.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Amethyst"
     },
     {
       "slug": "luke",
