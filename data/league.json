@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797983953644,
+  "generatedAt": 1797984005739,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -22480,11 +22480,20 @@
         {
           "name": "Inspire",
           "rank": "Amethyst",
-          "rating": 1096,
+          "rating": 1080,
           "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": -1
+          "losses": 2,
+          "winPct": 60,
+          "streak": -2
+        },
+        {
+          "name": "SlayFS",
+          "rank": "Amber",
+          "rating": 1075,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 2
         },
         {
           "name": "Jantehhhhh",
@@ -22514,9 +22523,9 @@
           "streak": 1
         },
         {
-          "name": "SlayFS",
-          "rank": "Amber",
-          "rating": 1038,
+          "name": "Esca",
+          "rank": "Amethyst",
+          "rating": 1040,
           "wins": 1,
           "losses": 0,
           "winPct": 100,
@@ -22534,6 +22543,15 @@
         {
           "name": "Tac Reaper",
           "rank": "Ruby",
+          "rating": 1032,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
+        },
+        {
+          "name": "DougSZN",
+          "rank": "Amethyst",
           "rating": 1032,
           "wins": 1,
           "losses": 0,
@@ -22577,21 +22595,30 @@
           "streak": -1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1005,
-          "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": -1
-        },
-        {
           "name": "ArmadildoPlu",
           "rank": "Amber",
           "rating": 993,
           "wins": 3,
           "losses": 2,
           "winPct": 60,
+          "streak": -1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 988,
+          "wins": 2,
+          "losses": 5,
+          "winPct": 28.6,
+          "streak": -2
+        },
+        {
+          "name": "StrokelySellsSR",
+          "rank": "Amethyst",
+          "rating": 985,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
           "streak": -1
         },
         {
@@ -22605,6 +22632,15 @@
         },
         {
           "name": "Brisk",
+          "rank": "Amber",
+          "rating": 982,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "alucard",
           "rank": "Amber",
           "rating": 982,
           "wins": 0,
@@ -22651,14 +22687,79 @@
         {
           "name": "Brimington",
           "rank": "Ruby",
-          "rating": 863,
-          "wins": 1,
+          "rating": 901,
+          "wins": 2,
           "losses": 4,
-          "winPct": 20,
-          "streak": -1
+          "winPct": 33.3,
+          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 7,
+          "winner": "B",
+          "at": 1797983994817,
+          "byStaff": true,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "StrokelySellsSR",
+              "delta": -15,
+              "rating": 985
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": 1080
+            },
+            {
+              "name": "alucard",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 988
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Esca",
+              "delta": 40,
+              "rating": 1040
+            },
+            {
+              "name": "DougSZN",
+              "delta": 32,
+              "rating": 1032
+            },
+            {
+              "name": "SlayFS",
+              "delta": 36,
+              "rating": 1075
+            },
+            {
+              "name": "Brimington",
+              "delta": 38,
+              "rating": 901
+            }
+          ]
+        },
         {
           "number": 75,
           "winner": "A",
