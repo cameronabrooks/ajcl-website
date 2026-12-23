@@ -2406,46 +2406,147 @@ function staffPage(league, c) {
   var box = document.querySelector('[data-modmail]');
   if (!box) return;
   var LIVE = (document.querySelector('meta[name="ajcl-live-url"]') || {}).content || '';
+  var openIds = {}, drafts = {}, busy = {};
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
   function ago(ts) { var m = Math.max(0, Math.round((Date.now() - ts) / 60000)); if (m < 1) return 'just now'; if (m < 60) return m + 'm ago'; var h = Math.round(m / 60); if (h < 48) return h + 'h ago'; return Math.round(h / 24) + 'd ago'; }
+  function sleep(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
+  function getToken() { try { var st = JSON.parse(localStorage.getItem('ajcl_token')); return st && st.exp > Date.now() ? st.t : null; } catch (e) { return null; } }
   function show(html, visible) { box.hidden = !visible; var body = box.querySelector('[data-modmail-body]'); if (body) body.innerHTML = html; }
-  async function load() {
-    // Read the saved Discord login directly (account.js loads later, with defer).
-    var token = null;
-    try { var st = JSON.parse(localStorage.getItem('ajcl_token')); token = st && st.exp > Date.now() ? st.t : null; } catch (e) {}
+  function flash(msg, cls) { var el = box.querySelector('[data-flash]'); if (el) { el.textContent = msg || ''; el.className = 'ticket-flash ' + (cls || 'muted'); } }
+  // Keep half-typed replies when the list redraws.
+  function stash() { box.querySelectorAll('[data-reply-text]').forEach(function (t) { if (t.value) drafts[t.dataset.replyText] = t.value; else delete drafts[t.dataset.replyText]; }); }
+
+  function msgHtml(m, x) {
+    var isUser = m.role === 'user';
+    var who = isUser ? (m.name || x.user) : (m.name || 'Staff');
+    var files = (m.files || []).filter(function (f) { return /^https:/.test(f.url || ''); })
+      .map(function (f) { return '<a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.name) + '</a>'; }).join(' ');
+    return '<div class="tmsg ' + (isUser ? 'tmsg-user' : 'tmsg-staff') + '"><div class="tmsg-meta"><b>' + esc(who) + '</b>' +
+      '<span class="tmsg-tag' + (isUser ? '' : ' tmsg-tag-staff') + '">' + (isUser ? 'Member' : 'Staff') + '</span><span class="muted">' + ago(m.at) + '</span></div>' +
+      (m.text ? '<div class="tmsg-text">' + esc(m.text) + '</div>' : '') + (files ? '<div class="tmsg-files">' + files + '</div>' : '') + '</div>';
+  }
+
+  function ticketHtml(x) {
+    var id = esc(x.id);
+    var msgs = x.messages || [];
+    var title = (x.number ? 'Ticket #' + String(x.number).padStart(4, '0') : 'Ticket') + (x.type ? ' · ' + x.type : '');
+    var claim = x.claimedBy
+      ? '<span class="pill pill-claimed">🙋 Claimed by ' + esc(x.claimedBy) + '</span>'
+      : '<span class="pill">Unclaimed</span>' + (x.number ? '<button type="button" class="btn btn-sm" data-claim="' + id + '">Claim</button>' : '');
+    var status = x.waitingOnStaff ? '<span class="pill pill-now"><span class="live-dot"></span>Waiting on staff</span>' : '<span class="pill">Staff replied</span>';
+    return '<article class="panel ticket' + (x.waitingOnStaff ? ' is-waiting' : '') + '" data-ticket="' + id + '">' +
+      '<div class="ticket-head"><div class="ticket-who"><strong>' + esc(x.user) + '</strong><span class="muted">' + esc(title) + '</span></div>' +
+      '<div class="ticket-pills">' + status + '</div></div>' +
+      '<div class="ticket-claim">' + claim + '</div>' +
+      '<p class="ticket-preview">' + (x.lastBy ? '<span class="muted">' + esc(x.lastBy) + ':</span> ' : '') + esc(x.preview || '') + '</p>' +
+      (!x.id ? '' : '<details class="ticket-thread" data-open-id="' + id + '"' + (openIds[x.id] ? ' open' : '') + '><summary>Conversation &amp; reply</summary>' +
+      '<div class="ticket-msgs">' + (msgs.length ? msgs.map(function (m) { return msgHtml(m, x); }).join('') : '<p class="muted">No messages yet.</p>') + '</div>' +
+      '<form class="ticket-reply" data-reply-form="' + id + '">' +
+      '<textarea data-reply-text="' + id + '" rows="3" maxlength="1800" placeholder="Reply to ' + esc(x.user) + '…" required></textarea>' +
+      '<div class="ticket-reply-row"><span class="muted ticket-note">' + (x.inChannel ? 'Posted in their ticket channel.' : 'Sent to them by DM, and posted in the ticket channel.') + '</span>' +
+      '<button type="submit" class="btn btn-sm btn-gold">Send reply</button></div>' +
+      '<p class="ticket-out muted" aria-live="polite"></p></form></details>') +
+      '<div class="ticket-foot muted"><span>Opened ' + ago(x.openedAt) + ' · last activity ' + ago(x.lastAt) + '</span>' +
+      '<a class="btn btn-sm" href="' + esc(x.url) + '" target="_blank" rel="noopener">Open in Discord ↗</a></div></article>';
+  }
+
+  function render(d) {
+    stash();
+    var t = d.tickets || [];
+    var waiting = t.filter(function (x) { return x.waitingOnStaff; }).length;
+    show(
+      '<p class="muted modmail-summary">' + t.length + ' open ticket' + (t.length === 1 ? '' : 's') + (waiting ? ' · <strong class="neg">' + waiting + ' waiting on staff</strong>' : '') + (d.updatedAt ? ' · updated ' + ago(d.updatedAt) : '') + '</p>' +
+      (t.length ? '<div class="modmail-list">' + t.map(ticketHtml).join('') + '</div>' : '<p class="muted">No open tickets. 🎉</p>'), true);
+    box.querySelectorAll('[data-reply-text]').forEach(function (el) { if (drafts[el.dataset.replyText]) el.value = drafts[el.dataset.replyText]; });
+    box.querySelectorAll('details[open] .ticket-msgs').forEach(function (el) { el.scrollTop = el.scrollHeight; });
+  }
+
+  async function load(force) {
     if (!LIVE) return show('', false);
-    if (!token) return show('<p class="muted">Staff: log in with Discord (top right) to see open modmail tickets. If you logged in before this was added, log out and back in once.</p>', true);
+    var token = getToken();
+    if (!token) return show('<p class="muted">Staff: log in with Discord (top right) to see open tickets. If you logged in before this was added, log out and back in once.</p>', true);
+    // Don't redraw under someone who is typing a reply.
+    var a = document.activeElement;
+    if (!force && a && a.tagName === 'TEXTAREA' && box.contains(a)) return;
     try {
       var r = await fetch(LIVE + '/private/modmail', { headers: { Authorization: 'Bearer ' + token }, cache: 'no-store' });
       if (r.status === 403) return show('', false); // not staff: show nothing
-      if (r.status === 401) return show('<p class="muted">Your Discord login expired. Log out and log back in to see modmail.</p>', true);
+      if (r.status === 401) return show('<p class="muted">Your Discord login expired. Log out and log back in to see tickets.</p>', true);
       if (!r.ok) throw new Error(r.status);
-      var d = await r.json();
-      var t = d.tickets || [];
-      var waiting = t.filter(function (x) { return x.waitingOnStaff; }).length;
-      show(
-        '<p class="muted modmail-summary">' + t.length + ' open ticket' + (t.length === 1 ? '' : 's') + (waiting ? ' · <strong class="neg">' + waiting + ' waiting on staff</strong>' : '') + (d.updatedAt ? ' · updated ' + ago(d.updatedAt) : '') + '</p>' +
-        (t.length ? '<div class="modmail-list">' + t.map(function (x) {
-          return '<article class="panel ticket' + (x.waitingOnStaff ? ' is-waiting' : '') + '">' +
-            '<div class="ticket-head"><strong>' + esc(x.user) + '</strong>' +
-            (x.waitingOnStaff ? '<span class="pill pill-now"><span class="live-dot"></span>Waiting on staff</span>' : '<span class="pill">Staff replied</span>') + '</div>' +
-            '<p class="ticket-preview">' + (x.lastBy ? '<span class="muted">' + esc(x.lastBy) + ':</span> ' : '') + esc(x.preview || '') + '</p>' +
-            '<div class="ticket-foot muted"><span>Opened ' + ago(x.openedAt) + ' · last activity ' + ago(x.lastAt) + '</span>' +
-            '<a class="btn btn-sm" href="' + esc(x.url) + '" target="_blank" rel="noopener">Open in Discord ↗</a></div></article>';
-        }).join('') + '</div>' : '<p class="muted">No open tickets. 🎉</p>'), true);
+      render(await r.json());
     } catch (e) {
-      show('<p class="muted">Couldn\\'t load modmail right now. It will retry in a moment.</p>', true);
+      show('<p class="muted">Couldn\\'t load tickets right now. It will retry in a moment.</p>', true);
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
-  setInterval(load, 30000);
-  addEventListener('storage', function (e) { if (e.key === 'ajcl_token') load(); });
+
+  // Send a reply or a claim; the bot applies it and the result comes back here.
+  async function send(op, ticket, text, out, ta) {
+    if (busy[ticket]) return;
+    var say = function (m, cls) { if (out) { out.textContent = m; out.className = 'ticket-out ' + (cls || 'muted'); } else flash(m, cls); };
+    var token = getToken();
+    if (!token) return say('Log in with Discord first.', 'neg');
+    busy[ticket] = true;
+    var btns = box.querySelectorAll('[data-ticket="' + ticket + '"] button');
+    btns.forEach(function (b) { b.disabled = true; });
+    say(op === 'claim' ? 'Claiming…' : 'Sending to the bot…');
+    try {
+      var r = await fetch(LIVE + '/private/ticket-action', { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' }, body: JSON.stringify({ op: op, ticket: ticket, text: text }) });
+      var d = await r.json().catch(function () { return {}; });
+      if (!r.ok) return say(r.status === 401 ? 'Your Discord login expired. Log out and back in.' : (d.error || 'Could not send it.'), 'neg');
+      for (var i = 0; i < 20; i++) {
+        await sleep(2000);
+        var s = await fetch(LIVE + '/private/ticket-action?id=' + encodeURIComponent(d.id), { headers: { Authorization: 'Bearer ' + token }, cache: 'no-store' })
+          .then(function (x) { return x.json(); }).catch(function () { return {}; });
+        if (!s.status || s.status === 'pending') continue;
+        if (s.status === 'done') {
+          if (ta) { ta.value = ''; delete drafts[ticket]; }
+          say(s.message || 'Done.', 'pos');
+          await sleep(2500); // the bot updates the list right after
+          load(true);
+        } else say(s.message || ('Result: ' + s.status), 'neg');
+        return;
+      }
+      say('The bot has not picked it up yet. It may be restarting; try again in a minute.', 'neg');
+    } catch (err) {
+      say('Could not reach the server. Try again.', 'neg');
+    } finally {
+      busy[ticket] = false;
+      btns.forEach(function (b) { b.disabled = false; });
+    }
+  }
+
+  // Remember which conversations are open (the list redraws every 30 seconds).
+  box.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d.matches || !d.matches('details[data-open-id]')) return;
+    if (d.open) { openIds[d.dataset.openId] = 1; var m = d.querySelector('.ticket-msgs'); if (m) m.scrollTop = m.scrollHeight; } else delete openIds[d.dataset.openId];
+  }, true);
+  box.addEventListener('submit', function (e) {
+    var form = e.target.closest && e.target.closest('[data-reply-form]');
+    if (!form) return;
+    e.preventDefault();
+    var ta = form.querySelector('textarea'), text = ta.value.trim();
+    if (text) send('reply', form.dataset.replyForm, text, form.querySelector('.ticket-out'), ta);
+  });
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-claim]');
+    if (b) send('claim', b.dataset.claim, '', null, null);
+  });
+  // Ctrl/Cmd + Enter sends.
+  box.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && e.target.matches && e.target.matches('[data-reply-text]')) { e.preventDefault(); var f = e.target.closest('form'); if (f && f.requestSubmit) f.requestSubmit(); }
+  });
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { load(); }); else load();
+  setInterval(function () { load(); }, 30000);
+  addEventListener('storage', function (e) { if (e.key === 'ajcl_token') load(true); });
 })();
 </script>`;
   const body = pageHead('League', 'Staff', "The people who run Average Joe's CoD League.") + `
 <section class="wrap section" id="modmail">
   <div class="panel modmail-panel" data-modmail hidden>
-    <div class="section-head"><h2>Open modmail tickets</h2><span class="pill">Staff only</span></div>
+    <div class="section-head"><h2>Open tickets</h2><span class="pill">Staff only</span></div>
+    <p class="ticket-flash muted" data-flash aria-live="polite"></p>
     <div data-modmail-body><p class="muted">Loading…</p></div>
   </div>
 </section>

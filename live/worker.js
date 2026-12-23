@@ -13,6 +13,8 @@
 //                      answers if that user ID is in the bot's staff list.
 //   POST /private/8s-winner  staff only (same check): { queue, match, winner: 'A'|'B' }
 //                      queues a staff override; GET ?id= shows how it went.
+//   POST /private/ticket-action  staff only: { op: 'reply' | 'claim', ticket: <channel id>, text }
+//                      queues a ticket reply / claim for the bot; GET ?id= shows how it went.
 //   GET  /private/actions        (bot only) pending staff actions
 //   POST /private/actions/done   (bot only) { id, status, message }
 
@@ -42,7 +44,7 @@ export default {
       return new Response(null, { status: 204, headers: url.pathname.startsWith('/private') ? privateCors(request) : CORS });
     }
     if (url.pathname === '/') return new Response('AJCL live data feed', { headers: { 'content-type': 'text/plain', ...CORS } });
-    if (!['/league', '/league.json', '/ws', '/private', '/private/modmail', '/private/me', '/private/pb-action', '/private/8s-winner', '/private/8s-action', '/private/actions', '/private/actions/done'].includes(url.pathname)) return new Response('Not found', { status: 404, headers: CORS });
+    if (!['/league', '/league.json', '/ws', '/private', '/private/modmail', '/private/me', '/private/pb-action', '/private/8s-winner', '/private/8s-action', '/private/ticket-action', '/private/actions', '/private/actions/done'].includes(url.pathname)) return new Response('Not found', { status: 404, headers: CORS });
     const stub = env.LEAGUE.get(env.LEAGUE.idFromName('ajcl'));
     return stub.fetch(request);
   },
@@ -222,6 +224,35 @@ export class League {
       for (const k of ['op', 'queue', 'player', 'substitute', 'name', 'winner', 'reason', 'duration', 'unit', 'mmr', 'wins', 'losses', 'streak', 'mmrOnly', 'confirm']) {
         if (body[k] != null) action[k] = typeof body[k] === 'boolean' ? body[k] : String(body[k]).slice(0, 300);
       }
+      actions.push(action);
+      await this.state.storage.put('actions', actions.slice(-50));
+      return new Response(JSON.stringify({ ok: true, id: action.id }), { headers });
+    }
+
+    // Ticket replies and claims from the website's staff ticket view. Staff only here;
+    // the bot checks again that the sender is staff and the ticket still exists.
+    if (url.pathname === '/private/ticket-action') {
+      const headers = { ...privateCors(request), 'content-type': 'application/json; charset=utf-8' };
+      const who = await this.staffUser(request, headers);
+      if (who instanceof Response) return who;
+      const actions = (await this.state.storage.get('actions')) || [];
+      if (request.method === 'GET') {
+        const a = actions.find(x => x.id === url.searchParams.get('id') && x.by === who);
+        return new Response(JSON.stringify(a ? { status: a.status, message: a.message || '' } : { status: 'unknown' }), { headers });
+      }
+      if (request.method !== 'POST') return new Response('{"error":"method"}', { status: 405, headers });
+      const text = await request.text();
+      if (text.length > 6000) return new Response('{"error":"too large"}', { status: 413, headers });
+      let body;
+      try { body = JSON.parse(text); } catch { return new Response('{"error":"bad json"}', { status: 400, headers }); }
+      const ticket = String((body && body.ticket) || '');
+      if (!body || !['reply', 'claim'].includes(body.op) || !/^\d{15,22}$/.test(ticket)) return new Response('{"error":"bad request"}', { status: 400, headers });
+      const reply = String(body.text || '').trim().slice(0, 1800);
+      if (body.op === 'reply' && !reply) return new Response('{"error":"type a reply first"}', { status: 400, headers });
+      // One reply at a time per person and ticket (a double click must not send twice).
+      if (actions.some(x => x.status === 'pending' && x.type === 'ticket' && x.by === who && x.ticket === ticket)) return new Response('{"error":"still sending your last one"}', { status: 409, headers });
+      const action = { id: crypto.randomUUID(), type: 'ticket', op: body.op, ticket, by: who, at: Date.now(), status: 'pending' };
+      if (body.op === 'reply') action.text = reply;
       actions.push(action);
       await this.state.storage.put('actions', actions.slice(-50));
       return new Response(JSON.stringify({ ok: true, id: action.id }), { headers });
