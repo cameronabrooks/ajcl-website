@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798027064462,
+  "generatedAt": 1798032815407,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -200,7 +200,6 @@
         "coaches": [],
         "players": [
           "Fen",
-          "ilikefeet",
           "MoonerTheAlcoholic",
           "vis"
         ],
@@ -208,20 +207,17 @@
         "kd": {
           "MoonerTheAlcoholic": "0.79",
           "Fen": "1.35",
-          "vis": "0.86",
-          "ilikefeet": "0.88"
+          "vis": "0.86"
         },
         "ranks": {
           "MoonerTheAlcoholic": "Amethyst",
           "Fen": "Kyanite",
-          "vis": "Amethyst",
-          "ilikefeet": "Amethyst"
+          "vis": "Amethyst"
         },
         "links": {
           "MoonerTheAlcoholic": "moonerthealcoholic",
           "Fen": "fen",
-          "vis": "vis",
-          "ilikefeet": "ilikefeet"
+          "vis": "vis"
         }
       },
       "roleId": "1103093874668339222"
@@ -27531,13 +27527,6 @@
         "player"
       ]
     },
-    "7a032ce1c7e486aff293": {
-      "team": "sfs",
-      "name": "ilikefeet",
-      "roles": [
-        "player"
-      ]
-    },
     "94f75c6749a0e0519d21": {
       "team": "ccc",
       "name": "Venom",
@@ -30596,166 +30585,6 @@
               "kd": "0.92",
               "kpm": "20.3",
               "maps": 3,
-              "modes": {}
-            }
-          ]
-        }
-      ],
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "ilikefeet",
-      "name": "ilikefeet",
-      "discordId": "167386106281590784",
-      "avatar": "https://cdn.discordapp.com/avatars/167386106281590784/6eec97e9802024de777148035cd7839c.png?size=128",
-      "team": "sfs",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "ilikefeet",
-      "gamertagSource": "name",
-      "kd": "0.88",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.88",
-            "kpm": "17.5",
-            "maps": 12,
-            "modes": {
-              "HP": {
-                "kd": "0.82",
-                "kpm": "18.0",
-                "maps": 6,
-                "wins": 3,
-                "winPct": "50%",
-                "dmg": 2394,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "68s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.11",
-                "kpm": "6.7",
-                "maps": 3,
-                "wins": 1,
-                "winPct": "33%",
-                "dmg": 992,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 1
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "0.93",
-                "kpm": "27.3",
-                "maps": 3,
-                "wins": 1,
-                "winPct": "33%",
-                "dmg": 3574,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 32
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SFS",
-              "kd": "0.88",
-              "kpm": "17.5",
-              "maps": 12,
-              "modes": {
-                "HP": {
-                  "kd": "0.82",
-                  "kpm": "18.0",
-                  "maps": 6,
-                  "wins": 3,
-                  "winPct": "50%",
-                  "dmg": 2394,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "68s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.11",
-                  "kpm": "6.7",
-                  "maps": 3,
-                  "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 992,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 1
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "0.93",
-                  "kpm": "27.3",
-                  "maps": 3,
-                  "wins": 1,
-                  "winPct": "33%",
-                  "dmg": 3574,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 32
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "game": "BO7",
-          "total": {
-            "kd": "0.92",
-            "kpm": "19.6",
-            "maps": 10,
-            "modes": {}
-          },
-          "seasons": [
-            {
-              "name": "Season 9 Premier",
-              "current": false,
-              "team": "SLN",
-              "kd": "0.92",
-              "kpm": "19.6",
-              "maps": 10,
               "modes": {}
             }
           ]
@@ -38773,6 +38602,163 @@
                   ]
                 }
               }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ilikefeet",
+      "name": "ilikefeet",
+      "discordId": "167386106281590784",
+      "avatar": "https://cdn.discordapp.com/avatars/167386106281590784/6eec97e9802024de777148035cd7839c.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "ilikefeet",
+      "gamertagSource": "name",
+      "kd": "0.88",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.88",
+            "kpm": "17.5",
+            "maps": 12,
+            "modes": {
+              "HP": {
+                "kd": "0.82",
+                "kpm": "18.0",
+                "maps": 6,
+                "wins": 3,
+                "winPct": "50%",
+                "dmg": 2394,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "68s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.11",
+                "kpm": "6.7",
+                "maps": 3,
+                "wins": 1,
+                "winPct": "33%",
+                "dmg": 992,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 1
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.93",
+                "kpm": "27.3",
+                "maps": 3,
+                "wins": 1,
+                "winPct": "33%",
+                "dmg": 3574,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 32
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SFS",
+              "kd": "0.88",
+              "kpm": "17.5",
+              "maps": 12,
+              "modes": {
+                "HP": {
+                  "kd": "0.82",
+                  "kpm": "18.0",
+                  "maps": 6,
+                  "wins": 3,
+                  "winPct": "50%",
+                  "dmg": 2394,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "68s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.11",
+                  "kpm": "6.7",
+                  "maps": 3,
+                  "wins": 1,
+                  "winPct": "33%",
+                  "dmg": 992,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 1
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.93",
+                  "kpm": "27.3",
+                  "maps": 3,
+                  "wins": 1,
+                  "winPct": "33%",
+                  "dmg": 3574,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 32
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game": "BO7",
+          "total": {
+            "kd": "0.92",
+            "kpm": "19.6",
+            "maps": 10,
+            "modes": {}
+          },
+          "seasons": [
+            {
+              "name": "Season 9 Premier",
+              "current": false,
+              "team": "SLN",
+              "kd": "0.92",
+              "kpm": "19.6",
+              "maps": 10,
+              "modes": {}
             }
           ]
         }
