@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798032845157,
+  "generatedAt": 1798037326133,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18229,7 +18229,7 @@
           "discordId": "1478045570206666925",
           "rank": "Amethyst",
           "hash": "2157bbb040dac182dbb8",
-          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_92ed92bb860eb7a06d9986dbd4358fed.gif?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_b1f3976bdbda515154715a5726937d6f.gif?size=64"
         },
         {
           "name": "Xerxes",
@@ -30608,7 +30608,7 @@
       "slug": "the-tren-titan",
       "name": "The Tren Titan",
       "discordId": "1478045570206666925",
-      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_92ed92bb860eb7a06d9986dbd4358fed.gif?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1478045570206666925/a_b1f3976bdbda515154715a5726937d6f.gif?size=128",
       "team": "sfs",
       "roles": [
         "player"
