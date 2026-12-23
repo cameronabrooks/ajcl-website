@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798057280225,
+  "generatedAt": 1798062562910,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23290,11 +23290,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1700,
-          "wins": 18,
+          "rating": 1766,
+          "wins": 19,
           "losses": 8,
-          "winPct": 69.2,
-          "streak": 4
+          "winPct": 70.4,
+          "streak": 5
         },
         {
           "name": "ZaaZaa",
@@ -23367,6 +23367,15 @@
           "losses": 3,
           "winPct": 57.1,
           "streak": 3
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1088,
+          "wins": 10,
+          "losses": 10,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Maddix",
@@ -23522,15 +23531,6 @@
           "streak": 1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1050,
-          "wins": 9,
-          "losses": 10,
-          "winPct": 47.4,
-          "streak": -2
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 1049,
@@ -23609,6 +23609,15 @@
           "wins": 2,
           "losses": 2,
           "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "KiwiSZN",
+          "rank": null,
+          "rating": 1036,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
           "streak": 1
         },
         {
@@ -23727,18 +23736,74 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 1016,
-          "wins": 1,
-          "losses": 2,
-          "winPct": 33.3,
-          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 84,
+          "winner": "B",
+          "at": 1798062552103,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Venom",
+              "delta": -20,
+              "rating": 945
+            },
+            {
+              "name": "alucard",
+              "delta": -19,
+              "rating": 983
+            },
+            {
+              "name": "Wild420",
+              "delta": -19,
+              "rating": 912
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": -19,
+              "rating": 979
+            }
+          ],
+          "teamB": [
+            {
+              "name": "KiwiSZN",
+              "delta": 36,
+              "rating": 1036
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 38,
+              "rating": 1088
+            },
+            {
+              "name": "SlayFS",
+              "delta": 66,
+              "rating": 1766
+            },
+            {
+              "name": "GA Commish",
+              "delta": 35,
+              "rating": 1007
+            }
+          ]
+        },
         {
           "number": 83,
           "winner": "A",
@@ -26751,58 +26816,6 @@
             {
               "name": "Bandit",
               "delta": -17,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "winner": "A",
-          "at": 1794713175434,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "vis",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Fly Tendencies",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Xerxes",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Inspire",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bandit",
-              "delta": -16,
               "rating": null
             }
           ]
