@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798043617463,
+  "generatedAt": 1798043927072,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -662,6 +662,20 @@
       "team": "tor",
       "player": "Inspire",
       "playerHash": "487171bde66caaf9a017"
+    },
+    {
+      "id": "my0cr82ksobg",
+      "type": "offer",
+      "team": "tor",
+      "player": "bubblemelts",
+      "playerHash": "85b2fa119acf757995b3"
+    },
+    {
+      "id": "my0crqn1j4lk",
+      "type": "offer",
+      "team": "tor",
+      "player": "007 Quay",
+      "playerHash": "62d8fb2a2a45e5404fe2"
     }
   ],
   "esubs": [
