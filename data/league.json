@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797989454777,
+  "generatedAt": 1797993208094,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18948,11 +18948,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 3017,
-          "wins": 42,
+          "rating": 3059,
+          "wins": 43,
           "losses": 11,
-          "winPct": 79.2,
-          "streak": 2
+          "winPct": 79.6,
+          "streak": 3
         },
         {
           "name": "Kain",
@@ -18966,11 +18966,11 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1503,
+          "rating": 1487,
           "wins": 25,
-          "losses": 20,
-          "winPct": 55.6,
-          "streak": 1
+          "losses": 21,
+          "winPct": 54.3,
+          "streak": -1
         },
         {
           "name": "MaRsH313",
@@ -19000,6 +19000,24 @@
           "streak": 6
         },
         {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1237,
+          "wins": 8,
+          "losses": 5,
+          "winPct": 61.5,
+          "streak": 1
+        },
+        {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1236,
+          "wins": 20,
+          "losses": 27,
+          "winPct": 42.6,
+          "streak": 3
+        },
+        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1212,
@@ -19007,33 +19025,6 @@
           "losses": 8,
           "winPct": 60,
           "streak": -2
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1203,
-          "wins": 7,
-          "losses": 5,
-          "winPct": 58.3,
-          "streak": -1
-        },
-        {
-          "name": "ImAkaii",
-          "rank": "Amber",
-          "rating": 1197,
-          "wins": 10,
-          "losses": 7,
-          "winPct": 58.8,
-          "streak": 4
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1195,
-          "wins": 19,
-          "losses": 27,
-          "winPct": 41.3,
-          "streak": 2
         },
         {
           "name": "Inspire",
@@ -19052,6 +19043,15 @@
           "losses": 5,
           "winPct": 58.3,
           "streak": 1
+        },
+        {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1182,
+          "wins": 10,
+          "losses": 8,
+          "winPct": 55.6,
+          "streak": -1
         },
         {
           "name": "Senz",
@@ -19081,15 +19081,6 @@
           "streak": -1
         },
         {
-          "name": "Kib",
-          "rank": "Amber",
-          "rating": 1070,
-          "wins": 4,
-          "losses": 4,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "253",
           "rank": "Amber",
           "rating": 1062,
@@ -19117,12 +19108,30 @@
           "streak": -1
         },
         {
+          "name": "Kib",
+          "rank": "Amber",
+          "rating": 1051,
+          "wins": 4,
+          "losses": 5,
+          "winPct": 44.4,
+          "streak": -1
+        },
+        {
           "name": "Palsy",
           "rank": "Ruby",
           "rating": 1043,
           "wins": 3,
           "losses": 5,
           "winPct": 37.5,
+          "streak": 1
+        },
+        {
+          "name": "alucard",
+          "rank": "Amber",
+          "rating": 1037,
+          "wins": 5,
+          "losses": 5,
+          "winPct": 50,
           "streak": 1
         },
         {
@@ -19216,15 +19225,6 @@
           "streak": -2
         },
         {
-          "name": "alucard",
-          "rank": "Amber",
-          "rating": 1001,
-          "wins": 4,
-          "losses": 5,
-          "winPct": 44.4,
-          "streak": -2
-        },
-        {
           "name": "nightmare2turnt",
           "rank": "Amber",
           "rating": 1000,
@@ -19270,15 +19270,6 @@
           "streak": -4
         },
         {
-          "name": "Death Curry",
-          "rank": "Ruby",
-          "rating": 983,
-          "wins": 1,
-          "losses": 3,
-          "winPct": 25,
-          "streak": 1
-        },
-        {
           "name": "Skittles",
           "rank": "Amber",
           "rating": 980,
@@ -19315,6 +19306,15 @@
           "streak": -2
         },
         {
+          "name": "Death Curry",
+          "rank": "Ruby",
+          "rating": 964,
+          "wins": 1,
+          "losses": 4,
+          "winPct": 20,
+          "streak": -1
+        },
+        {
           "name": "Wild420",
           "rank": "Amber",
           "rating": 930,
@@ -19343,6 +19343,71 @@
         }
       ],
       "results": [
+        {
+          "number": 101,
+          "winner": "B",
+          "at": 1797993197247,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": 1487
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -15,
+              "rating": 1182
+            },
+            {
+              "name": "Kib",
+              "delta": -19,
+              "rating": 1051
+            },
+            {
+              "name": "Death Curry",
+              "delta": -19,
+              "rating": 964
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Brimington",
+              "delta": 42,
+              "rating": 1236
+            },
+            {
+              "name": "alucard",
+              "delta": 36,
+              "rating": 1037
+            },
+            {
+              "name": "SlayFS",
+              "delta": 42,
+              "rating": 3059
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 34,
+              "rating": 1237
+            }
+          ]
+        },
         {
           "number": 100,
           "winner": "A",
@@ -22402,71 +22467,6 @@
               "name": "Bandit",
               "delta": 40,
               "rating": 1072
-            }
-          ]
-        },
-        {
-          "number": 27,
-          "winner": "A",
-          "at": 1795999740131,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 36,
-              "rating": 1123
-            },
-            {
-              "name": "SlayFS",
-              "delta": 50,
-              "rating": 1208
-            },
-            {
-              "name": "Kain",
-              "delta": 58,
-              "rating": 1091
-            },
-            {
-              "name": "Bandit",
-              "delta": 36,
-              "rating": 1032
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Senz",
-              "delta": -17,
-              "rating": 1055
-            },
-            {
-              "name": "Brimington",
-              "delta": -19,
-              "rating": 1074
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -17,
-              "rating": 1147
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1220
             }
           ]
         }
