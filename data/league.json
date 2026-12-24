@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798073276352,
+  "generatedAt": 1798074219167,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23290,11 +23290,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1853,
+          "rating": 1838,
           "wins": 21,
-          "losses": 9,
-          "winPct": 70,
-          "streak": 1
+          "losses": 10,
+          "winPct": 67.7,
+          "streak": -1
         },
         {
           "name": "Inspire",
@@ -23308,11 +23308,11 @@
         {
           "name": "DougSZN",
           "rank": "Amethyst",
-          "rating": 1241,
-          "wins": 10,
+          "rating": 1301,
+          "wins": 11,
           "losses": 8,
-          "winPct": 55.6,
-          "streak": 3
+          "winPct": 57.9,
+          "streak": 4
         },
         {
           "name": "Fen",
@@ -23353,11 +23353,11 @@
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1142,
+          "rating": 1126,
           "wins": 12,
-          "losses": 11,
-          "winPct": 52.2,
-          "streak": 1
+          "losses": 12,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "The Tren Titan",
@@ -23630,6 +23630,15 @@
           "streak": -1
         },
         {
+          "name": "Cecil",
+          "rank": null,
+          "rating": 1035,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Nolzii",
           "rank": null,
           "rating": 1034,
@@ -23727,18 +23736,74 @@
           "losses": 0,
           "winPct": 100,
           "streak": 0
-        },
-        {
-          "name": "Senz",
-          "rank": "Amber",
-          "rating": 1017,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": 0
         }
       ],
       "results": [
+        {
+          "number": 91,
+          "winner": "B",
+          "at": 1798074208291,
+          "byStaff": false,
+          "format": "All Search & Destroy",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": -15,
+              "rating": 1838
+            },
+            {
+              "name": "BamBam",
+              "delta": -15,
+              "rating": 969
+            },
+            {
+              "name": "ImAkaii",
+              "delta": -19,
+              "rating": 997
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -16,
+              "rating": 1126
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Wild420",
+              "delta": 37,
+              "rating": 954
+            },
+            {
+              "name": "ilikefeet",
+              "delta": 32,
+              "rating": 992
+            },
+            {
+              "name": "DougSZN",
+              "delta": 59,
+              "rating": 1301
+            },
+            {
+              "name": "Cecil",
+              "delta": 37,
+              "rating": 1035
+            }
+          ]
+        },
         {
           "number": 90,
           "winner": "A",
@@ -26829,58 +26894,6 @@
             {
               "name": "Brimington",
               "delta": 16,
-              "rating": null
-            }
-          ]
-        },
-        {
-          "number": 6,
-          "winner": "A",
-          "at": 1795308289854,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Senz",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "SlayFS",
-              "delta": 16,
-              "rating": null
-            },
-            {
-              "name": "Palsy",
-              "delta": 16,
-              "rating": null
-            }
-          ],
-          "teamB": [
-            {
-              "name": "cbass",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Bruce",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "Brimington",
-              "delta": -16,
-              "rating": null
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -16,
               "rating": null
             }
           ]
