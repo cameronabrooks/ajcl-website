@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798072171694,
+  "generatedAt": 1798072764370,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -27263,6 +27263,14 @@
   ],
   "announcements": [
     {
+      "id": "1585456767515758613",
+      "title": null,
+      "text": "Hey all! We just wanted to update you guys on how to open modmail/tickets in the server.\nYou can do it two ways \n1. You can go to #create-a-ticket and press create ticket and it will create a text channel only staff and you can see.\n2. You can still DM the @AJCL Bot to create a ticket and it will create a text channel only staff and you can see.\n\n\nIf you were looking to get ranked use this to submit your 8s screenshots, there is a specific button for it. Reminder if you would like to get ranked you need to submit 8 screenshots of YOUR stats from 8s. \n\nThank you!\n-AJCL Staff\n\n@everyone",
+      "images": [],
+      "postedAt": 1798072749738,
+      "editedAt": null
+    },
+    {
       "id": "1584752336319029331",
       "title": null,
       "text": "Reranks\nInspire is <:Amethyst:1309733632205651969> \nKain is <:Amber:1309734021219094629> \n\nNew Ranks\nBgolden is <:Season3AJCLTeamNames34:1162993467291615315> \nBubblemelts is <:Amethyst:1309733632205651969> \n\n@everyone",
@@ -27452,14 +27460,6 @@
       "text": "#applications-and-szn-registration\nAnother thing we  are opening up GM Applications! If you would like the chance to be one make sure you put in an application for it!",
       "images": [],
       "postedAt": 1793838107998,
-      "editedAt": null
-    },
-    {
-      "id": "1567693760140152966",
-      "title": null,
-      "text": "@everyone #reaction-roles #applications-and-szn-registration\nMake you register for the season and get your combine roles so you can participate in Season X! Combines will officially finish on the 16th, so make sure you get in there and get your 25 maps done!",
-      "images": [],
-      "postedAt": 1793837718759,
       "editedAt": null
     }
   ],
