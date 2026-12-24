@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798088403899,
+  "generatedAt": 1798090190414,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -31895,7 +31895,7 @@
       "slug": "007-quay",
       "name": "007 Quay",
       "discordId": "370917192738537472",
-      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/b588da16966df793576105239283fbae.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/370917192738537472/156cd4799b1b9542abec391c468841d0.png?size=128",
       "team": "tor",
       "roles": [
         "player"
