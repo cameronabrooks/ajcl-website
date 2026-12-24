@@ -82,7 +82,7 @@
         '<span class="acct-name">' + esc(user.name) + '</span></button>' +
       '<div class="acct-menu" hidden data-acct-menu>' +
         '<p class="acct-label">Signed in with Discord</p><p class="acct-full">' + esc(user.name) + '</p>' + teamLine +
-        (isStaff ? '<a class="acct-staff" href="' + BASE + '/staff/#modmail">Staff tools · Modmail →</a>' : '') +
+        (isStaff ? '<a class="acct-staff" href="' + BASE + '/staff/#tickets">Staff tools · Tickets →</a>' : '') +
         '<button type="button" class="acct-logout" data-logout>Log out</button></div>';
     var btn = slot.querySelector('[data-acct-toggle]'), menu = slot.querySelector('[data-acct-menu]');
     btn.addEventListener('click', function (e) {
