@@ -2088,7 +2088,7 @@ function eightsPage(league, c) {
       ${m.format ? `<p class="muted q-format">${esc(m.format)}</p>` : ''}
       ${m.maps ? `<div class="q-maps">${m.maps.map((x, i) => `<div class="q-map" style="--map-img:url('${mapImage(x.map)}')"><span>Map ${i + 1}</span><strong>${esc(x.map)}</strong><em>${esc(MODE_LABELS[x.mode] || x.mode || '')}</em></div>`).join('')}</div>` : ''}
       ${(m.teamA.length || m.teamB.length) ? `<div class="q-teams">${team('🔵 Team 1', m.teamA)}${team('🔴 Team 2', m.teamB)}</div>` : (m.players.length ? `<div class="q-players">${m.players.map(n => `<span class="map-chip">${esc(n)}</span>`).join('')}</div>` : '')}
-      ${m.number && m.phase === 'Match in progress' && m.teamA.length && m.teamB.length ? `<div class="q-staff staff-only" data-queue="${esc(q.name)}" data-match="${esc(m.number)}">
+      ${m.number && m.phase === 'Match in progress' && m.teamA.length && m.teamB.length ? `<div class="q-staff staff-only" data-queue="${esc(q.id || q.name)}" data-match="${esc(m.number)}">
         <span class="q-staff-label">Staff override</span>
         <button type="button" class="btn btn-sm" data-winner="A">🔵 Team 1 won</button>
         <button type="button" class="btn btn-sm" data-winner="B">🔴 Team 2 won</button>
