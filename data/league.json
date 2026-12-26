@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798246359542,
+  "generatedAt": 1798248129822,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -767,17 +767,6 @@
       "datetime": "Monday 9:30est",
       "accepted": "253",
       "acceptedHash": "3c3ec40be53825ee4597"
-    },
-    {
-      "id": "1583654436641841163",
-      "at": 1797643040572,
-      "team": "sln",
-      "teamName": "St Louis Night Stalkers",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "friday 8:30 pm est",
-      "accepted": "Thinks",
-      "acceptedHash": "74cdd3b727fdc8d4e0e4"
     }
   ],
   "matches": [
