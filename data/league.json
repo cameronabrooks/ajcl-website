@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798256694474,
+  "generatedAt": 1798257153431,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18947,11 +18947,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 3218,
-          "wins": 49,
+          "rating": 3260,
+          "wins": 50,
           "losses": 16,
-          "winPct": 75.4,
-          "streak": 1
+          "winPct": 75.8,
+          "streak": 2
         },
         {
           "name": "Kain",
@@ -18965,20 +18965,11 @@
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1561,
+          "rating": 1543,
           "wins": 28,
-          "losses": 33,
-          "winPct": 45.9,
-          "streak": -2
-        },
-        {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1373,
-          "wins": 25,
-          "losses": 27,
-          "winPct": 48.1,
-          "streak": -7
+          "losses": 34,
+          "winPct": 45.2,
+          "streak": -3
         },
         {
           "name": "Trav",
@@ -18988,6 +18979,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 7
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1358,
+          "wins": 25,
+          "losses": 28,
+          "winPct": 47.2,
+          "streak": -8
         },
         {
           "name": "AlwaysOnMyDick",
@@ -19001,11 +19001,20 @@
         {
           "name": "Tac Reaper",
           "rank": "Ruby",
-          "rating": 1273,
-          "wins": 9,
+          "rating": 1313,
+          "wins": 10,
           "losses": 5,
-          "winPct": 64.3,
-          "streak": 2
+          "winPct": 66.7,
+          "streak": 3
+        },
+        {
+          "name": "BooshDaGoat",
+          "rank": "Ruby",
+          "rating": 1263,
+          "wins": 10,
+          "losses": 7,
+          "winPct": 58.8,
+          "streak": 1
         },
         {
           "name": "Cam",
@@ -19023,15 +19032,6 @@
           "wins": 13,
           "losses": 11,
           "winPct": 54.2,
-          "streak": -1
-        },
-        {
-          "name": "BooshDaGoat",
-          "rank": "Ruby",
-          "rating": 1227,
-          "wins": 9,
-          "losses": 7,
-          "winPct": 56.3,
           "streak": -1
         },
         {
@@ -19107,15 +19107,6 @@
           "streak": 3
         },
         {
-          "name": "JAYDREAMZ",
-          "rank": "Ruby",
-          "rating": 1100,
-          "wins": 4,
-          "losses": 2,
-          "winPct": 66.7,
-          "streak": 3
-        },
-        {
           "name": "Sac",
           "rank": "Ruby",
           "rating": 1098,
@@ -19128,6 +19119,24 @@
           "name": "Bruce",
           "rank": "Amber",
           "rating": 1083,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": -1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 1082,
+          "wins": 9,
+          "losses": 14,
+          "winPct": 39.1,
+          "streak": 3
+        },
+        {
+          "name": "JAYDREAMZ",
+          "rank": "Ruby",
+          "rating": 1082,
           "wins": 4,
           "losses": 3,
           "winPct": 57.1,
@@ -19161,15 +19170,6 @@
           "streak": 1
         },
         {
-          "name": "Maddix",
-          "rank": "Ruby",
-          "rating": 1034,
-          "wins": 8,
-          "losses": 14,
-          "winPct": 36.4,
-          "streak": 2
-        },
-        {
           "name": "Revert",
           "rank": "Ruby",
           "rating": 1032,
@@ -19195,15 +19195,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 1
-        },
-        {
-          "name": "Reaper",
-          "rank": "Ruby",
-          "rating": 1029,
-          "wins": 3,
-          "losses": 6,
-          "winPct": 33.3,
-          "streak": -5
         },
         {
           "name": "M3",
@@ -19249,6 +19240,15 @@
           "losses": 11,
           "winPct": 42.1,
           "streak": 1
+        },
+        {
+          "name": "Reaper",
+          "rank": "Ruby",
+          "rating": 1011,
+          "wins": 3,
+          "losses": 7,
+          "winPct": 30,
+          "streak": -6
         },
         {
           "name": "Brisk",
@@ -19369,6 +19369,71 @@
         }
       ],
       "results": [
+        {
+          "number": 117,
+          "winner": "A",
+          "at": 1798257142566,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 42,
+              "rating": 3260
+            },
+            {
+              "name": "Maddix",
+              "delta": 48,
+              "rating": 1082
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 40,
+              "rating": 1313
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 36,
+              "rating": 1263
+            }
+          ],
+          "teamB": [
+            {
+              "name": "JAYDREAMZ",
+              "delta": -18,
+              "rating": 1082
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -15,
+              "rating": 1358
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 1543
+            },
+            {
+              "name": "Reaper",
+              "delta": -18,
+              "rating": 1011
+            }
+          ]
+        },
         {
           "number": 116,
           "winner": "A",
@@ -22428,71 +22493,6 @@
               "name": "Maddix",
               "delta": 34,
               "rating": 1034
-            }
-          ]
-        },
-        {
-          "number": 43,
-          "winner": "A",
-          "at": 1796621250306,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": 52,
-              "rating": 1215
-            },
-            {
-              "name": "SlayFS",
-              "delta": 79,
-              "rating": 1938
-            },
-            {
-              "name": "cbass",
-              "delta": 50,
-              "rating": 1155
-            },
-            {
-              "name": "Tac Reaper",
-              "delta": 30,
-              "rating": 999
-            }
-          ],
-          "teamB": [
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -18,
-              "rating": 1224
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -20,
-              "rating": 1273
-            },
-            {
-              "name": "Kain",
-              "delta": -16,
-              "rating": 1493
-            },
-            {
-              "name": "Mvp (Bottzy)",
-              "delta": -17,
-              "rating": 977
             }
           ]
         }
