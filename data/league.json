@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798351218004,
+  "generatedAt": 1798353592845,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23479,11 +23479,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1857,
-          "wins": 24,
+          "rating": 1891,
+          "wins": 25,
           "losses": 15,
-          "winPct": 61.5,
-          "streak": -1
+          "winPct": 62.5,
+          "streak": 1
         },
         {
           "name": "Inspire",
@@ -23648,6 +23648,15 @@
           "streak": 2
         },
         {
+          "name": "Esca",
+          "rank": "Amethyst",
+          "rating": 1089,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": 2
+        },
+        {
           "name": "Mvp (Bottzy)",
           "rank": "Ruby",
           "rating": 1086,
@@ -23690,15 +23699,6 @@
           "wins": 4,
           "losses": 3,
           "winPct": 57.1,
-          "streak": 2
-        },
-        {
-          "name": "Tokio",
-          "rank": null,
-          "rating": 1075,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
           "streak": 2
         },
         {
@@ -23774,6 +23774,24 @@
           "streak": 2
         },
         {
+          "name": "Trav",
+          "rank": "Amber",
+          "rating": 1056,
+          "wins": 4,
+          "losses": 5,
+          "winPct": 44.4,
+          "streak": 2
+        },
+        {
+          "name": "Tokio",
+          "rank": null,
+          "rating": 1056,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
+        },
+        {
           "name": "foozie",
           "rank": null,
           "rating": 1052,
@@ -23792,15 +23810,6 @@
           "streak": -1
         },
         {
-          "name": "Esca",
-          "rank": "Amethyst",
-          "rating": 1049,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "GA Commish",
           "rank": "Amber",
           "rating": 1049,
@@ -23808,15 +23817,6 @@
           "losses": 4,
           "winPct": 50,
           "streak": 3
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 1046,
-          "wins": 6,
-          "losses": 6,
-          "winPct": 50,
-          "streak": 1
         },
         {
           "name": "Cam",
@@ -23909,6 +23909,15 @@
           "streak": 1
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 1029,
+          "wins": 6,
+          "losses": 7,
+          "winPct": 46.2,
+          "streak": -1
+        },
+        {
           "name": "Kyle",
           "rank": "Amber",
           "rating": 1024,
@@ -23916,18 +23925,74 @@
           "losses": 3,
           "winPct": 40,
           "streak": 1
-        },
-        {
-          "name": "Trav",
-          "rank": "Amber",
-          "rating": 1021,
-          "wins": 3,
-          "losses": 5,
-          "winPct": 37.5,
-          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 105,
+          "winner": "A",
+          "at": 1798353584578,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Esca",
+              "delta": 41,
+              "rating": 1089
+            },
+            {
+              "name": "SlayFS",
+              "delta": 34,
+              "rating": 1891
+            },
+            {
+              "name": "cbass",
+              "delta": 32,
+              "rating": 978
+            },
+            {
+              "name": "Trav",
+              "delta": 35,
+              "rating": 1056
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Tokio",
+              "delta": -19,
+              "rating": 1056
+            },
+            {
+              "name": "MJDragon(Eisheth)",
+              "delta": -15,
+              "rating": 1005
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -20,
+              "rating": 932
+            },
+            {
+              "name": "Brimington",
+              "delta": -17,
+              "rating": 1029
+            }
+          ]
+        },
         {
           "number": 104,
           "winner": "A",
@@ -27110,71 +27175,6 @@
               "name": "DougSZN",
               "delta": 46,
               "rating": 1076
-            }
-          ]
-        },
-        {
-          "number": 19,
-          "winner": "A",
-          "at": 1796101750375,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "The Tren Titan",
-              "delta": 36,
-              "rating": 1090
-            },
-            {
-              "name": "nightmarecod",
-              "delta": 38,
-              "rating": 1038
-            },
-            {
-              "name": "DougSZN",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "SlayFS",
-              "delta": 39,
-              "rating": 1054
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": -19,
-              "rating": 1000
-            },
-            {
-              "name": "cbass",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "Wild420",
-              "delta": -16,
-              "rating": 984
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -15,
-              "rating": 1001
             }
           ]
         }
