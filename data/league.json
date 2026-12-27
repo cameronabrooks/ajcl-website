@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798411225655,
+  "generatedAt": 1798412125764,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -749,17 +749,6 @@
       "datetime": "today 8 est",
       "accepted": "Mvp (Bottzy)",
       "acceptedHash": "60d8fb634ad007f8f7cf"
-    },
-    {
-      "id": "1584342259162423431",
-      "at": 1797807030240,
-      "team": "syr",
-      "teamName": "Syracuse Armadillos",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "7:30",
-      "accepted": "007 Quay",
-      "acceptedHash": "62d8fb2a2a45e5404fe2"
     }
   ],
   "matches": [
