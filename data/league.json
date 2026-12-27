@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798412125764,
+  "generatedAt": 1798413925388,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18929,20 +18929,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 3542,
-          "wins": 55,
+          "rating": 3622,
+          "wins": 56,
           "losses": 16,
-          "winPct": 77.5,
-          "streak": 7
+          "winPct": 77.8,
+          "streak": 8
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1678,
-          "wins": 32,
+          "rating": 1722,
+          "wins": 33,
           "losses": 35,
-          "winPct": 47.8,
-          "streak": 2
+          "winPct": 48.5,
+          "streak": 3
         },
         {
           "name": "Kain",
@@ -18990,22 +18990,22 @@
           "streak": -2
         },
         {
-          "name": "⛧ Ƒëﾑr ツ",
-          "rank": "Ruby",
-          "rating": 1321,
-          "wins": 26,
-          "losses": 32,
-          "winPct": 44.8,
-          "streak": -1
-        },
-        {
           "name": "GA Commish",
           "rank": "Amber",
-          "rating": 1274,
-          "wins": 15,
+          "rating": 1330,
+          "wins": 16,
           "losses": 11,
-          "winPct": 57.7,
-          "streak": 3
+          "winPct": 59.3,
+          "streak": 4
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1305,
+          "wins": 26,
+          "losses": 33,
+          "winPct": 44.1,
+          "streak": -2
         },
         {
           "name": "ImAkaii",
@@ -19053,6 +19053,15 @@
           "streak": 2
         },
         {
+          "name": "KiwiSZN",
+          "rank": "Ruby",
+          "rating": 1172,
+          "wins": 5,
+          "losses": 3,
+          "winPct": 62.5,
+          "streak": 1
+        },
+        {
           "name": "Senz",
           "rank": "Amber",
           "rating": 1169,
@@ -19080,24 +19089,6 @@
           "streak": 3
         },
         {
-          "name": "KiwiSZN",
-          "rank": "Ruby",
-          "rating": 1133,
-          "wins": 4,
-          "losses": 3,
-          "winPct": 57.1,
-          "streak": -3
-        },
-        {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 1100,
-          "wins": 6,
-          "losses": 6,
-          "winPct": 50,
-          "streak": -3
-        },
-        {
           "name": "Sac",
           "rank": "Ruby",
           "rating": 1098,
@@ -19107,13 +19098,13 @@
           "streak": 3
         },
         {
-          "name": "butchiehof",
+          "name": "cbass",
           "rank": "Amber",
-          "rating": 1074,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
+          "rating": 1080,
+          "wins": 6,
+          "losses": 7,
+          "winPct": 46.2,
+          "streak": -4
         },
         {
           "name": "JAYDREAMZ",
@@ -19143,13 +19134,13 @@
           "streak": -1
         },
         {
-          "name": "Maddix",
-          "rank": "Ruby",
-          "rating": 1051,
-          "wins": 9,
-          "losses": 16,
-          "winPct": 36,
-          "streak": -2
+          "name": "butchiehof",
+          "rank": "Amber",
+          "rating": 1054,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": -1
         },
         {
           "name": "Kyle",
@@ -19186,6 +19177,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 1
+        },
+        {
+          "name": "Maddix",
+          "rank": "Ruby",
+          "rating": 1031,
+          "wins": 9,
+          "losses": 17,
+          "winPct": 34.6,
+          "streak": -3
         },
         {
           "name": "Tanji",
