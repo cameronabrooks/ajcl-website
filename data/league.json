@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798365810015,
+  "generatedAt": 1798389593080,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -760,17 +760,6 @@
       "datetime": "7:30",
       "accepted": "007 Quay",
       "acceptedHash": "62d8fb2a2a45e5404fe2"
-    },
-    {
-      "id": "1584247954514903051",
-      "at": 1797784546260,
-      "team": "pit",
-      "teamName": "Pittsburgh Nocturnal",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "Monday 9:30est",
-      "accepted": "253",
-      "acceptedHash": "3c3ec40be53825ee4597"
     }
   ],
   "matches": [
