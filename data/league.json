@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798337418846,
+  "generatedAt": 1798338702773,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23479,11 +23479,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1851,
+          "rating": 1834,
           "wins": 23,
-          "losses": 13,
-          "winPct": 63.9,
-          "streak": 1
+          "losses": 14,
+          "winPct": 62.2,
+          "streak": -1
         },
         {
           "name": "Inspire",
@@ -23567,6 +23567,15 @@
           "streak": -1
         },
         {
+          "name": "Tac Reaper",
+          "rank": "Ruby",
+          "rating": 1124,
+          "wins": 4,
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
           "name": "Kib",
           "rank": "Amber",
           "rating": 1120,
@@ -23630,15 +23639,6 @@
           "streak": 3
         },
         {
-          "name": "Kain",
-          "rank": "Amber",
-          "rating": 1087,
-          "wins": 5,
-          "losses": 4,
-          "winPct": 55.6,
-          "streak": 1
-        },
-        {
           "name": "Mvp (Bottzy)",
           "rank": "Ruby",
           "rating": 1086,
@@ -23655,15 +23655,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 2
-        },
-        {
-          "name": "Tac Reaper",
-          "rank": "Ruby",
-          "rating": 1084,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -2
         },
         {
           "name": "Iamenemyy",
@@ -23718,6 +23709,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 2
+        },
+        {
+          "name": "Kain",
+          "rank": "Amber",
+          "rating": 1069,
+          "wins": 5,
+          "losses": 5,
+          "winPct": 50,
+          "streak": -1
         },
         {
           "name": "StrokelySellsSR",
@@ -23819,15 +23819,6 @@
           "streak": 1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1037,
-          "wins": 12,
-          "losses": 17,
-          "winPct": 41.4,
-          "streak": -6
-        },
-        {
           "name": "Dr Juice",
           "rank": null,
           "rating": 1036,
@@ -23882,6 +23873,15 @@
           "streak": 1
         },
         {
+          "name": "ImAkaii",
+          "rank": "Amber",
+          "rating": 1030,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": 1
+        },
+        {
           "name": "Kyle",
           "rank": "Amber",
           "rating": 1024,
@@ -23889,6 +23889,15 @@
           "losses": 3,
           "winPct": 40,
           "streak": 1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1021,
+          "wins": 12,
+          "losses": 18,
+          "winPct": 40,
+          "streak": -7
         },
         {
           "name": "Trav",
@@ -23916,18 +23925,74 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "Vinjay",
-          "rank": null,
-          "rating": 1018,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 100,
+          "winner": "A",
+          "at": 1798338691962,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ImAkaii",
+              "delta": 32,
+              "rating": 1030
+            },
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 35,
+              "rating": 1014
+            },
+            {
+              "name": "Bandit",
+              "delta": 35,
+              "rating": 1019
+            },
+            {
+              "name": "Tac Reaper",
+              "delta": 40,
+              "rating": 1124
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MJDragon(Eisheth)",
+              "delta": -20,
+              "rating": 980
+            },
+            {
+              "name": "Kain",
+              "delta": -18,
+              "rating": 1069
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -16,
+              "rating": 1021
+            },
+            {
+              "name": "SlayFS",
+              "delta": -17,
+              "rating": 1834
+            }
+          ]
+        },
         {
           "number": 99,
           "winner": "B",
@@ -27110,58 +27175,6 @@
               "name": "Kain",
               "delta": 45,
               "rating": 1065
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "winner": "B",
-          "at": 1795583742599,
-          "byStaff": false,
-          "format": null,
-          "maps": null,
-          "teamA": [
-            {
-              "name": "ZaaZaa",
-              "delta": -18,
-              "rating": 998
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": -17,
-              "rating": 999
-            },
-            {
-              "name": "Trav",
-              "delta": -20,
-              "rating": 980
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Fen",
-              "delta": 30,
-              "rating": 1030
-            },
-            {
-              "name": "StrokelySellsSR",
-              "delta": 36,
-              "rating": 1020
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 34,
-              "rating": 1049
-            },
-            {
-              "name": "Kain",
-              "delta": 37,
-              "rating": 1021
             }
           ]
         }
