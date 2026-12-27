@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798413936192,
+  "generatedAt": 1798414525387,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -738,17 +738,6 @@
       "datetime": "tonight sunday 9pmest",
       "accepted": "2Nasty 🏅",
       "acceptedHash": "6a7273a203f444e72a8c"
-    },
-    {
-      "id": "1584353100133699696",
-      "at": 1797809614929,
-      "team": "omh",
-      "teamName": "Omaha Bandits",
-      "rank": "Ruby",
-      "league": "Academy",
-      "datetime": "today 8 est",
-      "accepted": "Mvp (Bottzy)",
-      "acceptedHash": "60d8fb634ad007f8f7cf"
     }
   ],
   "matches": [
