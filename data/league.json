@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798353592845,
+  "generatedAt": 1798357166357,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23479,11 +23479,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1891,
-          "wins": 25,
+          "rating": 1934,
+          "wins": 26,
           "losses": 15,
-          "winPct": 62.5,
-          "streak": 1
+          "winPct": 63.4,
+          "streak": 2
         },
         {
           "name": "Inspire",
@@ -23648,6 +23648,15 @@
           "streak": 2
         },
         {
+          "name": "Tokio",
+          "rank": null,
+          "rating": 1095,
+          "wins": 3,
+          "losses": 1,
+          "winPct": 75,
+          "streak": 1
+        },
+        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 1089,
@@ -23747,6 +23756,15 @@
           "streak": 2
         },
         {
+          "name": "Kyle",
+          "rank": "Amber",
+          "rating": 1070,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": 2
+        },
+        {
           "name": "StrokelySellsSR",
           "rank": "Amethyst",
           "rating": 1069,
@@ -23783,15 +23801,6 @@
           "streak": 2
         },
         {
-          "name": "Tokio",
-          "rank": null,
-          "rating": 1056,
-          "wins": 2,
-          "losses": 1,
-          "winPct": 66.7,
-          "streak": -1
-        },
-        {
           "name": "foozie",
           "rank": null,
           "rating": 1052,
@@ -23817,6 +23826,15 @@
           "losses": 4,
           "winPct": 50,
           "streak": 3
+        },
+        {
+          "name": "MJDragon(Eisheth)",
+          "rank": null,
+          "rating": 1043,
+          "wins": 2,
+          "losses": 2,
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Cam",
@@ -23891,15 +23909,6 @@
           "streak": 1
         },
         {
-          "name": "KiwiSZN",
-          "rank": "Ruby",
-          "rating": 1031,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Matt",
           "rank": null,
           "rating": 1031,
@@ -23916,18 +23925,74 @@
           "losses": 7,
           "winPct": 46.2,
           "streak": -1
-        },
-        {
-          "name": "Kyle",
-          "rank": "Amber",
-          "rating": 1024,
-          "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 106,
+          "winner": "B",
+          "at": 1798357155005,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "NOCTRA",
+              "delta": -17,
+              "rating": 983
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -18,
+              "rating": 914
+            },
+            {
+              "name": "KiwiSZN",
+              "delta": -16,
+              "rating": 1015
+            },
+            {
+              "name": "SouljaTy",
+              "delta": -16,
+              "rating": 984
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": 43,
+              "rating": 1934
+            },
+            {
+              "name": "Tokio",
+              "delta": 40,
+              "rating": 1095
+            },
+            {
+              "name": "Kyle",
+              "delta": 46,
+              "rating": 1070
+            },
+            {
+              "name": "MJDragon(Eisheth)",
+              "delta": 38,
+              "rating": 1043
+            }
+          ]
+        },
         {
           "number": 105,
           "winner": "A",
@@ -27110,71 +27175,6 @@
               "name": "ArmadildoPlu",
               "delta": -16,
               "rating": 983
-            }
-          ]
-        },
-        {
-          "number": 20,
-          "winner": "B",
-          "at": 1796103896941,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "The Tren Titan",
-              "delta": -15,
-              "rating": 1075
-            },
-            {
-              "name": "nightmarecod",
-              "delta": -18,
-              "rating": 1020
-            },
-            {
-              "name": "Wild420",
-              "delta": -19,
-              "rating": 965
-            },
-            {
-              "name": "cbass",
-              "delta": -19,
-              "rating": 946
-            }
-          ],
-          "teamB": [
-            {
-              "name": "ZaaZaa",
-              "delta": 40,
-              "rating": 1039
-            },
-            {
-              "name": "Fen",
-              "delta": 39,
-              "rating": 1083
-            },
-            {
-              "name": "SlayFS",
-              "delta": 42,
-              "rating": 1095
-            },
-            {
-              "name": "DougSZN",
-              "delta": 46,
-              "rating": 1076
             }
           ]
         }
