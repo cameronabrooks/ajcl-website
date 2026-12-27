@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798331161306,
+  "generatedAt": 1798332670034,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -22526,6 +22526,15 @@
       "legacy": false,
       "players": [
         {
+          "name": "Inspire",
+          "rank": "Amethyst",
+          "rating": 1114,
+          "wins": 4,
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
           "name": "Kain",
           "rank": "Amber",
           "rating": 1098,
@@ -22533,15 +22542,6 @@
           "losses": 1,
           "winPct": 75,
           "streak": 3
-        },
-        {
-          "name": "Inspire",
-          "rank": "Amethyst",
-          "rating": 1080,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -2
         },
         {
           "name": "SlayFS",
@@ -22559,6 +22559,15 @@
           "wins": 2,
           "losses": 0,
           "winPct": 100,
+          "streak": 2
+        },
+        {
+          "name": "ZaaZaa",
+          "rank": "Amethyst",
+          "rating": 1063,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
           "streak": 2
         },
         {
@@ -22643,9 +22652,18 @@
           "streak": 1
         },
         {
-          "name": "ZaaZaa",
-          "rank": "Amethyst",
-          "rating": 1023,
+          "name": "Fly Tendencies",
+          "rank": "Amber",
+          "rating": 1014,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
+          "name": "⛧ Ƒëﾑr ツ",
+          "rank": "Ruby",
+          "rating": 1012,
           "wins": 1,
           "losses": 1,
           "winPct": 50,
@@ -22654,20 +22672,11 @@
         {
           "name": "Xerxes",
           "rank": "Amethyst",
-          "rating": 1022,
+          "rating": 1004,
           "wins": 2,
-          "losses": 3,
-          "winPct": 40,
-          "streak": -1
-        },
-        {
-          "name": "Fly Tendencies",
-          "rank": "Amber",
-          "rating": 1014,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
+          "losses": 4,
+          "winPct": 33.3,
+          "streak": -2
         },
         {
           "name": "ArmadildoPlu",
@@ -22679,13 +22688,22 @@
           "streak": -1
         },
         {
-          "name": "MaRsH313",
+          "name": "Pizz",
           "rank": "Ruby",
-          "rating": 988,
-          "wins": 2,
-          "losses": 5,
-          "winPct": 28.6,
-          "streak": -2
+          "rating": 985,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
+        },
+        {
+          "name": "MoonerTheAlcoholic",
+          "rank": "Amethyst",
+          "rating": 985,
+          "wins": 0,
+          "losses": 1,
+          "winPct": 0,
+          "streak": -1
         },
         {
           "name": "StrokelySellsSR",
@@ -22733,13 +22751,13 @@
           "streak": -1
         },
         {
-          "name": "⛧ Ƒëﾑr ツ",
+          "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 980,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
+          "rating": 973,
+          "wins": 2,
+          "losses": 6,
+          "winPct": 25,
+          "streak": -3
         },
         {
           "name": "Maddix",
@@ -22760,6 +22778,15 @@
           "streak": -3
         },
         {
+          "name": "Brimington",
+          "rank": "Ruby",
+          "rating": 936,
+          "wins": 3,
+          "losses": 4,
+          "winPct": 42.9,
+          "streak": 2
+        },
+        {
           "name": "Bruce",
           "rank": "Amber",
           "rating": 913,
@@ -22776,18 +22803,74 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "Brimington",
-          "rank": "Ruby",
-          "rating": 901,
-          "wins": 2,
-          "losses": 4,
-          "winPct": 33.3,
-          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 9,
+          "winner": "A",
+          "at": 1798332658476,
+          "byStaff": true,
+          "format": "All Search & Destroy",
+          "maps": [
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": 41,
+              "rating": 1063
+            },
+            {
+              "name": "Inspire",
+              "delta": 35,
+              "rating": 1114
+            },
+            {
+              "name": "Brimington",
+              "delta": 35,
+              "rating": 936
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 32,
+              "rating": 1012
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Xerxes",
+              "delta": -18,
+              "rating": 1004
+            },
+            {
+              "name": "MoonerTheAlcoholic",
+              "delta": -15,
+              "rating": 985
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 973
+            },
+            {
+              "name": "Pizz",
+              "delta": -15,
+              "rating": 985
+            }
+          ]
+        },
         {
           "number": 8,
           "winner": "B",
