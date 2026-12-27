@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798357166357,
+  "generatedAt": 1798359353653,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23479,11 +23479,11 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1934,
-          "wins": 26,
+          "rating": 1974,
+          "wins": 27,
           "losses": 15,
-          "winPct": 63.4,
-          "streak": 2
+          "winPct": 64.3,
+          "streak": 3
         },
         {
           "name": "Inspire",
@@ -23648,15 +23648,6 @@
           "streak": 2
         },
         {
-          "name": "Tokio",
-          "rank": null,
-          "rating": 1095,
-          "wins": 3,
-          "losses": 1,
-          "winPct": 75,
-          "streak": 1
-        },
-        {
           "name": "Esca",
           "rank": "Amethyst",
           "rating": 1089,
@@ -23709,6 +23700,15 @@
           "losses": 3,
           "winPct": 57.1,
           "streak": 2
+        },
+        {
+          "name": "Tokio",
+          "rank": null,
+          "rating": 1075,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": -1
         },
         {
           "name": "Xerxes",
@@ -23801,6 +23801,15 @@
           "streak": 2
         },
         {
+          "name": "KiwiSZN",
+          "rank": "Ruby",
+          "rating": 1053,
+          "wins": 3,
+          "losses": 3,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "foozie",
           "rank": null,
           "rating": 1052,
@@ -23826,15 +23835,6 @@
           "losses": 4,
           "winPct": 50,
           "streak": 3
-        },
-        {
-          "name": "MJDragon(Eisheth)",
-          "rank": null,
-          "rating": 1043,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
         },
         {
           "name": "Cam",
@@ -23928,6 +23928,71 @@
         }
       ],
       "results": [
+        {
+          "number": 107,
+          "winner": "B",
+          "at": 1798359342813,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Silkworm",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Tokio",
+              "delta": -20,
+              "rating": 1075
+            },
+            {
+              "name": "MJDragon(Eisheth)",
+              "delta": -17,
+              "rating": 1026
+            },
+            {
+              "name": "SouljaTy",
+              "delta": -16,
+              "rating": 968
+            },
+            {
+              "name": "NOCTRA",
+              "delta": -18,
+              "rating": 965
+            }
+          ],
+          "teamB": [
+            {
+              "name": "2Nasty 🏅",
+              "delta": 43,
+              "rating": 992
+            },
+            {
+              "name": "SlayFS",
+              "delta": 40,
+              "rating": 1974
+            },
+            {
+              "name": "KiwiSZN",
+              "delta": 37,
+              "rating": 1053
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": 35,
+              "rating": 949
+            }
+          ]
+        },
         {
           "number": 106,
           "winner": "B",
@@ -27110,71 +27175,6 @@
               "name": "Brimington",
               "delta": -20,
               "rating": 964
-            }
-          ]
-        },
-        {
-          "number": 21,
-          "winner": "A",
-          "at": 1796171876471,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": 36,
-              "rating": 1035
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": 42,
-              "rating": 1081
-            },
-            {
-              "name": "Ny",
-              "delta": 39,
-              "rating": 1059
-            },
-            {
-              "name": "Inspire",
-              "delta": 32,
-              "rating": 1016
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Reddaza",
-              "delta": -16,
-              "rating": 984
-            },
-            {
-              "name": "Xerxes",
-              "delta": -20,
-              "rating": 996
-            },
-            {
-              "name": "nightmarecod",
-              "delta": -19,
-              "rating": 1001
-            },
-            {
-              "name": "ArmadildoPlu",
-              "delta": -16,
-              "rating": 983
             }
           ]
         }
