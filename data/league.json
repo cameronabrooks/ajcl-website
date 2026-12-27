@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798328296035,
+  "generatedAt": 1798331161306,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17536,7 +17536,7 @@
       "key": "week-4",
       "label": "Week 4",
       "week": 4,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -17776,7 +17776,7 @@
           "key": "week-4",
           "label": "Week 4",
           "week": 4,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -17838,7 +17838,7 @@
       "key": "week-4",
       "label": "Week 4",
       "week": 4,
-      "status": "open",
+      "status": "closed",
       "points": [
         8,
         7,
@@ -18078,7 +18078,7 @@
           "key": "week-4",
           "label": "Week 4",
           "week": 4,
-          "status": "open",
+          "status": "closed",
           "points": [
             8,
             7,
@@ -27410,19 +27410,19 @@
     },
     {
       "id": "1584713185791967355",
-      "title": "🏆 Academy Power Rankings",
+      "title": "🏆 Academy Power Rankings — Final",
       "text": "@everyone\n\n🥇 Roswell Aliens — **54 pts**\n🥈 Lexington Majestic — **42 pts**\n🥉 New Orleans Reapers — **37 pts**\n4️⃣ Michigan Samurai — **35 pts**\n5️⃣ Omaha Bandits — **35 pts**\n6️⃣ Pittsburgh Nocturnal — **31 pts**\n7️⃣ Kansas City Kings — **30 pts**\n8️⃣ Montreal Red Dragons — **24 pts**",
       "images": [],
       "postedAt": 1797895466040,
-      "editedAt": 1797965808670
+      "editedAt": 1798331141243
     },
     {
       "id": "1584713128250446047",
-      "title": "🏆 Premier Power Rankings",
+      "title": "🏆 Premier Power Rankings — Final",
       "text": "@everyone\n\n🥇 Atlanta Firebirds — **38 pts**\n🥈 Carolina Carnage — **31 pts**\n🥉 Halifax Ospreys — **26 pts**\n4️⃣ Calgary Cobra Chickens — **24 pts**\n5️⃣ Santa Fe Scorpions — **22 pts**\n6️⃣ St. Louis Night Stalkers — **14 pts**\n7️⃣ Toronto Blue Dragons — **13 pts**\n8️⃣ Syracuse Armadillos — **12 pts**",
       "images": [],
       "postedAt": 1797895452321,
-      "editedAt": 1797983530513
+      "editedAt": 1798331147771
     },
     {
       "id": "1582246334029889677",
