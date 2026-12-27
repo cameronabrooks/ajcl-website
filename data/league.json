@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798413925388,
+  "generatedAt": 1798413936192,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -19370,6 +19370,71 @@
       ],
       "results": [
         {
+          "number": 126,
+          "winner": "A",
+          "at": 1798413925163,
+          "byStaff": false,
+          "format": "HP / S&D / HP",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 80,
+              "rating": 3622
+            },
+            {
+              "name": "GA Commish",
+              "delta": 56,
+              "rating": 1330
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 45,
+              "rating": 1722
+            },
+            {
+              "name": "KiwiSZN",
+              "delta": 40,
+              "rating": 1172
+            }
+          ],
+          "teamB": [
+            {
+              "name": "butchiehof",
+              "delta": -20,
+              "rating": 1054
+            },
+            {
+              "name": "cbass",
+              "delta": -20,
+              "rating": 1080
+            },
+            {
+              "name": "Maddix",
+              "delta": -20,
+              "rating": 1031
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": 1305
+            }
+          ]
+        },
+        {
           "number": 125,
           "winner": "A",
           "at": 1798410271285,
@@ -22441,71 +22506,6 @@
               "name": "M3",
               "delta": -16,
               "rating": 967
-            }
-          ]
-        },
-        {
-          "number": 55,
-          "winner": "A",
-          "at": 1796956445348,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Silkworm",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Inspire",
-              "delta": 34,
-              "rating": 1135
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": 31,
-              "rating": 1384
-            },
-            {
-              "name": "Twizz",
-              "delta": 35,
-              "rating": 1002
-            },
-            {
-              "name": "BooshDaGoat",
-              "delta": 43,
-              "rating": 1076
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Cam",
-              "delta": -16,
-              "rating": 1181
-            },
-            {
-              "name": "Wild420",
-              "delta": -15,
-              "rating": 985
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -15,
-              "rating": 1294
-            },
-            {
-              "name": "Mvp (Bottzy)",
-              "delta": -18,
-              "rating": 977
             }
           ]
         }
