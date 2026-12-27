@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798389593080,
+  "generatedAt": 1798402784368,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -24009,7 +24009,7 @@
               "rating": 1075
             },
             {
-              "name": "MJDragon(Eisheth)",
+              "name": "mjdragon01",
               "delta": -17,
               "rating": 1026
             },
@@ -24106,7 +24106,7 @@
               "rating": 1070
             },
             {
-              "name": "MJDragon(Eisheth)",
+              "name": "mjdragon01",
               "delta": 38,
               "rating": 1043
             }
@@ -24161,7 +24161,7 @@
               "rating": 1056
             },
             {
-              "name": "MJDragon(Eisheth)",
+              "name": "mjdragon01",
               "delta": -15,
               "rating": 1005
             },
@@ -24356,7 +24356,7 @@
               "rating": 1031
             },
             {
-              "name": "MJDragon(Eisheth)",
+              "name": "mjdragon01",
               "delta": 40,
               "rating": 1020
             },
@@ -24416,7 +24416,7 @@
           ],
           "teamB": [
             {
-              "name": "MJDragon(Eisheth)",
+              "name": "mjdragon01",
               "delta": -20,
               "rating": 980
             },
@@ -27385,7 +27385,7 @@
     "MidwestCultivators",
     "MistC",
     "Mizzro",
-    "MJDragon(Eisheth)",
+    "mjdragon01",
     "model",
     "mollyjanesapphi",
     "MoonerTheAlcoholic",
@@ -37940,6 +37940,16 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst"
+    },
+    {
+      "slug": "mjdragon01",
+      "name": "mjdragon01",
+      "discordId": "382976421137481758",
+      "avatar": "https://cdn.discordapp.com/avatars/382976421137481758/6fd72731162c1432241772427f9015de.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Ruby"
     },
     {
       "slug": "zech",
