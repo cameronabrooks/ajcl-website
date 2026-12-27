@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798346122853,
+  "generatedAt": 1798348418865,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23488,11 +23488,11 @@
         {
           "name": "Inspire",
           "rank": "Amethyst",
-          "rating": 1459,
+          "rating": 1439,
           "wins": 27,
-          "losses": 14,
-          "winPct": 65.9,
-          "streak": 6
+          "losses": 15,
+          "winPct": 64.3,
+          "streak": -1
         },
         {
           "name": "DougSZN",
@@ -23515,11 +23515,11 @@
         {
           "name": "ZaaZaa",
           "rank": "Amethyst",
-          "rating": 1207,
+          "rating": 1190,
           "wins": 18,
-          "losses": 15,
-          "winPct": 54.5,
-          "streak": -3
+          "losses": 16,
+          "winPct": 52.9,
+          "streak": -4
         },
         {
           "name": "Kuz",
@@ -23585,15 +23585,6 @@
           "streak": -1
         },
         {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1109,
-          "wins": 12,
-          "losses": 9,
-          "winPct": 57.1,
-          "streak": 1
-        },
-        {
           "name": "NovaSZN",
           "rank": "Kyanite",
           "rating": 1109,
@@ -23648,6 +23639,15 @@
           "streak": 1
         },
         {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1093,
+          "wins": 12,
+          "losses": 10,
+          "winPct": 54.5,
+          "streak": -1
+        },
+        {
           "name": "Mvp (Bottzy)",
           "rank": "Ruby",
           "rating": 1086,
@@ -23681,6 +23681,15 @@
           "wins": 4,
           "losses": 3,
           "winPct": 57.1,
+          "streak": 2
+        },
+        {
+          "name": "Tokio",
+          "rank": null,
+          "rating": 1075,
+          "wins": 2,
+          "losses": 0,
+          "winPct": 100,
           "streak": 2
         },
         {
@@ -23756,6 +23765,15 @@
           "streak": 1
         },
         {
+          "name": "Speiddyy",
+          "rank": "Amethyst",
+          "rating": 1053,
+          "wins": 2,
+          "losses": 1,
+          "winPct": 66.7,
+          "streak": 1
+        },
+        {
           "name": "Jantehhhhh",
           "rank": "Amber",
           "rating": 1050,
@@ -23789,6 +23807,15 @@
           "wins": 6,
           "losses": 6,
           "winPct": 50,
+          "streak": 1
+        },
+        {
+          "name": "th3realzeus",
+          "rank": null,
+          "rating": 1040,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
           "streak": 1
         },
         {
@@ -23864,15 +23891,6 @@
           "streak": 1
         },
         {
-          "name": "Tokio",
-          "rank": null,
-          "rating": 1031,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
-        },
-        {
           "name": "Matt",
           "rank": null,
           "rating": 1031,
@@ -23907,27 +23925,74 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
-        },
-        {
-          "name": "MJDragon(Eisheth)",
-          "rank": null,
-          "rating": 1020,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
-          "name": "illusion",
-          "rank": "Amber",
-          "rating": 1019,
-          "wins": 1,
-          "losses": 1,
-          "winPct": 50,
-          "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 103,
+          "winner": "B",
+          "at": 1798348407995,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "ZaaZaa",
+              "delta": -17,
+              "rating": 1190
+            },
+            {
+              "name": "Inspire",
+              "delta": -20,
+              "rating": 1439
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -17,
+              "rating": 952
+            },
+            {
+              "name": "Xerxes",
+              "delta": -16,
+              "rating": 1093
+            }
+          ],
+          "teamB": [
+            {
+              "name": "foozie",
+              "delta": 34,
+              "rating": 1017
+            },
+            {
+              "name": "Speiddyy",
+              "delta": 36,
+              "rating": 1053
+            },
+            {
+              "name": "th3realzeus",
+              "delta": 40,
+              "rating": 1040
+            },
+            {
+              "name": "Tokio",
+              "delta": 43,
+              "rating": 1075
+            }
+          ]
+        },
         {
           "number": 101,
           "winner": "B",
@@ -27110,71 +27175,6 @@
               "name": "MaRsH313",
               "delta": 31,
               "rating": 1011
-            }
-          ]
-        },
-        {
-          "number": 17,
-          "winner": "A",
-          "at": 1795590316057,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "StrokelySellsSR",
-              "delta": 45,
-              "rating": 1110
-            },
-            {
-              "name": "Fen",
-              "delta": 31,
-              "rating": 1044
-            },
-            {
-              "name": "Jantehhhhh",
-              "delta": 30,
-              "rating": 1064
-            },
-            {
-              "name": "Ny",
-              "delta": 36,
-              "rating": 1020
-            }
-          ],
-          "teamB": [
-            {
-              "name": "Lil'Ceezars",
-              "delta": -20,
-              "rating": 999
-            },
-            {
-              "name": "ZaaZaa",
-              "delta": -19,
-              "rating": 1019
-            },
-            {
-              "name": "2Nasty 🏅",
-              "delta": -18,
-              "rating": 928
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -16,
-              "rating": 980
             }
           ]
         }
