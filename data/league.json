@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798334446636,
+  "generatedAt": 1798336192228,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -688,6 +688,13 @@
       "team": "car",
       "player": "Crouse",
       "playerHash": "8e3cfea2d2f5ec7336e3"
+    },
+    {
+      "id": "my56sopv738y",
+      "type": "offer",
+      "team": "car",
+      "player": "Inspire",
+      "playerHash": "487171bde66caaf9a017"
     }
   ],
   "esubs": [
@@ -27494,6 +27501,7 @@
     "Thuggy Cheeks",
     "Thumpa",
     "Tmanyyy",
+    "Tokio",
     "TRASHPANDA",
     "Trav",
     "TruNova",
