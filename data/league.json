@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798402784368,
+  "generatedAt": 1798402792835,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -23709,8 +23709,8 @@
           "streak": 2
         },
         {
-          "name": "Tokio",
-          "rank": null,
+          "name": "gravy_ls400",
+          "rank": "Amethyst",
           "rating": 1075,
           "wins": 3,
           "losses": 2,
@@ -24004,7 +24004,7 @@
           ],
           "teamA": [
             {
-              "name": "Tokio",
+              "name": "gravy_ls400",
               "delta": -20,
               "rating": 1075
             },
@@ -24096,7 +24096,7 @@
               "rating": 1934
             },
             {
-              "name": "Tokio",
+              "name": "gravy_ls400",
               "delta": 40,
               "rating": 1095
             },
@@ -24156,7 +24156,7 @@
           ],
           "teamB": [
             {
-              "name": "Tokio",
+              "name": "gravy_ls400",
               "delta": -19,
               "rating": 1056
             },
@@ -24301,7 +24301,7 @@
               "rating": 1040
             },
             {
-              "name": "Tokio",
+              "name": "gravy_ls400",
               "delta": 43,
               "rating": 1075
             }
@@ -24351,7 +24351,7 @@
           ],
           "teamB": [
             {
-              "name": "Tokio",
+              "name": "gravy_ls400",
               "delta": 31,
               "rating": 1031
             },
@@ -27295,6 +27295,7 @@
     "GmanBTW",
     "Godly",
     "GoreMandir",
+    "gravy_ls400",
     "Griff",
     "Grimothe",
     "Guncites",
@@ -27500,7 +27501,6 @@
     "Thuggy Cheeks",
     "Thumpa",
     "Tmanyyy",
-    "Tokio",
     "TRASHPANDA",
     "Trav",
     "TruNova",
@@ -41521,6 +41521,16 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "gravy-ls400",
+      "name": "gravy_ls400",
+      "discordId": "299075695198470145",
+      "avatar": "https://cdn.discordapp.com/avatars/299075695198470145/a_be7129bade9c162ebfc952e34172a829.gif?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst"
     },
     {
       "slug": "actionix",
