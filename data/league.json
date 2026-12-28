@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798496309131,
+  "generatedAt": 1798496776896,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17107,7 +17107,7 @@
         "status": "proposed",
         "deadline": 1798693199000,
         "proposal": {
-          "at": 1798419600000,
+          "at": 1798506000000,
           "by": "away"
         },
         "sidesSet": false
