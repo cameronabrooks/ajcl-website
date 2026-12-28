@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798499387772,
+  "generatedAt": 1798501493385,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18899,20 +18899,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 3998,
+          "rating": 3982,
           "wins": 65,
-          "losses": 19,
-          "winPct": 77.4,
-          "streak": 1
+          "losses": 20,
+          "winPct": 76.5,
+          "streak": -1
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1880,
-          "wins": 38,
+          "rating": 1918,
+          "wins": 39,
           "losses": 38,
-          "winPct": 50,
-          "streak": 1
+          "winPct": 50.6,
+          "streak": 2
         },
         {
           "name": "Kain",
@@ -18935,11 +18935,11 @@
         {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
-          "rating": 1394,
-          "wins": 18,
+          "rating": 1435,
+          "wins": 19,
           "losses": 13,
-          "winPct": 58.1,
-          "streak": 2
+          "winPct": 59.4,
+          "streak": 3
         },
         {
           "name": "Bandit",
@@ -18980,11 +18980,11 @@
         {
           "name": "⛧ Ƒëﾑr ツ",
           "rank": "Ruby",
-          "rating": 1303,
+          "rating": 1283,
           "wins": 27,
-          "losses": 35,
-          "winPct": 43.5,
-          "streak": -1
+          "losses": 36,
+          "winPct": 42.9,
+          "streak": -2
         },
         {
           "name": "Cam",
@@ -19007,11 +19007,11 @@
         {
           "name": "Maddix",
           "rank": "Ruby",
-          "rating": 1248,
+          "rating": 1233,
           "wins": 16,
-          "losses": 21,
-          "winPct": 43.2,
-          "streak": 4
+          "losses": 22,
+          "winPct": 42.1,
+          "streak": -1
         },
         {
           "name": "Brimington",
@@ -19025,11 +19025,11 @@
         {
           "name": "BooshDaGoat",
           "rank": "Ruby",
-          "rating": 1191,
-          "wins": 10,
+          "rating": 1216,
+          "wins": 11,
           "losses": 11,
-          "winPct": 47.6,
-          "streak": -4
+          "winPct": 50,
+          "streak": 1
         },
         {
           "name": "Inspire",
@@ -19039,6 +19039,15 @@
           "losses": 6,
           "winPct": 60,
           "streak": 2
+        },
+        {
+          "name": "253",
+          "rank": "Amber",
+          "rating": 1171,
+          "wins": 7,
+          "losses": 5,
+          "winPct": 58.3,
+          "streak": 1
         },
         {
           "name": "Senz",
@@ -19057,15 +19066,6 @@
           "losses": 3,
           "winPct": 66.7,
           "streak": 2
-        },
-        {
-          "name": "253",
-          "rank": "Amber",
-          "rating": 1141,
-          "wins": 6,
-          "losses": 5,
-          "winPct": 54.5,
-          "streak": -1
         },
         {
           "name": "butchiehof",
@@ -19348,6 +19348,71 @@
         }
       ],
       "results": [
+        {
+          "number": 139,
+          "winner": "A",
+          "at": 1798501482121,
+          "byStaff": false,
+          "format": "HP / S&D / HP",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Coal",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "AlwaysOnMyDick",
+              "delta": 41,
+              "rating": 1435
+            },
+            {
+              "name": "MaRsH313",
+              "delta": 38,
+              "rating": 1918
+            },
+            {
+              "name": "BooshDaGoat",
+              "delta": 25,
+              "rating": 1216
+            },
+            {
+              "name": "253",
+              "delta": 30,
+              "rating": 1171
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": -16,
+              "rating": 3982
+            },
+            {
+              "name": "Maddix",
+              "delta": -15,
+              "rating": 1233
+            },
+            {
+              "name": "Pizz",
+              "delta": -17,
+              "rating": 783
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -20,
+              "rating": 1283
+            }
+          ]
+        },
         {
           "number": 138,
           "winner": "B",
@@ -22530,71 +22595,6 @@
               "name": "Death Curry",
               "delta": -17,
               "rating": 983
-            }
-          ]
-        },
-        {
-          "number": 82,
-          "winner": "B",
-          "at": 1797560710654,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Cam",
-              "delta": -17,
-              "rating": 1212
-            },
-            {
-              "name": "AlwaysOnMyDick",
-              "delta": -17,
-              "rating": 1235
-            },
-            {
-              "name": "BooshDaGoat",
-              "delta": -15,
-              "rating": 1083
-            },
-            {
-              "name": "Pizz",
-              "delta": -17,
-              "rating": 776
-            }
-          ],
-          "teamB": [
-            {
-              "name": "SlayFS",
-              "delta": 45,
-              "rating": 2437
-            },
-            {
-              "name": "MaRsH313",
-              "delta": 45,
-              "rating": 1370
-            },
-            {
-              "name": "Sir Divi",
-              "delta": 31,
-              "rating": 1017
-            },
-            {
-              "name": "Brisk",
-              "delta": 43,
-              "rating": 1037
             }
           ]
         }
