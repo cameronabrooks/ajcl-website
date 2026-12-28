@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798427167900,
+  "generatedAt": 1798432515018,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18899,20 +18899,20 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 3879,
-          "wins": 61,
+          "rating": 3926,
+          "wins": 62,
           "losses": 17,
-          "winPct": 78.2,
-          "streak": 3
+          "winPct": 78.5,
+          "streak": 4
         },
         {
           "name": "MaRsH313",
           "rank": "Ruby",
-          "rating": 1869,
+          "rating": 1852,
           "wins": 37,
-          "losses": 37,
-          "winPct": 50,
-          "streak": -1
+          "losses": 38,
+          "winPct": 49.3,
+          "streak": -2
         },
         {
           "name": "Kain",
@@ -18933,6 +18933,24 @@
           "streak": 2
         },
         {
+          "name": "Trav",
+          "rank": "Amber",
+          "rating": 1371,
+          "wins": 8,
+          "losses": 2,
+          "winPct": 80,
+          "streak": 1
+        },
+        {
+          "name": "Bandit",
+          "rank": "Ruby",
+          "rating": 1361,
+          "wins": 12,
+          "losses": 9,
+          "winPct": 57.1,
+          "streak": 1
+        },
+        {
           "name": "Tac Reaper",
           "rank": "Ruby",
           "rating": 1341,
@@ -18951,15 +18969,6 @@
           "streak": -2
         },
         {
-          "name": "Trav",
-          "rank": "Amber",
-          "rating": 1333,
-          "wins": 7,
-          "losses": 2,
-          "winPct": 77.8,
-          "streak": -2
-        },
-        {
           "name": "GA Commish",
           "rank": "Amber",
           "rating": 1330,
@@ -18967,15 +18976,6 @@
           "losses": 11,
           "winPct": 59.3,
           "streak": 4
-        },
-        {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 1325,
-          "wins": 11,
-          "losses": 9,
-          "winPct": 55,
-          "streak": -1
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -19061,11 +19061,11 @@
         {
           "name": "butchiehof",
           "rank": "Amber",
-          "rating": 1127,
+          "rating": 1107,
           "wins": 5,
-          "losses": 3,
-          "winPct": 62.5,
-          "streak": 1
+          "losses": 4,
+          "winPct": 55.6,
+          "streak": -1
         },
         {
           "name": "Sac",
@@ -19176,6 +19176,15 @@
           "streak": 2
         },
         {
+          "name": "Kentucky",
+          "rank": "Ruby",
+          "rating": 1027,
+          "wins": 7,
+          "losses": 9,
+          "winPct": 43.8,
+          "streak": 1
+        },
+        {
           "name": "Sir Divi",
           "rank": "Ruby",
           "rating": 1017,
@@ -19212,15 +19221,6 @@
           "streak": -2
         },
         {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 1000,
-          "wins": 6,
-          "losses": 12,
-          "winPct": 33.3,
-          "streak": -9
-        },
-        {
           "name": "nightmare2turnt",
           "rank": "Amber",
           "rating": 1000,
@@ -19248,15 +19248,6 @@
           "streak": -7
         },
         {
-          "name": "Kentucky",
-          "rank": "Ruby",
-          "rating": 993,
-          "wins": 6,
-          "losses": 9,
-          "winPct": 40,
-          "streak": -1
-        },
-        {
           "name": "Leisure",
           "rank": "Ruby",
           "rating": 985,
@@ -19282,6 +19273,15 @@
           "losses": 1,
           "winPct": 0,
           "streak": -1
+        },
+        {
+          "name": "cbass",
+          "rank": "Amber",
+          "rating": 982,
+          "wins": 6,
+          "losses": 13,
+          "winPct": 31.6,
+          "streak": -10
         },
         {
           "name": "OGLee",
@@ -19340,14 +19340,79 @@
         {
           "name": "Mvp (Bottzy)",
           "rank": "Ruby",
-          "rating": 898,
+          "rating": 881,
           "wins": 2,
-          "losses": 10,
-          "winPct": 16.7,
-          "streak": -6
+          "losses": 11,
+          "winPct": 15.4,
+          "streak": -7
         }
       ],
       "results": [
+        {
+          "number": 133,
+          "winner": "A",
+          "at": 1798432504105,
+          "byStaff": false,
+          "format": "Mixed (HP / S&D / Hijack)",
+          "maps": [
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hijack"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "SlayFS",
+              "delta": 47,
+              "rating": 3926
+            },
+            {
+              "name": "Trav",
+              "delta": 38,
+              "rating": 1371
+            },
+            {
+              "name": "Bandit",
+              "delta": 36,
+              "rating": 1361
+            },
+            {
+              "name": "Kentucky",
+              "delta": 34,
+              "rating": 1027
+            }
+          ],
+          "teamB": [
+            {
+              "name": "butchiehof",
+              "delta": -20,
+              "rating": 1107
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -17,
+              "rating": 1852
+            },
+            {
+              "name": "cbass",
+              "delta": -18,
+              "rating": 982
+            },
+            {
+              "name": "Mvp (Bottzy)",
+              "delta": -17,
+              "rating": 881
+            }
+          ]
+        },
         {
           "number": 132,
           "winner": "A",
@@ -22472,16 +22537,6 @@
           "number": 69,
           "winner": "A",
           "at": 1797469044473,
-          "byStaff": true,
-          "format": null,
-          "maps": null,
-          "teamA": [],
-          "teamB": []
-        },
-        {
-          "number": 67,
-          "winner": "B",
-          "at": 1797466204728,
           "byStaff": true,
           "format": null,
           "maps": null,
