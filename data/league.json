@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798415782714,
+  "generatedAt": 1798417225423,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -716,17 +716,6 @@
       "datetime": "monday 8pm ET",
       "accepted": "Reaper",
       "acceptedHash": "eaf9768a4ff840a488dd"
-    },
-    {
-      "id": "1584364337156460557",
-      "at": 1797812294044,
-      "team": "car",
-      "teamName": "Carolina Carnage",
-      "rank": "Amethyst",
-      "league": "Premier",
-      "datetime": "tonight 9pm est",
-      "accepted": "The Tren Titan",
-      "acceptedHash": "2157bbb040dac182dbb8"
     }
   ],
   "matches": [
