@@ -2037,7 +2037,7 @@ function eightsStaffTools(league) {
       <div class="st-group"><h4>Match</h4>
         <label class="st-queue st-group-queue">Which queue <select data-st-queue>${EIGHTS_QUEUES.map(([id, label]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
         <div class="st-matches" data-st-matches data-queues="${esc(JSON.stringify((league.queues || []).map(q => ({ id: q.id || null, name: q.name, match: q.match, matches: q.matches }))))}"></div>
-        ${form(btn('decide_method', 'Decide captain method') + btn('decide_format', 'Decide format') + btn('end_captain_vote', 'End captain vote') + btn('random_captains', 'Random captains'), 'Votes')}
+        ${form(btn('decide_format', 'Decide format'), 'Votes')}
         ${form('<input type="hidden" name="winner" value="A">' + btn('winner', '🔵 Team 1 won', 'Set Team 1 as the winner in {queue}? This updates ratings and ends the match.'), 'Set winner')}
         ${form('<input type="hidden" name="winner" value="B">' + btn('winner', '🔴 Team 2 won', 'Set Team 2 as the winner in {queue}? This updates ratings and ends the match.'))}
         ${form(btn('cancel_match', 'Cancel match', 'Cancel the match in {queue}? No result is recorded.', 'btn-danger'))}
