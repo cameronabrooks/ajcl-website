@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798553619625,
+  "generatedAt": 1798554700462,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18511,21 +18511,23 @@
       "division": "Academy",
       "home": "lex",
       "away": "pit",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1798684200000,
       "result": null,
       "deadline": 1798693199000,
       "key": "Academy::1141495563888627722-1185796369496162314",
       "sideA": "home",
       "sched": {
-        "status": "proposed",
+        "status": "confirmed",
         "deadline": 1798693199000,
-        "proposal": {
-          "at": 1798684200000,
-          "by": "home"
-        },
+        "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "lex",
+        "away": "pit"
+      },
+      "pbKey": "Academy::1141495563888627722-1185796369496162314"
     },
     {
       "week": 4,
