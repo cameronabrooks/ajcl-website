@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513118276,
+  "generatedAt": 1798513211018,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17194,33 +17194,45 @@
       "picksBans": {
         "teamA": "hal",
         "teamB": "syr",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
-            "action": "ban",
+            "action": "pick",
             "team": "hal",
-            "slot": null,
-            "map": "Lithium"
+            "slot": 1,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "syr",
+            "slot": 2,
+            "map": "Silkworm"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Munition"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "syr",
+            "slot": 4,
+            "map": "Sentry"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "hal",
+            "slot": 5,
+            "map": "Reactor U92"
           }
-        ],
-        "next": {
-          "team": "syr",
-          "action": "ban",
-          "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
-          "steps": 10,
-          "available": [
-            "Lotus",
-            "Munition",
-            "Reactor U92",
-            "Rooftops",
-            "Sentry"
-          ]
-        }
-      },
-      "pbKey": "Premier::1185792938761007216-1362952070021251102"
+        ]
+      }
     },
     {
       "week": 4,
