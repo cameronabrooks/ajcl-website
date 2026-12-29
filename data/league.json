@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513640684,
+  "generatedAt": 1798513656088,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17101,21 +17101,33 @@
             "team": "car",
             "slot": null,
             "map": "Lotus"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "sln",
+            "slot": null,
+            "map": "Munition"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "car",
+            "slot": 1,
+            "map": "Sentry"
           }
         ],
         "next": {
           "team": "sln",
-          "action": "ban",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
+          "step": 4,
           "steps": 10,
           "available": [
             "Lithium",
-            "Munition",
             "Reactor U92",
-            "Rooftops",
-            "Sentry"
+            "Rooftops"
           ]
         }
       },
