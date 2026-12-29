@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798554700462,
+  "generatedAt": 1798559163741,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18521,11 +18521,29 @@
         "status": "confirmed",
         "deadline": 1798693199000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
-      "pbSides": {
-        "home": "lex",
-        "away": "pit"
+      "picksBans": {
+        "teamA": "lex",
+        "teamB": "pit",
+        "inProgress": true,
+        "actions": [],
+        "next": {
+          "team": "lex",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team A bans one Hardpoint map",
+          "step": 1,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Lithium",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Academy::1141495563888627722-1185796369496162314"
     },
