@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798511354817,
+  "generatedAt": 1798511410910,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17088,86 +17088,45 @@
       "picksBans": {
         "teamA": "car",
         "teamB": "sln",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "car",
-            "slot": null,
-            "map": "Lotus"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "ban",
-            "team": "sln",
-            "slot": null,
-            "map": "Munition"
-          },
           {
             "mode": "hardpoint",
             "action": "pick",
             "team": "car",
             "slot": 1,
-            "map": "Sentry"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "sln",
-            "slot": 4,
-            "map": "Rooftops"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "ban",
-            "team": "sln",
-            "slot": null,
-            "map": "Silkworm"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "ban",
-            "team": "car",
-            "slot": null,
-            "map": "Lotus"
+            "map": "Lithium"
           },
           {
             "mode": "search_and_destroy",
             "action": "pick",
             "team": "sln",
             "slot": 2,
-            "map": "Coal"
+            "map": "Silkworm"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lithium"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "sln",
+            "slot": 4,
+            "map": "Munition"
           },
           {
             "mode": "search_and_destroy",
             "action": "pick",
             "team": "car",
             "slot": 5,
-            "map": "Reactor U92"
-          },
-          {
-            "mode": "hijack",
-            "action": "ban",
-            "team": "car",
-            "slot": null,
-            "map": "Lotus"
+            "map": "Rooftops"
           }
-        ],
-        "next": {
-          "team": "sln",
-          "action": "ban",
-          "mode": "hijack",
-          "desc": "Team B bans one Hijack map",
-          "step": 10,
-          "steps": 10,
-          "available": [
-            "Lithium",
-            "Munition"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093926061166653-1185792927235047524"
+        ]
+      }
     },
     {
       "week": 4,
