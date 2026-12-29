@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798520956582,
+  "generatedAt": 1798520996476,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17243,14 +17243,20 @@
       "division": "Premier",
       "home": "hal",
       "away": "syr",
-      "status": "scheduled",
-      "time": 1798515000000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "hal",
+        "homeMaps": 3,
+        "awayMaps": 0,
+        "forfeit": false,
+        "reportedAt": 1798520983853
+      },
       "deadline": 1798693199000,
       "key": "Premier::1185792938761007216-1362952070021251102",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
@@ -17259,6 +17265,11 @@
         "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
+      },
+      "mapResults": {
+        "1": "home",
+        "2": "home",
+        "3": "home"
       },
       "picksBans": {
         "teamA": "hal",
