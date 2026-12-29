@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798511410910,
+  "generatedAt": 1798513118276,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17084,6 +17084,11 @@
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
+      },
+      "caster": {
+        "name": "2Nasty 🏅",
+        "stream": null,
+        "hash": "6a7273a203f444e72a8c"
       },
       "picksBans": {
         "teamA": "car",
