@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798514697585,
+  "generatedAt": 1798515288997,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -167,26 +167,22 @@
         "players": [
           "KJ",
           "Lowtweaker",
-          "Lux",
-          "Spyder"
+          "Lux"
         ],
         "nonPlaying": [],
         "kd": {
           "Lux": "1.17",
-          "KJ": "0.85",
-          "Spyder": "1.10"
+          "KJ": "0.85"
         },
         "ranks": {
           "Lux": "Kyanite",
           "KJ": "Amethyst",
-          "Lowtweaker": "Amethyst",
-          "Spyder": "Amethyst"
+          "Lowtweaker": "Amethyst"
         },
         "links": {
           "Lux": "lux",
           "KJ": "kj",
           "Lowtweaker": "lowtweaker",
-          "Spyder": "spyder",
           "K1lla": "k1lla"
         }
       },
@@ -27698,7 +27694,6 @@
     "Spartan Attack",
     "spoochfps",
     "Spyde",
-    "Spyder",
     "Stives",
     "Stobs",
     "STOMPN",
@@ -28099,13 +28094,6 @@
     "4efdfbc50c05e8add829": {
       "team": "sln",
       "name": "Lowtweaker",
-      "roles": [
-        "player"
-      ]
-    },
-    "c1d4bdcefc4ffa3e9d78": {
-      "team": "sln",
-      "name": "Spyder",
       "roles": [
         "player"
       ]
@@ -30749,146 +30737,6 @@
         "player"
       ],
       "rank": "Amethyst",
-      "dropGm": true,
-      "dropStaff": true
-    },
-    {
-      "slug": "spyder",
-      "name": "Spyder",
-      "discordId": "514556103422509056",
-      "avatar": "https://cdn.discordapp.com/avatars/514556103422509056/2ca9b09c4ea717856ebc7e293a3844b3.png?size=128",
-      "team": "sln",
-      "roles": [
-        "player"
-      ],
-      "rank": "Amethyst",
-      "gamertag": "Spyder",
-      "gamertagSource": "name",
-      "kd": "1.10",
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "1.10",
-            "kpm": "24.0",
-            "maps": 4,
-            "modes": {
-              "HP": {
-                "kd": "1.16",
-                "kpm": "26.0",
-                "maps": 2,
-                "wins": 2,
-                "winPct": "100%",
-                "dmg": 2997,
-                "obj": [
-                  {
-                    "label": "Hill time / map",
-                    "value": "68s"
-                  }
-                ]
-              },
-              "SnD": {
-                "kd": "1.14",
-                "kpm": "8.0",
-                "maps": 1,
-                "wins": 0,
-                "winPct": "0%",
-                "dmg": 1126,
-                "obj": [
-                  {
-                    "label": "First bloods / map",
-                    "value": "1.0"
-                  },
-                  {
-                    "label": "Plants",
-                    "value": 0
-                  },
-                  {
-                    "label": "Defuses",
-                    "value": 0
-                  }
-                ]
-              },
-              "Hijack": {
-                "kd": "1.03",
-                "kpm": "36.0",
-                "maps": 1,
-                "wins": 1,
-                "winPct": "100%",
-                "dmg": 3974,
-                "obj": [
-                  {
-                    "label": "Data / map",
-                    "value": 60
-                  }
-                ]
-              }
-            }
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "SLN",
-              "kd": "1.10",
-              "kpm": "24.0",
-              "maps": 4,
-              "modes": {
-                "HP": {
-                  "kd": "1.16",
-                  "kpm": "26.0",
-                  "maps": 2,
-                  "wins": 2,
-                  "winPct": "100%",
-                  "dmg": 2997,
-                  "obj": [
-                    {
-                      "label": "Hill time / map",
-                      "value": "68s"
-                    }
-                  ]
-                },
-                "SnD": {
-                  "kd": "1.14",
-                  "kpm": "8.0",
-                  "maps": 1,
-                  "wins": 0,
-                  "winPct": "0%",
-                  "dmg": 1126,
-                  "obj": [
-                    {
-                      "label": "First bloods / map",
-                      "value": "1.0"
-                    },
-                    {
-                      "label": "Plants",
-                      "value": 0
-                    },
-                    {
-                      "label": "Defuses",
-                      "value": 0
-                    }
-                  ]
-                },
-                "Hijack": {
-                  "kd": "1.03",
-                  "kpm": "36.0",
-                  "maps": 1,
-                  "wins": 1,
-                  "winPct": "100%",
-                  "dmg": 3974,
-                  "obj": [
-                    {
-                      "label": "Data / map",
-                      "value": 60
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
       "dropGm": true,
       "dropStaff": true
     },
@@ -43732,6 +43580,38 @@
               "kd": "0.97",
               "kpm": "18.4",
               "maps": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spyder",
+      "name": "Spyder",
+      "team": null,
+      "former": true,
+      "lastTeam": "SLN",
+      "roles": [],
+      "gamertag": "Spyder",
+      "aliases": [
+        "Spyder"
+      ],
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.10",
+            "kpm": "24.0",
+            "maps": 4
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "SLN",
+              "kd": "1.10",
+              "kpm": "24.0",
+              "maps": 4
             }
           ]
         }
