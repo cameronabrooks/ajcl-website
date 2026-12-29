@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513731154,
+  "generatedAt": 1798513937326,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -693,7 +693,19 @@
       "playerHash": "d917fafee7d5e1d39edf"
     }
   ],
-  "esubs": [],
+  "esubs": [
+    {
+      "id": "1587307181487825078",
+      "at": 1798513922808,
+      "team": "sln",
+      "teamName": "St Louis Night Stalkers",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "monday 10pm et",
+      "accepted": "ilikefeet",
+      "acceptedHash": "7a032ce1c7e486aff293"
+    }
+  ],
   "matches": [
     {
       "week": 1,
