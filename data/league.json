@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798520914663,
+  "generatedAt": 1798520956582,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17087,14 +17087,20 @@
       "division": "Premier",
       "home": "car",
       "away": "sln",
-      "status": "scheduled",
-      "time": 1798513200000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "car",
+        "homeMaps": 3,
+        "awayMaps": 2,
+        "forfeit": false,
+        "reportedAt": 1798520943840
+      },
       "deadline": 1798693199000,
       "key": "Premier::1103093926061166653-1185792927235047524",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
@@ -17105,7 +17111,11 @@
         "hash": "6a7273a203f444e72a8c"
       },
       "mapResults": {
-        "1": "away"
+        "1": "away",
+        "2": "home",
+        "3": "away",
+        "4": "home",
+        "5": "home"
       },
       "picksBans": {
         "teamA": "car",
