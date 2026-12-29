@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798580407135,
+  "generatedAt": 1798581267049,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -692,6 +692,13 @@
       "team": "mrd",
       "player": "253",
       "playerHash": "3c3ec40be53825ee4597"
+    },
+    {
+      "id": "my98ubtqy3ro",
+      "type": "offer",
+      "team": "ros",
+      "player": "Bruce",
+      "playerHash": "3731c247df3bd0a6625e"
     }
   ],
   "esubs": [
