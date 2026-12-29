@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513656088,
+  "generatedAt": 1798513696879,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17093,7 +17093,7 @@
       "picksBans": {
         "teamA": "car",
         "teamB": "sln",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -17115,23 +17115,65 @@
             "team": "car",
             "slot": 1,
             "map": "Sentry"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "pick",
+            "team": "sln",
+            "slot": 4,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "sln",
+            "slot": null,
+            "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lotus"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "sln",
+            "slot": 2,
+            "map": "Coal"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "car",
+            "slot": 5,
+            "map": "Reactor U92"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lotus"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "sln",
+            "slot": null,
+            "map": "Munition"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lithium"
           }
-        ],
-        "next": {
-          "team": "sln",
-          "action": "pick",
-          "mode": "hardpoint",
-          "desc": "Team B picks Map 4 — Game 4 Hardpoint",
-          "step": 4,
-          "steps": 10,
-          "available": [
-            "Lithium",
-            "Reactor U92",
-            "Rooftops"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093926061166653-1185792927235047524"
+        ]
+      }
     },
     {
       "week": 4,
