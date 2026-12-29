@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798578566771,
+  "generatedAt": 1798578585879,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -18618,21 +18618,23 @@
       "division": "Academy",
       "home": "kck",
       "away": "ros",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1799114400000,
       "result": null,
       "deadline": 1798693199000,
       "key": "Academy::1103093877633712198-1103093920570810389",
       "sideA": "home",
       "sched": {
-        "status": "proposed",
+        "status": "confirmed",
         "deadline": 1798693199000,
-        "proposal": {
-          "at": 1799114400000,
-          "by": "home"
-        },
+        "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "kck",
+        "away": "ros"
+      },
+      "pbKey": "Academy::1103093877633712198-1103093920570810389"
     },
     {
       "week": 4,
