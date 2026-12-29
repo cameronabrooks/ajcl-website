@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798507687394,
+  "generatedAt": 1798508790471,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17124,18 +17124,24 @@
             "team": "sln",
             "slot": null,
             "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "car",
-          "action": "ban",
+          "team": "sln",
+          "action": "pick",
           "mode": "search_and_destroy",
-          "desc": "Team A bans one S&D map",
-          "step": 6,
+          "desc": "Team B picks Map 2 — Game 2 S&D",
+          "step": 7,
           "steps": 10,
           "available": [
             "Coal",
-            "Lotus",
             "Munition",
             "Reactor U92",
             "Rooftops"
@@ -23627,11 +23633,11 @@
         {
           "name": "Inspire",
           "rank": "Amethyst",
-          "rating": 1403,
+          "rating": 1387,
           "wins": 27,
-          "losses": 17,
-          "winPct": 61.4,
-          "streak": -3
+          "losses": 18,
+          "winPct": 60,
+          "streak": -4
         },
         {
           "name": "Fen",
@@ -23697,12 +23703,30 @@
           "streak": 3
         },
         {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1160,
+          "wins": 7,
+          "losses": 4,
+          "winPct": 63.6,
+          "streak": 3
+        },
+        {
           "name": "Dauntavious",
           "rank": "Amethyst",
           "rating": 1147,
           "wins": 5,
           "losses": 3,
           "winPct": 62.5,
+          "streak": 2
+        },
+        {
+          "name": "The Tren Titan",
+          "rank": "Amethyst",
+          "rating": 1139,
+          "wins": 7,
+          "losses": 2,
+          "winPct": 77.8,
           "streak": 2
         },
         {
@@ -23715,30 +23739,12 @@
           "streak": -1
         },
         {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1125,
-          "wins": 6,
-          "losses": 4,
-          "winPct": 60,
-          "streak": 2
-        },
-        {
           "name": "NovaSZN",
           "rank": "Kyanite",
           "rating": 1109,
           "wins": 4,
           "losses": 1,
           "winPct": 80,
-          "streak": 1
-        },
-        {
-          "name": "The Tren Titan",
-          "rank": "Amethyst",
-          "rating": 1105,
-          "wins": 6,
-          "losses": 2,
-          "winPct": 75,
           "streak": 1
         },
         {
@@ -23985,6 +23991,15 @@
           "streak": 3
         },
         {
+          "name": "Sir Divi",
+          "rank": "Ruby",
+          "rating": 1041,
+          "wins": 3,
+          "losses": 2,
+          "winPct": 60,
+          "streak": 1
+        },
+        {
           "name": "Cam",
           "rank": "Amber",
           "rating": 1039,
@@ -24055,18 +24070,74 @@
           "losses": 0,
           "winPct": 100,
           "streak": 1
-        },
-        {
-          "name": "Matt",
-          "rank": null,
-          "rating": 1031,
-          "wins": 1,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 1
         }
       ],
       "results": [
+        {
+          "number": 115,
+          "winner": "A",
+          "at": 1798508779706,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Jantehhhhh",
+              "delta": 35,
+              "rating": 1160
+            },
+            {
+              "name": "Sir Divi",
+              "delta": 25,
+              "rating": 1041
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": 30,
+              "rating": 1028
+            },
+            {
+              "name": "The Tren Titan",
+              "delta": 35,
+              "rating": 1139
+            }
+          ],
+          "teamB": [
+            {
+              "name": "MaRsH313",
+              "delta": -15,
+              "rating": 974
+            },
+            {
+              "name": "Inspire",
+              "delta": -16,
+              "rating": 1387
+            },
+            {
+              "name": "MoonerTheAlcoholic",
+              "delta": -20,
+              "rating": 965
+            },
+            {
+              "name": "⛧ Ƒëﾑr ツ",
+              "delta": -16,
+              "rating": 914
+            }
+          ]
+        },
         {
           "number": 114,
           "winner": "B",
@@ -27249,71 +27320,6 @@
               "name": "Trav",
               "delta": -20,
               "rating": 926
-            }
-          ]
-        },
-        {
-          "number": 27,
-          "winner": "A",
-          "at": 1796533044176,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Lithium",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Sentry",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "Brimington",
-              "delta": 32,
-              "rating": 1007
-            },
-            {
-              "name": "Inspire",
-              "delta": 35,
-              "rating": 1051
-            },
-            {
-              "name": "Dr Juice",
-              "delta": 36,
-              "rating": 1036
-            },
-            {
-              "name": "BrooksySZN",
-              "delta": 37,
-              "rating": 1018
-            }
-          ],
-          "teamB": [
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -19,
-              "rating": 982
-            },
-            {
-              "name": "nightmare2turnt",
-              "delta": -19,
-              "rating": 981
-            },
-            {
-              "name": "Xerxes",
-              "delta": -16,
-              "rating": 980
-            },
-            {
-              "name": "Trav",
-              "delta": -15,
-              "rating": 946
             }
           ]
         }
