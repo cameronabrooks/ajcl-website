@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798506387644,
+  "generatedAt": 1798506693376,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -352,9 +352,7 @@
         "gms": [
           "⛧ Ƒëﾑr ツ"
         ],
-        "coaches": [
-          "ZaaZaa"
-        ],
+        "coaches": [],
         "players": [
           "⛧ Ƒëﾑr ツ",
           "ArmadildoPlu",
@@ -368,15 +366,13 @@
         },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
-          "ZaaZaa": "Amethyst",
           "ArmadildoPlu": "Amber",
           "Brimington": "Ruby"
         },
         "links": {
           "ArmadildoPlu": "armadildoplu",
           "Brimington": "brimington",
-          "⛧ Ƒëﾑr ツ": "e-r",
-          "ZaaZaa": "zaazaa"
+          "⛧ Ƒëﾑr ツ": "e-r"
         }
       },
       "roleId": "1103093877633712198"
@@ -27864,8 +27860,7 @@
       "roles": [
         "pickban",
         "player",
-        "gm",
-        "coach"
+        "gm"
       ]
     },
     "4623064ecf744333f6f7": {
@@ -28694,8 +28689,7 @@
       "team": "atl",
       "roles": [
         "player",
-        "gm",
-        "coach"
+        "gm"
       ],
       "rank": "Amethyst",
       "gamertag": "BBLZaaZaa",
