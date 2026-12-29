@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513211018,
+  "generatedAt": 1798513326837,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17083,54 +17083,12 @@
         "status": "confirmed",
         "deadline": 1798693199000,
         "proposal": null,
-        "sidesSet": true
+        "sidesSet": false
       },
       "caster": {
         "name": "2Nasty 🏅",
         "stream": null,
         "hash": "6a7273a203f444e72a8c"
-      },
-      "picksBans": {
-        "teamA": "car",
-        "teamB": "sln",
-        "inProgress": false,
-        "actions": [
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "car",
-            "slot": 1,
-            "map": "Lithium"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "pick",
-            "team": "sln",
-            "slot": 2,
-            "map": "Silkworm"
-          },
-          {
-            "mode": "hijack",
-            "action": "pick",
-            "team": null,
-            "slot": 3,
-            "map": "Lithium"
-          },
-          {
-            "mode": "hardpoint",
-            "action": "pick",
-            "team": "sln",
-            "slot": 4,
-            "map": "Munition"
-          },
-          {
-            "mode": "search_and_destroy",
-            "action": "pick",
-            "team": "car",
-            "slot": 5,
-            "map": "Rooftops"
-          }
-        ]
       }
     },
     {
