@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798504062422,
+  "generatedAt": 1798504626713,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -690,19 +690,7 @@
       "playerHash": "8e3cfea2d2f5ec7336e3"
     }
   ],
-  "esubs": [
-    {
-      "id": "1584731092513063014",
-      "at": 1797899735335,
-      "team": "nor",
-      "teamName": "New Orleans Reapers",
-      "rank": "Amber",
-      "league": "Academy",
-      "datetime": "8 est  tn",
-      "accepted": "OGLee",
-      "acceptedHash": "bcdb46e9015ddc171cdc"
-    }
-  ],
+  "esubs": [],
   "matches": [
     {
       "week": 1,
