@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798518530045,
+  "generatedAt": 1798520086027,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -92,7 +92,7 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Lil'Ceezars": "1.26",
+          "Lil'Ceezars": "1.23",
           "Inspire": "1.62",
           "Ny": "0.91"
         },
@@ -171,7 +171,7 @@
         ],
         "nonPlaying": [],
         "kd": {
-          "Lux": "1.17",
+          "Lux": "1.21",
           "KJ": "0.85"
         },
         "ranks": {
@@ -29282,14 +29282,14 @@
       "rank": "Kyanite",
       "gamertag": "ceez",
       "gamertagSource": "linked",
-      "kd": "1.26",
+      "kd": "1.23",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.26",
-            "kpm": "23.6",
-            "maps": 11,
+            "kd": "1.23",
+            "kpm": "22.9",
+            "maps": 16,
             "modes": {
               "HP": {
                 "kd": "1.63",
@@ -29348,9 +29348,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "CAR",
-              "kd": "1.26",
-              "kpm": "23.6",
-              "maps": 11,
+              "kd": "1.23",
+              "kpm": "22.9",
+              "maps": 16,
               "modes": {
                 "HP": {
                   "kd": "1.63",
@@ -30458,14 +30458,14 @@
       "rank": "Kyanite",
       "gamertag": "Luxury",
       "gamertagSource": "linked",
-      "kd": "1.17",
+      "kd": "1.21",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.17",
+            "kd": "1.21",
             "kpm": "22.8",
-            "maps": 15,
+            "maps": 20,
             "modes": {
               "HP": {
                 "kd": "1.11",
@@ -30524,9 +30524,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "SLN",
-              "kd": "1.17",
+              "kd": "1.21",
               "kpm": "22.8",
-              "maps": 15,
+              "maps": 20,
               "modes": {
                 "HP": {
                   "kd": "1.11",
@@ -37852,14 +37852,14 @@
       "rank": "Amethyst",
       "gamertag": "ilikefeet",
       "gamertagSource": "name",
-      "kd": "0.88",
+      "kd": "0.91",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.88",
-            "kpm": "17.5",
-            "maps": 12,
+            "kd": "0.91",
+            "kpm": "17.4",
+            "maps": 17,
             "modes": {
               "HP": {
                 "kd": "0.82",
@@ -37917,10 +37917,10 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "SFS",
-              "kd": "0.88",
-              "kpm": "17.5",
-              "maps": 12,
+              "team": "SLN / SFS",
+              "kd": "0.91",
+              "kpm": "17.4",
+              "maps": 17,
               "modes": {
                 "HP": {
                   "kd": "0.82",
@@ -42772,18 +42772,18 @@
         {
           "game": "MW4",
           "total": {
-            "kd": "1.08",
-            "kpm": "23.3",
-            "maps": 4
+            "kd": "0.98",
+            "kpm": "20.3",
+            "maps": 9
           },
           "seasons": [
             {
               "name": "SZN X Premier",
               "current": true,
               "team": "SLN",
-              "kd": "1.08",
-              "kpm": "23.3",
-              "maps": 4
+              "kd": "0.98",
+              "kpm": "20.3",
+              "maps": 9
             }
           ]
         },
@@ -43621,13 +43621,31 @@
       "name": "Stokely",
       "team": null,
       "former": true,
-      "lastTeam": "ATL",
+      "lastTeam": "CAR",
       "roles": [],
       "gamertag": "Stokely",
       "aliases": [
         "Stokely"
       ],
       "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "1.15",
+            "kpm": "21.2",
+            "maps": 5
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "CAR",
+              "kd": "1.15",
+              "kpm": "21.2",
+              "maps": 5
+            }
+          ]
+        },
         {
           "game": "BO7",
           "total": {
