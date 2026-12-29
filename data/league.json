@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513937326,
+  "generatedAt": 1798514571004,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -352,7 +352,9 @@
         "gms": [
           "⛧ Ƒëﾑr ツ"
         ],
-        "coaches": [],
+        "coaches": [
+          "ZaaZaa"
+        ],
         "players": [
           "⛧ Ƒëﾑr ツ",
           "ArmadildoPlu",
@@ -366,13 +368,15 @@
         },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
+          "ZaaZaa": "Amethyst",
           "ArmadildoPlu": "Amber",
           "Brimington": "Ruby"
         },
         "links": {
           "⛧ Ƒëﾑr ツ": "e-r",
           "ArmadildoPlu": "armadildoplu",
-          "Brimington": "brimington"
+          "Brimington": "brimington",
+          "ZaaZaa": "zaazaa"
         }
       },
       "roleId": "1103093877633712198"
@@ -27967,7 +27971,8 @@
       "roles": [
         "pickban",
         "player",
-        "gm"
+        "gm",
+        "coach"
       ]
     },
     "6a7273a203f444e72a8c": {
@@ -28389,6 +28394,14 @@
         "player"
       ]
     },
+    "b1bdf118360ab3670cd5": {
+      "team": "mis",
+      "name": "GA Commish",
+      "roles": [
+        "pickban",
+        "player"
+      ]
+    },
     "42aa69d5aa2d0882d849": {
       "team": "mis",
       "name": "shooter",
@@ -28407,13 +28420,6 @@
     "13e980c2adf002299e5b": {
       "team": "mis",
       "name": "Death Curry",
-      "roles": [
-        "player"
-      ]
-    },
-    "b1bdf118360ab3670cd5": {
-      "team": "mis",
-      "name": "GA Commish",
       "roles": [
         "player"
       ]
@@ -28796,7 +28802,8 @@
       "team": "atl",
       "roles": [
         "player",
-        "gm"
+        "gm",
+        "coach"
       ],
       "rank": "Amethyst",
       "gamertag": "BBLZaaZaa",
@@ -37350,7 +37357,7 @@
           ]
         }
       ],
-      "dropGm": true,
+      "dropGm": false,
       "dropStaff": true
     },
     {
