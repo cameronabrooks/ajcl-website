@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798507026810,
+  "generatedAt": 1798507350568,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17179,16 +17179,41 @@
         "status": "confirmed",
         "deadline": 1798693199000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
       "caster": {
         "name": "The Tren Titan",
         "stream": "https://www.twitch.tv/nitsuafps",
         "hash": "2157bbb040dac182dbb8"
       },
-      "pbSides": {
-        "home": "hal",
-        "away": "syr"
+      "picksBans": {
+        "teamA": "hal",
+        "teamB": "syr",
+        "inProgress": true,
+        "actions": [
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "hal",
+            "slot": null,
+            "map": "Lithium"
+          }
+        ],
+        "next": {
+          "team": "syr",
+          "action": "ban",
+          "mode": "hardpoint",
+          "desc": "Team B bans one Hardpoint map",
+          "step": 2,
+          "steps": 10,
+          "available": [
+            "Lotus",
+            "Munition",
+            "Reactor U92",
+            "Rooftops",
+            "Sentry"
+          ]
+        }
       },
       "pbKey": "Premier::1185792938761007216-1362952070021251102"
     },
