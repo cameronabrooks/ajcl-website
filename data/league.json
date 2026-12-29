@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798513326837,
+  "generatedAt": 1798513365739,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17083,7 +17083,7 @@
         "status": "confirmed",
         "deadline": 1798693199000,
         "proposal": null,
-        "sidesSet": false
+        "sidesSet": true
       },
       "caster": {
         "name": "2Nasty 🏅",
