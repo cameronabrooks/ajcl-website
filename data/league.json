@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798520086027,
+  "generatedAt": 1798520914663,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17103,6 +17103,9 @@
         "name": "2Nasty 🏅",
         "stream": null,
         "hash": "6a7273a203f444e72a8c"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "car",
