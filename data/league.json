@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798506693376,
+  "generatedAt": 1798507026810,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -684,6 +684,13 @@
       "team": "car",
       "player": "Crouse",
       "playerHash": "8e3cfea2d2f5ec7336e3"
+    },
+    {
+      "id": "my80jalj1yqy",
+      "type": "offer",
+      "team": "ros",
+      "player": "ImAkaii",
+      "playerHash": "d917fafee7d5e1d39edf"
     }
   ],
   "esubs": [],
