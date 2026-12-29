@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798503395767,
+  "generatedAt": 1798503458567,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17156,6 +17156,11 @@
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": false
+      },
+      "caster": {
+        "name": "The Tren Titan",
+        "stream": "https://www.twitch.tv/nitsuafps",
+        "hash": "2157bbb040dac182dbb8"
       },
       "pbSides": {
         "home": "hal",
