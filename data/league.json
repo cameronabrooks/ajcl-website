@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798510475339,
+  "generatedAt": 1798510621201,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17138,19 +17138,32 @@
             "team": "sln",
             "slot": 2,
             "map": "Coal"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "car",
+            "slot": 5,
+            "map": "Reactor U92"
+          },
+          {
+            "mode": "hijack",
+            "action": "ban",
+            "team": "car",
+            "slot": null,
+            "map": "Lotus"
           }
         ],
         "next": {
-          "team": "car",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team A picks Map 5 — Game 5 S&D",
-          "step": 8,
+          "team": "sln",
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team B bans one Hijack map",
+          "step": 10,
           "steps": 10,
           "available": [
-            "Munition",
-            "Reactor U92",
-            "Rooftops"
+            "Lithium",
+            "Munition"
           ]
         }
       },
