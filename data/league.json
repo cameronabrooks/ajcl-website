@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798589097027,
+  "generatedAt": 1798589175478,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -348,7 +348,9 @@
         "gms": [
           "⛧ Ƒëﾑr ツ"
         ],
-        "coaches": [],
+        "coaches": [
+          "ZaaZaa"
+        ],
         "players": [
           "⛧ Ƒëﾑr ツ",
           "ArmadildoPlu",
@@ -364,6 +366,7 @@
         },
         "ranks": {
           "⛧ Ƒëﾑr ツ": "Ruby",
+          "ZaaZaa": "Amethyst",
           "ArmadildoPlu": "Amber",
           "Brimington": "Ruby",
           "Bruce": "Amber"
@@ -372,7 +375,8 @@
           "⛧ Ƒëﾑr ツ": "e-r",
           "ArmadildoPlu": "armadildoplu",
           "Brimington": "brimington",
-          "Bruce": "bruce"
+          "Bruce": "bruce",
+          "ZaaZaa": "zaazaa"
         }
       },
       "roleId": "1103093877633712198"
@@ -707,6 +711,13 @@
       "team": "ros",
       "player": "Bruce",
       "playerHash": "3731c247df3bd0a6625e"
+    },
+    {
+      "id": "my9dj2hw8beo",
+      "type": "offer",
+      "team": "mrd",
+      "player": "kripticshotz",
+      "playerHash": "0b5a067034766856ee96"
     }
   ],
   "esubs": [
@@ -25672,7 +25683,8 @@
       "roles": [
         "pickban",
         "player",
-        "gm"
+        "gm",
+        "coach"
       ]
     },
     "4623064ecf744333f6f7": {
@@ -26503,7 +26515,8 @@
       "team": "atl",
       "roles": [
         "player",
-        "gm"
+        "gm",
+        "coach"
       ],
       "rank": "Amethyst",
       "gamertag": "BBLZaaZaa",
