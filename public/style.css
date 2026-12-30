@@ -1015,3 +1015,9 @@ button.btn { font: inherit; cursor: pointer; }
 .ovr-avg { color: #f1c40f; }
 .ovr-low { color: #ed4245; }
 .leader-table .mvp-score { font-size: 17px; }
+.leader-stat .rate, .mode-lines .rate, .mode-kd .rate { margin-left: 6px; }
+i.rate { font-style: normal; font: 800 11px/1 var(--heading); }
+.leader-stat { display: flex; align-items: baseline; gap: 6px; justify-content: flex-end; }
+.leader-stat strong { display: inline; }
+.leader-table td small.rate, .leader-table td .rate { display: block; margin: 2px 0 0; }
+.stat-ovr strong { font-size: 40px; }
