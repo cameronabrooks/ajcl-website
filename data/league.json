@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798591217664,
+  "generatedAt": 1798592058708,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -721,6 +721,17 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1587634795695968279",
+      "at": 1798592032122,
+      "team": "ccc",
+      "teamName": "Calgary Cobra Chickens",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "8:30",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1587307181487825078",
       "at": 1798513922808,
