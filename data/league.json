@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798589389086,
+  "generatedAt": 1798590833704,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17937,18 +17937,23 @@
       "division": "Premier",
       "home": "sfs",
       "away": "ccc",
-      "status": "unscheduled",
-      "time": null,
+      "status": "scheduled",
+      "time": 1798594200000,
       "result": null,
       "deadline": 1798693199000,
       "key": "Premier::1103093874668339222-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "awaiting_schedule",
+        "status": "confirmed",
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": false
-      }
+      },
+      "pbSides": {
+        "home": "sfs",
+        "away": "ccc"
+      },
+      "pbKey": "Premier::1103093874668339222-1573849123738615848"
     },
     {
       "week": 4,
