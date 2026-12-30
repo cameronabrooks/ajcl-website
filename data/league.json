@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798599337044,
+  "generatedAt": 1798600559355,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -207,8 +207,8 @@
         "nonPlaying": [],
         "kd": {
           "MoonerTheAlcoholic": "0.79",
-          "The Tren Titan": "0.98",
-          "Fen": "1.35",
+          "The Tren Titan": "1.03",
+          "Fen": "1.60",
           "vis": "0.86"
         },
         "ranks": {
@@ -246,7 +246,7 @@
         "kd": {
           "Venom": "1.13",
           "Freaky": "0.89",
-          "BamBam": "1.18",
+          "BamBam": "1.08",
           "Dauntavious": "0.84"
         },
         "ranks": {
@@ -29717,7 +29717,7 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "CAR / SFS / SYR",
+              "team": "CAR / SYR / SFS",
               "kd": "0.97",
               "kpm": "18.9",
               "maps": 19,
@@ -32017,14 +32017,14 @@
       "rank": "Amethyst",
       "gamertag": "The Tren Titan",
       "gamertagSource": "name",
-      "kd": "0.98",
+      "kd": "1.03",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "0.98",
-            "kpm": "19.6",
-            "maps": 10,
+            "kd": "1.03",
+            "kpm": "19.2",
+            "maps": 13,
             "modes": {
               "HP": {
                 "kd": "0.82",
@@ -32082,10 +32082,10 @@
             {
               "name": "SZN X Premier",
               "current": true,
-              "team": "CAR / SYR",
-              "kd": "0.98",
-              "kpm": "19.6",
-              "maps": 10,
+              "team": "SFS / CAR / SYR",
+              "kd": "1.03",
+              "kpm": "19.2",
+              "maps": 13,
               "modes": {
                 "HP": {
                   "kd": "0.82",
@@ -32186,14 +32186,14 @@
       "rank": "Kyanite",
       "gamertag": "Fen",
       "gamertagSource": "name",
-      "kd": "1.35",
+      "kd": "1.60",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.35",
-            "kpm": "26.0",
-            "maps": 4,
+            "kd": "1.60",
+            "kpm": "25.1",
+            "maps": 7,
             "modes": {
               "HP": {
                 "kd": "1.44",
@@ -32252,9 +32252,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "SFS",
-              "kd": "1.35",
-              "kpm": "26.0",
-              "maps": 4,
+              "kd": "1.60",
+              "kpm": "25.1",
+              "maps": 7,
               "modes": {
                 "HP": {
                   "kd": "1.44",
@@ -32834,14 +32834,14 @@
       "rank": "Kyanite",
       "gamertag": "BamBam",
       "gamertagSource": "name",
-      "kd": "1.18",
+      "kd": "1.08",
       "games": [
         {
           "game": "MW4",
           "total": {
-            "kd": "1.18",
-            "kpm": "22.1",
-            "maps": 9,
+            "kd": "1.08",
+            "kpm": "20.3",
+            "maps": 12,
             "modes": {
               "HP": {
                 "kd": "1.16",
@@ -32900,9 +32900,9 @@
               "name": "SZN X Premier",
               "current": true,
               "team": "CCC",
-              "kd": "1.18",
-              "kpm": "22.1",
-              "maps": 9,
+              "kd": "1.08",
+              "kpm": "20.3",
+              "maps": 12,
               "modes": {
                 "HP": {
                   "kd": "1.16",
