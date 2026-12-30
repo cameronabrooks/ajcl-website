@@ -1119,16 +1119,27 @@ function statLeaders(league) {
     // Free agents are split by rank ("Free Agents · Amethyst"), not by league.
     const div = p.freeAgent ? `Free Agents · ${RANK_ORDER.includes(p.rank) ? p.rank : 'Unranked'}` : p.teamObj && p.teamObj.division;
     if (!div || (!p.freeAgent && div !== 'Premier' && div !== 'Academy')) continue;
-    rows[div] ||= {};
     const season = (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
     if (!season) continue;
-    const add = (key, kd, maps, min) => {
+    rows[div] ||= {};
+    const add = (key, kd, maps, min, extra) => {
       kd = parseFloat(kd); maps = Number(maps) || 0;
       if (!(kd >= 0) || maps < min) return;
-      (rows[div][key] ||= []).push({ p, kd, maps });
+      (rows[div][key] ||= []).push({ p, kd, maps, ...extra });
     };
-    add('overall', season.kd, season.maps, LEADER_MIN_OVERALL);
-    for (const [key] of LEADER_BOARDS.slice(1)) { const m = season.modes && season.modes[key]; if (m) add(key, m.kd, m.maps, LEADER_MIN_MODE); }
+    // The full stat line: kills/map, damage/map, map win % (and the mode's objective stats).
+    const allModes = Object.values(season.modes || {});
+    const modeMaps = allModes.reduce((n, m) => n + (Number(m.maps) || 0), 0);
+    add('overall', season.kd, season.maps, LEADER_MIN_OVERALL, {
+      kpm: parseFloat(season.kpm),
+      dmgPm: modeMaps ? allModes.reduce((n, m) => n + (Number(m.dmg) || 0), 0) / modeMaps : null,
+      winPct: modeMaps ? 100 * allModes.reduce((n, m) => n + (Number(m.wins) || 0), 0) / modeMaps : null,
+      obj: [],
+    });
+    for (const [key] of LEADER_BOARDS.slice(1)) {
+      const m = season.modes && season.modes[key];
+      if (m) add(key, m.kd, m.maps, LEADER_MIN_MODE, { kpm: parseFloat(m.kpm), dmgPm: m.maps ? (Number(m.dmg) || 0) / m.maps : null, winPct: m.maps ? 100 * (Number(m.wins) || 0) / m.maps : null, obj: m.obj || [] });
+    }
   }
   for (const div of Object.keys(rows)) for (const [key] of LEADER_BOARDS) {
     (out[div] ||= {})[key] = (rows[div][key] || []).sort((a, b) => b.kd - a.kd || b.maps - a.maps || a.p.name.localeCompare(b.p.name)).slice(0, 5);
@@ -1138,21 +1149,27 @@ function statLeaders(league) {
   return order.filter(d => out[d] && Object.values(out[d]).some(l => l.length)).map(d => ({ name: d, boards: out[d] }));
 }
 
+const fixed = (v, d) => (Number.isFinite(v) ? v.toFixed(d) : '–');
+const objText = o => `${String(o.label).replace(/\s*\/\s*map/i, '/map')} ${o.value}`;
+const playerCell = (p, sub) => `<a class="leader-name" href="${u(`/players/${p.slug}/`)}">${p.teamObj ? crest(p.teamObj, 'xs') : '<span class="leader-fa">FA</span>'}<span class="leader-who"><span>${esc(p.name)}</span>${sub && sub.length ? `<small>${sub.map(t => `<span>${esc(t)}</span>`).join(' · ')}</small>` : ''}</span></a>`;
+
 function leadersSection(league) {
   const lead = statLeaders(league);
   if (!lead.length) return '';
   const board = (title, list) => `<div class="panel leader-board">
       <h4 class="leader-title">${title}</h4>
-      ${list.length ? `<ol class="leader-list">${list.map((r, i) => `<li>
-        <span class="leader-rank">${i + 1}</span>
-        <a class="leader-name" href="${u(`/players/${r.p.slug}/`)}">${r.p.teamObj ? crest(r.p.teamObj, 'xs') : '<span class="leader-fa">FA</span>'}<span>${esc(r.p.name)}</span></a>
-        <span class="leader-stat"><strong>${r.kd.toFixed(2)}</strong><small>${r.maps} maps</small></span>
-      </li>`).join('')}</ol>` : '<p class="muted" style="margin:0">No qualifying players yet.</p>'}
+      ${list.length ? `<div class="table-wrap"><table class="leader-table">
+        <thead><tr><th class="left">#  Player</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th></tr></thead>
+        <tbody>${list.map((r, i) => `<tr>
+          <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p, (r.obj || []).map(objText))}</td>
+          <td><strong>${r.kd.toFixed(2)}</strong></td><td>${fixed(r.kpm, 1)}</td><td>${Number.isFinite(r.dmgPm) ? Math.round(r.dmgPm) : '–'}</td><td>${Number.isFinite(r.winPct) ? Math.round(r.winPct) + '%' : '–'}</td><td class="muted">${r.maps}</td>
+        </tr>`).join('')}</tbody>
+      </table></div>` : '<p class="muted" style="margin:0">No qualifying players yet.</p>'}
     </div>`;
   return `
 <section class="wrap section">
   <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Top 5 by K/D this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode).</p>
+  <p class="muted leader-note">Top 5 by K/D this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode), with each player's full stat line.</p>
   ${lead.map(g => `<div class="leader-div">
     <h3 class="panel-title ${g.name.startsWith('Free Agents') ? 'leader-fa-title' : `div-${g.name.toLowerCase()}-text`}">${g.name}</h3>
     <div class="leader-grid">${LEADER_BOARDS.map(([key, label]) => board(label, g.boards[key])).join('')}</div>
@@ -1200,11 +1217,13 @@ function mvpSection(league) {
   <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map and map win % (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
-    <ol class="leader-list">${g.list.map((r, i) => `<li>
-      <span class="leader-rank">${i + 1}</span>
-      <a class="leader-name" href="${u(`/players/${r.p.slug}/`)}">${crest(r.p.teamObj, 'xs')}<span>${esc(r.p.name)}</span></a>
-      <span class="leader-stat" title="${r.kd.toFixed(2)} K/D · ${Math.round(r.win * 100)}% map wins · ${r.maps} maps"><strong>${r.score.toFixed(0)}</strong><small>${r.kd.toFixed(2)} K/D</small></span>
-    </li>`).join('')}</ol>
+    <div class="table-wrap"><table class="leader-table">
+      <thead><tr><th class="left">#  Player</th><th>Score</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th></tr></thead>
+      <tbody>${g.list.map((r, i) => `<tr>
+        <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p)}</td>
+        <td><strong class="mvp-score">${r.score.toFixed(0)}</strong></td><td>${r.kd.toFixed(2)}</td><td>${r.kpm.toFixed(1)}</td><td>${Math.round(r.dmg)}</td><td>${Math.round(r.win * 100)}%</td><td class="muted">${r.maps}</td>
+      </tr>`).join('')}</tbody>
+    </table></div>
   </div>`).join('')}</div>
 </section>`;
 }
