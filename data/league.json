@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798605037286,
+  "generatedAt": 1798606237187,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -718,6 +718,13 @@
       "team": "mrd",
       "player": "kripticshotz",
       "playerHash": "0b5a067034766856ee96"
+    },
+    {
+      "id": "my9njo4cntwt",
+      "type": "offer",
+      "team": "mrd",
+      "player": "KreativityTV",
+      "playerHash": "e7762ba486e65b7fc7dd"
     }
   ],
   "esubs": [
