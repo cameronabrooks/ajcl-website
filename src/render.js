@@ -1111,9 +1111,10 @@ function currentWeek(league) {
 // Top-5 stat leaders (by K/D) per league, plus free agents as their own group: overall and each mode, from this season's stats.
 // Minimum maps keep one lucky map from topping a board.
 // ---- 60-99 ratings, like a player card (same maths as the bot's lib/ratings.js - keep them in sync) ----
-// Every stat is rated against the league average (78 = average, +1 standard deviation = +7, so 99 is
+// Every stat is rated against the average of the player's own RANK (the whole league when a rank has too
+// few players). 78 = average, +1 standard deviation = +7, so 99 is
 // elite) and the overall (OVR) blends the stat ratings. teamWin (the team's match record) is a small nudge.
-const R_MIN_OVERALL = 6, R_MIN_MODE = 3;
+const R_MIN_OVERALL = 6, R_MIN_MODE = 3, R_MIN_RANK_PLAYERS = 4;
 const R_WEIGHTS = { kd: 0.35, kpm: 0.25, dmgPm: 0.15, winPct: 0.15, teamWin: 0.10 };
 const rObjKey = label => 'obj:' + String(label).toLowerCase().replace(/\s+/g, ' ').trim();
 const rCurrent = p => (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
@@ -1147,35 +1148,46 @@ function rRecords(league) {
 const rModels = new WeakMap();
 function rModel(league) {
   if (rModels.has(league)) return rModels.get(league);
-  const acc = {};
-  const push = (scope, stat, v) => { if (Number.isFinite(v)) ((acc[scope] ||= {})[stat] ||= []).push(v); };
+  const groups = { all: {} }; // 'all' or a rank -> scope -> stat -> [values]
+  const push = (rank, scope, stat, v) => {
+    if (!Number.isFinite(v)) return;
+    for (const g of rank ? ['all', rank] : ['all']) (((groups[g] ||= {})[scope] ||= {})[stat] ||= []).push(v);
+  };
   for (const p of league.players || []) {
     const line = rLineOf(rCurrent(p));
     if (!line) continue;
-    if (line.overall.maps >= R_MIN_OVERALL) for (const s of ['kd', 'kpm', 'dmgPm', 'winPct']) push('overall', s, line.overall[s]);
+    const rank = p.rank || null;
+    if (line.overall.maps >= R_MIN_OVERALL) for (const s of ['kd', 'kpm', 'dmgPm', 'winPct']) push(rank, 'overall', s, line.overall[s]);
     for (const [mode, m] of Object.entries(line.modes)) {
       if (m.maps < R_MIN_MODE) continue;
-      for (const s of ['kd', 'kpm', 'dmgPm', 'winPct']) push(mode, s, m[s]);
-      for (const [k, v] of Object.entries(m.obj)) push(mode, k, v);
+      for (const s of ['kd', 'kpm', 'dmgPm', 'winPct']) push(rank, mode, s, m[s]);
+      for (const [k, v] of Object.entries(m.obj)) push(rank, mode, k, v);
     }
   }
-  const stat = list => { const mean = list.reduce((n, v) => n + v, 0) / list.length; return { mean, sd: Math.sqrt(list.reduce((n, v) => n + (v - mean) ** 2, 0) / list.length) }; };
-  const stats = {};
-  for (const [scope, o] of Object.entries(acc)) for (const [k, list] of Object.entries(o)) if (list.length >= 2) (stats[scope] ||= {})[k] = stat(list);
+  const stat = list => { const mean = list.reduce((n, v) => n + v, 0) / list.length; return { mean, sd: Math.sqrt(list.reduce((n, v) => n + (v - mean) ** 2, 0) / list.length), n: list.length }; };
+  const byGroup = {};
+  for (const [g, scopes] of Object.entries(groups)) for (const [scope, o] of Object.entries(scopes)) for (const [k, list] of Object.entries(o)) {
+    if (list.length >= 2) ((byGroup[g] ||= {})[scope] ||= {})[k] = stat(list);
+  }
   const tw = Object.values(rRecords(league)).filter(r => r.w + r.l).map(r => r.w / (r.w + r.l));
-  const model = { stats, teamWin: tw.length >= 2 ? stat(tw) : null };
+  const model = { stats: byGroup.all || {}, byRank: byGroup, teamWin: tw.length >= 2 ? stat(tw) : null };
   rModels.set(league, model);
   return model;
 }
-function rRate(model, scope, stat, value) {
-  const s = scope === 'team' ? model.teamWin : model.stats[scope] && model.stats[scope][stat];
+function rRate(model, scope, stat, value, rank = null) {
+  let s = null;
+  if (scope === 'team') s = model.teamWin;
+  else {
+    const own = rank && model.byRank[rank] && model.byRank[rank][scope] && model.byRank[rank][scope][stat];
+    s = own && own.n >= R_MIN_RANK_PLAYERS ? own : model.stats[scope] && model.stats[scope][stat];
+  }
   if (!s || !s.sd || !Number.isFinite(value)) return 78;
   return Math.min(99, Math.max(60, 78 + 7 * (value - s.mean) / s.sd));
 }
 // OVR + each overall stat's rating; without a team record the other stats fill its place.
-function rOverall(model, overall, teamWin = null) {
+function rOverall(model, overall, teamWin = null, rank = null) {
   const ratings = {};
-  for (const k of ['kd', 'kpm', 'dmgPm', 'winPct']) ratings[k] = rRate(model, 'overall', k, overall[k]);
+  for (const k of ['kd', 'kpm', 'dmgPm', 'winPct']) ratings[k] = rRate(model, 'overall', k, overall[k], rank);
   if (teamWin != null) ratings.teamWin = rRate(model, 'team', 'teamWin', teamWin);
   let sum = 0, wsum = 0;
   for (const [k, w] of Object.entries(R_WEIGHTS)) if (ratings[k] != null) { sum += w * ratings[k]; wsum += w; }
@@ -1187,11 +1199,11 @@ function rPlayer(league, player, season) {
   if (!line || !(line.overall.maps > 0)) return null;
   const model = rModel(league);
   const rec = player.teamObj ? rRecords(league)[player.teamObj.slug] : null;
-  const { ovr, ratings } = rOverall(model, line.overall, rec && rec.w + rec.l ? rec.w / (rec.w + rec.l) : null);
+  const { ovr, ratings } = rOverall(model, line.overall, rec && rec.w + rec.l ? rec.w / (rec.w + rec.l) : null, player.rank);
   const modes = {};
   for (const [mode, m] of Object.entries(line.modes)) {
-    modes[mode] = Object.fromEntries(['kd', 'kpm', 'dmgPm', 'winPct'].map(k => [k, rRate(model, mode, k, m[k])]));
-    modes[mode].obj = Object.fromEntries(Object.entries(m.obj).map(([k, v]) => [k, rRate(model, mode, k, v)]));
+    modes[mode] = Object.fromEntries(['kd', 'kpm', 'dmgPm', 'winPct'].map(k => [k, rRate(model, mode, k, m[k], player.rank)]));
+    modes[mode].obj = Object.fromEntries(Object.entries(m.obj).map(([k, v]) => [k, rRate(model, mode, k, v, player.rank)]));
   }
   return { ovr, overall: ratings, modes };
 }
@@ -1272,7 +1284,7 @@ function leaderSections(group, model) {
         list: rows.filter(r => Number.isFinite(d.get(r)))
           .sort((x, y) => d.get(y) - d.get(x) || y.maps - x.maps || x.p.name.localeCompare(y.p.name))
           .slice(0, 5)
-          .map(r => ({ p: r.p, maps: r.maps, show: d.show(r), rating: rRate(model, key, d.stat, d.get(r)) })),
+          .map(r => ({ p: r.p, maps: r.maps, show: d.show(r), rating: rRate(model, key, d.stat, d.get(r), r.p.rank) })),
       })),
     };
   });
@@ -1293,7 +1305,7 @@ function leadersSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode). The small number is the stat's 60-99 rating against the league average (78 = average).</p>
+  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode). The small number is the stat's 60-99 rating against the average for their rank (78 = average).</p>
   ${lead.map(g => `<div class="leader-div">
     <h3 class="panel-title ${g.name.startsWith('Free Agents') ? 'leader-fa-title' : `div-${g.name.toLowerCase()}-text`}">${g.name}</h3>
     ${leaderSections(g, model).filter(sec => sec.boards.some(bd => bd.list.length)).map(sec => `<h4 class="leader-mode">${esc(sec.label)}</h4>
@@ -1317,7 +1329,7 @@ function mvpLadders(league) {
     const o = line.overall;
     if (o.maps < MVP_MIN_MAPS || ![o.kd, o.kpm, o.dmgPm, o.winPct].every(Number.isFinite)) continue;
     const rec = records[p.teamObj.slug] || { w: 0, l: 0 };
-    const { ovr, ratings } = rOverall(model, o, rec.w + rec.l ? rec.w / (rec.w + rec.l) : null);
+    const { ovr, ratings } = rOverall(model, o, rec.w + rec.l ? rec.w / (rec.w + rec.l) : null, p.rank);
     pool.push({
       p, maps: o.maps, kd: o.kd, kpm: o.kpm, dmg: o.dmgPm, win: o.winPct / 100, rec, score: ovr,
       ratings: { kd: ratings.kd, kpm: ratings.kpm, dmg: ratings.dmgPm, win: ratings.winPct, teamWin: ratings.teamWin == null ? 78 : ratings.teamWin },
@@ -1338,7 +1350,7 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the league average (60-99, 78 = average) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
