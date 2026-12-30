@@ -1179,8 +1179,15 @@ function rModel(league) {
   return model;
 }
 function rRate(model, scope, stat, value, rank = null) {
-  // Map win % is rated straight from the percentage (like a record), not against other players: 0% = 60, 50% = ~82, 75% = ~91, 100% = 99.
-  if (stat === 'winPct') { const p = Math.min(1, Math.max(0, value / 100)); return Number.isFinite(p) ? 60 + 51 * p - 12 * p * p : 78; }
+  // Map win % is rated straight from the percentage (like a record), not against other players. Points on the
+  // curve: 0% = 60, 25% = 68, 50% = 79, 75% = 91.5, 100% = 99 (straight lines between them).
+  if (stat === 'winPct') {
+    if (!Number.isFinite(value)) return 78;
+    const pts = [[0, 60], [25, 68], [50, 79], [75, 91.5], [100, 99]];
+    const v = Math.min(100, Math.max(0, value));
+    for (let i = 1; i < pts.length; i++) if (v <= pts[i][0]) return pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * (v - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0]);
+    return 99;
+  }
   let s = null;
   if (scope === 'team') s = model.teamWin;
   else {
