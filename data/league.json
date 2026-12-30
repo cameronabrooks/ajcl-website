@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798593843773,
+  "generatedAt": 1798593919992,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -39227,6 +39227,143 @@
       ]
     },
     {
+      "slug": "fat-an-greasy",
+      "name": "fat_an_greasy",
+      "discordId": "415103922697404416",
+      "avatar": "https://cdn.discordapp.com/avatars/415103922697404416/fec248c0d6949ae41a8781da3b7e299a.png?size=128",
+      "team": null,
+      "freeAgent": "fa",
+      "roles": [],
+      "rank": "Amethyst",
+      "gamertag": "fat_an_greasy",
+      "gamertagSource": "name",
+      "kd": "0.93",
+      "games": [
+        {
+          "game": "MW4",
+          "total": {
+            "kd": "0.93",
+            "kpm": "19.8",
+            "maps": 4,
+            "modes": {
+              "HP": {
+                "kd": "1.00",
+                "kpm": "25.0",
+                "maps": 2,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2990,
+                "obj": [
+                  {
+                    "label": "Hill time / map",
+                    "value": "56s"
+                  }
+                ]
+              },
+              "SnD": {
+                "kd": "1.00",
+                "kpm": "8.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 1118,
+                "obj": [
+                  {
+                    "label": "First bloods / map",
+                    "value": "1.0"
+                  },
+                  {
+                    "label": "Plants",
+                    "value": 0
+                  },
+                  {
+                    "label": "Defuses",
+                    "value": 0
+                  }
+                ]
+              },
+              "Hijack": {
+                "kd": "0.78",
+                "kpm": "21.0",
+                "maps": 1,
+                "wins": 0,
+                "winPct": "0%",
+                "dmg": 2758,
+                "obj": [
+                  {
+                    "label": "Data / map",
+                    "value": 0
+                  }
+                ]
+              }
+            }
+          },
+          "seasons": [
+            {
+              "name": "SZN X Premier",
+              "current": true,
+              "team": "TOR",
+              "kd": "0.93",
+              "kpm": "19.8",
+              "maps": 4,
+              "modes": {
+                "HP": {
+                  "kd": "1.00",
+                  "kpm": "25.0",
+                  "maps": 2,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2990,
+                  "obj": [
+                    {
+                      "label": "Hill time / map",
+                      "value": "56s"
+                    }
+                  ]
+                },
+                "SnD": {
+                  "kd": "1.00",
+                  "kpm": "8.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 1118,
+                  "obj": [
+                    {
+                      "label": "First bloods / map",
+                      "value": "1.0"
+                    },
+                    {
+                      "label": "Plants",
+                      "value": 0
+                    },
+                    {
+                      "label": "Defuses",
+                      "value": 0
+                    }
+                  ]
+                },
+                "Hijack": {
+                  "kd": "0.78",
+                  "kpm": "21.0",
+                  "maps": 1,
+                  "wins": 0,
+                  "winPct": "0%",
+                  "dmg": 2758,
+                  "obj": [
+                    {
+                      "label": "Data / map",
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "gmanbtw",
       "name": "GmanBTW",
       "discordId": "925722867033854052",
@@ -41791,38 +41928,6 @@
               "kd": "1.16",
               "kpm": "22.4",
               "maps": 23
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "washed",
-      "name": "Washed",
-      "team": null,
-      "former": true,
-      "lastTeam": "TOR",
-      "roles": [],
-      "gamertag": "Washed",
-      "aliases": [
-        "Washed"
-      ],
-      "games": [
-        {
-          "game": "MW4",
-          "total": {
-            "kd": "0.93",
-            "kpm": "19.8",
-            "maps": 4
-          },
-          "seasons": [
-            {
-              "name": "SZN X Premier",
-              "current": true,
-              "team": "TOR",
-              "kd": "0.93",
-              "kpm": "19.8",
-              "maps": 4
             }
           ]
         }
