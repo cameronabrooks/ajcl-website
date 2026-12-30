@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798594474382,
+  "generatedAt": 1798594516656,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -729,8 +729,8 @@
       "rank": "Amber",
       "league": "Premier",
       "datetime": "TODAY 8:30",
-      "accepted": "ImAkaii",
-      "acceptedHash": "d917fafee7d5e1d39edf"
+      "accepted": null,
+      "acceptedHash": null
     },
     {
       "id": "1587641514425712662",
