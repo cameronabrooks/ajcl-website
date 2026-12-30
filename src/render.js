@@ -1333,7 +1333,7 @@ function leadersSection(league) {
 // MVP ladders: best all-around players on a team, one ladder per rank. The score blends
 // K/D, kills per map, damage per map and map win % - each compared with the average
 // rostered player (100 = average) - so it rewards being good at everything, not one stat.
-const MVP_MIN_MAPS = 1, MVP_SIZE = 10;
+const MVP_MIN_MATCHES = 4, MVP_SIZE = 10; // matches played needed to be on the MVP ladder
 function mvpLadders(league) {
   const records = rRecords(league);
   const model = rModel(league);
@@ -1343,8 +1343,9 @@ function mvpLadders(league) {
     const line = rLineOf(rCurrent(p));
     if (!line) continue;
     const o = line.overall;
-    if (o.maps < MVP_MIN_MAPS || ![o.kd, o.kpm, o.dmgPm, o.winPct].every(Number.isFinite)) continue;
+    if (![o.kd, o.kpm, o.dmgPm, o.winPct].every(Number.isFinite)) continue;
     const rec = line.rec || records[p.teamObj.slug] || { w: 0, l: 0 };
+    if (rec.w + rec.l < MVP_MIN_MATCHES) continue; // not enough matches played yet
     const { ovr, ratings } = rOverall(model, o, rec.w + rec.l ? rec.w / (rec.w + rec.l) : null, p.rank);
     pool.push({
       p, maps: o.maps, kd: o.kd, kpm: o.kpm, dmg: o.dmgPm, win: o.winPct / 100, rec, score: ovr,
@@ -1366,7 +1367,7 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the player's own match record. The small number under each stat is its own rating.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the player's own match record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MATCHES} matches played.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
