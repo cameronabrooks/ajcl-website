@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798606720553,
+  "generatedAt": 1798608621004,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -394,6 +394,7 @@
         "players": [
           "253",
           "alucard",
+          "KreativityTV",
           "ZEUS"
         ],
         "nonPlaying": [],
@@ -405,11 +406,13 @@
         "ranks": {
           "253": "Amber",
           "alucard": "Amber",
+          "KreativityTV": "Ruby",
           "ZEUS": "Ruby"
         },
         "links": {
           "253": "253",
           "alucard": "alucard",
+          "KreativityTV": "kreativitytv",
           "ZEUS": "zeus"
         }
       },
@@ -718,13 +721,6 @@
       "team": "mrd",
       "player": "kripticshotz",
       "playerHash": "0b5a067034766856ee96"
-    },
-    {
-      "id": "my9njo4cntwt",
-      "type": "offer",
-      "team": "mrd",
-      "player": "KreativityTV",
-      "playerHash": "e7762ba486e65b7fc7dd"
     }
   ],
   "esubs": [
@@ -30008,6 +30004,13 @@
         "player"
       ]
     },
+    "e7762ba486e65b7fc7dd": {
+      "team": "mrd",
+      "name": "KreativityTV",
+      "roles": [
+        "player"
+      ]
+    },
     "dd84ea797e0c80a9f20c": {
       "team": "mrd",
       "name": "ZEUS",
@@ -35902,6 +35905,19 @@
       "dropStaff": true
     },
     {
+      "slug": "kreativitytv",
+      "name": "KreativityTV",
+      "discordId": "392549601128873986",
+      "avatar": "https://cdn.discordapp.com/avatars/392549601128873986/593e974059b6c927c9c37ff2ec599207.png?size=128",
+      "team": "mrd",
+      "roles": [
+        "player"
+      ],
+      "rank": "Ruby",
+      "dropGm": true,
+      "dropStaff": true
+    },
+    {
       "slug": "zeus",
       "name": "ZEUS",
       "discordId": "433424405796880385",
@@ -40760,16 +40776,6 @@
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amber"
-    },
-    {
-      "slug": "kreativitytv",
-      "name": "KreativityTV",
-      "discordId": "392549601128873986",
-      "avatar": "https://cdn.discordapp.com/avatars/392549601128873986/593e974059b6c927c9c37ff2ec599207.png?size=128",
-      "team": null,
-      "freeAgent": "fa",
-      "roles": [],
-      "rank": "Ruby"
     },
     {
       "slug": "blades",
