@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798592411331,
+  "generatedAt": 1798593843773,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -721,6 +721,28 @@
     }
   ],
   "esubs": [
+    {
+      "id": "1587642103825956885",
+      "at": 1798593774516,
+      "team": "sfs",
+      "teamName": "Santa Fe Scorpions",
+      "rank": "Amber",
+      "league": "Premier",
+      "datetime": "TODAY 8:30",
+      "accepted": "illusion",
+      "acceptedHash": "b71831a554dc5ec6e8c1"
+    },
+    {
+      "id": "1587641514425712662",
+      "at": 1798593633992,
+      "team": "sfs",
+      "teamName": "Santa Fe Scorpions",
+      "rank": "Amethyst",
+      "league": "Premier",
+      "datetime": "TODAY 8:30",
+      "accepted": null,
+      "acceptedHash": null
+    },
     {
       "id": "1587634795695968279",
       "at": 1798592032122,
