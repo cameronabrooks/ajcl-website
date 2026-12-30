@@ -1132,17 +1132,17 @@ function statLeaders(league) {
     const modeMaps = allModes.reduce((n, m) => n + (Number(m.maps) || 0), 0);
     add('overall', season.kd, season.maps, LEADER_MIN_OVERALL, {
       kpm: parseFloat(season.kpm),
-      dmgPm: modeMaps ? allModes.reduce((n, m) => n + (Number(m.dmg) || 0), 0) / modeMaps : null,
+      dmgPm: modeMaps ? allModes.reduce((n, m) => n + (Number(m.dmg) || 0) * (Number(m.maps) || 0), 0) / modeMaps : null,
       winPct: modeMaps ? 100 * allModes.reduce((n, m) => n + (Number(m.wins) || 0), 0) / modeMaps : null,
       obj: [],
     });
     for (const [key] of LEADER_BOARDS.slice(1)) {
       const m = season.modes && season.modes[key];
-      if (m) add(key, m.kd, m.maps, LEADER_MIN_MODE, { kpm: parseFloat(m.kpm), dmgPm: m.maps ? (Number(m.dmg) || 0) / m.maps : null, winPct: m.maps ? 100 * (Number(m.wins) || 0) / m.maps : null, obj: m.obj || [] });
+      if (m) add(key, m.kd, m.maps, LEADER_MIN_MODE, { kpm: parseFloat(m.kpm), dmgPm: Number.isFinite(Number(m.dmg)) ? Number(m.dmg) : null, winPct: m.maps ? 100 * (Number(m.wins) || 0) / m.maps : null, obj: m.obj || [] });
     }
   }
   for (const div of Object.keys(rows)) for (const [key] of LEADER_BOARDS) {
-    (out[div] ||= {})[key] = (rows[div][key] || []).sort((a, b) => b.kd - a.kd || b.maps - a.maps || a.p.name.localeCompare(b.p.name)).slice(0, 5);
+    (out[div] ||= {})[key] = rows[div][key] || [];
   }
   // Premier, Academy, then free-agent ranks (highest rank first); empty groups are dropped.
   const order = ['Premier', 'Academy', ...[...RANK_ORDER, 'Unranked'].map(r => `Free Agents · ${r}`)];
@@ -1150,29 +1150,63 @@ function statLeaders(league) {
 }
 
 const fixed = (v, d) => (Number.isFinite(v) ? v.toFixed(d) : '–');
-const objText = o => `${String(o.label).replace(/\s*\/\s*map/i, '/map')} ${o.value}`;
-const playerCell = (p, sub) => `<a class="leader-name" href="${u(`/players/${p.slug}/`)}">${p.teamObj ? crest(p.teamObj, 'xs') : '<span class="leader-fa">FA</span>'}<span class="leader-who"><span>${esc(p.name)}</span>${sub && sub.length ? `<small>${sub.map(t => `<span>${esc(t)}</span>`).join(' · ')}</small>` : ''}</span></a>`;
+const playerCell = (p) => `<a class="leader-name" href="${u(`/players/${p.slug}/`)}">${p.teamObj ? crest(p.teamObj, 'xs') : '<span class="leader-fa">FA</span>'}<span class="leader-who"><span>${esc(p.name)}</span></span></a>`;
+
+// Every stat gets its own top-5 board: overall (K/D, kills/map, damage/map, map win %) and, per mode,
+// those four plus the mode's objective stats. Same definitions as the bot's /leaders graphics.
+const normLabel = t => String(t).toLowerCase().replace(/\s+/g, ' ').trim();
+const BASE_STATS = [
+  { label: 'K/D', get: r => r.kd, show: r => r.kd.toFixed(2) },
+  { label: 'Kills / Map', get: r => r.kpm, show: r => r.kpm.toFixed(1) },
+  { label: 'Damage / Map', get: r => r.dmgPm, show: r => String(Math.round(r.dmgPm)) },
+  { label: 'Map Win %', get: r => r.winPct, show: r => Math.round(r.winPct) + '%' },
+];
+const OBJ_STATS = {
+  HP: [['Hill time / map', 'Hill Time / Map']],
+  SnD: [['First bloods / map', 'First Bloods / Map'], ['Plants', 'Plants'], ['Defuses', 'Defuses']],
+  Hijack: [['Data / map', 'Data / Map']],
+};
+const objOf = (r, label) => (r.obj || []).find(o => normLabel(o.label) === normLabel(label));
+function leaderSections(group) {
+  return LEADER_BOARDS.map(([key, label]) => {
+    const rows = group.boards[key] || [];
+    const defs = [...BASE_STATS, ...(OBJ_STATS[key] || []).map(([l, title]) => ({
+      label: title,
+      get: r => { const o = objOf(r, l); return o ? parseFloat(o.value) : NaN; },
+      show: r => String(objOf(r, l).value),
+    }))];
+    return {
+      key, label,
+      boards: defs.map(d => ({
+        label: d.label,
+        list: rows.filter(r => Number.isFinite(d.get(r)))
+          .sort((x, y) => d.get(y) - d.get(x) || y.maps - x.maps || x.p.name.localeCompare(y.p.name))
+          .slice(0, 5)
+          .map(r => ({ p: r.p, maps: r.maps, show: d.show(r) })),
+      })),
+    };
+  });
+}
 
 function leadersSection(league) {
   const lead = statLeaders(league);
   if (!lead.length) return '';
-  const board = (title, list) => `<div class="panel leader-board">
-      <h4 class="leader-title">${title}</h4>
-      ${list.length ? `<div class="table-wrap"><table class="leader-table">
-        <thead><tr><th class="left">#  Player</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th></tr></thead>
-        <tbody>${list.map((r, i) => `<tr>
-          <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p, (r.obj || []).map(objText))}</td>
-          <td><strong>${r.kd.toFixed(2)}</strong></td><td>${fixed(r.kpm, 1)}</td><td>${Number.isFinite(r.dmgPm) ? Math.round(r.dmgPm) : '–'}</td><td>${Number.isFinite(r.winPct) ? Math.round(r.winPct) + '%' : '–'}</td><td class="muted">${r.maps}</td>
-        </tr>`).join('')}</tbody>
-      </table></div>` : '<p class="muted" style="margin:0">No qualifying players yet.</p>'}
-    </div>`;
+  const board = bd => `<div class="panel leader-board">
+        <h5 class="leader-title">${esc(bd.label)}</h5>
+        ${bd.list.length ? `<ol class="leader-list">${bd.list.map((r, i) => `<li>
+          <span class="leader-rank">${i + 1}</span>
+          ${playerCell(r.p)}
+          <span class="leader-stat" title="${r.maps} maps"><strong>${esc(r.show)}</strong></span>
+        </li>`).join('')}</ol>` : '<p class="muted" style="margin:0">No qualifying players yet.</p>'}
+      </div>`;
   return `
 <section class="wrap section">
   <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Top 5 by K/D this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode), with each player's full stat line.</p>
+  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode).</p>
   ${lead.map(g => `<div class="leader-div">
     <h3 class="panel-title ${g.name.startsWith('Free Agents') ? 'leader-fa-title' : `div-${g.name.toLowerCase()}-text`}">${g.name}</h3>
-    <div class="leader-grid">${LEADER_BOARDS.map(([key, label]) => board(label, g.boards[key])).join('')}</div>
+    ${leaderSections(g).filter(sec => sec.boards.some(bd => bd.list.length)).map(sec => `<h4 class="leader-mode">${esc(sec.label)}</h4>
+    <div class="stat-grid">${sec.boards.map(board).join('')}</div>`).join('')}
   </div>`).join('')}
 </section>`;
 }
@@ -1193,7 +1227,7 @@ function mvpLadders(league) {
     const modeMaps = modes.reduce((n, m) => n + (Number(m.maps) || 0), 0);
     if (maps < MVP_MIN_MAPS || !modeMaps) continue;
     const kd = parseFloat(season.kd), kpm = parseFloat(season.kpm);
-    const dmg = modes.reduce((n, m) => n + (Number(m.dmg) || 0), 0) / modeMaps;
+    const dmg = modes.reduce((n, m) => n + (Number(m.dmg) || 0) * (Number(m.maps) || 0), 0) / modeMaps;
     const win = modes.reduce((n, m) => n + (Number(m.wins) || 0), 0) / modeMaps;
     if (![kd, kpm, dmg, win].every(Number.isFinite)) continue;
     pool.push({ p, maps, kd, kpm, dmg, win });

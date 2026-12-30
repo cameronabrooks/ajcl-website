@@ -1003,3 +1003,9 @@ button.btn { font: inherit; cursor: pointer; }
 .mvp-score { color: var(--gold); font-size: 15px; }
 .leader-board { padding: 16px 12px 8px; }
 .leader-who small span { white-space: nowrap; }
+.leader-mode { font: 700 16px/1 var(--heading); text-transform: uppercase; letter-spacing: .08em; margin: 18px 0 10px; color: var(--text); }
+.stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.stat-grid .leader-board { padding: 14px 14px 6px; }
+.stat-grid .leader-list li { padding: 7px 0; gap: 8px; }
+@media (max-width: 1100px) { .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .stat-grid { grid-template-columns: minmax(0, 1fr); } }
