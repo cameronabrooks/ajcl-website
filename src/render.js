@@ -1131,7 +1131,11 @@ function rLineOf(season) {
   }
   const all = Object.values(modes);
   const modeMaps = all.reduce((n, m) => n + m.maps, 0);
+  const rec = season.record && season.record.w + season.record.l ? season.record : null;
   return {
+    // The player's own match record (every team they played for), or null when there is no scorecard data.
+    teamWin: rec ? rec.w / (rec.w + rec.l) : null,
+    rec,
     overall: {
       kd: parseFloat(season.kd), kpm: parseFloat(season.kpm), maps: Number(season.maps) || 0,
       dmgPm: modeMaps ? all.reduce((n, m) => n + (m.dmgPm || 0) * m.maps, 0) / modeMaps : NaN,
@@ -1181,6 +1185,8 @@ function rRate(model, scope, stat, value, rank = null) {
     const own = rank && model.byRank[rank] && model.byRank[rank][scope] && model.byRank[rank][scope][stat];
     s = own && own.n >= R_MIN_RANK_PLAYERS ? own : model.stats[scope] && model.stats[scope][stat];
   }
+  // A team's record is rated straight from its win %, not against other teams: 0% = 60, 66% = ~87, 100% (no losses) = 99.
+  if (scope === 'team') return Number.isFinite(value) ? 60 + 44.61 * value - 5.61 * value * value : 78;
   if (!s || !s.sd || !Number.isFinite(value)) return 78;
   return Math.min(99, Math.max(60, 78 + 7 * (value - s.mean) / s.sd));
 }
@@ -1198,7 +1204,7 @@ function rPlayer(league, player, season) {
   const line = rLineOf(season);
   if (!line || !(line.overall.maps > 0)) return null;
   const model = rModel(league);
-  const rec = player.teamObj ? rRecords(league)[player.teamObj.slug] : null;
+  const rec = line.rec || (player.teamObj ? rRecords(league)[player.teamObj.slug] : null);
   const { ovr, ratings } = rOverall(model, line.overall, rec && rec.w + rec.l ? rec.w / (rec.w + rec.l) : null, player.rank);
   const modes = {};
   for (const [mode, m] of Object.entries(line.modes)) {
@@ -1328,7 +1334,7 @@ function mvpLadders(league) {
     if (!line) continue;
     const o = line.overall;
     if (o.maps < MVP_MIN_MAPS || ![o.kd, o.kpm, o.dmgPm, o.winPct].every(Number.isFinite)) continue;
-    const rec = records[p.teamObj.slug] || { w: 0, l: 0 };
+    const rec = line.rec || records[p.teamObj.slug] || { w: 0, l: 0 };
     const { ovr, ratings } = rOverall(model, o, rec.w + rec.l ? rec.w / (rec.w + rec.l) : null, p.rank);
     pool.push({
       p, maps: o.maps, kd: o.kd, kpm: o.kpm, dmg: o.dmgPm, win: o.winPct / 100, rec, score: ovr,
@@ -1350,11 +1356,11 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the player's own match record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
-      <thead><tr><th class="left">#  Player</th><th>OVR</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th><th>Team</th></tr></thead>
+      <thead><tr><th class="left">#  Player</th><th>OVR</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th><th>Record</th></tr></thead>
       <tbody>${g.list.map((r, i) => `<tr>
         <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p)}</td>
         <td><strong class="mvp-score ovr-${ovrTier(r.score)}">${Math.round(r.score)}</strong></td>${rated(r.kd.toFixed(2), r.ratings.kd)}${rated(r.kpm.toFixed(1), r.ratings.kpm)}${rated(Math.round(r.dmg), r.ratings.dmg)}${rated(Math.round(r.win * 100) + '%', r.ratings.win)}<td class="muted">${r.maps}</td>${rated(`${r.rec.w}-${r.rec.l}`, r.ratings.teamWin)}
