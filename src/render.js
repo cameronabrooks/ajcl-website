@@ -1179,6 +1179,8 @@ function rModel(league) {
   return model;
 }
 function rRate(model, scope, stat, value, rank = null) {
+  // Map win % is rated straight from the percentage (like a record), not against other players: 0% = 60, 50% = ~82, 75% = ~91, 100% = 99.
+  if (stat === 'winPct') { const p = Math.min(1, Math.max(0, value / 100)); return Number.isFinite(p) ? 60 + 51 * p - 12 * p * p : 78; }
   let s = null;
   if (scope === 'team') s = model.teamWin;
   else {
