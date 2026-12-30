@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798601737094,
+  "generatedAt": 1798602037223,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -718,13 +718,6 @@
       "team": "mrd",
       "player": "kripticshotz",
       "playerHash": "0b5a067034766856ee96"
-    },
-    {
-      "id": "my9kxdmwvvx1",
-      "type": "offer",
-      "team": "mrd",
-      "player": "KiwiSZN",
-      "playerHash": "96b4b71325a7a43ad448"
     }
   ],
   "esubs": [
