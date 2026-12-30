@@ -1115,7 +1115,7 @@ function currentWeek(league) {
 // few players). 78 = average, +1 standard deviation = +7, so 99 is
 // elite) and the overall (OVR) blends the stat ratings. teamWin (the team's match record) is a small nudge.
 const R_MIN_OVERALL = 6, R_MIN_MODE = 3, R_MIN_RANK_PLAYERS = 4;
-const R_WEIGHTS = { kd: 0.35, kpm: 0.25, dmgPm: 0.15, winPct: 0.15, teamWin: 0.10 };
+const R_WEIGHTS = { kd: 0.35, kpm: 0.20, dmgPm: 0.15, winPct: 0.20, teamWin: 0.10 };
 const rObjKey = label => 'obj:' + String(label).toLowerCase().replace(/\s+/g, ' ').trim();
 const rCurrent = p => (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
 // A season as plain numbers (mode.dmg is already damage per map).
