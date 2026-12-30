@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798647090422,
+  "generatedAt": 1798647119683,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -29929,14 +29929,6 @@
         "gm"
       ]
     },
-    "ffd5ab606f8755b6e355": {
-      "team": "ccc",
-      "name": "Freaky",
-      "roles": [
-        "pickban",
-        "player"
-      ]
-    },
     "3d0ef410f719125d2a0f": {
       "team": "ccc",
       "name": "BamBam",
@@ -29947,6 +29939,13 @@
     "9172fa4bdf7b4e22c7ed": {
       "team": "ccc",
       "name": "Dauntavious",
+      "roles": [
+        "player"
+      ]
+    },
+    "ffd5ab606f8755b6e355": {
+      "team": "ccc",
+      "name": "Freaky",
       "roles": [
         "player"
       ]
@@ -33903,7 +33902,7 @@
           ]
         }
       ],
-      "dropGm": false,
+      "dropGm": true,
       "dropStaff": true
     },
     {
