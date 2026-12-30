@@ -1215,8 +1215,9 @@ function leadersSection(league) {
 // K/D, kills per map, damage per map and map win % - each compared with the average
 // rostered player (100 = average) - so it rewards being good at everything, not one stat.
 const MVP_MIN_MAPS = 6, MVP_SIZE = 10;
-// teamWin = the player's team match record (win %), so MVPs on winning teams count for more.
-const MVP_WEIGHTS = { kd: 0.30, kpm: 0.20, dmg: 0.15, win: 0.15, teamWin: 0.20 };
+// teamWin = the player's team match record (win %). It is a small nudge, not a big factor: its
+// index is also squeezed halfway toward 100 (a 3-0 team is not worth double a 1-2 team).
+const MVP_WEIGHTS = { kd: 0.35, kpm: 0.25, dmg: 0.15, win: 0.15, teamWin: 0.10 };
 function mvpLadders(league) {
   const records = {};
   for (const rows of Object.values(league.standings || {})) for (const r of rows) records[r.team.slug] = { w: r.w, l: r.l };
@@ -1240,7 +1241,7 @@ function mvpLadders(league) {
   if (!pool.length) return [];
   const avg = k => pool.reduce((n, r) => n + r[k], 0) / pool.length || 1;
   const mean = Object.fromEntries(Object.keys(MVP_WEIGHTS).map(k => [k, avg(k)]));
-  for (const r of pool) r.score = 100 * Object.entries(MVP_WEIGHTS).reduce((n, [k, w]) => n + w * (r[k] / mean[k]), 0);
+  for (const r of pool) r.score = 100 * Object.entries(MVP_WEIGHTS).reduce((n, [k, w]) => n + w * (k === 'teamWin' ? 1 + 0.5 * (r[k] / mean[k] - 1) : r[k] / mean[k]), 0);
   return RANK_ORDER.map(rank => ({
     rank,
     list: pool.filter(r => r.p.rank === rank).sort((a, b) => b.score - a.score || b.maps - a.maps || a.p.name.localeCompare(b.p.name)).slice(0, MVP_SIZE),
@@ -1253,7 +1254,7 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map, map win % and the team's record (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map, map win % and, slightly, the team's record (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
