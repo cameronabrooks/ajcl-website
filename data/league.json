@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798636402629,
+  "generatedAt": 1798644362024,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -430,25 +430,25 @@
         "coaches": [],
         "players": [
           "Bandit",
-          "Cam",
+          "Dictator Cam",
           "JAYDREAMZ",
           "Kib"
         ],
         "nonPlaying": [],
         "kd": {
           "Kib": "1.01",
-          "Cam": "1.19",
+          "Dictator Cam": "1.19",
           "JAYDREAMZ": "1.03",
           "Bandit": "0.77"
         },
         "ranks": {
           "Kib": "Amber",
-          "Cam": "Amber",
+          "Dictator Cam": "Amber",
           "JAYDREAMZ": "Ruby",
           "Bandit": "Ruby"
         },
         "links": {
-          "Cam": "cam",
+          "Dictator Cam": "dictator-cam",
           "JAYDREAMZ": "jaydreamz",
           "Kib": "kib",
           "Bandit": "bandit"
@@ -1493,7 +1493,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -5307,7 +5307,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -7535,7 +7535,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -8140,7 +8140,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -11100,7 +11100,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -13947,7 +13947,7 @@
         "sidesSet": true
       },
       "caster": {
-        "name": "Cam",
+        "name": "Dictator Cam",
         "stream": "https://www.twitch.tv/averagejoescodleague",
         "hash": "05602de9aea222d1753e"
       },
@@ -20304,8 +20304,8 @@
       "title": "Commissioner",
       "members": [
         {
-          "name": "Cam",
-          "slug": "cam",
+          "name": "Dictator Cam",
+          "slug": "dictator-cam",
           "discordId": "481296445404610560",
           "rank": "Amber",
           "hash": "05602de9aea222d1753e",
@@ -23369,7 +23369,7 @@
           ],
           "teamA": [
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": 38,
               "rating": 1262
             },
@@ -23461,7 +23461,7 @@
               "rating": 3187
             },
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": -19,
               "rating": 1224
             },
@@ -23981,7 +23981,7 @@
               "rating": 1428
             },
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": -19,
               "rating": 1243
             },
@@ -24046,7 +24046,7 @@
               "rating": 1392
             },
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": 30,
               "rating": 1262
             },
@@ -24106,7 +24106,7 @@
           ],
           "teamB": [
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": -20,
               "rating": 1232
             },
@@ -24149,7 +24149,7 @@
           ],
           "teamA": [
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": 40,
               "rating": 1252
             },
@@ -25850,7 +25850,7 @@
           "streak": 1
         },
         {
-          "name": "Cam",
+          "name": "Dictator Cam",
           "rank": "Amber",
           "rating": 1039,
           "wins": 6,
@@ -26790,7 +26790,7 @@
           ],
           "teamA": [
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": 36,
               "rating": 1039
             },
@@ -26860,7 +26860,7 @@
               "rating": 983
             },
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": -18,
               "rating": 1003
             },
@@ -28415,7 +28415,7 @@
           ],
           "teamA": [
             {
-              "name": "Cam",
+              "name": "Dictator Cam",
               "delta": 37,
               "rating": 1021
             },
@@ -29239,7 +29239,6 @@
     "butchiehof",
     "C0d3",
     "Cali",
-    "Cam",
     "Cat 4hurricane",
     "Cave",
     "Ceasar",
@@ -29258,6 +29257,7 @@
     "Daddy Dash",
     "Death Curry",
     "Dexter",
+    "Dictator Cam",
     "Dirt",
     "dirtygoose_",
     "Diversityy",
@@ -30082,7 +30082,7 @@
     },
     "05602de9aea222d1753e": {
       "team": "lex",
-      "name": "Cam",
+      "name": "Dictator Cam",
       "roles": [
         "player"
       ]
@@ -36140,8 +36140,8 @@
       "dropStaff": true
     },
     {
-      "slug": "cam",
-      "name": "Cam",
+      "slug": "dictator-cam",
+      "name": "Dictator Cam",
       "discordId": "481296445404610560",
       "avatar": "https://cdn.discordapp.com/guilds/1069723212025450548/users/481296445404610560/avatars/a_a7df35fdf81d8b4d3e90aca88f00fdb6.gif?size=128",
       "team": "lex",
