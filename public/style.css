@@ -1009,3 +1009,9 @@ button.btn { font: inherit; cursor: pointer; }
 .stat-grid .leader-list li { padding: 7px 0; gap: 8px; }
 @media (max-width: 1100px) { .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .stat-grid { grid-template-columns: minmax(0, 1fr); } }
+.leader-table td small.rate { display: block; font-size: 10px; font-weight: 800; line-height: 1.1; }
+.ovr-elite { color: #b266ff; }
+.ovr-good { color: #57f287; }
+.ovr-avg { color: #f1c40f; }
+.ovr-low { color: #ed4245; }
+.leader-table .mvp-score { font-size: 17px; }

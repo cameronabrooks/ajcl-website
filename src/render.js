@@ -1215,8 +1215,7 @@ function leadersSection(league) {
 // K/D, kills per map, damage per map and map win % - each compared with the average
 // rostered player (100 = average) - so it rewards being good at everything, not one stat.
 const MVP_MIN_MAPS = 6, MVP_SIZE = 10;
-// teamWin = the player's team match record (win %). It is a small nudge, not a big factor: its
-// index is also squeezed halfway toward 100 (a 3-0 team is not worth double a 1-2 team).
+// teamWin = the player's team match record (win %). It is only a small nudge.
 const MVP_WEIGHTS = { kd: 0.35, kpm: 0.25, dmg: 0.15, win: 0.15, teamWin: 0.10 };
 function mvpLadders(league) {
   const records = {};
@@ -1239,14 +1238,28 @@ function mvpLadders(league) {
     pool.push({ p, maps, kd, kpm, dmg, win, teamWin, rec });
   }
   if (!pool.length) return [];
-  const avg = k => pool.reduce((n, r) => n + r[k], 0) / pool.length || 1;
-  const mean = Object.fromEntries(Object.keys(MVP_WEIGHTS).map(k => [k, avg(k)]));
-  for (const r of pool) r.score = 100 * Object.entries(MVP_WEIGHTS).reduce((n, [k, w]) => n + w * (k === 'teamWin' ? 1 + 0.5 * (r[k] / mean[k] - 1) : r[k] / mean[k]), 0);
+  // Overall rating, 1-99 like a player card: every stat is rated against the league average
+  // (60 = average, +1 standard deviation = +13, so 99 is an elite 3 deviations above), then the
+  // ratings are blended by MVP_WEIGHTS. r.ratings holds each stat's own 1-99 rating.
+  const mean = {}, sd = {};
+  for (const k of Object.keys(MVP_WEIGHTS)) {
+    mean[k] = pool.reduce((n, r) => n + r[k], 0) / pool.length;
+    sd[k] = Math.sqrt(pool.reduce((n, r) => n + (r[k] - mean[k]) ** 2, 0) / pool.length);
+  }
+  const rate = (k, v) => (sd[k] ? Math.min(99, Math.max(1, 60 + 13 * (v - mean[k]) / sd[k])) : 60);
+  for (const r of pool) {
+    r.ratings = Object.fromEntries(Object.keys(MVP_WEIGHTS).map(k => [k, rate(k, r[k])]));
+    r.score = Object.entries(MVP_WEIGHTS).reduce((n, [k, w]) => n + w * r.ratings[k], 0);
+  }
   return RANK_ORDER.map(rank => ({
     rank,
     list: pool.filter(r => r.p.rank === rank).sort((a, b) => b.score - a.score || b.maps - a.maps || a.p.name.localeCompare(b.p.name)).slice(0, MVP_SIZE),
   })).filter(g => g.list.length);
 }
+
+// Rating tier (colour) for a 1-99 rating, and a stat cell with its rating underneath.
+const ovrTier = v => (v >= 85 ? 'elite' : v >= 70 ? 'good' : v >= 55 ? 'avg' : 'low');
+const rated = (value, rating) => `<td>${value}<small class="rate ovr-${ovrTier(rating)}">${Math.round(rating)}</small></td>`;
 
 function mvpSection(league) {
   const ladders = mvpLadders(league);
@@ -1254,14 +1267,14 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map, map win % and, slightly, the team's record (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the league average (60 = average, 99 = elite) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
-      <thead><tr><th class="left">#  Player</th><th>Score</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th><th>Team</th></tr></thead>
+      <thead><tr><th class="left">#  Player</th><th>OVR</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th><th>Team</th></tr></thead>
       <tbody>${g.list.map((r, i) => `<tr>
         <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p)}</td>
-        <td><strong class="mvp-score">${r.score.toFixed(0)}</strong></td><td>${r.kd.toFixed(2)}</td><td>${r.kpm.toFixed(1)}</td><td>${Math.round(r.dmg)}</td><td>${Math.round(r.win * 100)}%</td><td class="muted">${r.maps}</td><td>${r.rec.w}-${r.rec.l}</td>
+        <td><strong class="mvp-score ovr-${ovrTier(r.score)}">${Math.round(r.score)}</strong></td>${rated(r.kd.toFixed(2), r.ratings.kd)}${rated(r.kpm.toFixed(1), r.ratings.kpm)}${rated(Math.round(r.dmg), r.ratings.dmg)}${rated(Math.round(r.win * 100) + '%', r.ratings.win)}<td class="muted">${r.maps}</td>${rated(`${r.rec.w}-${r.rec.l}`, r.ratings.teamWin)}
       </tr>`).join('')}</tbody>
     </table></div>
   </div>`).join('')}</div>
