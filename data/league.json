@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798592273274,
+  "generatedAt": 1798592411331,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17963,7 +17963,7 @@
       "picksBans": {
         "teamA": "sfs",
         "teamB": "ccc",
-        "inProgress": true,
+        "inProgress": false,
         "actions": [
           {
             "mode": "hardpoint",
@@ -18006,24 +18006,30 @@
             "team": "sfs",
             "slot": null,
             "map": "Silkworm"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "ccc",
+            "slot": 2,
+            "map": "Rooftops"
+          },
+          {
+            "mode": "hijack",
+            "action": "pick",
+            "team": null,
+            "slot": 3,
+            "map": "Lotus"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "sfs",
+            "slot": 5,
+            "map": "Coal"
           }
-        ],
-        "next": {
-          "team": "ccc",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team B picks Map 2 — Game 2 S&D",
-          "step": 7,
-          "steps": 10,
-          "available": [
-            "Coal",
-            "Munition",
-            "Reactor U92",
-            "Rooftops"
-          ]
-        }
-      },
-      "pbKey": "Premier::1103093874668339222-1573849123738615848"
+        ]
+      }
     },
     {
       "week": 4,
