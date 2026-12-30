@@ -1108,6 +1108,55 @@ function currentWeek(league) {
   return open ? open.week : league.weeks[league.weeks.length - 1];
 }
 
+// Top-5 stat leaders (by K/D) per league: overall and each mode, from this season's stats.
+// Minimum maps keep one lucky map from topping a board.
+const LEADER_MIN_OVERALL = 6, LEADER_MIN_MODE = 3;
+const LEADER_BOARDS = [['overall', 'Overall'], ['HP', 'Hardpoint'], ['SnD', 'Search & Destroy'], ['Hijack', 'Hijack']];
+function statLeaders(league) {
+  const out = { Premier: {}, Academy: {} };
+  const rows = { Premier: {}, Academy: {} };
+  for (const p of league.players || []) {
+    const div = p.teamObj && p.teamObj.division;
+    if (!rows[div]) continue;
+    const season = (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
+    if (!season) continue;
+    const add = (key, kd, maps, min) => {
+      kd = parseFloat(kd); maps = Number(maps) || 0;
+      if (!(kd >= 0) || maps < min) return;
+      (rows[div][key] ||= []).push({ p, kd, maps });
+    };
+    add('overall', season.kd, season.maps, LEADER_MIN_OVERALL);
+    for (const [key] of LEADER_BOARDS.slice(1)) { const m = season.modes && season.modes[key]; if (m) add(key, m.kd, m.maps, LEADER_MIN_MODE); }
+  }
+  for (const div of Object.keys(rows)) for (const [key] of LEADER_BOARDS) {
+    out[div][key] = (rows[div][key] || []).sort((a, b) => b.kd - a.kd || b.maps - a.maps || a.p.name.localeCompare(b.p.name)).slice(0, 5);
+  }
+  return out;
+}
+
+function leadersSection(league) {
+  const lead = statLeaders(league);
+  const any = Object.values(lead).some(d => Object.values(d).some(l => l.length));
+  if (!any) return '';
+  const board = (title, list) => `<div class="panel leader-board">
+      <h4 class="leader-title">${title}</h4>
+      ${list.length ? `<ol class="leader-list">${list.map((r, i) => `<li>
+        <span class="leader-rank">${i + 1}</span>
+        <a class="leader-name" href="${u(`/players/${r.p.slug}/`)}">${crest(r.p.teamObj, 'xs')}<span>${esc(r.p.name)}</span></a>
+        <span class="leader-stat"><strong>${r.kd.toFixed(2)}</strong><small>${r.maps} maps</small></span>
+      </li>`).join('')}</ol>` : '<p class="muted" style="margin:0">No qualifying players yet.</p>'}
+    </div>`;
+  return `
+<section class="wrap section">
+  <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
+  <p class="muted leader-note">Top 5 by K/D this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode).</p>
+  ${['Premier', 'Academy'].map(d => `<div class="leader-div">
+    <h3 class="panel-title div-${d.toLowerCase()}-text">${d}</h3>
+    <div class="leader-grid">${LEADER_BOARDS.map(([key, label]) => board(label, lead[d][key])).join('')}</div>
+  </div>`).join('')}
+</section>`;
+}
+
 function home(league, c) {
   const week = currentWeek(league);
   const weekMatches = league.matches.filter(m => m.week === week);
@@ -1182,6 +1231,7 @@ ${liveNow.length ? `
     ${['Premier', 'Academy'].map(d => `<div class="panel"><h3 class="panel-title div-${d.toLowerCase()}-text">${d}</h3>${standingsTable(league.standings[d], { compact: true })}</div>`).join('')}
   </div>
 </section>
+${leadersSection(league)}
 ${hasPowerRankings(league) ? `
 <section class="wrap section">
   <div class="section-head"><h2>Power Rankings</h2><a href="${u('/power-rankings/')}">Full power rankings →</a></div>
