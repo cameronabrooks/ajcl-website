@@ -1109,12 +1109,12 @@ function currentWeek(league) {
 }
 
 // Top-5 stat leaders (by K/D) per league, plus free agents as their own group: overall and each mode, from this season's stats.
-// Minimum maps keep one lucky map from topping a board.
+// Everyone with at least one map is on the boards (see LEADER_MIN_*).
 // ---- 60-99 ratings, like a player card (same maths as the bot's lib/ratings.js - keep them in sync) ----
 // Every stat is rated against the average of the player's own RANK (the whole league when a rank has too
 // few players). 78 = average, +1 standard deviation = +7, so 99 is
 // elite) and the overall (OVR) blends the stat ratings. teamWin (the team's match record) is a small nudge.
-const R_MIN_OVERALL = 6, R_MIN_MODE = 3, R_MIN_RANK_PLAYERS = 4;
+const R_MIN_OVERALL = 1, R_MIN_MODE = 1, R_MIN_RANK_PLAYERS = 4;
 const R_WEIGHTS = { kd: 0.35, kpm: 0.20, dmgPm: 0.15, winPct: 0.20, teamWin: 0.10 };
 const rObjKey = label => 'obj:' + String(label).toLowerCase().replace(/\s+/g, ' ').trim();
 const rCurrent = p => (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
@@ -1226,7 +1226,7 @@ function rPlayer(league, player, season) {
 const ovrTier = v => (v >= 90 ? 'elite' : v >= 83 ? 'good' : v >= 75 ? 'avg' : 'low');
 const rateChip = r => (r == null ? '' : `<i class="rate ovr-${ovrTier(r)}">${Math.round(r)}</i>`);
 
-const LEADER_MIN_OVERALL = 6, LEADER_MIN_MODE = 3;
+const LEADER_MIN_OVERALL = 1, LEADER_MIN_MODE = 1;
 const LEADER_BOARDS = [['overall', 'Overall'], ['HP', 'Hardpoint'], ['SnD', 'Search & Destroy'], ['Hijack', 'Hijack']];
 function statLeaders(league) {
   const out = {};
@@ -1320,7 +1320,7 @@ function leadersSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode). The small number is the stat's 60-99 rating against the average for their rank (78 = average).</p>
+  <p class="muted leader-note">Top 5 for every stat this season (everyone with at least 1 map). The small number is the stat's 60-99 rating against the average for their rank (78 = average).</p>
   ${lead.map(g => `<div class="leader-div">
     <h3 class="panel-title ${g.name.startsWith('Free Agents') ? 'leader-fa-title' : `div-${g.name.toLowerCase()}-text`}">${g.name}</h3>
     ${leaderSections(g, model).filter(sec => sec.boards.some(bd => bd.list.length)).map(sec => `<h4 class="leader-mode">${esc(sec.label)}</h4>
@@ -1332,7 +1332,7 @@ function leadersSection(league) {
 // MVP ladders: best all-around players on a team, one ladder per rank. The score blends
 // K/D, kills per map, damage per map and map win % - each compared with the average
 // rostered player (100 = average) - so it rewards being good at everything, not one stat.
-const MVP_MIN_MAPS = 6, MVP_SIZE = 10;
+const MVP_MIN_MAPS = 1, MVP_SIZE = 10;
 function mvpLadders(league) {
   const records = rRecords(league);
   const model = rModel(league);
@@ -1365,7 +1365,7 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the player's own match record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the average for the player's rank (60-99, 78 = average for their rank) and blends K/D, kills per map, damage per map, map win % and, slightly, the player's own match record. The small number under each stat is its own rating.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
