@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798602387436,
+  "generatedAt": 1798603357149,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17970,17 +17970,28 @@
       "division": "Premier",
       "home": "sfs",
       "away": "ccc",
-      "status": "scheduled",
-      "time": 1798594200000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "sfs",
+        "homeMaps": 3,
+        "awayMaps": 0,
+        "forfeit": false,
+        "reportedAt": 1798603344625
+      },
       "deadline": 1798693199000,
       "key": "Premier::1103093874668339222-1573849123738615848",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
+      },
+      "mapResults": {
+        "1": "home",
+        "2": "home",
+        "3": "home"
       },
       "picksBans": {
         "teamA": "sfs",
