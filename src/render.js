@@ -1111,10 +1111,10 @@ function currentWeek(league) {
 // Top-5 stat leaders (by K/D) per league, plus free agents as their own group: overall and each mode, from this season's stats.
 // Everyone with at least one map is on the boards (see LEADER_MIN_*).
 // ---- 60-99 ratings, like a player card (same maths as the bot's lib/ratings.js - keep them in sync) ----
-// Every stat is rated against the average of the player's own RANK (the whole league when a rank has too
-// few players). 78 = average, +1 standard deviation = +7, so 99 is
+// Every stat is rated against the average of the player's own RANK (the whole league only for a player
+// with no rank). 78 = average, +1 standard deviation = +7, so 99 is
 // elite) and the overall (OVR) blends the stat ratings. teamWin (the team's match record) is a small nudge.
-const R_MIN_OVERALL = 1, R_MIN_MODE = 1, R_MIN_RANK_PLAYERS = 4;
+const R_MIN_OVERALL = 1, R_MIN_MODE = 1;
 const R_WEIGHTS = { kd: 0.35, kpm: 0.20, dmgPm: 0.15, winPct: 0.20, teamWin: 0.10 };
 const rObjKey = label => 'obj:' + String(label).toLowerCase().replace(/\s+/g, ' ').trim();
 const rCurrent = p => (p.games || []).flatMap(g => g.seasons || []).find(x => x.current);
@@ -1191,8 +1191,9 @@ function rRate(model, scope, stat, value, rank = null) {
   let s = null;
   if (scope === 'team') s = model.teamWin;
   else {
-    const own = rank && model.byRank[rank] && model.byRank[rank][scope] && model.byRank[rank][scope][stat];
-    s = own && own.n >= R_MIN_RANK_PLAYERS ? own : model.stats[scope] && model.stats[scope][stat];
+    // Always the player's own rank when they have one, however small it is; the league only for unranked players.
+    const src = rank ? model.byRank[rank] : model.stats;
+    s = src && src[scope] && src[scope][stat];
   }
   // A team's record is rated straight from its win %, not against other teams: 0% = 60, 66% = ~87, 100% (no losses) = 99.
   if (scope === 'team') return Number.isFinite(value) ? 60 + 44.61 * value - 5.61 * value * value : 78;
