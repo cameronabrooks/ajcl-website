@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798590883320,
+  "generatedAt": 1798591094877,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -17960,19 +17960,25 @@
             "team": "sfs",
             "slot": null,
             "map": "Lotus"
+          },
+          {
+            "mode": "hardpoint",
+            "action": "ban",
+            "team": "ccc",
+            "slot": null,
+            "map": "Reactor U92"
           }
         ],
         "next": {
-          "team": "ccc",
-          "action": "ban",
+          "team": "sfs",
+          "action": "pick",
           "mode": "hardpoint",
-          "desc": "Team B bans one Hardpoint map",
-          "step": 2,
+          "desc": "Team A picks Map 1 — Game 1 Hardpoint",
+          "step": 3,
           "steps": 10,
           "available": [
             "Lithium",
             "Munition",
-            "Reactor U92",
             "Rooftops",
             "Sentry"
           ]
@@ -25882,6 +25888,14 @@
         "gm"
       ]
     },
+    "ffd5ab606f8755b6e355": {
+      "team": "ccc",
+      "name": "Freaky",
+      "roles": [
+        "pickban",
+        "player"
+      ]
+    },
     "3d0ef410f719125d2a0f": {
       "team": "ccc",
       "name": "BamBam",
@@ -25892,13 +25906,6 @@
     "9172fa4bdf7b4e22c7ed": {
       "team": "ccc",
       "name": "Dauntavious",
-      "roles": [
-        "player"
-      ]
-    },
-    "ffd5ab606f8755b6e355": {
-      "team": "ccc",
-      "name": "Freaky",
       "roles": [
         "player"
       ]
@@ -29848,7 +29855,7 @@
           ]
         }
       ],
-      "dropGm": true,
+      "dropGm": false,
       "dropStaff": true
     },
     {
