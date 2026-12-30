@@ -1110,8 +1110,8 @@ function currentWeek(league) {
 
 // Top-5 stat leaders (by K/D) per league, plus free agents as their own group: overall and each mode, from this season's stats.
 // Minimum maps keep one lucky map from topping a board.
-// ---- 1-99 ratings, like a player card (same maths as the bot's lib/ratings.js - keep them in sync) ----
-// Every stat is rated against the league average (60 = average, +1 standard deviation = +13, so 99 is
+// ---- 60-99 ratings, like a player card (same maths as the bot's lib/ratings.js - keep them in sync) ----
+// Every stat is rated against the league average (78 = average, +1 standard deviation = +7, so 99 is
 // elite) and the overall (OVR) blends the stat ratings. teamWin (the team's match record) is a small nudge.
 const R_MIN_OVERALL = 6, R_MIN_MODE = 3;
 const R_WEIGHTS = { kd: 0.35, kpm: 0.25, dmgPm: 0.15, winPct: 0.15, teamWin: 0.10 };
@@ -1169,8 +1169,8 @@ function rModel(league) {
 }
 function rRate(model, scope, stat, value) {
   const s = scope === 'team' ? model.teamWin : model.stats[scope] && model.stats[scope][stat];
-  if (!s || !s.sd || !Number.isFinite(value)) return 60;
-  return Math.min(99, Math.max(1, 60 + 13 * (value - s.mean) / s.sd));
+  if (!s || !s.sd || !Number.isFinite(value)) return 78;
+  return Math.min(99, Math.max(60, 78 + 7 * (value - s.mean) / s.sd));
 }
 // OVR + each overall stat's rating; without a team record the other stats fill its place.
 function rOverall(model, overall, teamWin = null) {
@@ -1196,7 +1196,7 @@ function rPlayer(league, player, season) {
   return { ovr, overall: ratings, modes };
 }
 // Rating tier (colour class) and a stat value with its rating beside/under it.
-const ovrTier = v => (v >= 85 ? 'elite' : v >= 70 ? 'good' : v >= 55 ? 'avg' : 'low');
+const ovrTier = v => (v >= 90 ? 'elite' : v >= 83 ? 'good' : v >= 75 ? 'avg' : 'low');
 const rateChip = r => (r == null ? '' : `<i class="rate ovr-${ovrTier(r)}">${Math.round(r)}</i>`);
 
 const LEADER_MIN_OVERALL = 6, LEADER_MIN_MODE = 3;
@@ -1293,7 +1293,7 @@ function leadersSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>Stat Leaders</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode). The small number is the stat's 1-99 rating against the league average (60 = average).</p>
+  <p class="muted leader-note">Top 5 for every stat this season (at least ${LEADER_MIN_OVERALL} maps overall, ${LEADER_MIN_MODE} per mode). The small number is the stat's 60-99 rating against the league average (78 = average).</p>
   ${lead.map(g => `<div class="leader-div">
     <h3 class="panel-title ${g.name.startsWith('Free Agents') ? 'leader-fa-title' : `div-${g.name.toLowerCase()}-text`}">${g.name}</h3>
     ${leaderSections(g, model).filter(sec => sec.boards.some(bd => bd.list.length)).map(sec => `<h4 class="leader-mode">${esc(sec.label)}</h4>
@@ -1320,7 +1320,7 @@ function mvpLadders(league) {
     const { ovr, ratings } = rOverall(model, o, rec.w + rec.l ? rec.w / (rec.w + rec.l) : null);
     pool.push({
       p, maps: o.maps, kd: o.kd, kpm: o.kpm, dmg: o.dmgPm, win: o.winPct / 100, rec, score: ovr,
-      ratings: { kd: ratings.kd, kpm: ratings.kpm, dmg: ratings.dmgPm, win: ratings.winPct, teamWin: ratings.teamWin == null ? 60 : ratings.teamWin },
+      ratings: { kd: ratings.kd, kpm: ratings.kpm, dmg: ratings.dmgPm, win: ratings.winPct, teamWin: ratings.teamWin == null ? 78 : ratings.teamWin },
     });
   }
   return RANK_ORDER.map(rank => ({
@@ -1338,7 +1338,7 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the league average (60 = average, 99 = elite) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. OVR rates each stat against the league average (60-99, 78 = average) and blends K/D, kills per map, damage per map, map win % and, slightly, the team's record. The small number under each stat is its own rating. Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
