@@ -1215,8 +1215,11 @@ function leadersSection(league) {
 // K/D, kills per map, damage per map and map win % - each compared with the average
 // rostered player (100 = average) - so it rewards being good at everything, not one stat.
 const MVP_MIN_MAPS = 6, MVP_SIZE = 10;
-const MVP_WEIGHTS = { kd: 0.35, kpm: 0.25, dmg: 0.2, win: 0.2 };
+// teamWin = the player's team match record (win %), so MVPs on winning teams count for more.
+const MVP_WEIGHTS = { kd: 0.30, kpm: 0.20, dmg: 0.15, win: 0.15, teamWin: 0.20 };
 function mvpLadders(league) {
+  const records = {};
+  for (const rows of Object.values(league.standings || {})) for (const r of rows) records[r.team.slug] = { w: r.w, l: r.l };
   const pool = [];
   for (const p of league.players || []) {
     if (!p.teamObj || p.freeAgent || !p.rank || !RANK_ORDER.includes(p.rank)) continue;
@@ -1230,7 +1233,9 @@ function mvpLadders(league) {
     const dmg = modes.reduce((n, m) => n + (Number(m.dmg) || 0) * (Number(m.maps) || 0), 0) / modeMaps;
     const win = modes.reduce((n, m) => n + (Number(m.wins) || 0), 0) / modeMaps;
     if (![kd, kpm, dmg, win].every(Number.isFinite)) continue;
-    pool.push({ p, maps, kd, kpm, dmg, win });
+    const rec = records[p.teamObj.slug] || { w: 0, l: 0 };
+    const teamWin = rec.w + rec.l ? rec.w / (rec.w + rec.l) : 0.5;
+    pool.push({ p, maps, kd, kpm, dmg, win, teamWin, rec });
   }
   if (!pool.length) return [];
   const avg = k => pool.reduce((n, r) => n + r[k], 0) / pool.length || 1;
@@ -1248,14 +1253,14 @@ function mvpSection(league) {
   return `
 <section class="wrap section">
   <div class="section-head"><h2>MVP Ladder</h2><a href="${u('/players/')}">All players →</a></div>
-  <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map and map win % (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
+  <p class="muted leader-note">Best all-around rostered players by rank. Score blends K/D, kills per map, damage per map, map win % and the team's record (100 = average rostered player). Minimum ${MVP_MIN_MAPS} maps.</p>
   <div class="mvp-grid">${ladders.map(g => `<div class="panel leader-board mvp-board">
     <h4 class="leader-title">${esc(g.rank)}</h4>
     <div class="table-wrap"><table class="leader-table">
-      <thead><tr><th class="left">#  Player</th><th>Score</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th></tr></thead>
+      <thead><tr><th class="left">#  Player</th><th>Score</th><th>K/D</th><th>K/Map</th><th>Dmg/Map</th><th>Win %</th><th>Maps</th><th>Team</th></tr></thead>
       <tbody>${g.list.map((r, i) => `<tr>
         <td class="left"><span class="leader-rank">${i + 1}</span>${playerCell(r.p)}</td>
-        <td><strong class="mvp-score">${r.score.toFixed(0)}</strong></td><td>${r.kd.toFixed(2)}</td><td>${r.kpm.toFixed(1)}</td><td>${Math.round(r.dmg)}</td><td>${Math.round(r.win * 100)}%</td><td class="muted">${r.maps}</td>
+        <td><strong class="mvp-score">${r.score.toFixed(0)}</strong></td><td>${r.kd.toFixed(2)}</td><td>${r.kpm.toFixed(1)}</td><td>${Math.round(r.dmg)}</td><td>${Math.round(r.win * 100)}%</td><td class="muted">${r.maps}</td><td>${r.rec.w}-${r.rec.l}</td>
       </tr>`).join('')}</tbody>
     </table></div>
   </div>`).join('')}</div>
