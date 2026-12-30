@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798666814627,
+  "generatedAt": 1798666870720,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -732,8 +732,8 @@
       "rank": "Amber",
       "league": "Academy",
       "datetime": "8pm est tn",
-      "accepted": null,
-      "acceptedHash": null
+      "accepted": "ImAkaii",
+      "acceptedHash": "d917fafee7d5e1d39edf"
     },
     {
       "id": "1587642103825956885",
