@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798593919992,
+  "generatedAt": 1798593994400,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -39227,15 +39227,15 @@
       ]
     },
     {
-      "slug": "fat-an-greasy",
-      "name": "fat_an_greasy",
+      "slug": "washed",
+      "name": "Washed",
       "discordId": "415103922697404416",
       "avatar": "https://cdn.discordapp.com/avatars/415103922697404416/fec248c0d6949ae41a8781da3b7e299a.png?size=128",
       "team": null,
       "freeAgent": "fa",
       "roles": [],
       "rank": "Amethyst",
-      "gamertag": "fat_an_greasy",
+      "gamertag": "Washed",
       "gamertagSource": "name",
       "kd": "0.93",
       "games": [
