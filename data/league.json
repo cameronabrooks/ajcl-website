@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798686930897,
+  "generatedAt": 1798687754855,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -19155,14 +19155,20 @@
       "division": "Academy",
       "home": "lex",
       "away": "pit",
-      "status": "scheduled",
-      "time": 1798684200000,
-      "result": null,
+      "status": "final",
+      "time": null,
+      "result": {
+        "winner": "pit",
+        "homeMaps": 1,
+        "awayMaps": 3,
+        "forfeit": false,
+        "reportedAt": 1798687742059
+      },
       "deadline": 1798693199000,
       "key": "Academy::1141495563888627722-1185796369496162314",
       "sideA": "home",
       "sched": {
-        "status": "confirmed",
+        "status": "completed",
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
@@ -19175,7 +19181,8 @@
       "mapResults": {
         "1": "away",
         "2": "home",
-        "3": "away"
+        "3": "away",
+        "4": "away"
       },
       "picksBans": {
         "teamA": "lex",
