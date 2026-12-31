@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798679371762,
+  "generatedAt": 1798679592739,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -19163,11 +19163,6 @@
         "deadline": 1798693199000,
         "proposal": null,
         "sidesSet": true
-      },
-      "caster": {
-        "name": "Kain",
-        "stream": "https://www.twitch.tv/theycallmekain",
-        "hash": "fefede4356cbf4c60072"
       },
       "picksBans": {
         "teamA": "lex",
