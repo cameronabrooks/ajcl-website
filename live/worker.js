@@ -83,6 +83,11 @@ function applyMapResult(data, action) {
   const res = { ...(m.mapResults || {}) };
   if (side) res[num] = side; else delete res[num];
   if (Object.keys(res).length) m.mapResults = res; else delete m.mapResults;
+  // Optional score of the map (action.scoreA = bot's Team A), stored home first.
+  const sc = { ...(m.mapScores || {}) };
+  const a = action.scoreA === '' || action.scoreA == null ? NaN : Number(action.scoreA), b = action.scoreB === '' || action.scoreB == null ? NaN : Number(action.scoreB);
+  if (side && Number.isFinite(a) && Number.isFinite(b)) sc[num] = m.sideA === 'away' ? { home: b, away: a } : { home: a, away: b }; else delete sc[num];
+  if (Object.keys(sc).length) m.mapScores = sc; else delete m.mapScores;
   return true;
 }
 

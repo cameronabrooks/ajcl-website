@@ -882,6 +882,7 @@ button.btn { font: inherit; cursor: pointer; }
 .mr-series strong { font-size: 30px; color: var(--gold); }
 .mr-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
 .mr-map { font-size: 14px; }
+.mr-score { margin-left: 6px; color: var(--gold, #f2b705); }
 .mr-btns { display: flex; gap: 6px; flex-wrap: wrap; }
 
 /* Live series score (maps marked won while the series is played) */

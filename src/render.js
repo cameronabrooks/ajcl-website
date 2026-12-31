@@ -440,10 +440,10 @@ function matchPage(league, m, c) {
     const n = side => Object.values(m.mapResults || {}).filter(x => x === side).length;
     const btn = (slot, side) => { const t = side === 'home' ? m.home : m.away; const on = (m.mapResults || {})[slot] === side;
       return `<button type="button" class="btn btn-sm${on ? ' btn-gold' : ''}" data-mr-map="${slot}" data-mr-win="${side}"${on ? ' aria-pressed="true"' : ''}>${esc(t.abbr)} won</button>`; };
-    return `<div class="panel mr-panel" data-pb-controls data-match="${esc(m.key)}" data-side-a="${esc(m.sideA || 'home')}" data-teams="${esc(m.home.slug)},${esc(m.away.slug)}" data-caster="${esc((m.caster && m.caster.hash) || '')}" hidden>
+    return `<div class="panel mr-panel" data-pb-controls data-match="${esc(m.key)}" data-side-a="${esc(m.sideA || 'home')}" data-teams="${esc(m.home.slug)},${esc(m.away.slug)}" data-caster="${esc((m.caster && m.caster.hash) || '')}" data-abbrs="${esc(m.home.abbr)},${esc(m.away.abbr)}" hidden>
       <p class="eyebrow">Map results <span class="muted">· caster, GMs &amp; staff</span></p>
       <p class="mr-series"><span>${esc(m.home.abbr)}</span><strong>${n('home')} – ${n('away')}</strong><span>${esc(m.away.abbr)}</span></p>
-      ${picks.map(a => `<div class="mr-row"><span class="mr-map"><strong>Map ${a.slot || '?'}</strong> ${esc(a.map)} <span class="muted">${esc(MODE_SHORT[a.mode] || a.mode)}</span></span>
+      ${picks.map(a => `<div class="mr-row"><span class="mr-map"><strong>Map ${a.slot || '?'}</strong> ${esc(a.map)} <span class="muted">${esc(MODE_SHORT[a.mode] || a.mode)}</span>${(m.mapScores || {})[a.slot] ? ` <strong class="mr-score">${m.mapScores[a.slot].home}–${m.mapScores[a.slot].away}</strong>` : ''}</span>
         <span class="mr-btns">${btn(a.slot, 'home')}${btn(a.slot, 'away')}${(m.mapResults || {})[a.slot] ? `<button type="button" class="btn btn-sm btn-ghost" data-mr-map="${a.slot}" data-mr-win="">Undo</button>` : ''}</span></div>`).join('')}
       <p class="muted pb-note">Shows on the stream overlay within a few seconds.</p>
     </div>`;
@@ -595,6 +595,21 @@ function matchPage(league, m, c) {
       // its Team A / Team B.
       var homeIsA = box.dataset.sideA !== 'away', w = b.dataset.mrWin;
       body.op = 'map_result'; body.map = b.dataset.mrMap;
+      if (w) {
+        // Ask for the map's score, winner's team first. Cancel = don't mark; empty = no score.
+        var abbrs = (box.dataset.abbrs || 'home,away').split(',');
+        var wi = w === 'home' ? 0 : 1, wn = abbrs[wi], ln = abbrs[1 - wi], sc = null;
+        while (sc === null) {
+          var ans = prompt('Score of Map ' + b.dataset.mrMap + ' (' + wn + ' won). Winner first, like 250-198, or leave empty to skip:', '');
+          if (ans === null) return;
+          ans = ans.trim();
+          if (!ans) { sc = false; break; }
+          var mt = ans.match(/^(\\d{1,3})\\s*[-–:]\\s*(\\d{1,3})$/);
+          if (mt && Number(mt[1]) > Number(mt[2])) sc = [Number(mt[1]), Number(mt[2])];
+          else alert('Enter it as ' + wn + ' score - ' + ln + ' score, with ' + wn + ' higher (like 250-198).');
+        }
+        if (sc) { var home = w === 'home' ? sc[0] : sc[1], away = w === 'home' ? sc[1] : sc[0]; body.scoreA = String(homeIsA ? home : away); body.scoreB = String(homeIsA ? away : home); }
+      }
       body.winner = w === 'home' ? (homeIsA ? 'A' : 'B') : w === 'away' ? (homeIsA ? 'B' : 'A') : '';
     } else {
       if (b.dataset.pbSide) { body.op = 'sides'; body.side = b.dataset.pbSide; question = b.dataset.confirm; }
