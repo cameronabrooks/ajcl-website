@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798757283559,
+  "generatedAt": 1798757307730,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -20515,20 +20515,6 @@
         "name": "alucard",
         "stream": "https://www.twitch.tv/christiandabos1",
         "hash": "025feda6b6afba4a90b0"
-      },
-      "mapResults": {
-        "1": "home",
-        "4": "away"
-      },
-      "mapScores": {
-        "1": {
-          "home": 250,
-          "away": 119
-        },
-        "4": {
-          "home": 158,
-          "away": 250
-        }
       },
       "picksBans": {
         "teamA": "kck",
