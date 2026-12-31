@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798683878868,
+  "generatedAt": 1798685077821,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -19168,6 +19168,9 @@
         "name": "Kain",
         "stream": "https://www.twitch.tv/theycallmekain",
         "hash": "fefede4356cbf4c60072"
+      },
+      "mapResults": {
+        "1": "away"
       },
       "picksBans": {
         "teamA": "lex",
