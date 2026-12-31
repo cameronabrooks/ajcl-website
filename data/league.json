@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798757235600,
+  "generatedAt": 1798757283559,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -20517,12 +20517,17 @@
         "hash": "025feda6b6afba4a90b0"
       },
       "mapResults": {
-        "1": "home"
+        "1": "home",
+        "4": "away"
       },
       "mapScores": {
         "1": {
           "home": 250,
           "away": 119
+        },
+        "4": {
+          "home": 158,
+          "away": 250
         }
       },
       "picksBans": {
