@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798779333699,
+  "generatedAt": 1798781381611,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -22373,19 +22373,10 @@
         {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1144,
-          "wins": 9,
+          "rating": 1175,
+          "wins": 10,
           "losses": 9,
-          "winPct": 50,
-          "streak": -1
-        },
-        {
-          "name": "Bandit",
-          "rank": "Ruby",
-          "rating": 1115,
-          "wins": 7,
-          "losses": 6,
-          "winPct": 53.8,
+          "winPct": 52.6,
           "streak": 1
         },
         {
@@ -22398,6 +22389,15 @@
           "streak": 1
         },
         {
+          "name": "Bandit",
+          "rank": "Ruby",
+          "rating": 1100,
+          "wins": 7,
+          "losses": 7,
+          "winPct": 50,
+          "streak": -1
+        },
+        {
           "name": "Tac Reaper",
           "rank": "Ruby",
           "rating": 1098,
@@ -22405,6 +22405,15 @@
           "losses": 0,
           "winPct": 100,
           "streak": 3
+        },
+        {
+          "name": "Death Curry",
+          "rank": "Ruby",
+          "rating": 1074,
+          "wins": 4,
+          "losses": 3,
+          "winPct": 57.1,
+          "streak": 1
         },
         {
           "name": "AlwaysOnMyDick",
@@ -22432,15 +22441,6 @@
           "losses": 1,
           "winPct": 66.7,
           "streak": -1
-        },
-        {
-          "name": "Death Curry",
-          "rank": "Ruby",
-          "rating": 1046,
-          "wins": 3,
-          "losses": 3,
-          "winPct": 50,
-          "streak": -2
         },
         {
           "name": "KiwiSZN",
@@ -22486,15 +22486,6 @@
           "losses": 0,
           "winPct": 100,
           "streak": 1
-        },
-        {
-          "name": "Mvp (Bottzy)",
-          "rank": "Ruby",
-          "rating": 1026,
-          "wins": 4,
-          "losses": 5,
-          "winPct": 44.4,
-          "streak": -1
         },
         {
           "name": "MJ Dragon",
@@ -22560,6 +22551,24 @@
           "streak": -1
         },
         {
+          "name": "Mvp (Bottzy)",
+          "rank": "Ruby",
+          "rating": 1007,
+          "wins": 4,
+          "losses": 6,
+          "winPct": 40,
+          "streak": -2
+        },
+        {
+          "name": "Kain",
+          "rank": "Amber",
+          "rating": 1006,
+          "wins": 1,
+          "losses": 1,
+          "winPct": 50,
+          "streak": 1
+        },
+        {
           "name": "Leisure",
           "rank": "Ruby",
           "rating": 996,
@@ -22567,15 +22576,6 @@
           "losses": 2,
           "winPct": 33.3,
           "streak": -2
-        },
-        {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 995,
-          "wins": 5,
-          "losses": 9,
-          "winPct": 35.7,
-          "streak": 1
         },
         {
           "name": "Kib",
@@ -22605,15 +22605,6 @@
           "streak": -1
         },
         {
-          "name": "Kain",
-          "rank": "Amber",
-          "rating": 980,
-          "wins": 0,
-          "losses": 1,
-          "winPct": 0,
-          "streak": -1
-        },
-        {
           "name": "Fly Tendencies",
           "rank": "Amber",
           "rating": 980,
@@ -22632,25 +22623,99 @@
           "streak": -1
         },
         {
-          "name": "cbass",
-          "rank": "Amber",
-          "rating": 966,
-          "wins": 2,
-          "losses": 5,
-          "winPct": 28.6,
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 977,
+          "wins": 5,
+          "losses": 10,
+          "winPct": 33.3,
           "streak": -1
         },
         {
           "name": "Kentucky",
           "rank": "Ruby",
-          "rating": 939,
-          "wins": 2,
+          "rating": 965,
+          "wins": 3,
           "losses": 7,
-          "winPct": 22.2,
+          "winPct": 30,
+          "streak": 1
+        },
+        {
+          "name": "cbass",
+          "rank": "Amber",
+          "rating": 947,
+          "wins": 2,
+          "losses": 6,
+          "winPct": 25,
           "streak": -2
         }
       ],
       "results": [
+        {
+          "number": 161,
+          "winner": "B",
+          "at": 1798781370813,
+          "byStaff": false,
+          "format": "HP / S&D / HP",
+          "maps": [
+            {
+              "map": "Lithium",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Lotus",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Bandit",
+              "delta": -15,
+              "rating": 1100
+            },
+            {
+              "name": "Mvp (Bottzy)",
+              "delta": -19,
+              "rating": 1007
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -18,
+              "rating": 977
+            },
+            {
+              "name": "cbass",
+              "delta": -19,
+              "rating": 947
+            }
+          ],
+          "teamB": [
+            {
+              "name": "Kain",
+              "delta": 26,
+              "rating": 1006
+            },
+            {
+              "name": "SlayFS",
+              "delta": 31,
+              "rating": 1175
+            },
+            {
+              "name": "Death Curry",
+              "delta": 28,
+              "rating": 1074
+            },
+            {
+              "name": "Kentucky",
+              "delta": 26,
+              "rating": 965
+            }
+          ]
+        },
         {
           "number": 160,
           "winner": "B",
@@ -25833,71 +25898,6 @@
               "name": "Brimington",
               "delta": -20,
               "rating": 1197
-            }
-          ]
-        },
-        {
-          "number": 107,
-          "winner": "B",
-          "at": 1798086073815,
-          "byStaff": false,
-          "format": "All Hardpoint",
-          "maps": [
-            {
-              "map": "Munition",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Rooftops",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "alucard",
-              "delta": -20,
-              "rating": 1033
-            },
-            {
-              "name": "Maddix",
-              "delta": -15,
-              "rating": 930
-            },
-            {
-              "name": "MaRsH313",
-              "delta": -20,
-              "rating": 1458
-            },
-            {
-              "name": "⛧ Ƒëﾑr ツ",
-              "delta": -19,
-              "rating": 1392
-            }
-          ],
-          "teamB": [
-            {
-              "name": "BooshDaGoat",
-              "delta": 31,
-              "rating": 1199
-            },
-            {
-              "name": "253",
-              "delta": 36,
-              "rating": 1105
-            },
-            {
-              "name": "GA Commish",
-              "delta": 52,
-              "rating": 1137
-            },
-            {
-              "name": "SlayFS",
-              "delta": 58,
-              "rating": 3223
             }
           ]
         }
