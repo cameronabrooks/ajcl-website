@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798857496104,
+  "generatedAt": 1798857602516,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -20724,18 +20724,25 @@
             "team": "mis",
             "slot": 2,
             "map": "Rooftops"
+          },
+          {
+            "mode": "search_and_destroy",
+            "action": "pick",
+            "team": "omh",
+            "slot": 5,
+            "map": "Lotus"
           }
         ],
         "next": {
           "team": "omh",
-          "action": "pick",
-          "mode": "search_and_destroy",
-          "desc": "Team A picks Map 5 — Game 5 S&D",
-          "step": 8,
+          "action": "ban",
+          "mode": "hijack",
+          "desc": "Team A bans one Hijack map",
+          "step": 9,
           "steps": 10,
           "available": [
-            "Coal",
             "Lotus",
+            "Lithium",
             "Munition"
           ]
         }
