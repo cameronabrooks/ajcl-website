@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798860355636,
+  "generatedAt": 1798861918622,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -27239,20 +27239,20 @@
         {
           "name": "DougSZN",
           "rank": "Amethyst",
-          "rating": 1301,
+          "rating": 1281,
           "wins": 11,
-          "losses": 8,
-          "winPct": 57.9,
-          "streak": 4
+          "losses": 9,
+          "winPct": 55,
+          "streak": -1
         },
         {
           "name": "ZaaZaa",
           "rank": "Amethyst",
-          "rating": 1182,
-          "wins": 19,
+          "rating": 1214,
+          "wins": 20,
           "losses": 18,
-          "winPct": 51.4,
-          "streak": -2
+          "winPct": 52.6,
+          "streak": 1
         },
         {
           "name": "Kib",
@@ -27318,6 +27318,15 @@
           "streak": -1
         },
         {
+          "name": "th3realzeus",
+          "rank": null,
+          "rating": 1128,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 3
+        },
+        {
           "name": "The Tren Titan",
           "rank": "Amethyst",
           "rating": 1123,
@@ -27333,6 +27342,15 @@
           "wins": 4,
           "losses": 1,
           "winPct": 80,
+          "streak": 1
+        },
+        {
+          "name": "Speiddyy",
+          "rank": "Amethyst",
+          "rating": 1106,
+          "wins": 4,
+          "losses": 2,
+          "winPct": 66.7,
           "streak": 1
         },
         {
@@ -27424,24 +27442,6 @@
           "losses": 2,
           "winPct": 60,
           "streak": 1
-        },
-        {
-          "name": "th3realzeus",
-          "rank": null,
-          "rating": 1082,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Speiddyy",
-          "rank": "Amethyst",
-          "rating": 1081,
-          "wins": 3,
-          "losses": 2,
-          "winPct": 60,
-          "streak": -1
         },
         {
           "name": "Iamenemyy",
@@ -27552,15 +27552,6 @@
           "streak": 2
         },
         {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1055,
-          "wins": 12,
-          "losses": 12,
-          "winPct": 50,
-          "streak": -3
-        },
-        {
           "name": "AlwaysOnMyDick",
           "rank": "Amber",
           "rating": 1054,
@@ -27615,6 +27606,15 @@
           "streak": 1
         },
         {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1038,
+          "wins": 12,
+          "losses": 13,
+          "winPct": 48,
+          "streak": -4
+        },
+        {
           "name": "Blades",
           "rank": "Kyanite",
           "rating": 1038,
@@ -27661,6 +27661,71 @@
         }
       ],
       "results": [
+        {
+          "number": 117,
+          "winner": "B",
+          "at": 1798861907774,
+          "byStaff": false,
+          "format": "All Hardpoint",
+          "maps": [
+            {
+              "map": "Munition",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Rooftops",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "DougSZN",
+              "delta": -20,
+              "rating": 1281
+            },
+            {
+              "name": "2Nasty 🏅",
+              "delta": -17,
+              "rating": 1011
+            },
+            {
+              "name": "Xerxes",
+              "delta": -17,
+              "rating": 1038
+            },
+            {
+              "name": "OGLee",
+              "delta": -17,
+              "rating": 1003
+            }
+          ],
+          "teamB": [
+            {
+              "name": "ZaaZaa",
+              "delta": 32,
+              "rating": 1214
+            },
+            {
+              "name": "Speiddyy",
+              "delta": 25,
+              "rating": 1106
+            },
+            {
+              "name": "th3realzeus",
+              "delta": 46,
+              "rating": 1128
+            },
+            {
+              "name": "Hell",
+              "delta": 26,
+              "rating": 1026
+            }
+          ]
+        },
         {
           "number": 116,
           "winner": "A",
@@ -30843,71 +30908,6 @@
               "name": "Birch",
               "delta": -19,
               "rating": 981
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "winner": "A",
-          "at": 1796696842307,
-          "byStaff": false,
-          "format": "Mixed (HP / S&D / Hijack)",
-          "maps": [
-            {
-              "map": "Reactor U92",
-              "mode": "hardpoint"
-            },
-            {
-              "map": "Lotus",
-              "mode": "search_and_destroy"
-            },
-            {
-              "map": "Munition",
-              "mode": "hijack"
-            }
-          ],
-          "teamA": [
-            {
-              "name": "SlayFS",
-              "delta": 59,
-              "rating": 1265
-            },
-            {
-              "name": "Kyle",
-              "delta": 40,
-              "rating": 1024
-            },
-            {
-              "name": "Tac Reaper",
-              "delta": 35,
-              "rating": 1035
-            },
-            {
-              "name": "Death Curry",
-              "delta": 38,
-              "rating": 1038
-            }
-          ],
-          "teamB": [
-            {
-              "name": "GA Commish",
-              "delta": -19,
-              "rating": 997
-            },
-            {
-              "name": "Kentucky",
-              "delta": -17,
-              "rating": 983
-            },
-            {
-              "name": "shooter",
-              "delta": -15,
-              "rating": 985
-            },
-            {
-              "name": "nightmare2turnt",
-              "delta": -19,
-              "rating": 943
             }
           ]
         }
