@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798852735700,
+  "generatedAt": 1798854576479,
   "version": 1,
   "rostersLive": true,
   "discordClientId": "1515789275961098291",
@@ -25934,22 +25934,40 @@
       "legacy": false,
       "players": [
         {
+          "name": "Jantehhhhh",
+          "rank": "Amber",
+          "rating": 1107,
+          "wins": 3,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 3
+        },
+        {
+          "name": "Xerxes",
+          "rank": "Amethyst",
+          "rating": 1104,
+          "wins": 5,
+          "losses": 4,
+          "winPct": 55.6,
+          "streak": 3
+        },
+        {
           "name": "SlayFS",
           "rank": "Amber",
-          "rating": 1118,
+          "rating": 1100,
           "wins": 4,
-          "losses": 1,
-          "winPct": 80,
-          "streak": 2
+          "losses": 2,
+          "winPct": 66.7,
+          "streak": -1
         },
         {
           "name": "Inspire",
           "rank": "Amethyst",
-          "rating": 1113,
+          "rating": 1098,
           "wins": 5,
-          "losses": 4,
-          "winPct": 55.6,
-          "streak": -2
+          "losses": 5,
+          "winPct": 50,
+          "streak": -3
         },
         {
           "name": "Kain",
@@ -25957,6 +25975,15 @@
           "rating": 1098,
           "wins": 3,
           "losses": 1,
+          "winPct": 75,
+          "streak": 3
+        },
+        {
+          "name": "ArmadildoPlu",
+          "rank": "Amber",
+          "rating": 1094,
+          "wins": 6,
+          "losses": 2,
           "winPct": 75,
           "streak": 3
         },
@@ -25970,39 +25997,12 @@
           "streak": 2
         },
         {
-          "name": "Jantehhhhh",
-          "rank": "Amber",
-          "rating": 1068,
-          "wins": 2,
-          "losses": 0,
-          "winPct": 100,
-          "streak": 2
-        },
-        {
-          "name": "Xerxes",
-          "rank": "Amethyst",
-          "rating": 1064,
-          "wins": 4,
-          "losses": 4,
-          "winPct": 50,
-          "streak": 2
-        },
-        {
           "name": "ZaaZaa",
           "rank": "Amethyst",
           "rating": 1063,
           "wins": 2,
           "losses": 1,
           "winPct": 66.7,
-          "streak": 2
-        },
-        {
-          "name": "ArmadildoPlu",
-          "rank": "Amber",
-          "rating": 1054,
-          "wins": 5,
-          "losses": 2,
-          "winPct": 71.4,
           "streak": 2
         },
         {
@@ -26051,8 +26051,8 @@
           "streak": 1
         },
         {
-          "name": "Noah",
-          "rank": "Amethyst",
+          "name": "Bandit",
+          "rank": "Ruby",
           "rating": 1030,
           "wins": 1,
           "losses": 0,
@@ -26060,13 +26060,13 @@
           "streak": 1
         },
         {
-          "name": "MaRsH313",
-          "rank": "Ruby",
-          "rating": 1022,
-          "wins": 4,
-          "losses": 7,
-          "winPct": 36.4,
-          "streak": -1
+          "name": "Noah",
+          "rank": "Amethyst",
+          "rating": 1030,
+          "wins": 1,
+          "losses": 0,
+          "winPct": 100,
+          "streak": 1
         },
         {
           "name": "2Nasty 🏅",
@@ -26103,6 +26103,15 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
+        },
+        {
+          "name": "MaRsH313",
+          "rank": "Ruby",
+          "rating": 1002,
+          "wins": 4,
+          "losses": 8,
+          "winPct": 33.3,
+          "streak": -2
         },
         {
           "name": "⛧ Ƒëﾑr ツ",
@@ -26204,15 +26213,6 @@
           "streak": -4
         },
         {
-          "name": "Freaky",
-          "rank": "Amethyst",
-          "rating": 926,
-          "wins": 2,
-          "losses": 2,
-          "winPct": 50,
-          "streak": 1
-        },
-        {
           "name": "Bruce",
           "rank": "Amber",
           "rating": 913,
@@ -26220,9 +26220,83 @@
           "losses": 1,
           "winPct": 50,
           "streak": -1
+        },
+        {
+          "name": "Freaky",
+          "rank": "Amethyst",
+          "rating": 906,
+          "wins": 2,
+          "losses": 3,
+          "winPct": 40,
+          "streak": -1
         }
       ],
       "results": [
+        {
+          "number": 13,
+          "winner": "A",
+          "at": 1798854565567,
+          "byStaff": false,
+          "format": "HP / S&D / HP",
+          "maps": [
+            {
+              "map": "Lotus",
+              "mode": "hardpoint"
+            },
+            {
+              "map": "Reactor U92",
+              "mode": "search_and_destroy"
+            },
+            {
+              "map": "Sentry",
+              "mode": "hardpoint"
+            }
+          ],
+          "teamA": [
+            {
+              "name": "Bandit",
+              "delta": 30,
+              "rating": 1030
+            },
+            {
+              "name": "Jantehhhhh",
+              "delta": 39,
+              "rating": 1107
+            },
+            {
+              "name": "Xerxes",
+              "delta": 41,
+              "rating": 1104
+            },
+            {
+              "name": "ArmadildoPlu",
+              "delta": 41,
+              "rating": 1094
+            }
+          ],
+          "teamB": [
+            {
+              "name": "SlayFS",
+              "delta": -18,
+              "rating": 1100
+            },
+            {
+              "name": "Inspire",
+              "delta": -15,
+              "rating": 1098
+            },
+            {
+              "name": "MaRsH313",
+              "delta": -20,
+              "rating": 1002
+            },
+            {
+              "name": "Freaky",
+              "delta": -20,
+              "rating": 906
+            }
+          ]
+        },
         {
           "number": 12,
           "winner": "A",
